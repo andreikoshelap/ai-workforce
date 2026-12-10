@@ -19,8 +19,19 @@ Pakuti välja venekeelsete originaalide ja eestikeelsete tõlgete eraldi säilit
 ## Kasutaja
 „Olen nõus, teeme ära.”
 
-## Töö jätkamine Codexis — 2026-12-10
+## Esialgse arutelu laiendatud rekonstruktsioon (v0.1.1)
+### Arhitektuuri motivatsioon
+Kasutaja pakkus välja tavapärasest otsingust erineva lähenemise: Jaapani parametriseerimise, horisontaalse ja vertikaalse laiendatavuse, tõenäosusliku mudeli ning võimaliku Java rakenduse. Assistent pakkus universaalse uurimisagendi prototüüpi: riigid, vanus, amet, haridus, tegevusala, sugu, kasutussagedus ja ajaline dünaamika. Miniülesanne ei tohiks kasvada lõpetamata suureks süsteemiks.
+### Arhitektuur
+YAML sisaldab riigi, aasta, populatsiooni ja sageduse parameetreid; Markdown eraldi prompte; JSON struktureeritud tulemusi. Research Planner jaotab ülesande osadeks; Source Discovery otsib sõltumatuid allikaid; Evidence Validation kontrollib metoodikat; Data Extraction ja Normalization ühtlustavad andmeid; Statistical Engine arvutab hinnangud; Independent Critic otsib vigu ja suunab vajadusel piiratud kordustsüklisse; Report Generator koostab aruande ja auditijälje. Eraldi kriitik ei taga vigade sõltumatust.
+### Tõenäosuslik mudel
+Monte Carlo on arvutusmeetod; MCMC-d saab kasutada Bayesi mudelis. Uuringute vanusevahemikud, kuupäevad ja määratlused võivad erineda: igasugune AI kasutamine, tööalane kasutamine, iganädalane või igapäevane kasutamine. GLOCOMi ja PERSOLi näited olid hüpoteetilised, mitte kontrollitud andmed. Neid ei saa lihtsalt keskmistada.
 
-Kasutaja teatas, et töö ülesandega algas veebibrauseris ChatGPT isikliku Pro paketiga. Tema sõnul ei saa ta serveriprobleemide tõttu esialgset vestlust ajutiselt avada, mistõttu jätkub töö Codexis. Kasutaja palvel täiendatakse arutelu ja tehtud otsuste kokkuvõtet nii venekeelses failis kui ka siinses eestikeelses tõlkes. [Kuvatõmmis olukorrast ChatGPT veebiversioonis](../../pictures/2026-12-10%2012_14_32-Clipboard.png).
+N_a on töötavate inimeste arv vanuserühmas, p_a regulaarse tööalase kasutamise tõenäosus ning U_a=N_a*p_a. Pakutud mudel: logit(p_a)=alpha+f(a); y_(s,a) ~ Binomial(n_(s,a), q_(s,a)); logit(q_(s,a))=logit(p_a)+b_s. Allikapõhine parandus b_s kajastab allika eripära, kuid ei taga erinevate määratluste võrreldavust. Arvestada tuleb kaale, kattuvaid vanuserühmi ja mudeli identifitseeritavust. Esmalt baasmudel, seejärel võrdlus Bayesi mudeliga ja tundlikkusanalüüs. 95% Bayesi usutavusvahemik ainult põhjendatud mudeli korral. Esialgses vastuses toodud näidisprotsendid olid sünteetilised.
+### Tehnoloogiapinu
+Java 21, Spring Boot, Spring AI ja oma töövoog; Markdown, YAML, JSON/Java Records, JSON Schema; vajadusel Apache Commons Math baasmudeli jaoks; Python/PyMC Bayesi järeldamiseks; JSONL auditiks; JUnit 5; Docker Compose. Java korraldab töövoogu, Python teeb statistilised arvutused. Kafka, Kubernetes, PostgreSQL ja kasutajaliides pole esialgu vajalikud.
+### Reprodutseeritavus ja väljund
+Salvestada runId, stage, agent, promptVersion, model, input, renderedPrompt, response, sources, timestamp; lisaks võimalusel dokumentide räsid, maksumus ja kestus. Eestikeelne aruanne, vestluste ajalugu, koodihoidla ja metoodika. Etapid: ülesande formaliseerimine, promptide koostamine, allikad, mudel, Java, valideerimine, üleandmine. Mudelivalik on allikate kontrollimiseni esialgne.
 
-Kasutaja teatas, et laadis algversiooni 0.1.0 Giti, ning palus paika panna järgmiste versioonide avaldamise korra ja leida koha kommitsõnumite jaoks. Assistent lisas faili `CHANGELOG.md`, kuhu kirjutas versiooni 0.1.0 kirjelduse, jaotise `Unreleased`, järgmise kommitsõnumi ja Git-märgenditega avaldamise korra. Failide `PROJECT_CONTEXT.md` ja `MASTER_PROMPT.md` pealkirjadest eemaldati versiooninumber, et töödokumente ei peaks iga versiooni avaldamisel muutma. Kontrollimise ajal polnud kohalikus hoidlas kommitte ning seadistatud kaughoidla `origin` ei tagastanud harusid ega märgendeid. Muudatused jäid töökataloogi.
+## Kasutaja hilisem märkus (tõlge)
+README-sse ja aruteludokumenti ei jõudnud arhitektuuri, tõenäosusliku mudeli ega tehnoloogiapinu käsitlevad arutlused. Just see on siin kõige huvitavam — omamoodi kavatsuste protokoll.

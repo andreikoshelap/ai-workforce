@@ -9,3 +9,4 @@
 | ADR-006 | Java/Spring orchestration; optional PyMC | Joint | Provisional |
 | ADR-007 | Russian originals and Estonian translations | Joint | Accepted |
 | ADR-008 | Weekly threshold and employed denominator | AI | Provisional, verify against evidence |
+| ADR-009 | Preserve expanded design rationale as statement of intent, separately from verbatim audit | Human | Accepted |

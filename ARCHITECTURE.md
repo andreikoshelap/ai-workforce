@@ -1,0 +1,29 @@
+# Architecture and statistical methodology — proposed design
+## Design rationale
+The candidate initiated country parameterization, horizontal/vertical scaling and probabilistic estimation, suggesting a Java application. The assistant proposed a staged agent workflow and hierarchical Bayesian inference. These are intentions, not completed implementation.
+
+## Workflow contracts
+Planner: configuration → research questions and inclusion criteria. Discovery: questions → source candidates in Japanese and English. Validator: candidates → evidence with URL, page, survey dates, question wording, population, sample size and limitations. Extraction/normalization: evidence → compatible observations, preserving original age bands and units. Statistical engine: observations → baseline and optional posterior estimates. Critic: estimates and evidence → findings and bounded revision requests. Report generator: accepted results and limitations → Estonian report. Log each stage, including unsuccessful searches and actual rendered prompts.
+
+## Statistical rationale
+Let N_a denote employed adults in age band a, p_a the probability of regular professional AI use, U_a=N_a p_a. Weekly use is a provisional operational definition; daily use is a sensitivity scenario. Employment includes self-employment only if compatible with source definitions. Any AI and generative AI are distinct constructs.
+
+Illustrative (not observed) survey mismatch: GLOCOM might report general generative AI use for ages 20–29, PERSOL workplace use for 20–34, another source weekly use for 25–44, another daily use for 18–64. These examples do not assert actual survey contents. Simple averaging is unjustified.
+
+Candidate model:
+
+$$\operatorname{logit}(p_a)=\alpha+f(a)$$
+
+$$y_{s,a}\sim\operatorname{Binomial}(n_{s,a},q_{s,a})$$
+
+$$\operatorname{logit}(q_{s,a})=\operatorname{logit}(p_a)+b_s$$
+
+A hierarchical prior on age effects and source effects can support partial pooling. For overlapping age bands, predicted rates must be aggregated using appropriate population or survey weights. The binomial likelihood is suitable only for compatible unweighted counts; complex survey designs require reported standard errors, effective sample sizes or an appropriate likelihood. A source intercept cannot by itself reconcile different usage definitions. Without anchor evidence, source bias and true prevalence may be confounded. Do not fit an unidentifiable model merely for sophistication.
+
+Compare direct weighted baseline with Bayesian estimates if feasible. Use posterior draws to propagate uncertainty to U_a and totals, accounting for shared effects. Check prior sensitivity, posterior predictive fit, convergence (R-hat, ESS, divergences if applicable). Report 95% credible intervals only for a justified posterior; use bounds or state non-identifiability otherwise. Distinguish observed 2026 data from extrapolation. No real data have been collected yet.
+
+## Implementation choices
+Java 21/Spring Boot/Spring AI for typed orchestration, validation and reproducibility. Markdown prompt templates, YAML configuration, JSON records and JSON Schema for stage contracts. Java baseline, optional Apache Commons Math. Python/PyMC for mature Bayesian inference rather than hand-writing MCMC in Java. JSONL audit with run ID, stage, prompt version, rendered prompt, model, input, response, sources and timestamp; optionally document hashes, latency and cost. JUnit 5 for contracts and deterministic baseline tests. Docker Compose optional; avoid Kafka, Kubernetes, PostgreSQL and frontend in MVP.
+
+## Alternatives
+One-shot research is simpler but less reusable and auditable. A single giant prompt is harder to validate than staged calls. Direct estimates may be preferable if sufficient matched survey evidence exists. Monte Carlo can propagate uncertainty without a hierarchical model. Model complexity must follow evidence, not precede it.
