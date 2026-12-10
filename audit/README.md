@@ -4,3 +4,5 @@ Future runs: store actual rendered prompts, responses, source/tool outputs, mode
 
 ## Statement of intent (v0.1.1)
 The root README and ARCHITECTURE.md preserve the technical rationale. The bilingual discussion files now include expanded reasoning about scalability, workflow, Bayesian modelling and stack selection. They remain reconstructed records, not complete verbatim transcripts. The candidate's correction on 2026-12-10 explicitly requested preservation of these design intentions.
+
+Version 0.2.0 adds four unexecuted prompt templates. The latest design discussion still needs full transcript capture and Estonian translation.

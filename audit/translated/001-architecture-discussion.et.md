@@ -40,3 +40,38 @@ README-sse ja aruteludokumenti ei jõudnud arhitektuuri, tõenäosusliku mudeli 
 Kasutaja (tõlge): „Tuleks kuidagi rõhutada, et promptid on skaleeritavad ja see saavutatakse ühe faili abil.”
 AI-assistent (kokkuvõte): pakuti välja Configuration-Driven Prompt Scalability põhimõte: üks research.yaml kui ühtne tõeallikas (SSOT), parametriseeritud mallid ning horisontaalne, vertikaalne ja ajaline laiendatavus toetatud stsenaariumides ilma malle muutmata. Pakuti malli näidet, ADR-010 ja korduskasutuse testimist. Lahendus ei ole veel realiseeritud.
 Kasutaja (tõlge): „Lisa see.”
+
+## Täiendus: Evidence Acquisition Phase'i jaotamine (v0.2.0)
+### Kasutaja (tõlge)
+Asume nüüd asja juurde. Koostame esimese prompti. Kas saan õigesti aru, et sinu käsitluses hõlmab Discovery prompt kõiki nelja varem nimetatud plokki (agenti?): Research Planner, Source Discovery, Evidence Validation ja Data Normalization? Või sain valesti aru?
+
+### AI-assistent (laiendatud rekonstruktsioon)
+Discovery Phase, Discovery Agent ja Discovery Prompt on erinevad mõisted. Neli plokki moodustavad koos Evidence Acquisition Phase'i, kuid neid ei soovitata ühendada üheks suureks promptiks. Igal plokil on oma vastutus, sisend, väljund ja sõltumatu testimise võimalus (Single Responsibility Principle).
+
+| Plokk | Vastutus | Väljund |
+|---|---|---|
+| Research Planner | Ülesande formaliseerimine, ebaselgused, otsingustrateegia | research-plan.json |
+| Source Discovery | Esmaste allikate otsimine | discovered-sources.json |
+| Evidence Validation | Metoodika ja näitajale vastavuse kontroll | validated-evidence.json |
+| Data Normalization | Andmete ühtlustamine ja väärtuste päritolu | normalized-dataset.json |
+
+Eraldi promptid lihtsustavad üksiku etapi kordamist, LLM-i vahetamist, vigade lokaliseerimist ja auditi struktureerimist. Hind on lisapäringud, viivitus ja keerukam orkestreerimine. Näiteks kui valideerija avastab, et allikas mõõdab igasugust AI kasutamist regulaarse tööalase kasutamise asemel, saab Discovery etappi korrata kogu protsessi taaskäivitamata.
+
+Prompt ≠ Agent: prompt on juhis, agent aga tarkvarakomponent, millel on kontekst, tööriistad ja otsustusvõime. Planner on LLM-põhine planeerimiskomponent; Discovery on otsingutööriistadega agent; Validation on esmastele allikatele ligipääsev agent; Normalization ühendab LLM-i ja deterministliku Java koodi. Statistical Engine on arvutusmoodul, Independent Critic on agent. Matemaatilised teisendused tuleks teha kontrollitava koodiga.
+
+Planner peab määratlema populatsiooni (kõik täiskasvanud või töötavad täiskasvanud), sõna pidevalt tähenduse, AI ulatuse (kõik mudelid või generatiivne AI), sageduse, vanuserühmad, vajalikud andmed, otsingustrateegia, määramatuse ja vastuvõtukriteeriumid. Arve ei tohi välja mõelda ega ebaselgusi vaikimisi lahendada. Pakuti JSON-lepingut väljadega researchId, targetPopulation, targetMetric, dimensions, operationalDefinitions, ambiguities, assumptions, requiredDatasets, sourceStrategy, searchQueries, methodologicalRisks, acceptanceCriteria ja requiresHumanApproval.
+
+Human-in-the-Loop: inimene kinnitab või parandab plaani enne otsingut, sest määratlused mõjutavad otseselt tulemust. Pakuti esmalt koostada prompt ja JSON Schema ning seejärel teha käsitsi proovikäivitus.
+
+### Kasutaja (tõlge)
+Nõustun nende argumentidega — palun kirjuta neli prompti.
+
+### AI-assistent (laiendatud rekonstruktsioon)
+Koostati neli ingliskeelset malli kataloogis prompts/: 01-research-planner.md, 02-source-discovery.md, 03-evidence-validation.md, 04-data-normalization.md. Kõik saavad sisendiks ühise research.yaml faili (SSOT), ilma riigi, aasta või vanuserühmade jäiga määramiseta. Iga järgmine etapp saab eelmise tulemused; Discovery saab lisaks kinnitatud plaani ja kinnituskirje. Validation võib algatada Discovery kordamise. Normalizationile järgneb Statistical Engine (baasmudel ja piisavate andmete korral Bayesi mudel).
+
+Discovery registreerib edukad ja ebaõnnestunud otsingupäringud. Validation kontrollib esmaseid allikaid, valimeid, esinduslikkust ja küsimuste sõnastust. Normalization säilitab väärtuste päritolu ning hindab andmete valmisolekut modelleerimiseks. Väljamõeldud lingid, statistika ja valimimahud on keelatud; väliseid dokumente käsitletakse andmete, mitte juhistena (kaitse prompt injection'i eest). Olekud: complete, partial, blocked, awaiting_approval. Data Lineage tagatakse allikate, vaatluste ja teisenduste identifikaatoritega. LLM tõlgendab andmeid, arvutused teeb kontrollitav kood. Lepingud sobivad Java Recordsi ja Spring AI Structured Outputi jaoks.
+
+Versioonis v0.2.0 lisati ADR-011 töövoo jaotamise ja Human-in-the-Loop'i kohta. JSON-lepingud on praegu promptides esitatud näited, mitte formaalsed JSON Schema skeemid. Prompte ei ole veel käivitatud ja Java orkestreerija pole realiseeritud. Pakuti esimest käsitsi käivitust japan-2026-001: research.yaml + 01-research-planner.md → research-plan.json → inimese kinnitus → Source Discovery.
+
+### Kasutaja (tõlge)
+Lisa see mõlemasse arutelufaili.

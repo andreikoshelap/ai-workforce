@@ -91,3 +91,6 @@ No Kafka, Kubernetes, database or frontend is required for the initial PoC. No i
 - [Estonian design discussion](audit/translated/001-architecture-discussion.et.md)
 
 The discussion documents are expanded reconstructions, not verbatim transcripts. Complete original messages and translations must be added before submission.
+
+## Evidence acquisition — v0.2.0
+Four reusable English prompt templates are available in [prompts/](prompts/README.md). Each consumes the same research.yaml and explicit upstream artifacts. Human approval gates discovery. These are draft contracts; execution and schema validation remain pending.

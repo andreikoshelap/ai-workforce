@@ -1,4 +1,4 @@
-# AI Workforce Adoption Research Agent
+# AI Workforce Adoption Research Agent — v0.1.2
 ## Assignment (original Estonian)
 Selgita välja, kui palju on 2026. aasta seisuga Jaapanis eri vanusegruppide lõikes täiskasvanuid, kes kasutavad AI-mudeleid pidevalt tööalaselt.
 Lisaks lõpptulemusele esita ka kõik kasutatud promptid ja vestlused, mis viisid Sind selle vastuseni.
