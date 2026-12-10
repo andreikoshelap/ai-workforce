@@ -96,3 +96,9 @@ Palun lisa see muudatus ka mõlemasse auditifaili ja decision_log'i.
 
 ### Märkus saadud artefakti kohta
 Kasutaja lisas faili research-plan.json: researchId=japan-ai-adoption-2026, status=awaiting_approval, requiresHumanApproval=true. See kinnitab planeerimistulemuse olemasolu, kuid mitte käituskeskkonda, käitusauditi täielikkust ega plaani kinnitamist. Selle uuenduse raames ei analüüsitud plaani ega käivitatud Discovery etappi.
+
+
+## ADR-013 — Independent Evaluation and Feedback Loop
+Kasutaja (tõlge): „Olen nõus vormistama ADR-013 — Independent Evaluation and Feedback Loop. Nagu ma aru saan, on sul mõlemad sisendfailid olemas; ootan väljundit.”
+
+Vastuse kokkuvõte (mitte täielik vestlus): konfiguratsiooni ja plaani eraldi metoodiline hindamine, väljund research-plan-review.json; tingimuslik heakskiidusoovitus, allikate otsing ei ole lubatud. Märkused R01–R09 on JSON-failis. Automatiseerimine ja iteratsioonide piir pole veel kinnitatud.

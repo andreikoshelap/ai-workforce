@@ -24,3 +24,12 @@
 - Constraints: Planner only for the first run; no discovery or estimation; preserve inputs, avoid overwrites, stop for human approval. Preserve actual conversations separately from agent-generated logs.
 - Evidence: User supplied research-plan.json with status awaiting_approval and requiresHumanApproval=true. This does not constitute approval or proof of the execution environment.
 - Consequences: Validate the prototype before implementing Java orchestration; verify runtime audit completeness separately.
+
+## ADR-013 — Independent Evaluation and Feedback Loop
+- Date: 2026-12-10
+- Status: Accepted by user; manual prototype executed, automation pending.
+- Decision: Separate planner generation, methodological review, bounded revision and explicit human approval.
+- Inputs: research.yaml, research-plan.json, original research question. Output: research-plan-review.json.
+- Rationale: Detect methodological errors beyond syntax and schema checks; preserve traceability. Separate sessions do not guarantee independent errors.
+- Gate: No discovery before approval of the revised plan. Revision budget must be configured and approved; no automatic approval.
+- First review: approve_with_conditions; discoveryAuthorized=false.
