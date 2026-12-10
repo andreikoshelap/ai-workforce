@@ -1,11 +1,42 @@
 # AI Workforce Adoption Research Agent
-**v0.1.1 — Statement of Intent / design proposal**
+**v0.1.2 — Statement of Intent / design proposal**
 
 ## Motivation
 The recruitment assignment asks for the number of adults in Japan regularly using AI models professionally in 2026, broken down by age, and all prompts and conversations leading to the answer. Rather than deliver a one-off web search, the candidate proposes a reusable research workflow. Japan is the first configured case, not a hard-coded dependency.
 
-## Scaling
-Horizontal: other countries and local source languages. Vertical: age, occupation, industry, education and frequency. Temporal: reference years and trends. Forecasting is a possible extension, not a current deliverable.
+## Configuration-Driven Prompt Scalability
+
+**One configuration file. Reusable prompt templates. Multiple research scenarios.**
+
+A central `research.yaml` is the Single Source of Truth (SSOT) for research parameters. All agents consume the same validated configuration; prompt logic is separated from country, year, population, dimensions, metrics and source languages.
+
+- **Horizontal scalability:** different countries and regions.
+- **Vertical scalability:** additional demographic, professional and socioeconomic dimensions, such as occupation, industry and education.
+- **Temporal scalability:** different reference years and comparable trends.
+
+For supported scenarios, changing only `research.yaml` is intended to be sufficient: no rewriting prompt templates or orchestration code. New unsupported dimensions or data adapters may require implementation changes. Forecasting is a possible extension, not a current deliverable.
+
+```mermaid
+flowchart TD
+ C[research.yaml  SSOT] --> T[Validated configuration and template engine]
+ T --> D[Discovery prompt]
+ T --> V[Validation prompt]
+ T --> E[Estimation prompt]
+ T --> R[Review and reporting prompts]
+```
+
+Illustrative template (not yet implemented):
+
+```text
+Identify reliable statistical sources for {{country}} concerning regular
+professional AI usage in {{reference_year}}, broken down by {{dimension}}.
+```
+
+The same template can serve Japan, Estonia or Germany. The template engine must resolve parameters from the actual YAML schema and reject unsupported or missing values. The audit records the configuration version/hash and rendered prompts for each run.
+
+Benefits: DRY, separation of concerns, externalized configuration, consistent agent inputs, maintainability and reproducibility. Japan 2026 is the first configured use case, not a hardcoded scenario.
+
+**Acceptance test:** run the same workflow and unchanged templates with two country configurations; verify that rendered prompts reflect the selected country, year and supported dimensions and that no stale parameters remain. Implementation and tests are pending.
 
 ## Architecture
 ```mermaid

@@ -6,6 +6,7 @@ Lisaks lõpptulemusele esita ka kõik kasutatud promptid ja vestlused, mis viisi
 ## Goal
 Deliver an evidence-based Estonian report and a reusable country-parameterized research workflow. No empirical estimates have yet been established.
 ## Design
+All agent prompts are intended to be reusable templates driven by a single research.yaml configuration (SSOT), supporting horizontal, vertical and temporal scaling within implemented capabilities.
 Discover sources in local languages and English; validate primary evidence; extract denominators, dates, age bands and frequency definitions; harmonize only compatible observations; compute a baseline; consider hierarchical Bayesian inference only if identifiable; independently review; publish report and audit.
 Java 21 / Spring Boot / Spring AI are proposed for orchestration; Python/PyMC is an optional statistical module. No infrastructure beyond local execution is required initially.
 ## Open questions

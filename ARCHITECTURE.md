@@ -2,6 +2,9 @@
 ## Design rationale
 The candidate initiated country parameterization, horizontal/vertical scaling and probabilistic estimation, suggesting a Java application. The assistant proposed a staged agent workflow and hierarchical Bayesian inference. These are intentions, not completed implementation.
 
+## Configuration-driven prompt scalability
+`research.yaml` is the sole research-parameter source. A proposed configuration loader validates the schema and supplies an immutable context to the template engine and all agents. Templates contain placeholders, not country-specific constants. Each run stores the configuration snapshot/hash, template version and rendered prompts. Missing parameters and unsupported dimensions fail validation rather than silently defaulting. Verify reuse with at least two country configurations and unchanged templates. New unsupported dimensions may require additional code or evidence adapters. This is a design intention, not implemented functionality.
+
 ## Workflow contracts
 Planner: configuration → research questions and inclusion criteria. Discovery: questions → source candidates in Japanese and English. Validator: candidates → evidence with URL, page, survey dates, question wording, population, sample size and limitations. Extraction/normalization: evidence → compatible observations, preserving original age bands and units. Statistical engine: observations → baseline and optional posterior estimates. Critic: estimates and evidence → findings and bounded revision requests. Report generator: accepted results and limitations → Estonian report. Log each stage, including unsuccessful searches and actual rendered prompts.
 

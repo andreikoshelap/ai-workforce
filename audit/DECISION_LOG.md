@@ -10,3 +10,4 @@
 | ADR-007 | Russian originals and Estonian translations | Joint | Accepted |
 | ADR-008 | Weekly threshold and employed denominator | AI | Provisional, verify against evidence |
 | ADR-009 | Preserve expanded design rationale as statement of intent, separately from verbatim audit | Human | Accepted |
+| ADR-010 | Configuration-driven prompt scalability: one research.yaml as SSOT for reusable templates | Human (principle), AI (design) | Accepted; implementation pending |

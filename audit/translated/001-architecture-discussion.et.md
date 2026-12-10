@@ -35,3 +35,8 @@ Salvestada runId, stage, agent, promptVersion, model, input, renderedPrompt, res
 
 ## Kasutaja hilisem märkus (tõlge)
 README-sse ja aruteludokumenti ei jõudnud arhitektuuri, tõenäosusliku mudeli ega tehnoloogiapinu käsitlevad arutlused. Just see on siin kõige huvitavam — omamoodi kavatsuste protokoll.
+
+## Täiendus: promptide skaleeritavus
+Kasutaja (tõlge): „Tuleks kuidagi rõhutada, et promptid on skaleeritavad ja see saavutatakse ühe faili abil.”
+AI-assistent (kokkuvõte): pakuti välja Configuration-Driven Prompt Scalability põhimõte: üks research.yaml kui ühtne tõeallikas (SSOT), parametriseeritud mallid ning horisontaalne, vertikaalne ja ajaline laiendatavus toetatud stsenaariumides ilma malle muutmata. Pakuti malli näidet, ADR-010 ja korduskasutuse testimist. Lahendus ei ole veel realiseeritud.
+Kasutaja (tõlge): „Lisa see.”
