@@ -1,0 +1,11 @@
+# Decision log
+| ID | Decision | Origin | Status |
+|---|---|---|---|
+| ADR-001 | Parameterize country | Human | Accepted |
+| ADR-002 | Horizontal and vertical scaling | Human | Accepted |
+| ADR-003 | Probabilistic estimation | Human | Accepted |
+| ADR-004 | YAML configuration, Markdown prompts, JSON/JSONL data | AI | Accepted in principle |
+| ADR-005 | Hierarchical Bayesian candidate; baseline first | AI | Provisional |
+| ADR-006 | Java/Spring orchestration; optional PyMC | Joint | Provisional |
+| ADR-007 | Russian originals and Estonian translations | Joint | Accepted |
+| ADR-008 | Weekly threshold and employed denominator | AI | Provisional, verify against evidence |

@@ -1,0 +1,3 @@
+# Audit trail
+The project starts at the recruitment assignment, excluding unrelated subscription discussion. The initial conversation files are **reconstructed summaries**, not verbatim exports; they must not be submitted as a complete transcript. Export/copy the original project messages from ChatGPT and replace or supplement these summaries, then translate the complete transcript into Estonian. Personal contact details and unrelated content may be redacted with explicit markers. Keep original and translation separately.
+Future runs: store actual rendered prompts, responses, source/tool outputs, model identifiers and timestamps in JSONL. Record decisions separately. No research run has yet occurred.

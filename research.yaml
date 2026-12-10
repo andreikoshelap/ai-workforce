@@ -1,0 +1,31 @@
+research:
+  id: japan-ai-adoption-2026
+  country: Japan
+  country_code: JP
+  reference_year: 2026
+  as_of: "2026-12-10"
+  population:
+    minimum_age: 18
+    employment_status: employed
+    provisional: true
+  dimensions:
+    age_groups: ["18-29", "30-39", "40-49", "50-59", "60-69", "70+"]
+  target:
+    metric: regular_professional_ai_usage
+    frequency: at_least_weekly
+    sensitivity_frequencies: [daily]
+    provisional: true
+  sources:
+    languages: [ja, en]
+    minimum_year: 2024
+    unverified_leads: [GLOCOM, PERSOL]
+  estimation:
+    baseline: direct_weighted_estimate
+    candidate_method: hierarchical_bayesian
+    credible_interval: 0.95
+    require_identifiability_check: true
+  output:
+    language: et
+    include_sources: true
+    include_uncertainty: true
+    include_prompt_history: true
