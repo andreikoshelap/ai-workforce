@@ -8,6 +8,14 @@ The candidate initiated country parameterization, horizontal/vertical scaling an
 ## Workflow contracts
 Planner: configuration → research questions and inclusion criteria. Discovery: questions → source candidates in Japanese and English. Validator: candidates → evidence with URL, page, survey dates, question wording, population, sample size and limitations. Extraction/normalization: evidence → compatible observations, preserving original age bands and units. Statistical engine: observations → baseline and optional posterior estimates. Critic: estimates and evidence → findings and bounded revision requests. Report generator: accepted results and limitations → Estonian report. Log each stage, including unsuccessful searches and actual rendered prompts.
 
+## IDE-based prototyping (ADR-012)
+
+![IDE-based research workflow](architecture-ide.svg)
+
+IntelliJ IDEA with Codex is the temporary, human-directed orchestrator for experimental runs. Codex reads the configuration and prompt templates, renders the stage prompt, writes JSON outputs and records execution artifacts under `runs/<run-id>/`. The human reviews and explicitly approves the research plan before source discovery. The independent reviewer checks methodology, not merely JSON syntax. Actual conversation records must be retained separately from agent-generated execution summaries.
+
+The target architecture remains Java 21 / Spring Boot / Spring AI. Codex-based prototyping does not establish that later stages or statistical estimation have been implemented. Network access for discovery must be verified separately.
+
 ## Statistical rationale
 Let N_a denote employed adults in age band a, p_a the probability of regular professional AI use, U_a=N_a p_a. Weekly use is a provisional operational definition; daily use is a sensitivity scenario. Employment includes self-employment only if compatible with source definitions. Any AI and generative AI are distinct constructs.
 
