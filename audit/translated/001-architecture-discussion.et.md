@@ -75,3 +75,24 @@ Versioonis v0.2.0 lisati ADR-011 töövoo jaotamise ja Human-in-the-Loop'i kohta
 
 ### Kasutaja (tõlge)
 Lisa see mõlemasse arutelufaili.
+
+
+## 2026-12-10 — IDE-põhine agendi prototüüpimine (ADR-012)
+
+### Kasutaja (tõlge)
+Nüüd võime minna üle Research Planneri esimesele eksperimentaalsele käivitusele. Kuidas seda teha?
+
+### AI-assistent (rekonstruktsioon)
+Pakuti käsitsi käivitamist eraldi ChatGPT vestluses, kasutades faile research.yaml ja 01-research-planner.md, asendades konfiguratsioonimuutuja ning tagastades JSON-i enne kinnitamise ootele jäämist. Korratavuse huvides säilitatakse iga käivituse sisendid ja tulemused eraldi. Projekteerimisaudit eraldatakse käitusauditist.
+
+### Kasutaja (tõlge)
+Pakud esimese eksperimentaalse käivituse tegemist käsitsi eraldi ChatGPT vestluses — kas saame selleks kasutada IntelliJ IDEA-t ja integreeritud Codexit?
+
+### AI-assistent (rekonstruktsioon)
+Jah. Pakuti Codexi kasutamist IntelliJ IDEA-s ajutise orkestreerijana: otsene failipääs, parameetrite programmiline asendamine, kohalik JSON-i kontroll ja Git. Java/Spring AI jääb sihtarhitektuuriks. Esimene käivitus japan-2026-001 piirdub Planneriga, ilma otsingu ja statistilise modelleerimiseta. Algseid malle ega konfiguratsiooni ei muudeta ning olemasolevaid käivitusi ei kirjutata üle. Kataloogis runs/japan-2026-001/01-research-planner/ säilitatakse research.yaml, prompt-template.md, execution-prompt.md, rendered-prompt.md, research-plan.json ja execution-log.md. Pärast JSON-i süntaksi kontrollimist peatub agent inimese kinnituse ootel. Agendi logi ei asenda tegelikku vestlust; tegelikud sõnumid tuleb eraldi säilitada ja eesti keelde tõlkida, kontrollides konfidentsiaalsete andmete puudumist. Etapid: promptide arendus → Codexi prototüüp → Java/Spring AI → statistikamoodul. Pakuti ADR-012, mille algataja on kasutaja.
+
+### Kasutaja (tõlge)
+Palun lisa see muudatus ka mõlemasse auditifaili ja decision_log'i.
+
+### Märkus saadud artefakti kohta
+Kasutaja lisas faili research-plan.json: researchId=japan-ai-adoption-2026, status=awaiting_approval, requiresHumanApproval=true. See kinnitab planeerimistulemuse olemasolu, kuid mitte käituskeskkonda, käitusauditi täielikkust ega plaani kinnitamist. Selle uuenduse raames ei analüüsitud plaani ega käivitatud Discovery etappi.
