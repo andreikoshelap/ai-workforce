@@ -1,0 +1,19 @@
+{
+  "iteration": 1,
+  "findingActions": [],
+  "pendingHumanDecisions": [
+    "Designate the authoritative review with its plan version linkage.",
+    "Record a finite approved revision budget for this run.",
+    "A1 Which population defines the rate?",
+    "A2 How are residence and work geography defined?",
+    "A3 Which employment categories are eligible?",
+    "A4 What qualifies as regular use?",
+    "A5 Which AI models are in scope?",
+    "A6 Which part of 2026 should the estimate represent?"
+  ],
+  "proposedConfigurationChanges": [],
+  "issues": [
+    "Missing required input runs/japan-2026-001/01-review/research-plan-review.json. Review identity and linkage to the current plan cannot be verified. Other reviews assign different meanings to the same IDs. No findings imported.",
+    "No approved revision budget found. ADR-013 requires approval. Iteration 1 does not establish a limit."
+  ]
+}

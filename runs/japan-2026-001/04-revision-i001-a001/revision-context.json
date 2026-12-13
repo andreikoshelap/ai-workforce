@@ -1,0 +1,43 @@
+{
+  "researchId": "japan-ai-adoption-2026",
+  "runId": "japan-2026-001",
+  "experimentId": "003",
+  "iteration": 1,
+  "approvedRevisionBudget": null,
+  "approvedDecisions": [],
+  "runnerVerification": {
+    "checkedAt": "2026-12-13T13:32:02.437435+00:00",
+    "gitHead": "0188f7f49c1065052f7abe5e8e797800e0d935ec",
+    "workingTreeSha256": {
+      "prompts/reviewers/research-plan-revision.md": "10b6478cbdb10e637a821ef1a419c80b506ec7bd4875f1d9ff999eaa3c185c62",
+      "runs/japan-2026-001/01-research-planner/research.yaml": "4c271b9c1e38642f0bf9dadbff716c6b547e03431f153677d6a4568ee4fdbc03",
+      "runs/japan-2026-001/01-research-planner/research-plan.json": "8fd0f4428801aab840c8e9334c3255f286bf281a6fb411c17ac6711a497dc621",
+      "runs/japan-2026-001/01-research-planner/execution-log.md": "6f21485e7c44025730cc3687a58bde4812228f8468735f64288c1948b44f6c4f",
+      "audit/DECISION_LOG.md": "2875b6529d936a74f5a363f65df260badd39bf47a532ac5ecb0ee2689f61d68e",
+      "runs/japan-2026-001/01-review-manual/research-plan-review.json": "4a92dc6bc4cf9872f0eaeba6d6a5c01e8e179729fd4f264cdb1637c2e7240cb5",
+      "runs/japan-2026-001/experiment-002-independent-iteration-0/research-plan-review.json": "d13167367103c04364baa2deb376d4aaff018abe4827c1d8902e0d9a31dca92a"
+    },
+    "configPlanResearchIdMatch": true,
+    "plannerLogRunIdMatch": true,
+    "requiredReview": "runs/japan-2026-001/01-review/research-plan-review.json",
+    "reviewPresent": false,
+    "reviewIdentityMatch": null,
+    "reviewPlanVersionMatch": null,
+    "otherReviews": [
+      {
+        "path": "runs/japan-2026-001/01-review-manual/research-plan-review.json",
+        "inputHashesMatch": true,
+        "identityAndQuestionMatch": true,
+        "maxRevisionCycles": null,
+        "selected": false
+      },
+      {
+        "path": "runs/japan-2026-001/experiment-002-independent-iteration-0/research-plan-review.json",
+        "inputHashesMatch": null,
+        "identityAndQuestionMatch": true,
+        "maxRevisionCycles": null,
+        "selected": false
+      }
+    ]
+  }
+}

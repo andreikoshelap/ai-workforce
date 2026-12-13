@@ -1,0 +1,77 @@
+{
+  "researchId": "japan-ai-adoption-2026",
+  "runId": "japan-2026-001",
+  "experimentId": "003",
+  "iteration": 1,
+  "attempt": 2,
+  "decisionRecordId": "japan-2026-001-human-decisions-001",
+  "approvedDecisions": [
+    {
+      "id": "A1",
+      "status": "approved",
+      "decision": "Employed adults aged 18+. Absolute count is primary; percentage is supplementary, using employed adults as denominator."
+    },
+    {
+      "id": "A2",
+      "status": "approved",
+      "decision": "Employed residents of Japan, including remote workers. Do not require ordinary workplace in Japan."
+    },
+    {
+      "id": "A3",
+      "status": "approved",
+      "decision": "Employees, self-employed workers and unpaid family workers if classified as employed by the applicable official statistical definition."
+    },
+    {
+      "id": "A4",
+      "status": "approved",
+      "decision": "Recurring use at least weekly; daily use as sensitivity analysis."
+    },
+    {
+      "id": "A5",
+      "status": "approved",
+      "decision": "Active professional use of AI models; analyze generative AI separately where evidence permits."
+    },
+    {
+      "id": "A6",
+      "status": "approved",
+      "decision": "2026 as of 2026-12-10; explicitly label extrapolation."
+    }
+  ],
+  "approvedRevisionBudget": {
+    "maxRevisionCycles": 3,
+    "onBudgetExhausted": "escalate_to_human"
+  },
+  "completedRevisions": 0,
+  "remainingBefore": 3,
+  "planApproved": false,
+  "discoveryAuthorized": false,
+  "runnerVerification": {
+    "checkedAt": "2026-12-13T13:46:43.154901+00:00",
+    "inputSha256": {
+      "prompts/reviewers/research-plan-revision.md": "10b6478cbdb10e637a821ef1a419c80b506ec7bd4875f1d9ff999eaa3c185c62",
+      "runs/japan-2026-001/01-research-planner/research.yaml": "4c271b9c1e38642f0bf9dadbff716c6b547e03431f153677d6a4568ee4fdbc03",
+      "runs/japan-2026-001/01-research-planner/research-plan.json": "8fd0f4428801aab840c8e9334c3255f286bf281a6fb411c17ac6711a497dc621",
+      "runs/japan-2026-001/experiment-002-independent-iteration-0/research-plan-review.json": "d13167367103c04364baa2deb376d4aaff018abe4827c1d8902e0d9a31dca92a",
+      "runs/japan-2026-001/human-decisions.json": "4781dfe6b8f7f17423afbe54649c4469a5f8e49a93c42d9e997a95485147a0b1",
+      "runs/japan-2026-001/01-revision/iteration-001/revision-context.json": "2dfa7f0a797514a2044213e12efe911b93b3aad0c65dd20527f4f9fc8aef1c2a",
+      "runs/japan-2026-001/01-research-planner/01-research-planner.md": "9c936b4d716a78553acc2e7ce4d5a69183cdaf8d3743eed54097464387dc6cd6",
+      "runs/japan-2026-001/01-revision/iteration-001/revision-response.json": "4dade13a12bb562d5f7b8c595416199b13438340495dd8ccfe755d40f67f942d",
+      "runs/japan-2026-001/01-research-planner/execution-log.md": "6f21485e7c44025730cc3687a58bde4812228f8468735f64288c1948b44f6c4f"
+    },
+    "identityMatch": true,
+    "questionMatch": true,
+    "reviewPath": "runs/japan-2026-001/experiment-002-independent-iteration-0/research-plan-review.json",
+    "planPath": "runs/japan-2026-001/01-research-planner/research-plan.json",
+    "planAndReviewMatchDecisionHashes": true,
+    "planAndReviewMatchHistoricalHashes": true,
+    "reviewSelection": "Confirmed by subsequent user message superseding pending selection only",
+    "humanAttestation": "I confirm that Experiment 002 reviewed the original research-plan.json from runs/japan-2026-001/01-research-planner/.\n\nI designate the review located at runs/japan-2026-001/experiment-002-independent-iteration-0/research-plan-review.json as the authoritative review for Experiment 003.\n\nRecord this confirmation as human-attested input provenance. Verify the actual file hashes against human-decisions.json before execution.\n\nThis confirmation does not constitute final research plan approval or authorization of Source Discovery.",
+    "attestationSha256": "96478e68ea539100a82f19d44d036862021354aece5542bfdb311c02b087cf60",
+    "linkage": "human-attested and hash-checked",
+    "originalRunCryptographicProof": false,
+    "runnerConfirmedOriginalLinkage": false,
+    "preflightPassed": true,
+    "policy": "Attempt 002 permits human confirmation of reviewed version and selection with runner verification of both current digests. Historical hashes establish continuity only.",
+    "configurationCheck": "A1 and A4 confirm provisional values. A2, A3 and A5 clarify coverage. A6 retains year and cutoff. No configuration edits required."
+  }
+}

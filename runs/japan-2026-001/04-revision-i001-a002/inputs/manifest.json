@@ -1,0 +1,69 @@
+{
+  "kind": "migration snapshot inventory",
+  "pathsRelativeTo": "repository root",
+  "inputs": [
+    {
+      "originalSourcePath": "prompts/reviewers/research-plan-revision.md",
+      "previousSnapshotPath": "runs/japan-2026-001/01-revision/iteration-001/attempt-002/inputs/prompts/reviewers/research-plan-revision.md",
+      "newSnapshotPath": "runs/japan-2026-001/04-revision-i001-a002/inputs/research-plan-revision.md",
+      "artifactRole": "revision prompt template",
+      "sha256": "10B6478CBDB10E637A821EF1A419C80B506EC7BD4875F1D9FF999EAA3C185C62"
+    },
+    {
+      "originalSourcePath": "runs/japan-2026-001/human-decisions.json",
+      "previousSnapshotPath": "runs/japan-2026-001/01-revision/iteration-001/attempt-002/inputs/runs/japan-2026-001/human-decisions.json",
+      "newSnapshotPath": "runs/japan-2026-001/04-revision-i001-a002/inputs/human-decisions.json",
+      "artifactRole": "human decisions",
+      "sha256": "4781DFE6B8F7F17423AFBE54649C4469A5F8E49A93C42D9E997A95485147A0B1"
+    },
+    {
+      "originalSourcePath": "runs/japan-2026-001/01-research-planner/01-research-planner.md",
+      "previousSnapshotPath": "runs/japan-2026-001/01-revision/iteration-001/attempt-002/inputs/runs/japan-2026-001/01-research-planner/01-research-planner.md",
+      "newSnapshotPath": "runs/japan-2026-001/04-revision-i001-a002/inputs/original-planner-prompt.md",
+      "artifactRole": "original planner prompt",
+      "sha256": "9C936B4D716A78553ACC2E7CE4D5A69183CDAF8D3743EED54097464387DC6CD6"
+    },
+    {
+      "originalSourcePath": "runs/japan-2026-001/01-research-planner/execution-log.md",
+      "previousSnapshotPath": "runs/japan-2026-001/01-revision/iteration-001/attempt-002/inputs/runs/japan-2026-001/01-research-planner/execution-log.md",
+      "newSnapshotPath": "runs/japan-2026-001/04-revision-i001-a002/inputs/original-planner-execution-log.md",
+      "artifactRole": "original planner execution log",
+      "sha256": "6F21485E7C44025730CC3687A58BDE4812228F8468735F64288C1948B44F6C4F"
+    },
+    {
+      "originalSourcePath": "runs/japan-2026-001/01-research-planner/research-plan.json",
+      "previousSnapshotPath": "runs/japan-2026-001/01-revision/iteration-001/attempt-002/inputs/runs/japan-2026-001/01-research-planner/research-plan.json",
+      "newSnapshotPath": "runs/japan-2026-001/04-revision-i001-a002/inputs/original-research-plan.json",
+      "artifactRole": "original research plan",
+      "sha256": "8FD0F4428801AAB840C8E9334C3255F286BF281A6FB411C17AC6711A497DC621"
+    },
+    {
+      "originalSourcePath": "runs/japan-2026-001/01-research-planner/research.yaml",
+      "previousSnapshotPath": "runs/japan-2026-001/01-revision/iteration-001/attempt-002/inputs/runs/japan-2026-001/01-research-planner/research.yaml",
+      "newSnapshotPath": "runs/japan-2026-001/04-revision-i001-a002/inputs/research.yaml",
+      "artifactRole": "research configuration",
+      "sha256": "4C271B9C1E38642F0BF9DADBFF716C6B547E03431F153677D6A4568EE4FDBC03"
+    },
+    {
+      "originalSourcePath": "runs/japan-2026-001/01-revision/iteration-001/revision-context.json",
+      "previousSnapshotPath": "runs/japan-2026-001/01-revision/iteration-001/attempt-002/inputs/runs/japan-2026-001/01-revision/iteration-001/revision-context.json",
+      "newSnapshotPath": "runs/japan-2026-001/04-revision-i001-a002/inputs/previous-attempt-revision-context.json",
+      "artifactRole": "previous attempt revision context",
+      "sha256": "2DFA7F0A797514A2044213E12EFE911B93B3AAD0C65DD20527F4F9FC8AEF1C2A"
+    },
+    {
+      "originalSourcePath": "runs/japan-2026-001/01-revision/iteration-001/revision-response.json",
+      "previousSnapshotPath": "runs/japan-2026-001/01-revision/iteration-001/attempt-002/inputs/runs/japan-2026-001/01-revision/iteration-001/revision-response.json",
+      "newSnapshotPath": "runs/japan-2026-001/04-revision-i001-a002/inputs/previous-attempt-revision-response.json",
+      "artifactRole": "previous attempt revision response",
+      "sha256": "4DADE13A12BB562D5F7B8C595416199B13438340495DD8CCFE755D40F67F942D"
+    },
+    {
+      "originalSourcePath": "runs/japan-2026-001/experiment-002-independent-iteration-0/research-plan-review.json",
+      "previousSnapshotPath": "runs/japan-2026-001/01-revision/iteration-001/attempt-002/inputs/runs/japan-2026-001/experiment-002-independent-iteration-0/research-plan-review.json",
+      "newSnapshotPath": "runs/japan-2026-001/04-revision-i001-a002/inputs/independent-research-plan-review.json",
+      "artifactRole": "independent research plan review",
+      "sha256": "D13167367103C04364BAA2DEB376D4AAFF018ABE4827C1D8902E0D9A31DCA92A"
+    }
+  ]
+}
