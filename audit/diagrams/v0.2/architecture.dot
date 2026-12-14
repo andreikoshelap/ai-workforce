@@ -1,0 +1,25 @@
+digraph G {
+graph [bgcolor="#ffffff", rankdir=TB, pad=0.35, nodesep=0.45, ranksep=0.55, labelloc=t, fontname="DejaVu Sans", fontsize=18, label="Architecture v0.2 — Planning feedback loop\nReconstructed historical snapshot | 2026-12-14"];
+node [shape=box, style="rounded,filled", fontname="DejaVu Sans", fontsize=11, margin="0.18,0.12", color="#64748b", fillcolor="#f1f5f9", fontcolor="#172033"];
+edge [fontname="DejaVu Sans", fontsize=9, color="#64748b", fontcolor="#334155"];
+P [label="Research Planner", fillcolor="#e0f2f1", color="#0f766e"];
+D [label="Source Discovery"];
+V [label="Evidence Validation"];
+N [label="Data Normalization"];
+E [label="Statistical Estimation"];
+F [label="Final Report"];
+R [label="Independent Reviewer", fillcolor="#e0f2f1", color="#0f766e"];
+O [label="Revision Agent", fillcolor="#e0f2f1", color="#0f766e"];
+H [label="Human Plan Approval", fillcolor="#e0f2f1", color="#0f766e"];
+X [label="Human Escalation"];
+D -> V [label=""];
+V -> N [label=""];
+N -> E [label=""];
+E -> F [label=""];
+P -> R [label=""];
+R -> O [label="revise"];
+O -> R [label="re-review"];
+R -> H [label="recommend approval"];
+H -> D [label="authorized"];
+R -> X [label="budget exhausted"];
+}

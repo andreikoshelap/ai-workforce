@@ -66,3 +66,20 @@
 - Experiment 004: R01–R06 resolved, approve recommendation, awaiting_approval, discoveryAuthorized=false. One completed revision of three; two remain. No automatic approval.
 - ADR-016: re-review directory 05-re-review-i001 created according to execution report; nine snapshots and seven migration matches reported. Five available artifacts independently hash-matched. ADR-015 remains proposed; finding lineage demonstrated without implementing composite identity.
 - Limitations: no formal schema, empirical evidence or exhaustive regression test; original review linkage remains human-attested. Targeted comparison of original and revised plans performed after Experiment 004, not part of that experiment.
+
+
+## ADR-017 — Bounded Tool Execution and Discovery Policy
+- Date: 2026-12-14. Status: Accepted — Prototype; hard runtime enforcement pending.
+- Origin: AI proposed separate execution policy; human explicitly approved 40 searches, 60 retrievals, 3 rounds and escalation on exhaustion.
+- Decision: Keep research parameters and execution policy separate. Check authorization, input hashes and tool availability before execution. Count failed attempts; stop at any exhausted limit or satisfied criteria. No automatic extension. Preserve actual tool records, coverage and stopping reason.
+- Experiment 005: partial; 20 searches, 25 retrievals (5 failed), 3 rounds; 24 candidate records; all 18 dataset/age entries unresolved (D3 optional). Escalation required; laterStagesAuthorized=false. Archive CRC and 8 input + 45 operation hashes independently checked. Hashes establish internal integrity, not external authenticity.
+- Limitations: web excerpts rather than original documents; session-level accounting, no guaranteed hard cap, no formal schema, process isolation not attested, incomplete conversation export. No evidence validated.
+- Target: deterministic Java orchestrator enforces budgets before calls and records outcomes.
+
+## ADR-018 — Evidence Acquisition Feedback Loop
+- Date: 2026-12-14. Status: Accepted — Design, Not Implemented.
+- Origin: AI proposed alternatives after partial Experiment 005; human selected variant B and agreed to record it.
+- Decision: Validate existing candidates before spending more discovery budget. Validator reports evidence gaps; targeted discovery consumes those gaps only after explicit authorization and an approved budget. Revalidate new candidates while preserving earlier evidence and provenance. Orchestrator controls transitions, cycle limits and escalation; human resolves exhaustion or methodological conflicts. No silent budget reset or scope changes.
+- Proposed contract: evidence-gap-report.json, with stable gap identity, dataset and affected dimensions, reason, required evidence, priority, candidate references, suggested queries and resolution state. Contract and cycle budget remain to be designed; validator confirms closure.
+- Alternatives: immediate discovery extension (A), rejected in favor of validation-first (B). Benefit: search guided by verified gaps rather than speculative coverage; cost: additional coordination and artifact versioning.
+- Gate: design acceptance is not execution authorization. Experiment 006 requires separate permission. Further discovery requires separate budget authorization. If gaps cannot be resolved, report limits/bounds or non-identifiability; never fabricate estimates.

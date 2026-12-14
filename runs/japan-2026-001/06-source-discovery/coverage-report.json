@@ -1,0 +1,1195 @@
+{
+  "researchId": "japan-ai-adoption-2026",
+  "runId": "japan-2026-001",
+  "experimentId": "005",
+  "entries": [
+    {
+      "datasetId": "D1",
+      "ageBand": "18-29",
+      "optional": false,
+      "status": "unresolved",
+      "candidateSourceIds": [
+        "S2",
+        "S44",
+        "S24"
+      ],
+      "checked": [
+        {
+          "sourceId": "S2",
+          "reason": "Monthly Labour Force Survey basic results, release L88-101 and summary p1. Rolling URL changed from September search to October open. Broad working ages alone insufficient."
+        },
+        {
+          "sourceId": "S44",
+          "reason": "Monthly Labour Force Survey basic results, release L88-101 and summary p1. Rolling URL changed from September search to October open. Broad working ages alone insufficient."
+        },
+        {
+          "sourceId": "S24",
+          "reason": "Detailed quarterly Labour Force Survey p1 and catalogue lead. Check employment class by age and panel overlap with monthly series. Date from PDF, catalogue inaccessible."
+        },
+        {
+          "sourceId": "S17",
+          "reason": "Detailed quarterly Labour Force Survey p1 and catalogue lead. Check employment class by age and panel overlap with monthly series. Date from PDF, catalogue inaccessible."
+        }
+      ],
+      "excluded": [
+        {
+          "sourceId": "S17",
+          "reason": "Open failed. Hold out pending access and date."
+        }
+      ],
+      "potentialCoverage": "Monthly and quarterly national employment leads",
+      "remainingGaps": "Aligned employed counts by exact age and work class unresolved. Need separate 18-19, exclude minors.",
+      "stoppingReason": "Round limit reached with finer tables and independent survey checks still needed. No fourth round."
+    },
+    {
+      "datasetId": "D1",
+      "ageBand": "30-39",
+      "optional": false,
+      "status": "unresolved",
+      "candidateSourceIds": [
+        "S2",
+        "S44",
+        "S24"
+      ],
+      "checked": [
+        {
+          "sourceId": "S2",
+          "reason": "Monthly Labour Force Survey basic results, release L88-101 and summary p1. Rolling URL changed from September search to October open. Broad working ages alone insufficient."
+        },
+        {
+          "sourceId": "S44",
+          "reason": "Monthly Labour Force Survey basic results, release L88-101 and summary p1. Rolling URL changed from September search to October open. Broad working ages alone insufficient."
+        },
+        {
+          "sourceId": "S24",
+          "reason": "Detailed quarterly Labour Force Survey p1 and catalogue lead. Check employment class by age and panel overlap with monthly series. Date from PDF, catalogue inaccessible."
+        },
+        {
+          "sourceId": "S17",
+          "reason": "Detailed quarterly Labour Force Survey p1 and catalogue lead. Check employment class by age and panel overlap with monthly series. Date from PDF, catalogue inaccessible."
+        }
+      ],
+      "excluded": [
+        {
+          "sourceId": "S17",
+          "reason": "Open failed. Hold out pending access and date."
+        }
+      ],
+      "potentialCoverage": "Monthly and quarterly national employment leads",
+      "remainingGaps": "Aligned employed counts by exact age and work class unresolved. Check both five-year cells for matching vintage.",
+      "stoppingReason": "Round limit reached with finer tables and independent survey checks still needed. No fourth round."
+    },
+    {
+      "datasetId": "D1",
+      "ageBand": "40-49",
+      "optional": false,
+      "status": "unresolved",
+      "candidateSourceIds": [
+        "S2",
+        "S44",
+        "S24"
+      ],
+      "checked": [
+        {
+          "sourceId": "S2",
+          "reason": "Monthly Labour Force Survey basic results, release L88-101 and summary p1. Rolling URL changed from September search to October open. Broad working ages alone insufficient."
+        },
+        {
+          "sourceId": "S44",
+          "reason": "Monthly Labour Force Survey basic results, release L88-101 and summary p1. Rolling URL changed from September search to October open. Broad working ages alone insufficient."
+        },
+        {
+          "sourceId": "S24",
+          "reason": "Detailed quarterly Labour Force Survey p1 and catalogue lead. Check employment class by age and panel overlap with monthly series. Date from PDF, catalogue inaccessible."
+        },
+        {
+          "sourceId": "S17",
+          "reason": "Detailed quarterly Labour Force Survey p1 and catalogue lead. Check employment class by age and panel overlap with monthly series. Date from PDF, catalogue inaccessible."
+        }
+      ],
+      "excluded": [
+        {
+          "sourceId": "S17",
+          "reason": "Open failed. Hold out pending access and date."
+        }
+      ],
+      "potentialCoverage": "Monthly and quarterly national employment leads",
+      "remainingGaps": "Aligned employed counts by exact age and work class unresolved. Check both five-year cells for matching vintage.",
+      "stoppingReason": "Round limit reached with finer tables and independent survey checks still needed. No fourth round."
+    },
+    {
+      "datasetId": "D1",
+      "ageBand": "50-59",
+      "optional": false,
+      "status": "unresolved",
+      "candidateSourceIds": [
+        "S2",
+        "S44",
+        "S24"
+      ],
+      "checked": [
+        {
+          "sourceId": "S2",
+          "reason": "Monthly Labour Force Survey basic results, release L88-101 and summary p1. Rolling URL changed from September search to October open. Broad working ages alone insufficient."
+        },
+        {
+          "sourceId": "S44",
+          "reason": "Monthly Labour Force Survey basic results, release L88-101 and summary p1. Rolling URL changed from September search to October open. Broad working ages alone insufficient."
+        },
+        {
+          "sourceId": "S24",
+          "reason": "Detailed quarterly Labour Force Survey p1 and catalogue lead. Check employment class by age and panel overlap with monthly series. Date from PDF, catalogue inaccessible."
+        },
+        {
+          "sourceId": "S17",
+          "reason": "Detailed quarterly Labour Force Survey p1 and catalogue lead. Check employment class by age and panel overlap with monthly series. Date from PDF, catalogue inaccessible."
+        }
+      ],
+      "excluded": [
+        {
+          "sourceId": "S17",
+          "reason": "Open failed. Hold out pending access and date."
+        }
+      ],
+      "potentialCoverage": "Monthly and quarterly national employment leads",
+      "remainingGaps": "Aligned employed counts by exact age and work class unresolved. Check both five-year cells for matching vintage.",
+      "stoppingReason": "Round limit reached with finer tables and independent survey checks still needed. No fourth round."
+    },
+    {
+      "datasetId": "D1",
+      "ageBand": "60-69",
+      "optional": false,
+      "status": "unresolved",
+      "candidateSourceIds": [
+        "S2",
+        "S44",
+        "S24"
+      ],
+      "checked": [
+        {
+          "sourceId": "S2",
+          "reason": "Monthly Labour Force Survey basic results, release L88-101 and summary p1. Rolling URL changed from September search to October open. Broad working ages alone insufficient."
+        },
+        {
+          "sourceId": "S44",
+          "reason": "Monthly Labour Force Survey basic results, release L88-101 and summary p1. Rolling URL changed from September search to October open. Broad working ages alone insufficient."
+        },
+        {
+          "sourceId": "S24",
+          "reason": "Detailed quarterly Labour Force Survey p1 and catalogue lead. Check employment class by age and panel overlap with monthly series. Date from PDF, catalogue inaccessible."
+        },
+        {
+          "sourceId": "S17",
+          "reason": "Detailed quarterly Labour Force Survey p1 and catalogue lead. Check employment class by age and panel overlap with monthly series. Date from PDF, catalogue inaccessible."
+        }
+      ],
+      "excluded": [
+        {
+          "sourceId": "S17",
+          "reason": "Open failed. Hold out pending access and date."
+        }
+      ],
+      "potentialCoverage": "Monthly and quarterly national employment leads",
+      "remainingGaps": "Aligned employed counts by exact age and work class unresolved. Check both five-year cells for matching vintage.",
+      "stoppingReason": "Round limit reached with finer tables and independent survey checks still needed. No fourth round."
+    },
+    {
+      "datasetId": "D1",
+      "ageBand": "70+",
+      "optional": false,
+      "status": "unresolved",
+      "candidateSourceIds": [
+        "S2",
+        "S44",
+        "S24"
+      ],
+      "checked": [
+        {
+          "sourceId": "S2",
+          "reason": "Monthly Labour Force Survey basic results, release L88-101 and summary p1. Rolling URL changed from September search to October open. Broad working ages alone insufficient."
+        },
+        {
+          "sourceId": "S44",
+          "reason": "Monthly Labour Force Survey basic results, release L88-101 and summary p1. Rolling URL changed from September search to October open. Broad working ages alone insufficient."
+        },
+        {
+          "sourceId": "S24",
+          "reason": "Detailed quarterly Labour Force Survey p1 and catalogue lead. Check employment class by age and panel overlap with monthly series. Date from PDF, catalogue inaccessible."
+        },
+        {
+          "sourceId": "S17",
+          "reason": "Detailed quarterly Labour Force Survey p1 and catalogue lead. Check employment class by age and panel overlap with monthly series. Date from PDF, catalogue inaccessible."
+        }
+      ],
+      "excluded": [
+        {
+          "sourceId": "S17",
+          "reason": "Open failed. Hold out pending access and date."
+        }
+      ],
+      "potentialCoverage": "Monthly and quarterly national employment leads",
+      "remainingGaps": "Aligned employed counts by exact age and work class unresolved. Need all older ages including 80+.",
+      "stoppingReason": "Round limit reached with finer tables and independent survey checks still needed. No fourth round."
+    },
+    {
+      "datasetId": "D2",
+      "ageBand": "18-29",
+      "optional": false,
+      "status": "unresolved",
+      "candidateSourceIds": [
+        "S11",
+        "S32",
+        "S16",
+        "S15",
+        "S23",
+        "S25",
+        "S33",
+        "S43"
+      ],
+      "checked": [
+        {
+          "sourceId": "S11",
+          "reason": "Wave 5 worker survey, PDF pp1-2 section 4 points to generative AI. Returning respondents. Frequency table unresolved, deeper open failed."
+        },
+        {
+          "sourceId": "S32",
+          "reason": "Wave 5 worker survey, PDF pp1-2 section 4 points to generative AI. Returning respondents. Frequency table unresolved, deeper open failed."
+        },
+        {
+          "sourceId": "S16",
+          "reason": "Wave 4 worker panel L197, prior participants only. Check AI frequency items and overlap."
+        },
+        {
+          "sourceId": "S15",
+          "reason": "AI management survey L30-44,84. Internet panel with returning October participants and new recruits. Weekly generative work categories for regular employees, four-plus days cannot establish daily."
+        },
+        {
+          "sourceId": "S18",
+          "reason": "Generative AI and work, PDF pp3-4. Online quota screening, weekly work categories, earlier wave only. Check subgroup weights."
+        },
+        {
+          "sourceId": "S36",
+          "reason": "Generative AI and work, PDF pp3-4. Online quota screening, weekly work categories, earlier wave only. Check subgroup weights."
+        },
+        {
+          "sourceId": "S23",
+          "reason": "Generative AI and Japan project L96-102. Date of landing page. Project duration is not fieldwork. Full report open failed. Worker base unknown."
+        },
+        {
+          "sourceId": "S12",
+          "reason": "Generative AI and Japan project L96-102. Date of landing page. Project duration is not fieldwork. Full report open failed. Worker base unknown."
+        },
+        {
+          "sourceId": "S13",
+          "reason": "Promoting generative AI use in Japan. Search lead only, date and sample unresolved. Exclude pending cutoff check."
+        },
+        {
+          "sourceId": "S25",
+          "reason": "Business AI survey L94. Ages 18-69, main sample selected on generative work use. Missing non-users."
+        },
+        {
+          "sourceId": "S26",
+          "reason": "Senior registrant survey L49-81. Experience including people in their seventies, selected frame and no matching recurring work denominator."
+        },
+        {
+          "sourceId": "S27",
+          "reason": "Japan labour market review pp4-6. Earlier context, traced JILPT as possible underlying publisher. Sample identity unconfirmed."
+        },
+        {
+          "sourceId": "S38",
+          "reason": "Workplace AI employee web survey No.256 L47. Stratified quotas, earlier employee proxy. Check linkage to OECD before reuse."
+        },
+        {
+          "sourceId": "S39",
+          "reason": "Workplace AI employee web survey No.256 L47. Stratified quotas, earlier employee proxy. Check linkage to OECD before reuse."
+        },
+        {
+          "sourceId": "S45",
+          "reason": "Workplace AI employee web survey No.256 L47. Stratified quotas, earlier employee proxy. Check linkage to OECD before reuse."
+        },
+        {
+          "sourceId": "S33",
+          "reason": "Work attitudes No.272 L50-78. Firms with at least 30 staff and regular employees. Workplace adoption cannot establish person frequency."
+        },
+        {
+          "sourceId": "S43",
+          "reason": "Work attitudes No.272 L50-78. Firms with at least 30 staff and regular employees. Workplace adoption cannot establish person frequency."
+        }
+      ],
+      "excluded": [
+        {
+          "sourceId": "S18",
+          "reason": "Earlier wave or context only."
+        },
+        {
+          "sourceId": "S36",
+          "reason": "Earlier wave or context only."
+        },
+        {
+          "sourceId": "S12",
+          "reason": "Open failed. Hold out pending access and date."
+        },
+        {
+          "sourceId": "S13",
+          "reason": "Open failed. Hold out pending access and date."
+        },
+        {
+          "sourceId": "S26",
+          "reason": "Senior lead only."
+        },
+        {
+          "sourceId": "S27",
+          "reason": "Earlier wave or context only."
+        },
+        {
+          "sourceId": "S38",
+          "reason": "Earlier wave or context only."
+        },
+        {
+          "sourceId": "S39",
+          "reason": "Open failed. Hold out pending access and date."
+        },
+        {
+          "sourceId": "S45",
+          "reason": "Earlier wave or context only."
+        }
+      ],
+      "potentialCoverage": "Worker survey leads only, exact age eligibility unconfirmed. Generative proxies cannot represent all models.",
+      "remainingGaps": "No compatible broad-AI weekly or daily work-use cross-tab located. Need separate 18-19, exclude minors.",
+      "stoppingReason": "Round limit reached with finer tables and independent survey checks still needed. No fourth round."
+    },
+    {
+      "datasetId": "D2",
+      "ageBand": "30-39",
+      "optional": false,
+      "status": "unresolved",
+      "candidateSourceIds": [
+        "S11",
+        "S32",
+        "S16",
+        "S15",
+        "S23",
+        "S25",
+        "S33",
+        "S43"
+      ],
+      "checked": [
+        {
+          "sourceId": "S11",
+          "reason": "Wave 5 worker survey, PDF pp1-2 section 4 points to generative AI. Returning respondents. Frequency table unresolved, deeper open failed."
+        },
+        {
+          "sourceId": "S32",
+          "reason": "Wave 5 worker survey, PDF pp1-2 section 4 points to generative AI. Returning respondents. Frequency table unresolved, deeper open failed."
+        },
+        {
+          "sourceId": "S16",
+          "reason": "Wave 4 worker panel L197, prior participants only. Check AI frequency items and overlap."
+        },
+        {
+          "sourceId": "S15",
+          "reason": "AI management survey L30-44,84. Internet panel with returning October participants and new recruits. Weekly generative work categories for regular employees, four-plus days cannot establish daily."
+        },
+        {
+          "sourceId": "S18",
+          "reason": "Generative AI and work, PDF pp3-4. Online quota screening, weekly work categories, earlier wave only. Check subgroup weights."
+        },
+        {
+          "sourceId": "S36",
+          "reason": "Generative AI and work, PDF pp3-4. Online quota screening, weekly work categories, earlier wave only. Check subgroup weights."
+        },
+        {
+          "sourceId": "S23",
+          "reason": "Generative AI and Japan project L96-102. Date of landing page. Project duration is not fieldwork. Full report open failed. Worker base unknown."
+        },
+        {
+          "sourceId": "S12",
+          "reason": "Generative AI and Japan project L96-102. Date of landing page. Project duration is not fieldwork. Full report open failed. Worker base unknown."
+        },
+        {
+          "sourceId": "S13",
+          "reason": "Promoting generative AI use in Japan. Search lead only, date and sample unresolved. Exclude pending cutoff check."
+        },
+        {
+          "sourceId": "S25",
+          "reason": "Business AI survey L94. Ages 18-69, main sample selected on generative work use. Missing non-users."
+        },
+        {
+          "sourceId": "S26",
+          "reason": "Senior registrant survey L49-81. Experience including people in their seventies, selected frame and no matching recurring work denominator."
+        },
+        {
+          "sourceId": "S27",
+          "reason": "Japan labour market review pp4-6. Earlier context, traced JILPT as possible underlying publisher. Sample identity unconfirmed."
+        },
+        {
+          "sourceId": "S38",
+          "reason": "Workplace AI employee web survey No.256 L47. Stratified quotas, earlier employee proxy. Check linkage to OECD before reuse."
+        },
+        {
+          "sourceId": "S39",
+          "reason": "Workplace AI employee web survey No.256 L47. Stratified quotas, earlier employee proxy. Check linkage to OECD before reuse."
+        },
+        {
+          "sourceId": "S45",
+          "reason": "Workplace AI employee web survey No.256 L47. Stratified quotas, earlier employee proxy. Check linkage to OECD before reuse."
+        },
+        {
+          "sourceId": "S33",
+          "reason": "Work attitudes No.272 L50-78. Firms with at least 30 staff and regular employees. Workplace adoption cannot establish person frequency."
+        },
+        {
+          "sourceId": "S43",
+          "reason": "Work attitudes No.272 L50-78. Firms with at least 30 staff and regular employees. Workplace adoption cannot establish person frequency."
+        }
+      ],
+      "excluded": [
+        {
+          "sourceId": "S18",
+          "reason": "Earlier wave or context only."
+        },
+        {
+          "sourceId": "S36",
+          "reason": "Earlier wave or context only."
+        },
+        {
+          "sourceId": "S12",
+          "reason": "Open failed. Hold out pending access and date."
+        },
+        {
+          "sourceId": "S13",
+          "reason": "Open failed. Hold out pending access and date."
+        },
+        {
+          "sourceId": "S26",
+          "reason": "Senior lead only."
+        },
+        {
+          "sourceId": "S27",
+          "reason": "Earlier wave or context only."
+        },
+        {
+          "sourceId": "S38",
+          "reason": "Earlier wave or context only."
+        },
+        {
+          "sourceId": "S39",
+          "reason": "Open failed. Hold out pending access and date."
+        },
+        {
+          "sourceId": "S45",
+          "reason": "Earlier wave or context only."
+        }
+      ],
+      "potentialCoverage": "Worker survey leads only, exact age eligibility unconfirmed. Generative proxies cannot represent all models.",
+      "remainingGaps": "No compatible broad-AI weekly or daily work-use cross-tab located. Check both five-year cells or exact decade and inclusion of nonusers.",
+      "stoppingReason": "Round limit reached with finer tables and independent survey checks still needed. No fourth round."
+    },
+    {
+      "datasetId": "D2",
+      "ageBand": "40-49",
+      "optional": false,
+      "status": "unresolved",
+      "candidateSourceIds": [
+        "S11",
+        "S32",
+        "S16",
+        "S15",
+        "S23",
+        "S25",
+        "S33",
+        "S43"
+      ],
+      "checked": [
+        {
+          "sourceId": "S11",
+          "reason": "Wave 5 worker survey, PDF pp1-2 section 4 points to generative AI. Returning respondents. Frequency table unresolved, deeper open failed."
+        },
+        {
+          "sourceId": "S32",
+          "reason": "Wave 5 worker survey, PDF pp1-2 section 4 points to generative AI. Returning respondents. Frequency table unresolved, deeper open failed."
+        },
+        {
+          "sourceId": "S16",
+          "reason": "Wave 4 worker panel L197, prior participants only. Check AI frequency items and overlap."
+        },
+        {
+          "sourceId": "S15",
+          "reason": "AI management survey L30-44,84. Internet panel with returning October participants and new recruits. Weekly generative work categories for regular employees, four-plus days cannot establish daily."
+        },
+        {
+          "sourceId": "S18",
+          "reason": "Generative AI and work, PDF pp3-4. Online quota screening, weekly work categories, earlier wave only. Check subgroup weights."
+        },
+        {
+          "sourceId": "S36",
+          "reason": "Generative AI and work, PDF pp3-4. Online quota screening, weekly work categories, earlier wave only. Check subgroup weights."
+        },
+        {
+          "sourceId": "S23",
+          "reason": "Generative AI and Japan project L96-102. Date of landing page. Project duration is not fieldwork. Full report open failed. Worker base unknown."
+        },
+        {
+          "sourceId": "S12",
+          "reason": "Generative AI and Japan project L96-102. Date of landing page. Project duration is not fieldwork. Full report open failed. Worker base unknown."
+        },
+        {
+          "sourceId": "S13",
+          "reason": "Promoting generative AI use in Japan. Search lead only, date and sample unresolved. Exclude pending cutoff check."
+        },
+        {
+          "sourceId": "S25",
+          "reason": "Business AI survey L94. Ages 18-69, main sample selected on generative work use. Missing non-users."
+        },
+        {
+          "sourceId": "S26",
+          "reason": "Senior registrant survey L49-81. Experience including people in their seventies, selected frame and no matching recurring work denominator."
+        },
+        {
+          "sourceId": "S27",
+          "reason": "Japan labour market review pp4-6. Earlier context, traced JILPT as possible underlying publisher. Sample identity unconfirmed."
+        },
+        {
+          "sourceId": "S38",
+          "reason": "Workplace AI employee web survey No.256 L47. Stratified quotas, earlier employee proxy. Check linkage to OECD before reuse."
+        },
+        {
+          "sourceId": "S39",
+          "reason": "Workplace AI employee web survey No.256 L47. Stratified quotas, earlier employee proxy. Check linkage to OECD before reuse."
+        },
+        {
+          "sourceId": "S45",
+          "reason": "Workplace AI employee web survey No.256 L47. Stratified quotas, earlier employee proxy. Check linkage to OECD before reuse."
+        },
+        {
+          "sourceId": "S33",
+          "reason": "Work attitudes No.272 L50-78. Firms with at least 30 staff and regular employees. Workplace adoption cannot establish person frequency."
+        },
+        {
+          "sourceId": "S43",
+          "reason": "Work attitudes No.272 L50-78. Firms with at least 30 staff and regular employees. Workplace adoption cannot establish person frequency."
+        }
+      ],
+      "excluded": [
+        {
+          "sourceId": "S18",
+          "reason": "Earlier wave or context only."
+        },
+        {
+          "sourceId": "S36",
+          "reason": "Earlier wave or context only."
+        },
+        {
+          "sourceId": "S12",
+          "reason": "Open failed. Hold out pending access and date."
+        },
+        {
+          "sourceId": "S13",
+          "reason": "Open failed. Hold out pending access and date."
+        },
+        {
+          "sourceId": "S26",
+          "reason": "Senior lead only."
+        },
+        {
+          "sourceId": "S27",
+          "reason": "Earlier wave or context only."
+        },
+        {
+          "sourceId": "S38",
+          "reason": "Earlier wave or context only."
+        },
+        {
+          "sourceId": "S39",
+          "reason": "Open failed. Hold out pending access and date."
+        },
+        {
+          "sourceId": "S45",
+          "reason": "Earlier wave or context only."
+        }
+      ],
+      "potentialCoverage": "Worker survey leads only, exact age eligibility unconfirmed. Generative proxies cannot represent all models.",
+      "remainingGaps": "No compatible broad-AI weekly or daily work-use cross-tab located. Check both five-year cells or exact decade and inclusion of nonusers.",
+      "stoppingReason": "Round limit reached with finer tables and independent survey checks still needed. No fourth round."
+    },
+    {
+      "datasetId": "D2",
+      "ageBand": "50-59",
+      "optional": false,
+      "status": "unresolved",
+      "candidateSourceIds": [
+        "S11",
+        "S32",
+        "S16",
+        "S15",
+        "S23",
+        "S25",
+        "S33",
+        "S43"
+      ],
+      "checked": [
+        {
+          "sourceId": "S11",
+          "reason": "Wave 5 worker survey, PDF pp1-2 section 4 points to generative AI. Returning respondents. Frequency table unresolved, deeper open failed."
+        },
+        {
+          "sourceId": "S32",
+          "reason": "Wave 5 worker survey, PDF pp1-2 section 4 points to generative AI. Returning respondents. Frequency table unresolved, deeper open failed."
+        },
+        {
+          "sourceId": "S16",
+          "reason": "Wave 4 worker panel L197, prior participants only. Check AI frequency items and overlap."
+        },
+        {
+          "sourceId": "S15",
+          "reason": "AI management survey L30-44,84. Internet panel with returning October participants and new recruits. Weekly generative work categories for regular employees, four-plus days cannot establish daily."
+        },
+        {
+          "sourceId": "S18",
+          "reason": "Generative AI and work, PDF pp3-4. Online quota screening, weekly work categories, earlier wave only. Check subgroup weights."
+        },
+        {
+          "sourceId": "S36",
+          "reason": "Generative AI and work, PDF pp3-4. Online quota screening, weekly work categories, earlier wave only. Check subgroup weights."
+        },
+        {
+          "sourceId": "S23",
+          "reason": "Generative AI and Japan project L96-102. Date of landing page. Project duration is not fieldwork. Full report open failed. Worker base unknown."
+        },
+        {
+          "sourceId": "S12",
+          "reason": "Generative AI and Japan project L96-102. Date of landing page. Project duration is not fieldwork. Full report open failed. Worker base unknown."
+        },
+        {
+          "sourceId": "S13",
+          "reason": "Promoting generative AI use in Japan. Search lead only, date and sample unresolved. Exclude pending cutoff check."
+        },
+        {
+          "sourceId": "S25",
+          "reason": "Business AI survey L94. Ages 18-69, main sample selected on generative work use. Missing non-users."
+        },
+        {
+          "sourceId": "S26",
+          "reason": "Senior registrant survey L49-81. Experience including people in their seventies, selected frame and no matching recurring work denominator."
+        },
+        {
+          "sourceId": "S27",
+          "reason": "Japan labour market review pp4-6. Earlier context, traced JILPT as possible underlying publisher. Sample identity unconfirmed."
+        },
+        {
+          "sourceId": "S38",
+          "reason": "Workplace AI employee web survey No.256 L47. Stratified quotas, earlier employee proxy. Check linkage to OECD before reuse."
+        },
+        {
+          "sourceId": "S39",
+          "reason": "Workplace AI employee web survey No.256 L47. Stratified quotas, earlier employee proxy. Check linkage to OECD before reuse."
+        },
+        {
+          "sourceId": "S45",
+          "reason": "Workplace AI employee web survey No.256 L47. Stratified quotas, earlier employee proxy. Check linkage to OECD before reuse."
+        },
+        {
+          "sourceId": "S33",
+          "reason": "Work attitudes No.272 L50-78. Firms with at least 30 staff and regular employees. Workplace adoption cannot establish person frequency."
+        },
+        {
+          "sourceId": "S43",
+          "reason": "Work attitudes No.272 L50-78. Firms with at least 30 staff and regular employees. Workplace adoption cannot establish person frequency."
+        }
+      ],
+      "excluded": [
+        {
+          "sourceId": "S18",
+          "reason": "Earlier wave or context only."
+        },
+        {
+          "sourceId": "S36",
+          "reason": "Earlier wave or context only."
+        },
+        {
+          "sourceId": "S12",
+          "reason": "Open failed. Hold out pending access and date."
+        },
+        {
+          "sourceId": "S13",
+          "reason": "Open failed. Hold out pending access and date."
+        },
+        {
+          "sourceId": "S26",
+          "reason": "Senior lead only."
+        },
+        {
+          "sourceId": "S27",
+          "reason": "Earlier wave or context only."
+        },
+        {
+          "sourceId": "S38",
+          "reason": "Earlier wave or context only."
+        },
+        {
+          "sourceId": "S39",
+          "reason": "Open failed. Hold out pending access and date."
+        },
+        {
+          "sourceId": "S45",
+          "reason": "Earlier wave or context only."
+        }
+      ],
+      "potentialCoverage": "Worker survey leads only, exact age eligibility unconfirmed. Generative proxies cannot represent all models.",
+      "remainingGaps": "No compatible broad-AI weekly or daily work-use cross-tab located. Check both five-year cells or exact decade and inclusion of nonusers.",
+      "stoppingReason": "Round limit reached with finer tables and independent survey checks still needed. No fourth round."
+    },
+    {
+      "datasetId": "D2",
+      "ageBand": "60-69",
+      "optional": false,
+      "status": "unresolved",
+      "candidateSourceIds": [
+        "S11",
+        "S32",
+        "S16",
+        "S15",
+        "S23",
+        "S25",
+        "S26",
+        "S33",
+        "S43"
+      ],
+      "checked": [
+        {
+          "sourceId": "S11",
+          "reason": "Wave 5 worker survey, PDF pp1-2 section 4 points to generative AI. Returning respondents. Frequency table unresolved, deeper open failed."
+        },
+        {
+          "sourceId": "S32",
+          "reason": "Wave 5 worker survey, PDF pp1-2 section 4 points to generative AI. Returning respondents. Frequency table unresolved, deeper open failed."
+        },
+        {
+          "sourceId": "S16",
+          "reason": "Wave 4 worker panel L197, prior participants only. Check AI frequency items and overlap."
+        },
+        {
+          "sourceId": "S15",
+          "reason": "AI management survey L30-44,84. Internet panel with returning October participants and new recruits. Weekly generative work categories for regular employees, four-plus days cannot establish daily."
+        },
+        {
+          "sourceId": "S18",
+          "reason": "Generative AI and work, PDF pp3-4. Online quota screening, weekly work categories, earlier wave only. Check subgroup weights."
+        },
+        {
+          "sourceId": "S36",
+          "reason": "Generative AI and work, PDF pp3-4. Online quota screening, weekly work categories, earlier wave only. Check subgroup weights."
+        },
+        {
+          "sourceId": "S23",
+          "reason": "Generative AI and Japan project L96-102. Date of landing page. Project duration is not fieldwork. Full report open failed. Worker base unknown."
+        },
+        {
+          "sourceId": "S12",
+          "reason": "Generative AI and Japan project L96-102. Date of landing page. Project duration is not fieldwork. Full report open failed. Worker base unknown."
+        },
+        {
+          "sourceId": "S13",
+          "reason": "Promoting generative AI use in Japan. Search lead only, date and sample unresolved. Exclude pending cutoff check."
+        },
+        {
+          "sourceId": "S25",
+          "reason": "Business AI survey L94. Ages 18-69, main sample selected on generative work use. Missing non-users."
+        },
+        {
+          "sourceId": "S26",
+          "reason": "Senior registrant survey L49-81. Experience including people in their seventies, selected frame and no matching recurring work denominator."
+        },
+        {
+          "sourceId": "S27",
+          "reason": "Japan labour market review pp4-6. Earlier context, traced JILPT as possible underlying publisher. Sample identity unconfirmed."
+        },
+        {
+          "sourceId": "S38",
+          "reason": "Workplace AI employee web survey No.256 L47. Stratified quotas, earlier employee proxy. Check linkage to OECD before reuse."
+        },
+        {
+          "sourceId": "S39",
+          "reason": "Workplace AI employee web survey No.256 L47. Stratified quotas, earlier employee proxy. Check linkage to OECD before reuse."
+        },
+        {
+          "sourceId": "S45",
+          "reason": "Workplace AI employee web survey No.256 L47. Stratified quotas, earlier employee proxy. Check linkage to OECD before reuse."
+        },
+        {
+          "sourceId": "S33",
+          "reason": "Work attitudes No.272 L50-78. Firms with at least 30 staff and regular employees. Workplace adoption cannot establish person frequency."
+        },
+        {
+          "sourceId": "S43",
+          "reason": "Work attitudes No.272 L50-78. Firms with at least 30 staff and regular employees. Workplace adoption cannot establish person frequency."
+        }
+      ],
+      "excluded": [
+        {
+          "sourceId": "S18",
+          "reason": "Earlier wave or context only."
+        },
+        {
+          "sourceId": "S36",
+          "reason": "Earlier wave or context only."
+        },
+        {
+          "sourceId": "S12",
+          "reason": "Open failed. Hold out pending access and date."
+        },
+        {
+          "sourceId": "S13",
+          "reason": "Open failed. Hold out pending access and date."
+        },
+        {
+          "sourceId": "S27",
+          "reason": "Earlier wave or context only."
+        },
+        {
+          "sourceId": "S38",
+          "reason": "Earlier wave or context only."
+        },
+        {
+          "sourceId": "S39",
+          "reason": "Open failed. Hold out pending access and date."
+        },
+        {
+          "sourceId": "S45",
+          "reason": "Earlier wave or context only."
+        }
+      ],
+      "potentialCoverage": "Worker survey leads only, exact age eligibility unconfirmed. Generative proxies cannot represent all models.",
+      "remainingGaps": "No compatible broad-AI weekly or daily work-use cross-tab located. Check both five-year cells or exact decade and inclusion of nonusers.",
+      "stoppingReason": "Round limit reached with finer tables and independent survey checks still needed. No fourth round."
+    },
+    {
+      "datasetId": "D2",
+      "ageBand": "70+",
+      "optional": false,
+      "status": "unresolved",
+      "candidateSourceIds": [
+        "S11",
+        "S32",
+        "S16",
+        "S15",
+        "S23",
+        "S26",
+        "S33",
+        "S43"
+      ],
+      "checked": [
+        {
+          "sourceId": "S11",
+          "reason": "Wave 5 worker survey, PDF pp1-2 section 4 points to generative AI. Returning respondents. Frequency table unresolved, deeper open failed."
+        },
+        {
+          "sourceId": "S32",
+          "reason": "Wave 5 worker survey, PDF pp1-2 section 4 points to generative AI. Returning respondents. Frequency table unresolved, deeper open failed."
+        },
+        {
+          "sourceId": "S16",
+          "reason": "Wave 4 worker panel L197, prior participants only. Check AI frequency items and overlap."
+        },
+        {
+          "sourceId": "S15",
+          "reason": "AI management survey L30-44,84. Internet panel with returning October participants and new recruits. Weekly generative work categories for regular employees, four-plus days cannot establish daily."
+        },
+        {
+          "sourceId": "S18",
+          "reason": "Generative AI and work, PDF pp3-4. Online quota screening, weekly work categories, earlier wave only. Check subgroup weights."
+        },
+        {
+          "sourceId": "S36",
+          "reason": "Generative AI and work, PDF pp3-4. Online quota screening, weekly work categories, earlier wave only. Check subgroup weights."
+        },
+        {
+          "sourceId": "S23",
+          "reason": "Generative AI and Japan project L96-102. Date of landing page. Project duration is not fieldwork. Full report open failed. Worker base unknown."
+        },
+        {
+          "sourceId": "S12",
+          "reason": "Generative AI and Japan project L96-102. Date of landing page. Project duration is not fieldwork. Full report open failed. Worker base unknown."
+        },
+        {
+          "sourceId": "S13",
+          "reason": "Promoting generative AI use in Japan. Search lead only, date and sample unresolved. Exclude pending cutoff check."
+        },
+        {
+          "sourceId": "S25",
+          "reason": "Business AI survey L94. Ages 18-69, main sample selected on generative work use. Missing non-users."
+        },
+        {
+          "sourceId": "S26",
+          "reason": "Senior registrant survey L49-81. Experience including people in their seventies, selected frame and no matching recurring work denominator."
+        },
+        {
+          "sourceId": "S27",
+          "reason": "Japan labour market review pp4-6. Earlier context, traced JILPT as possible underlying publisher. Sample identity unconfirmed."
+        },
+        {
+          "sourceId": "S38",
+          "reason": "Workplace AI employee web survey No.256 L47. Stratified quotas, earlier employee proxy. Check linkage to OECD before reuse."
+        },
+        {
+          "sourceId": "S39",
+          "reason": "Workplace AI employee web survey No.256 L47. Stratified quotas, earlier employee proxy. Check linkage to OECD before reuse."
+        },
+        {
+          "sourceId": "S45",
+          "reason": "Workplace AI employee web survey No.256 L47. Stratified quotas, earlier employee proxy. Check linkage to OECD before reuse."
+        },
+        {
+          "sourceId": "S33",
+          "reason": "Work attitudes No.272 L50-78. Firms with at least 30 staff and regular employees. Workplace adoption cannot establish person frequency."
+        },
+        {
+          "sourceId": "S43",
+          "reason": "Work attitudes No.272 L50-78. Firms with at least 30 staff and regular employees. Workplace adoption cannot establish person frequency."
+        }
+      ],
+      "excluded": [
+        {
+          "sourceId": "S18",
+          "reason": "Earlier wave or context only."
+        },
+        {
+          "sourceId": "S36",
+          "reason": "Earlier wave or context only."
+        },
+        {
+          "sourceId": "S12",
+          "reason": "Open failed. Hold out pending access and date."
+        },
+        {
+          "sourceId": "S13",
+          "reason": "Open failed. Hold out pending access and date."
+        },
+        {
+          "sourceId": "S25",
+          "reason": "Above age ceiling."
+        },
+        {
+          "sourceId": "S27",
+          "reason": "Earlier wave or context only."
+        },
+        {
+          "sourceId": "S38",
+          "reason": "Earlier wave or context only."
+        },
+        {
+          "sourceId": "S39",
+          "reason": "Open failed. Hold out pending access and date."
+        },
+        {
+          "sourceId": "S45",
+          "reason": "Earlier wave or context only."
+        }
+      ],
+      "potentialCoverage": "Worker survey leads only, exact age eligibility unconfirmed. Generative proxies cannot represent all models.",
+      "remainingGaps": "No compatible broad-AI weekly or daily work-use cross-tab located. Need all older ages including 80+.",
+      "stoppingReason": "Round limit reached with finer tables and independent survey checks still needed. No fourth round."
+    },
+    {
+      "datasetId": "D3",
+      "ageBand": "18-29",
+      "optional": true,
+      "status": "unresolved",
+      "candidateSourceIds": [
+        "S14",
+        "S34"
+      ],
+      "checked": [
+        {
+          "sourceId": "S14",
+          "reason": "November bulletin p1, total residents by five-year age group. Consistency only."
+        },
+        {
+          "sourceId": "S34",
+          "reason": "November supplement p1, census rebasing of older months by five-year groups. Check revisions before comparisons."
+        },
+        {
+          "sourceId": "S35",
+          "reason": "Table metadata L308-316. Older census base for April, overlaps revisions."
+        }
+      ],
+      "excluded": [
+        {
+          "sourceId": "S35",
+          "reason": "Older population vintage."
+        }
+      ],
+      "potentialCoverage": "Five-year resident strata only",
+      "remainingGaps": "Optional consistency only. Five-year groups and census revisions need alignment. Need separate 18-19, exclude minors.",
+      "stoppingReason": "Round limit reached with finer tables and independent survey checks still needed. No fourth round."
+    },
+    {
+      "datasetId": "D3",
+      "ageBand": "30-39",
+      "optional": true,
+      "status": "unresolved",
+      "candidateSourceIds": [
+        "S14",
+        "S34"
+      ],
+      "checked": [
+        {
+          "sourceId": "S14",
+          "reason": "November bulletin p1, total residents by five-year age group. Consistency only."
+        },
+        {
+          "sourceId": "S34",
+          "reason": "November supplement p1, census rebasing of older months by five-year groups. Check revisions before comparisons."
+        },
+        {
+          "sourceId": "S35",
+          "reason": "Table metadata L308-316. Older census base for April, overlaps revisions."
+        }
+      ],
+      "excluded": [
+        {
+          "sourceId": "S35",
+          "reason": "Older population vintage."
+        }
+      ],
+      "potentialCoverage": "Five-year resident strata only",
+      "remainingGaps": "Optional consistency only. Five-year groups and census revisions need alignment. Check both five-year cells for matching vintage.",
+      "stoppingReason": "Round limit reached with finer tables and independent survey checks still needed. No fourth round."
+    },
+    {
+      "datasetId": "D3",
+      "ageBand": "40-49",
+      "optional": true,
+      "status": "unresolved",
+      "candidateSourceIds": [
+        "S14",
+        "S34"
+      ],
+      "checked": [
+        {
+          "sourceId": "S14",
+          "reason": "November bulletin p1, total residents by five-year age group. Consistency only."
+        },
+        {
+          "sourceId": "S34",
+          "reason": "November supplement p1, census rebasing of older months by five-year groups. Check revisions before comparisons."
+        },
+        {
+          "sourceId": "S35",
+          "reason": "Table metadata L308-316. Older census base for April, overlaps revisions."
+        }
+      ],
+      "excluded": [
+        {
+          "sourceId": "S35",
+          "reason": "Older population vintage."
+        }
+      ],
+      "potentialCoverage": "Five-year resident strata only",
+      "remainingGaps": "Optional consistency only. Five-year groups and census revisions need alignment. Check both five-year cells for matching vintage.",
+      "stoppingReason": "Round limit reached with finer tables and independent survey checks still needed. No fourth round."
+    },
+    {
+      "datasetId": "D3",
+      "ageBand": "50-59",
+      "optional": true,
+      "status": "unresolved",
+      "candidateSourceIds": [
+        "S14",
+        "S34"
+      ],
+      "checked": [
+        {
+          "sourceId": "S14",
+          "reason": "November bulletin p1, total residents by five-year age group. Consistency only."
+        },
+        {
+          "sourceId": "S34",
+          "reason": "November supplement p1, census rebasing of older months by five-year groups. Check revisions before comparisons."
+        },
+        {
+          "sourceId": "S35",
+          "reason": "Table metadata L308-316. Older census base for April, overlaps revisions."
+        }
+      ],
+      "excluded": [
+        {
+          "sourceId": "S35",
+          "reason": "Older population vintage."
+        }
+      ],
+      "potentialCoverage": "Five-year resident strata only",
+      "remainingGaps": "Optional consistency only. Five-year groups and census revisions need alignment. Check both five-year cells for matching vintage.",
+      "stoppingReason": "Round limit reached with finer tables and independent survey checks still needed. No fourth round."
+    },
+    {
+      "datasetId": "D3",
+      "ageBand": "60-69",
+      "optional": true,
+      "status": "unresolved",
+      "candidateSourceIds": [
+        "S14",
+        "S34"
+      ],
+      "checked": [
+        {
+          "sourceId": "S14",
+          "reason": "November bulletin p1, total residents by five-year age group. Consistency only."
+        },
+        {
+          "sourceId": "S34",
+          "reason": "November supplement p1, census rebasing of older months by five-year groups. Check revisions before comparisons."
+        },
+        {
+          "sourceId": "S35",
+          "reason": "Table metadata L308-316. Older census base for April, overlaps revisions."
+        }
+      ],
+      "excluded": [
+        {
+          "sourceId": "S35",
+          "reason": "Older population vintage."
+        }
+      ],
+      "potentialCoverage": "Five-year resident strata only",
+      "remainingGaps": "Optional consistency only. Five-year groups and census revisions need alignment. Check both five-year cells for matching vintage.",
+      "stoppingReason": "Round limit reached with finer tables and independent survey checks still needed. No fourth round."
+    },
+    {
+      "datasetId": "D3",
+      "ageBand": "70+",
+      "optional": true,
+      "status": "unresolved",
+      "candidateSourceIds": [
+        "S14",
+        "S34"
+      ],
+      "checked": [
+        {
+          "sourceId": "S14",
+          "reason": "November bulletin p1, total residents by five-year age group. Consistency only."
+        },
+        {
+          "sourceId": "S34",
+          "reason": "November supplement p1, census rebasing of older months by five-year groups. Check revisions before comparisons."
+        },
+        {
+          "sourceId": "S35",
+          "reason": "Table metadata L308-316. Older census base for April, overlaps revisions."
+        }
+      ],
+      "excluded": [
+        {
+          "sourceId": "S35",
+          "reason": "Older population vintage."
+        }
+      ],
+      "potentialCoverage": "Five-year resident strata only",
+      "remainingGaps": "Optional consistency only. Five-year groups and census revisions need alignment. Need all older ages including 80+.",
+      "stoppingReason": "Round limit reached with finer tables and independent survey checks still needed. No fourth round."
+    }
+  ],
+  "validated": false,
+  "cutoff": "2026-12-10",
+  "searchScope": "Both languages across all bands. See operations 1-10, 19-22, 28-31, 37, 41-42. Candidates are leads for checks only."
+}

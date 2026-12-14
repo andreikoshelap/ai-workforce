@@ -25,3 +25,10 @@ This changelog starts with the current update; no earlier CHANGELOG.md was avail
 - Codex reported nine verified snapshots and seven matching migration hashes. Subsequent local verification matched five available artifact hashes and preserved acceptance conditions. Comparison of original and revised plans found unchanged dimensions and methodological risks, with intentional changes to eligibility, denominator and safeguards. This is a targeted comparison, not exhaustive regression testing.
 - Clarified ADR-012 and ADR-013: all experiments were performed in separate Codex sessions according to the human operator; independent roles do not imply independent model errors.
 - Formal schema, source availability, full runtime audit and original reviewer cryptographic linkage remain unverified. Final human approval and discovery authorization remain pending.
+
+
+## 2026-12-14 — Experiment 005 and ADR-017/018
+- Source Discovery prototype executed for Japan: partial, 24 candidates, 20/40 searches, 25/60 retrievals (5 failed), 3/3 rounds; all 18 coverage entries unresolved, including optional D3. Escalated without a fourth round.
+- Archive integrity and 53 manifest hashes checked; no external source authenticity or final evidence validation established.
+- ADR-017 accepted for prototype; ADR-018 accepted as design only: validation-first feedback loop with targeted discovery and explicit gates.
+- Evidence Validation and additional search not authorized by this documentation update. Formal schema and hard runtime limits remain pending.

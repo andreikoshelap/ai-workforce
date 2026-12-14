@@ -1,0 +1,24 @@
+discovery_policy:
+  version: "1.0"
+
+  budget:
+    max_search_queries: 40
+    max_document_retrievals: 60
+    max_search_rounds: 3
+
+  stopping:
+    respect_research_plan: true
+    require_dataset_coverage: true
+    require_dimension_coverage: true
+    on_budget_exhausted: escalate_to_human
+
+  execution:
+    require_search_tools: true
+    require_retrieval_tools: true
+    record_failed_searches: true
+    record_actual_tool_calls: true
+
+  restrictions:
+    allow_evidence_validation: false
+    allow_statistical_estimation: false
+    allow_automatic_budget_extension: false

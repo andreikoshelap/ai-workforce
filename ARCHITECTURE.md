@@ -38,3 +38,25 @@ Java 21/Spring Boot/Spring AI for typed orchestration, validation and reproducib
 
 ## Alternatives
 One-shot research is simpler but less reusable and auditable. A single giant prompt is harder to validate than staged calls. Direct estimates may be preferable if sufficient matched survey evidence exists. Monte Carlo can propagate uncertainty without a hierarchical model. Model complexity must follow evidence, not precede it.
+
+
+## Evidence acquisition feedback loop (ADR-017 / ADR-018)
+
+Current prototype state (2026-12-14): Experiment 005 discovered 24 candidate records, not validated evidence. The earlier statement that no real data have been collected refers to the initial design; no validated observations or estimates exist yet. Human-approved A1–A6 and the approved plan supersede provisional population and frequency wording above.
+
+```mermaid
+flowchart TD
+  D[Source Discovery] --> H{Human authorization}
+  H -->|Granted| V[Evidence Validation]
+  V --> Q{Evidence sufficient?}
+  Q -->|Yes, authorized| N[Data Normalization]
+  Q -->|No| G[Evidence gap report]
+  G --> B{Human approval and budget available?}
+  B -->|Yes| T[Targeted Discovery]
+  T --> V
+  B -->|No| E[Escalate or report limitations]
+```
+
+Separate planning Evaluator–Optimizer loop remains unchanged. Discovery finds candidates; validation assesses evidence and identifies gaps; deterministic orchestrator controls authorization, tool budgets and artifact lineage. The proposed gap contract and maximum feedback cycles are pending. Validation of existing materials does not authorize unrestricted search. Additional retrieval permissions must be explicitly scoped. Preserve prior evidence and version each cycle. No automatic budget extension. If evidence remains insufficient, report bounds or non-identifiability rather than force estimation.
+
+ADR-017 prototype: separate discovery-policy.yaml, 40 queries / 60 retrievals / 3 rounds; actual 20 / 25 / 3, partial and escalated. Hard enforcement in Java remains pending. ADR-018 accepted design only; Experiment 006 not yet authorized.

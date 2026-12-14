@@ -1,0 +1,65 @@
+[
+  {
+    "architectureVersion": "0.1",
+    "provenance": "reconstructed",
+    "relatedADRs": [],
+    "relatedExperiments": [],
+    "description": "Initial linear architecture",
+    "artifacts": {
+      "architecture.dot": {
+        "path": "v0.1/architecture.dot",
+        "sha256": "c7151aa3bf8aaef605d484dc01e4e8c6cf06ceead719953e9ec9dc44360c7ff6"
+      },
+      "architecture.svg": {
+        "path": "v0.1/architecture.svg",
+        "sha256": "47149fed6193c3533e693ef6a1bc026ac27f5990f2bd2c1b3051da3a4edbf1ce"
+      }
+    }
+  },
+  {
+    "architectureVersion": "0.2",
+    "provenance": "reconstructed",
+    "relatedADRs": [
+      "ADR-013"
+    ],
+    "relatedExperiments": [
+      "001",
+      "002",
+      "003",
+      "004"
+    ],
+    "description": "Planning feedback loop",
+    "artifacts": {
+      "architecture.dot": {
+        "path": "v0.2/architecture.dot",
+        "sha256": "11d0a23f29ddaec8195cbde117f2ef573ae0a865184d26943c31b503f5282b25"
+      },
+      "architecture.svg": {
+        "path": "v0.2/architecture.svg",
+        "sha256": "28dc6e403b14f7a5df7b78a581a703eaf2faf236190002f75725dd4be85add34"
+      }
+    }
+  },
+  {
+    "architectureVersion": "0.3",
+    "provenance": "reconstructed",
+    "relatedADRs": [
+      "ADR-017",
+      "ADR-018"
+    ],
+    "relatedExperiments": [
+      "005"
+    ],
+    "description": "Evidence acquisition feedback loop",
+    "artifacts": {
+      "architecture.dot": {
+        "path": "v0.3/architecture.dot",
+        "sha256": "ce891633588d8bed8cd17d69d36a82beff16a467c9366e0faaff3923e0f4261b"
+      },
+      "architecture.svg": {
+        "path": "v0.3/architecture.svg",
+        "sha256": "2f8064227229a6599d71f7d0c9fefa5e9d10b5aab67a7279a9f52da8ef79b917"
+      }
+    }
+  }
+]

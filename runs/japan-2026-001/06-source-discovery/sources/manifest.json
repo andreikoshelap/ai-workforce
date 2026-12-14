@@ -1,0 +1,321 @@
+{
+  "accessDate": "2026-12-14",
+  "format": "JSON strings of web.run returns, not downloaded originals. Join operation to tool-log.jsonl for exact requests. English descriptions and original titles in discovered-sources.json.",
+  "files": [
+    {
+      "operation": 1,
+      "sourceId": null,
+      "path": "sources/op1.json",
+      "sha256": "4b8dc3b2ca010d15a717cb0b19d5d165e4af47e2fae3e1b2123c2897e9d513aa",
+      "access": "Search snippets only"
+    },
+    {
+      "operation": 2,
+      "sourceId": "S2",
+      "path": "sources/op2.json",
+      "sha256": "1fc4132cf7a2efaec6ce3ddff53328a059ed8e868d50753a629213346a76d3a0",
+      "access": "Excerpt returned"
+    },
+    {
+      "operation": 3,
+      "sourceId": null,
+      "path": "sources/op3.json",
+      "sha256": "3b454ad8a112f83647fbad5d828914f8c5a1b6bfe981a7852e2a8ec73fa71484",
+      "access": "Search snippets only"
+    },
+    {
+      "operation": 4,
+      "sourceId": null,
+      "path": "sources/op4.json",
+      "sha256": "666278849322bee0ae17cef943cbcc836c6cade4c20b29013b052d1e0e9a5bb1",
+      "access": "Search snippets only"
+    },
+    {
+      "operation": 5,
+      "sourceId": null,
+      "path": "sources/op5.json",
+      "sha256": "6990e2be496da947c9829611961260399a887eb79e1a0e64dc41ddb0ac44140f",
+      "access": "Search snippets only"
+    },
+    {
+      "operation": 6,
+      "sourceId": null,
+      "path": "sources/op6.json",
+      "sha256": "3c4a0242203ffb55f9084a8418d5574aa080200232c81d6752776f1785aba40a",
+      "access": "Search snippets only"
+    },
+    {
+      "operation": 7,
+      "sourceId": null,
+      "path": "sources/op7.json",
+      "sha256": "7228047fb43083362158e0aa754d076651587127e006c2c7d3becd01d4fdcfd7",
+      "access": "Search snippets only"
+    },
+    {
+      "operation": 8,
+      "sourceId": null,
+      "path": "sources/op8.json",
+      "sha256": "1692b1983108abece4ddb80c1ea4bc40038993c6570222fe68850a84536733dd",
+      "access": "Search snippets only"
+    },
+    {
+      "operation": 9,
+      "sourceId": null,
+      "path": "sources/op9.json",
+      "sha256": "1ff7f6a2b089e59399dbb520349aea2e773edaad479bf5254fc82184a7df6fe1",
+      "access": "Search snippets only"
+    },
+    {
+      "operation": 10,
+      "sourceId": null,
+      "path": "sources/op10.json",
+      "sha256": "631e1d3f97b87a3da6439794a504adcf6dbc3c6de6e28df52200fb5543840f3d",
+      "access": "Search snippets only"
+    },
+    {
+      "operation": 11,
+      "sourceId": "S11",
+      "path": "sources/op11.json",
+      "sha256": "d871c7fc218c2630de53fdbe12e7d230aea1251474e9393df5e1bfd5155bfe5f",
+      "access": "Excerpt returned"
+    },
+    {
+      "operation": 12,
+      "sourceId": "S12",
+      "path": "sources/op12.json",
+      "sha256": "b7387e1d340e352d7bf885a4d850e0d7e0d5eef47c8152a7e054b39a2018836d",
+      "access": "Failed - tool error"
+    },
+    {
+      "operation": 13,
+      "sourceId": "S13",
+      "path": "sources/op13.json",
+      "sha256": "a205656095b18d7dfd380f80f191d02922a4ad2cf694ee44c42132dadd42c1d7",
+      "access": "Failed - tool error"
+    },
+    {
+      "operation": 14,
+      "sourceId": "S14",
+      "path": "sources/op14.json",
+      "sha256": "e1402cd09fb6219e5a49122582ba87bd329df9355c285cd34cae621edff6f532",
+      "access": "Excerpt returned"
+    },
+    {
+      "operation": 15,
+      "sourceId": "S15",
+      "path": "sources/op15.json",
+      "sha256": "eeb7c586f463ce8f96c7d03f9b2b71f1e70a4694289188653f8c8db4bd7ce284",
+      "access": "Excerpt returned"
+    },
+    {
+      "operation": 16,
+      "sourceId": "S16",
+      "path": "sources/op16.json",
+      "sha256": "778106cbb258df44d442df0ffe82658f8b161ecb3e9b8581ae4c3165e87c4500",
+      "access": "Excerpt returned"
+    },
+    {
+      "operation": 17,
+      "sourceId": "S17",
+      "path": "sources/op17.json",
+      "sha256": "ebcba6c88e56e8d33812c323baef3d8699a965006e1cbd44dfe45be34ab9952e",
+      "access": "Failed - tool error"
+    },
+    {
+      "operation": 18,
+      "sourceId": "S18",
+      "path": "sources/op18.json",
+      "sha256": "e4133426e0611d5f15cdad8a477b181a28579704e3723ce60c285f194e4b6633",
+      "access": "Excerpt returned"
+    },
+    {
+      "operation": 19,
+      "sourceId": null,
+      "path": "sources/op19.json",
+      "sha256": "1ed9167378c791a8e6d88dc9f1a76ab3aa2752613ef5032e64b0869f98df7792",
+      "access": "Search snippets only"
+    },
+    {
+      "operation": 20,
+      "sourceId": null,
+      "path": "sources/op20.json",
+      "sha256": "8ffd889f446ae7e4009404f27119d6bf00fde1df86a6bbcffabad03eeebb2f23",
+      "access": "Search snippets only"
+    },
+    {
+      "operation": 21,
+      "sourceId": null,
+      "path": "sources/op21.json",
+      "sha256": "61694955fd6e542648de1af500fd1946910ef90ffcd1d09b395e995a3eacd793",
+      "access": "Search snippets only"
+    },
+    {
+      "operation": 22,
+      "sourceId": null,
+      "path": "sources/op22.json",
+      "sha256": "a0de13d3236727975c198091fb01c716af5e74289905941b2a96c5895f6028ca",
+      "access": "Search snippets only"
+    },
+    {
+      "operation": 23,
+      "sourceId": "S23",
+      "path": "sources/op23.json",
+      "sha256": "7e286f4ef453b3811a347abd82abaf6a111e8b9dc602c9502753781a00c25592",
+      "access": "Excerpt returned"
+    },
+    {
+      "operation": 24,
+      "sourceId": "S24",
+      "path": "sources/op24.json",
+      "sha256": "aed359bb638158ed2bbb98603616bcd77a6eb6084a19d88e4702f182094a0c03",
+      "access": "Excerpt returned"
+    },
+    {
+      "operation": 25,
+      "sourceId": "S25",
+      "path": "sources/op25.json",
+      "sha256": "a6cfcb84cad6a508b94c4a134508efb51e0bf6eba8f66f796427acdee033acae",
+      "access": "Excerpt returned"
+    },
+    {
+      "operation": 26,
+      "sourceId": "S26",
+      "path": "sources/op26.json",
+      "sha256": "6f72a3e8eeb5a2d1c09453eb650e72c7b6797ea77615c1c7a99c61e64faf8e67",
+      "access": "Excerpt returned"
+    },
+    {
+      "operation": 27,
+      "sourceId": "S27",
+      "path": "sources/op27.json",
+      "sha256": "8fe83054c2c3864f9d6ecf7bcc6bd7794ee07fb132d757bbbffc996467c391cc",
+      "access": "Excerpt returned"
+    },
+    {
+      "operation": 28,
+      "sourceId": null,
+      "path": "sources/op28.json",
+      "sha256": "3d96e7f8c0868a1957a42987fd308b7f57210d558197ade8ec64d9c369dde5c5",
+      "access": "Search snippets only"
+    },
+    {
+      "operation": 29,
+      "sourceId": null,
+      "path": "sources/op29.json",
+      "sha256": "5c3169a812a3ebaec8e4d69ca3dfe51e8e15a40cf0c4a4fd66a336cddf4b6c7c",
+      "access": "Search snippets only"
+    },
+    {
+      "operation": 30,
+      "sourceId": null,
+      "path": "sources/op30.json",
+      "sha256": "879e2b4d33a7c52c20958aa3fdf245f19913017c49fea8a0c03bbef01466aaca",
+      "access": "Search snippets only"
+    },
+    {
+      "operation": 31,
+      "sourceId": null,
+      "path": "sources/op31.json",
+      "sha256": "172df4c2e7678eff3fc07b4f3536a80227266b254ca0459d1dc4499e57c915ee",
+      "access": "Search snippets only"
+    },
+    {
+      "operation": 32,
+      "sourceId": "S32",
+      "path": "sources/op32.json",
+      "sha256": "856f0a8c04ccbeab5de0a42160f17156123390b6643ac896b8ad6dc6321068d5",
+      "access": "Excerpt returned"
+    },
+    {
+      "operation": 33,
+      "sourceId": "S33",
+      "path": "sources/op33.json",
+      "sha256": "8b3f1055dfd83ba1600db92d1197e974f422980677e66c4f1faa64c21064964b",
+      "access": "Excerpt returned"
+    },
+    {
+      "operation": 34,
+      "sourceId": "S34",
+      "path": "sources/op34.json",
+      "sha256": "df2c42a06428042edb222181f71bc0710f8cac834f31af309aecc0588c724808",
+      "access": "Excerpt returned"
+    },
+    {
+      "operation": 35,
+      "sourceId": "S35",
+      "path": "sources/op35.json",
+      "sha256": "c6409f447dac7cfc65385de87b01508ef3d0fba469cd0b870f7f1e856b38a5ce",
+      "access": "Excerpt returned"
+    },
+    {
+      "operation": 36,
+      "sourceId": "S36",
+      "path": "sources/op36.json",
+      "sha256": "0dd4099cf8415c7be7868788b1531861787a2a9768d351baff2ad1b8682592bd",
+      "access": "Excerpt returned"
+    },
+    {
+      "operation": 37,
+      "sourceId": null,
+      "path": "sources/op37.json",
+      "sha256": "9533825e3f6434f11d5a77c6bc7675316f657bd97a4754099114a1438a751603",
+      "access": "Search snippets only"
+    },
+    {
+      "operation": 38,
+      "sourceId": "S38",
+      "path": "sources/op38.json",
+      "sha256": "40cd5e2abb8856be952ca3e40a984297d0e67476cba78109701f9d0c50092f6d",
+      "access": "Excerpt returned"
+    },
+    {
+      "operation": 39,
+      "sourceId": "S39",
+      "path": "sources/op39.json",
+      "sha256": "e6651806d5a11250e1204530de33c4e0053522716d0e53625cab7a5e5748bc8a",
+      "access": "Failed - tool error"
+    },
+    {
+      "operation": 40,
+      "sourceId": "S32",
+      "path": "sources/op40.json",
+      "sha256": "9888d46e8a02bae0fb6269e4b1c659ad00ce7c3f6368791d90cfffe912c77ae2",
+      "access": "Failed - tool error"
+    },
+    {
+      "operation": 41,
+      "sourceId": null,
+      "path": "sources/op41.json",
+      "sha256": "42c7159fff881bb9b047142072ed1d3253792b000be8c2e8db1b7396d9eac67f",
+      "access": "Search snippets only"
+    },
+    {
+      "operation": 42,
+      "sourceId": null,
+      "path": "sources/op42.json",
+      "sha256": "2a63b8737091409493a7e08893c344dd24ca1214803ae96814b0aad0548100c9",
+      "access": "Search snippets only"
+    },
+    {
+      "operation": 43,
+      "sourceId": "S43",
+      "path": "sources/op43.json",
+      "sha256": "f59806fb7d87e62e4e18cfbfc67dac4cad075f206b1d6912312584927405fb7d",
+      "access": "Excerpt returned"
+    },
+    {
+      "operation": 44,
+      "sourceId": "S44",
+      "path": "sources/op44.json",
+      "sha256": "c44226db4aaeba1c7573a8bf650cfd6597435aa486058f1f8f38ca98f98c2d8c",
+      "access": "Excerpt returned"
+    },
+    {
+      "operation": 45,
+      "sourceId": "S45",
+      "path": "sources/op45.json",
+      "sha256": "c5695540df09f0526d5c818fcb2bb8c8a4df969229dcc8fe6dd31d79504e9d21",
+      "access": "Excerpt returned"
+    }
+  ]
+}

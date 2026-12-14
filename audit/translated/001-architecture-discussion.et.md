@@ -134,3 +134,16 @@ See osa on rekonstrueeritud kokkuvõte, mitte täielik vestlus. Kataloogipuu esi
 Arutelu kokkuvõte, mitte sõnasõnaline vestlus. Kasutaja täpsustas, et kõik varasemad eksperimendid toimusid Codexis eraldi sessioonides. Eelisteks on otsene juurdepääs projektile ja artefaktide salvestamine. ADR-012/013 täpsustus ei vaja uut ADR-i: rollide ja konteksti eraldamine ei nõua teist platvormi ega taga vigade sõltumatust. Hindaja ei muuda hinnatavat plaani.
 
 Experiment 004 lõpetati: R01–R06 lahendatud, soovitus approve, uusi puudusi ei tuvastatud, kasutatud üks kolmest parandustsüklist. Codex teatas üheksa sisendkoopia kontrollist ja seitsme migratsiooniräsi kattuvusest. Viie kättesaadava faili täiendav kontroll kinnitas räside kattuvust ja vastuvõtutingimuste säilimist. Plaanide võrdlus näitas vanuserühmade ja metoodiliste riskide säilimist; nimetaja ja hõlmatuse muudatused vastavad A1–A6 otsustele. See ei ole ammendav regressioonitest. Formaalset skeemi ega allikate kättesaadavust ei kontrollitud. Inimese lõplik plaanikinnitus ja Source Discovery luba on veel ootel.
+
+
+## 2026-12-14 — Experiment 005 ja teine tagasisideahel
+
+Arutelu rekonstruktsioon (mitte täielik sõnasõnaline vestluse eksport).
+
+Kasutaja kinnitas 40 otsingupäringut, 60 dokumendi hankimise toimingut ja 3 otsinguvooru ning eelarve ammendumisel juhtimise üleandmise inimesele. AI pakkus eraldi discovery-policy.yaml faili, säilitades korduskasutatava viiba v1.0 ja kinnitatud uurimisplaani.
+
+Experiment 005 lõppes olekuga partial: 20 päringut, 25 hankimist (5 ebaõnnestunud), 3 vooru, 24 kandidaati ja 18 lahendamata andmestiku ning vanuserühma kombinatsiooni (D3 on valikuline). Kontrolliti 8 sisendi ja 45 toimingu räsi. See kinnitab sisemist terviklust, mitte väliste allikate autentsust. Materjalid on veebitööriista väljavõtted, mitte tingimata tervikdokumendid; range käitusaegne piirang, formaalne skeem ja protsesside sõltumatus pole kinnitatud.
+
+AI pakkus varianti A — kohe otsingut laiendada; B — esmalt hinnata olemasolevaid allikaid ja seejärel otsida konkreetsete puudujääkide põhjal. Kasutaja: „Variant B on muidugi perspektiivikam.“ AI selgitas ideaalse lineaarse Happy Path'i ja puudulike andmetega Degraded Path'i erinevust. Kasutaja nõustus otsused protokollis kajastama.
+
+ADR-017 on prototüübi jaoks vastu võetud. ADR-018 on vastu võetud arhitektuurilise kavandina, mitte teostusena. Evidence Validator tuvastab puudujäägid, Targeted Discovery otsib puuduvaid tõendeid, Orchestrator juhib üleminekuid ja eelarveid ning inimene lubab jätkamist. Pakutud evidence-gap-report.json leping ja tsüklite piirang vajavad veel täpsustamist. Eelarvet ei laiendata automaatselt ja puudujääki ei loeta kontrollimata lahendatuks. Experiment 006 ja uus otsing vajavad eraldi luba. Lahendamatute puudujääkide korral esitatakse piirangud, hinnangu piirid või mitteidentifitseeritavus, mitte väljamõeldud arvud.
