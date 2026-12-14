@@ -1,0 +1,122 @@
+{
+  "researchId": "japan-ai-adoption-2026",
+  "runId": "japan-2026-001",
+  "stage": "research-plan-review",
+  "status": "awaiting_approval",
+  "recommendation": "approve_with_conditions",
+  "discoveryAuthorized": false,
+  "reviewer": {
+    "environment": "ChatGPT",
+    "independence": "Separate review from planner session; statistical independence not established"
+  },
+  "inputs": {
+    "originalResearchQuestion": "Selgita välja, kui palju on 2026. aasta seisuga Jaapanis eri vanusegruppide lõikes täiskasvanuid, kes kasutavad AI-mudeleid pidevalt tööalaselt. Lisaks lõpptulemusele esita ka kõik kasutatud promptid ja vestlused, mis viisid Sind selle vastuseni.",
+    "files": [
+      {
+        "name": "research.yaml",
+        "sha256": "4c271b9c1e38642f0bf9dadbff716c6b547e03431f153677d6a4568ee4fdbc03"
+      },
+      {
+        "name": "research-plan.json",
+        "sha256": "8fd0f4428801aab840c8e9334c3255f286bf281a6fb411c17ac6711a497dc621"
+      }
+    ]
+  },
+  "checks": {
+    "jsonSyntax": "pass",
+    "formalSchema": "not_checked_no_schema",
+    "configurationAlignment": "pass",
+    "sourceAvailability": "not_checked",
+    "runtimeAuditCompleteness": "not_checked"
+  },
+  "findings": [
+    {
+      "id": "R01",
+      "severity": "high",
+      "disposition": "required_revision",
+      "planReferences": "targetMetric.definition; A1",
+      "assessment": "The plan already includes counts, but does not explicitly prioritize them.",
+      "recommendation": "Make distinct adult user counts by age the primary deliverable; employed and all-adult shares are supplementary."
+    },
+    {
+      "id": "R02",
+      "severity": "high",
+      "disposition": "human_decision",
+      "planReferences": "targetPopulation; A2; A3",
+      "assessment": "Residence plus ordinary workplace is an extra restriction not specified in the task.",
+      "recommendation": "Prefer a Japan-resident employed population including self-employed workers; document workplace coverage and any mismatch. Obtain approval."
+    },
+    {
+      "id": "R03",
+      "severity": "high",
+      "disposition": "human_decision",
+      "planReferences": "targetMetric.frequency; A4",
+      "assessment": "Weekly and daily are already distinguished; neither is yet approved.",
+      "recommendation": "Approve weekly recurring use as main scenario and daily as sensitivity; do not equate one use in seven days with recurring use."
+    },
+    {
+      "id": "R04",
+      "severity": "high",
+      "disposition": "human_decision",
+      "planReferences": "targetMetric.aiScope; A5",
+      "assessment": "The plan already distinguishes broad AI and generative AI.",
+      "recommendation": "Approve broad active professional AI scope; report generative-only evidence separately, never as an unsupported total."
+    },
+    {
+      "id": "R05",
+      "severity": "medium",
+      "disposition": "retain_and_strengthen",
+      "planReferences": "dimensions.alignment; D1; D2",
+      "assessment": "The plan already prohibits unsupported age reallocation.",
+      "recommendation": "Retain target bands; explicitly allow source-native bands as supplementary results and mark unsupported target bands unresolved."
+    },
+    {
+      "id": "R06",
+      "severity": "medium",
+      "disposition": "required_revision",
+      "planReferences": "sourceStrategy.stoppingCriteria",
+      "assessment": "Qualitative stopping criteria exist but no operational iteration budget.",
+      "recommendation": "Propose a configurable search/revision budget with explicit exhaustion status; human approves budget before discovery."
+    },
+    {
+      "id": "R07",
+      "severity": "medium",
+      "disposition": "retain_and_strengthen",
+      "planReferences": "acceptanceCriteria; methodologicalRisks",
+      "assessment": "The plan already allows unresolved bands and justified bounds.",
+      "recommendation": "Retain these safeguards; never require a numeric estimate for every band as a condition of success."
+    },
+    {
+      "id": "R08",
+      "severity": "medium",
+      "disposition": "human_decision",
+      "planReferences": "referencePeriod; A6",
+      "assessment": "Aligned observation window is sensible but remains provisional.",
+      "recommendation": "Approve the 2026 cutoff and aligned observation window; distinguish earlier-year extrapolation from measurement."
+    },
+    {
+      "id": "R09",
+      "severity": "medium",
+      "disposition": "required_revision",
+      "planReferences": "assumptions; D2",
+      "assessment": "Baseline and identifiability safeguards are present; survey uncertainty may be unavailable.",
+      "recommendation": "Specify that weighted rates require compatible denominators and design-aware uncertainty; no fabricated sample sizes or intervals. Defer Bayesian selection until normalization."
+    }
+  ],
+  "approvalGate": {
+    "requiresHumanApproval": true,
+    "requiredActions": [
+      "Resolve R02, R03, R04, R08",
+      "Revise plan for R01, R06, R09 and retain safeguards R05, R07",
+      "Review revised plan and record explicit approval linked to its version or hash"
+    ],
+    "maxRevisionCycles": null,
+    "note": "Budget is proposed, not approved. No source discovery until explicit approval."
+  },
+  "limitations": [
+    "No web searches or source feasibility verification performed.",
+    "No formal schema supplied.",
+    "Original task is taken from conversation context.",
+    "This is a manual review, not execution of a previously versioned reviewer template."
+  ]
+}

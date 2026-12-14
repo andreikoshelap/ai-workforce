@@ -1,0 +1,84 @@
+{
+  "iteration": 1,
+  "findingActions": [
+    {
+      "findingId": "R01",
+      "action": "implemented",
+      "changedPaths": [
+        "/assumptions/3",
+        "/assumptions/4",
+        "/requiredDatasets/0/requiredFields",
+        "/requiredDatasets/1/requiredFields",
+        "/acceptanceCriteria/5"
+      ],
+      "rationale": "Specify the weighted product, uncertainty in both inputs, covariance, sparse cells and when to withhold intervals. Preserve the Bayesian identifiability and prior checks.",
+      "verificationRequired": true
+    },
+    {
+      "findingId": "R02",
+      "action": "implemented",
+      "changedPaths": [
+        "/assumptions/5",
+        "/requiredDatasets/1/requiredFields",
+        "/sourceStrategy/hierarchy/2",
+        "/sourceStrategy/minimumMetadata/1",
+        "/acceptanceCriteria/6"
+      ],
+      "rationale": "Require identifiable person-level unions and trace duplicate samples across reports and waves.",
+      "verificationRequired": true
+    },
+    {
+      "findingId": "R03",
+      "action": "implemented",
+      "changedPaths": [
+        "/acceptanceCriteria/7"
+      ],
+      "rationale": "Require actual chronological exchanges including revisions and explicit gaps.",
+      "verificationRequired": true
+    },
+    {
+      "findingId": "R04",
+      "action": "implemented",
+      "changedPaths": [
+        "/issues/0",
+        "/targetPopulation",
+        "/targetMetric",
+        "/referencePeriod/interpretation",
+        "/ambiguities",
+        "/assumptions/0",
+        "/sensitivityScenarios/1",
+        "/requiredDatasets/0/requiredFields",
+        "/requiredDatasets/1/requiredFields",
+        "/requiredDatasets/2/purpose"
+      ],
+      "rationale": "Apply recorded A1–A6. Replace the all-adult rate comparison with dependence sensitivity to retain the approved denominator. Keep D3 for optional coverage checks.",
+      "verificationRequired": true
+    },
+    {
+      "findingId": "R05",
+      "action": "retained",
+      "changedPaths": [],
+      "rationale": "The human decision record sets three cycles with escalation to a human at exhaustion. Enforce in the runner context outside the planner contract. Zero prior completed revisions. Retain the separate approval gate.",
+      "verificationRequired": true
+    },
+    {
+      "findingId": "R06",
+      "action": "implemented",
+      "changedPaths": [
+        "/sourceStrategy/stoppingCriteria",
+        "/searchQueries/7",
+        "/searchQueries/8",
+        "/acceptanceCriteria/8"
+      ],
+      "rationale": "Preserve existing queries including the combined query for supplementary use. Add separate lead searches and require per-band stopping records.",
+      "verificationRequired": true
+    }
+  ],
+  "pendingHumanDecisions": [
+    "Separate human plan approval after independent reassessment."
+  ],
+  "proposedConfigurationChanges": [],
+  "issues": [
+    "Review linkage is human-attested and hash-checked. Original reviewer input digests are unavailable."
+  ]
+}
