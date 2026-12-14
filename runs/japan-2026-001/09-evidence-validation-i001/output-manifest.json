@@ -1,0 +1,146 @@
+{
+  "pathBase": "runs/japan-2026-001/09-evidence-validation-i001",
+  "scope": "All stage files except output-manifest.json",
+  "files": [
+    {
+      "path": "approval.json",
+      "sha256": "78ed815fb15a06f0848a3f7f4a87474e33ed65d98afc2b35cd36f9cfb7f00eb8",
+      "storageType": "reference"
+    },
+    {
+      "path": "build-evidence.py",
+      "sha256": "4f7893b909ccb6470732ba16358da76ecd3ea911481a21036b58cc80ec07b16c",
+      "storageType": "reference"
+    },
+    {
+      "path": "conversation-history.md",
+      "sha256": "8acdbf737379a200ee45e7364591bb944d952d4a8ea457bdfb3e8d854ab32643",
+      "storageType": "reference"
+    },
+    {
+      "path": "coverage-report.json",
+      "sha256": "bfc597be4d31ee0237d4490f7773c4a3c6b1111620516151456cb46f3d83b395",
+      "storageType": "reference"
+    },
+    {
+      "path": "evidence-gap-report.json",
+      "sha256": "01b8945d539fb1aa24ff364d33e30f305182c81068d95fa71d635d3a089f6e1e",
+      "storageType": "reference"
+    },
+    {
+      "path": "evidence-lineage.json",
+      "sha256": "206c0cf760ca79a12329b2ae073d43a50c4a11aabe118bf341d84de84c6874a1",
+      "storageType": "reference"
+    },
+    {
+      "path": "execution-log.md",
+      "sha256": "f76cfd2587de8ba064d6087f3d19754d9caef9a3b34cb8d28e69df711b6b99be",
+      "storageType": "reference"
+    },
+    {
+      "path": "execution-prompt.md",
+      "sha256": "5ff2079f05cb7fd57b8563ecddd6a90148d66d5713a8b59f35b7caeca7f9452c",
+      "storageType": "reference"
+    },
+    {
+      "path": "execution-summary.json",
+      "sha256": "2aa24f06f4f0e41363e5c32b2296f696b4ea907489853f4153e5b8f37a30bf0c",
+      "storageType": "reference"
+    },
+    {
+      "path": "gap-transition-report.json",
+      "sha256": "a28ccf5956f8b8ccb6c838a12b582c207eda6f4d2c94180eb34400513a7673a4",
+      "storageType": "reference"
+    },
+    {
+      "path": "input-bindings.json",
+      "sha256": "cd6b35a17b8a4d9e0d65e8dcb87cbe70424f0ec7d9baa38465a87fe7fe85644f",
+      "storageType": "reference"
+    },
+    {
+      "path": "inputs/manifest.json",
+      "sha256": "04c1d6e24944bbdfb9f244394efcedd2c63a6f647718bdc7fd21daa6d063a9bb",
+      "storageType": "reference"
+    },
+    {
+      "path": "iterative-gap-contract.md",
+      "sha256": "be4d7229f3a861f65994e6be277545cdab1358c1e6c63562111d96a872e6b407",
+      "storageType": "reference"
+    },
+    {
+      "path": "linked-artifact-ledger.json",
+      "sha256": "66dc46cfc71f8742270d538c420ea89543c0a02c350994591182520562bc6f53",
+      "storageType": "reference"
+    },
+    {
+      "path": "merged-candidate-register.json",
+      "sha256": "1a88500132bf42ae84a9d86d8162e6b13a43c7bc0ffc8d5ef792bdfdee8bb21e",
+      "storageType": "reference"
+    },
+    {
+      "path": "preflight-and-render.py",
+      "sha256": "64ebbc721f9bd06812073d6fa301c5f8007482e89d1db3b253ace36b7335936c",
+      "storageType": "reference"
+    },
+    {
+      "path": "preflight.json",
+      "sha256": "c27852b6b2e17e808e216e19e7316649ae1c08ee225c2cd525483d904c5bf14d",
+      "storageType": "reference"
+    },
+    {
+      "path": "render-pages.ps1",
+      "sha256": "5654340ad27a70e238ea161344e78e5afac8d424fb2dc8ea05819a4fed768cb3",
+      "storageType": "reference"
+    },
+    {
+      "path": "rendered-prompt.md",
+      "sha256": "faccd533498551e80811c430edf5b66b1eab2ef8d4fce36a209f104b4ab42e68",
+      "storageType": "reference"
+    },
+    {
+      "path": "retrieve-links.py",
+      "sha256": "059e1429a5ef60a51d26f6eceea534f7162d094033eb8183d7c1435fd5eee54c",
+      "storageType": "reference"
+    },
+    {
+      "path": "sources/L1.bin",
+      "sha256": "e467e205b6c84f8e303a845b4e8fa6c8db154eb3d40fc57820b8102e288d4a70",
+      "storageType": "reference"
+    },
+    {
+      "path": "sources/L2.bin",
+      "sha256": "88ec5dc83616e101a6b3f4b202d7f6b9890ea766d0137881c6cf9082085a076b",
+      "storageType": "reference"
+    },
+    {
+      "path": "sources/L3.bin",
+      "sha256": "bcb3158bffffe2530a9291eb1743c56e474b9303334a6d8f9b6c843b9e815b60",
+      "storageType": "reference"
+    },
+    {
+      "path": "sources/manifest.json",
+      "sha256": "b80d5da17cdf938387f1116e92ebc0b063f2027198d7ea7c87412ff7af9aec47",
+      "storageType": "reference"
+    },
+    {
+      "path": "tool-log.jsonl",
+      "sha256": "f6a9b6e0837ae60c2a02cee043279c217bef3c05ff0d00f1fb1a6757e4797b0d",
+      "storageType": "reference"
+    },
+    {
+      "path": "validated-evidence.json",
+      "sha256": "aa8e097c0de615b54bc748bc36862f00431773e3dab7f47b7aa3fb649b551bef",
+      "storageType": "reference"
+    },
+    {
+      "path": "validation-policy.yaml",
+      "sha256": "16c4abe8286016ae037ec4c2a70480ccf3c27835b2834bc0541aab93ce71a845",
+      "storageType": "reference"
+    },
+    {
+      "path": "validation-results.json",
+      "sha256": "b14074e499ce5139cd57ff4ffbe876492f86cb96c1f54a8977babba582ebb2a9",
+      "storageType": "reference"
+    }
+  ]
+}

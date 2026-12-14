@@ -1,0 +1,4434 @@
+{
+  "researchId": "japan-ai-adoption-2026",
+  "status": "partial",
+  "issues": [
+    "October I-2 supplies separate 18–19 and 70+ and intervening components. No aggregation authorized. Resident and remote scope, qualifying family definition, revision status and 2026 cell precision remain unverified.",
+    "Q105 measures December 2025 work GenAI, with nonusers but no target age split or explicit once-weekly category. S32 Q6 is also GenAI. No verified 2026 all-model recurring work item with aligned age bases and precision.",
+    "November five-year strata only. Ages 15-19 cross the adult boundary. No aggregation performed.",
+    "S17 linked I-3 (L3) is legacy binary XLS. No reliable cell decoder verified. No values used."
+  ],
+  "sourceAssessments": [
+    {
+      "sourceId": "S2",
+      "decision": "restricted",
+      "reasons": [
+        "October LFS total includes younger workers. No aligned age counts verified. Rolling PDF returned 404. Date corroborated by S44."
+      ],
+      "surveyDesign": {
+        "publisher": "Statistics Bureau of Japan",
+        "discoveryPublicationDate": "2026-12-01",
+        "locator": "p1 L3-18",
+        "archive": "sources/op2.json",
+        "retrieval": "sources/S2.bin",
+        "coverageChecks": "Japan. Full resident, remote and family-worker eligibility, response, weighting, suppression, precision and independence unverified unless specified in reasons."
+      },
+      "independenceGroup": "LFS-Oct"
+    },
+    {
+      "sourceId": "S44",
+      "decision": "restricted",
+      "reasons": [
+        "Same October release and total as S2. No separate sample."
+      ],
+      "surveyDesign": {
+        "publisher": "Statistics Bureau of Japan",
+        "discoveryPublicationDate": "2026-12-01",
+        "locator": "L88-101",
+        "archive": "sources/op44.json",
+        "retrieval": null,
+        "coverageChecks": "Japan. Full resident, remote and family-worker eligibility, response, weighting, suppression, precision and independence unverified unless specified in reasons."
+      },
+      "independenceGroup": "LFS-Oct"
+    },
+    {
+      "sourceId": "S24",
+      "decision": "restricted",
+      "reasons": [
+        "Q3 LFS excludes executives in headline employee series. Age tables for additional work seekers cannot supply employed totals. Monthly overlap unknown."
+      ],
+      "surveyDesign": {
+        "publisher": "Statistics Bureau of Japan",
+        "discoveryPublicationDate": "2026-11-10",
+        "locator": "p1 L1-7 and PDF pp6-8",
+        "archive": "sources/op24.json",
+        "retrieval": "sources/S24.bin",
+        "coverageChecks": "Japan. Full resident, remote and family-worker eligibility, response, weighting, suppression, precision and independence unverified unless specified in reasons."
+      },
+      "independenceGroup": "LFS-Q3"
+    },
+    {
+      "sourceId": "S17",
+      "decision": "restricted",
+      "reasons": [
+        "November 10 update. Age and employment status listed for recent starters. Linked workbooks outside scope."
+      ],
+      "surveyDesign": {
+        "publisher": "Statistics Bureau of Japan",
+        "discoveryPublicationDate": null,
+        "locator": "Q3 catalogue, table II-4",
+        "archive": null,
+        "retrieval": "sources/S17.bin",
+        "coverageChecks": "Japan. Full resident, remote and family-worker eligibility, response, weighting, suppression, precision and independence unverified unless specified in reasons."
+      },
+      "independenceGroup": "LFS-Q3"
+    },
+    {
+      "sourceId": "S14",
+      "decision": "restricted",
+      "reasons": [
+        "November provisional five-year cells include 15-19. June final series uses different units. Exact release day from discovery only."
+      ],
+      "surveyDesign": {
+        "publisher": "Statistics Bureau of Japan",
+        "discoveryPublicationDate": "2026-11-20",
+        "locator": "p1 L2-18,22-39,62-68",
+        "archive": "sources/op14.json",
+        "retrieval": null,
+        "coverageChecks": "Japan. Full resident, remote and family-worker eligibility, response, weighting, suppression, precision and independence unverified unless specified in reasons."
+      },
+      "independenceGroup": "Population estimates"
+    },
+    {
+      "sourceId": "S34",
+      "decision": "restricted",
+      "reasons": [
+        "2025 census rebase for October 2025 to May 2026. Older months cannot replace November."
+      ],
+      "surveyDesign": {
+        "publisher": "Statistics Bureau of Japan",
+        "discoveryPublicationDate": "2026-11",
+        "locator": "p1 L2-5,33-38",
+        "archive": "sources/op34.json",
+        "retrieval": null,
+        "coverageChecks": "Japan. Full resident, remote and family-worker eligibility, response, weighting, suppression, precision and independence unverified unless specified in reasons."
+      },
+      "independenceGroup": "Population estimates"
+    },
+    {
+      "sourceId": "S35",
+      "decision": "restricted",
+      "reasons": [
+        "April metadata on 2020 census base. Overlaps revised period in S34."
+      ],
+      "surveyDesign": {
+        "publisher": "Statistics Bureau of Japan",
+        "discoveryPublicationDate": "2026-09-24",
+        "locator": "L308-316",
+        "archive": "sources/op35.json",
+        "retrieval": null,
+        "coverageChecks": "Japan. Full resident, remote and family-worker eligibility, response, weighting, suppression, precision and independence unverified unless specified in reasons."
+      },
+      "independenceGroup": "Population estimates"
+    },
+    {
+      "sourceId": "S11",
+      "decision": "restricted",
+      "reasons": [
+        "Wave 5 duplicates S32. Monthly-or-more includes below-weekly use."
+      ],
+      "surveyDesign": {
+        "publisher": "NIRA / Keio",
+        "discoveryPublicationDate": "2026-11-26",
+        "locator": "L195-198 and online highlights",
+        "archive": "sources/op11.json",
+        "retrieval": "sources/S11.bin",
+        "coverageChecks": "Japan. Full resident, remote and family-worker eligibility, response, weighting, suppression, precision and independence unverified unless specified in reasons."
+      },
+      "independenceGroup": "NIRA panel"
+    },
+    {
+      "sourceId": "S32",
+      "decision": "restricted",
+      "reasons": [
+        "Cross Marketing online panel, 11846 returns including 7582 repeat and 4264 new. New workers 15+. Profile includes nonworkers, self-employed and family help, 15-19 and 65+ boundaries. Q6 employed base includes never users. Weighted to 2025 LFS sex, six ages and five regions. No verified Q6 age cells or fixed recall. Almost daily is distinct from daily."
+      ],
+      "surveyDesign": {
+        "publisher": "NIRA / Keio",
+        "discoveryPublicationDate": "2026-11-26",
+        "locator": "PDF pp1,19-20,48-49",
+        "archive": "sources/op32.json",
+        "retrieval": "sources/S32.bin",
+        "coverageChecks": "Japan. Full resident, remote and family-worker eligibility, response, weighting, suppression, precision and independence unverified unless specified in reasons."
+      },
+      "independenceGroup": "NIRA panel"
+    },
+    {
+      "sourceId": "S16",
+      "decision": "restricted",
+      "reasons": [
+        "Wave 4 February 8 to March 23, 8215 returning participants. Exact Q6 base and weights unresolved. Same panel as wave 5."
+      ],
+      "surveyDesign": {
+        "publisher": "NIRA / Keio",
+        "discoveryPublicationDate": "2026-05-01",
+        "locator": "L197-199 and HTML Q6 Fig 4-1",
+        "archive": "sources/op16.json",
+        "retrieval": "sources/S16.bin",
+        "coverageChecks": "Japan. Full resident, remote and family-worker eligibility, response, weighting, suppression, precision and independence unverified unless specified in reasons."
+      },
+      "independenceGroup": "NIRA panel"
+    },
+    {
+      "sourceId": "S15",
+      "decision": "restricted",
+      "reasons": [
+        "Online panel, LFS sex and decade screening quotas. October returnees and new recruits. Regular employees only for headline comparison. Four-plus days cannot identify daily. Fresh GET 404."
+      ],
+      "surveyDesign": {
+        "publisher": "PERSOL Research and Consulting",
+        "discoveryPublicationDate": "2026-07-22",
+        "locator": "L9,30-44,84-90",
+        "archive": "sources/op15.json",
+        "retrieval": "sources/S15.bin",
+        "coverageChecks": "Japan. Full resident, remote and family-worker eligibility, response, weighting, suppression, precision and independence unverified unless specified in reasons."
+      },
+      "independenceGroup": "PERSOL panel"
+    },
+    {
+      "sourceId": "S18",
+      "decision": "restricted",
+      "reasons": [
+        "Online screening quotas by sex and decade. October 2025 national worker summary includes nonusers. No verified frequency by age. Overlaps S15 baseline."
+      ],
+      "surveyDesign": {
+        "publisher": "PERSOL Research and Consulting",
+        "discoveryPublicationDate": "2026-02-03",
+        "locator": "L8,31-42,81",
+        "archive": "sources/op18.json",
+        "retrieval": null,
+        "coverageChecks": "Japan. Full resident, remote and family-worker eligibility, response, weighting, suppression, precision and independence unverified unless specified in reasons."
+      },
+      "independenceGroup": "PERSOL panel"
+    },
+    {
+      "sourceId": "S36",
+      "decision": "restricted",
+      "reasons": [
+        "Same as S18. Screening 19855, main sample 1500 users and 1500 nonusers. Neither assigned to rate cells. Small prefecture warning. Release date via S18."
+      ],
+      "surveyDesign": {
+        "publisher": "PERSOL Research and Consulting",
+        "discoveryPublicationDate": "2026-02-03",
+        "locator": "pp3-4 L26-58",
+        "archive": "sources/op36.json",
+        "retrieval": null,
+        "coverageChecks": "Japan. Full resident, remote and family-worker eligibility, response, weighting, suppression, precision and independence unverified unless specified in reasons."
+      },
+      "independenceGroup": "PERSOL panel"
+    },
+    {
+      "sourceId": "S23",
+      "decision": "restricted",
+      "reasons": [
+        "Project dates only. April landing page links report S12. No independent rate."
+      ],
+      "surveyDesign": {
+        "publisher": "IUJ GLOCOM",
+        "discoveryPublicationDate": "2026-04-10",
+        "locator": "L46,96-102",
+        "archive": "sources/op23.json",
+        "retrieval": null,
+        "coverageChecks": "Japan. Full resident, remote and family-worker eligibility, response, weighting, suppression, precision and independence unverified unless specified in reasons."
+      },
+      "independenceGroup": "Innovation Nippon 2026"
+    },
+    {
+      "sourceId": "S12",
+      "decision": "restricted",
+      "reasons": [
+        "MyVoice web panel aged 20-69. October 2025 screen 20000, main 5000, sex and age quotas. Work base excludes students, homemakers and unemployed or retired. Frequency conditional on users. April project listing S23, exact PDF release unknown."
+      ],
+      "surveyDesign": {
+        "publisher": "IUJ GLOCOM",
+        "discoveryPublicationDate": null,
+        "locator": "PDF pp19-21,25,32-33",
+        "archive": null,
+        "retrieval": "sources/S12.bin",
+        "coverageChecks": "Japan. Full resident, remote and family-worker eligibility, response, weighting, suppression, precision and independence unverified unless specified in reasons."
+      },
+      "independenceGroup": "Innovation Nippon 2026"
+    },
+    {
+      "sourceId": "S13",
+      "decision": "restricted",
+      "reasons": [
+        "January 2026 report. Freeasy age and sex allocation, 99421 initial, 62468 analyzed aged 20-69. Overlapping modes explicitly grouped by publisher. Weekly times by purpose among users cannot identify person recurrence."
+      ],
+      "surveyDesign": {
+        "publisher": "IUJ GLOCOM",
+        "discoveryPublicationDate": null,
+        "locator": "PDF pp1,18-22",
+        "archive": null,
+        "retrieval": "sources/S13.bin",
+        "coverageChecks": "Japan. Full resident, remote and family-worker eligibility, response, weighting, suppression, precision and independence unverified unless specified in reasons."
+      },
+      "independenceGroup": null
+    },
+    {
+      "sourceId": "S25",
+      "decision": "rejected",
+      "reasons": [
+        "Web screen ages 18-69 includes people without verified employment. Main 503 selected for work use. Mixed frequency option."
+      ],
+      "surveyDesign": {
+        "publisher": "MMD Institute",
+        "discoveryPublicationDate": "2026-06-17",
+        "locator": "L76,94,112,165-168",
+        "archive": "sources/op25.json",
+        "retrieval": null,
+        "coverageChecks": "Japan. Full resident, remote and family-worker eligibility, response, weighting, suppression, precision and independence unverified unless specified in reasons."
+      },
+      "independenceGroup": null
+    },
+    {
+      "sourceId": "S26",
+      "decision": "rejected",
+      "reasons": [
+        "Pasona Masters web registrants, 312 including 82 nonworking. Experience by decade. Work follow-up conditional on 175 employed experienced users."
+      ],
+      "surveyDesign": {
+        "publisher": "Pasona Masters",
+        "discoveryPublicationDate": "2026-10-14",
+        "locator": "L44-67",
+        "archive": "sources/op26.json",
+        "retrieval": null,
+        "coverageChecks": "Japan. Full resident, remote and family-worker eligibility, response, weighting, suppression, precision and independence unverified unless specified in reasons."
+      },
+      "independenceGroup": null
+    },
+    {
+      "sourceId": "S27",
+      "decision": "rejected",
+      "reasons": [
+        "2025 OECD context. JILPT acknowledged. Underlying sample identity and weekly item unverified."
+      ],
+      "surveyDesign": {
+        "publisher": "OECD",
+        "discoveryPublicationDate": "2025",
+        "locator": "pp4-6",
+        "archive": "sources/op27.json",
+        "retrieval": null,
+        "coverageChecks": "Japan. Full resident, remote and family-worker eligibility, response, weighting, suppression, precision and independence unverified unless specified in reasons."
+      },
+      "independenceGroup": "Possible JILPT linkage"
+    },
+    {
+      "sourceId": "S38",
+      "decision": "restricted",
+      "reasons": [
+        "May-June 2024 web monitors, employees including public sector. Census quotas by occupation, employment, sex, five ages and region. Frequency ignored per S39."
+      ],
+      "surveyDesign": {
+        "publisher": "JILPT",
+        "discoveryPublicationDate": "2025-05-23",
+        "locator": "L37,47,50",
+        "archive": "sources/op38.json",
+        "retrieval": null,
+        "coverageChecks": "Japan. Full resident, remote and family-worker eligibility, response, weighting, suppression, precision and independence unverified unless specified in reasons."
+      },
+      "independenceGroup": "JILPT 256"
+    },
+    {
+      "sourceId": "S39",
+      "decision": "restricted",
+      "reasons": [
+        "No.256 explicitly disregards frequency in workplace AI use. Same survey as S38. May 2025."
+      ],
+      "surveyDesign": {
+        "publisher": "JILPT",
+        "discoveryPublicationDate": null,
+        "locator": "PDF pp1,15,28",
+        "archive": null,
+        "retrieval": "sources/S39.bin",
+        "coverageChecks": "Japan. Full resident, remote and family-worker eligibility, response, weighting, suppression, precision and independence unverified unless specified in reasons."
+      },
+      "independenceGroup": "JILPT 256"
+    },
+    {
+      "sourceId": "S45",
+      "decision": "restricted",
+      "reasons": [
+        "No.256 body and contents. Same employee survey as S38, no independent weekly evidence."
+      ],
+      "surveyDesign": {
+        "publisher": "JILPT",
+        "discoveryPublicationDate": "2025-05-23",
+        "locator": "pp1-5 L5-61",
+        "archive": "sources/op45.json",
+        "retrieval": null,
+        "coverageChecks": "Japan. Full resident, remote and family-worker eligibility, response, weighting, suppression, precision and independence unverified unless specified in reasons."
+      },
+      "independenceGroup": "JILPT 256"
+    },
+    {
+      "sourceId": "S33",
+      "decision": "rejected",
+      "reasons": [
+        "No.272 mailed with online option. Regular employees recruited via firms. Same as S43."
+      ],
+      "surveyDesign": {
+        "publisher": "JILPT",
+        "discoveryPublicationDate": "2026-12-02",
+        "locator": "pp2-6 L6-69",
+        "archive": "sources/op33.json",
+        "retrieval": null,
+        "coverageChecks": "Japan. Full resident, remote and family-worker eligibility, response, weighting, suppression, precision and independence unverified unless specified in reasons."
+      },
+      "independenceGroup": "JILPT 272"
+    },
+    {
+      "sourceId": "S43",
+      "decision": "rejected",
+      "reasons": [
+        "Firms with 30+ workers. 2354 firm returns (23.5%), 8720 regular worker returns (14.5%). Most/some/hardly any/unknown workplace use. Firm measure cannot identify recurring individual use."
+      ],
+      "surveyDesign": {
+        "publisher": "JILPT",
+        "discoveryPublicationDate": "2026-12-02",
+        "locator": "L37,48-64,77",
+        "archive": "sources/op43.json",
+        "retrieval": null,
+        "coverageChecks": "Japan. Full resident, remote and family-worker eligibility, response, weighting, suppression, precision and independence unverified unless specified in reasons."
+      },
+      "independenceGroup": "JILPT 272"
+    },
+    {
+      "sourceId": "S46",
+      "decision": "restricted",
+      "reasons": [
+        "Basic national row of regional Q3 series. The catalogue metadata corrects the discovery description. Ages 15–19 and 65+ cross boundaries. Self-employed, family and employee rows exist. S24 is a narrower Q3 population."
+      ],
+      "surveyDesign": {
+        "publisher": "Statistics Bureau of Japan",
+        "artifact": {
+          "sourceId": "S46",
+          "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/sources/R1.bin",
+          "sha256": "1d4f5feb7302619168762235e926fbcfbe38bf886be4ae0ca73bc9042e793504",
+          "url": "https://www.e-stat.go.jp/stat-search/files?cycle=2&layout=datalist&month=23070900&page=1&tclass1=000001226847&tclass2=000001226848&toukei=00200531&tstat=000001226583&year=20260",
+          "locator": "HTML L1454, L1 sheet 1 rows 10–15,37–39",
+          "artifactKind": "original_document"
+        },
+        "publicationOrUpdateDate": "2026-10-30",
+        "cutoffEligibility": "verified",
+        "referencePeriod": "2026-Q3",
+        "fieldworkPeriod": null,
+        "designSourceIds": [
+          "S49",
+          "S50"
+        ],
+        "limitations": "No verified target cell variance, effective n or complete residency and remote-work criteria. Response rates unknown unless specified."
+      },
+      "independenceGroup": "LFS-Q3-S17-S24"
+    },
+    {
+      "sourceId": "S47",
+      "decision": "restricted",
+      "reasons": [
+        "October national basic I-2. Total 6900 万人 repeats O1/S44 and S2. Age components include 18–19 and 70+. Status rows include self-employed, family workers and employees. No independent replication."
+      ],
+      "surveyDesign": {
+        "publisher": "Statistics Bureau of Japan",
+        "artifact": {
+          "sourceId": "S47",
+          "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/sources/R2.bin",
+          "sha256": "b1bd7feba939a5a89e948e90a5ecef8c1fc3d418355e139ef5c273c0936190e2",
+          "url": "https://www.e-stat.go.jp/stat-search/files?cycle=1&layout=datalist&month=24101210&page=1&tclass1=000001226584&tclass2=000001226585&tclass3val=0&toukei=00200531&tstat=000001226583&year=20260",
+          "locator": "HTML L1511, L2 sheet 1 rows 12–16,23–33",
+          "artifactKind": "original_document"
+        },
+        "publicationOrUpdateDate": "2026-12-01",
+        "cutoffEligibility": "verified",
+        "referencePeriod": "2026-10",
+        "fieldworkPeriod": null,
+        "designSourceIds": [
+          "S49",
+          "S50"
+        ],
+        "limitations": "No verified target cell variance, effective n or complete residency and remote-work criteria. Response rates unknown unless specified."
+      },
+      "independenceGroup": "LFS-Oct"
+    },
+    {
+      "sourceId": "S48",
+      "decision": "restricted",
+      "reasons": [
+        "Single answer. Count one sequence for a purpose as one use. GenAI only, previous December, no separate once-weekly option or age cross-tab in the marginal. Eligibility routing and item weighting not verified."
+      ],
+      "surveyDesign": {
+        "publisher": "Recruit Works Institute",
+        "artifact": {
+          "sourceId": "S48",
+          "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/sources/R3.bin",
+          "sha256": "353eb2723e36c8cddfdf9e8caf2b7371218ae0e8698b5a7b88c0b458b407efcb",
+          "url": "https://www.works-i.com/surveys/item/jpsed_tyousahyou2026.pdf#page=60",
+          "locator": "PDF pp60,72,80 (printed 501,513,521), Q105",
+          "artifactKind": "original_document"
+        },
+        "publicationOrUpdateDate": null,
+        "cutoffEligibility": "unknown, context only",
+        "referencePeriod": "2025-12",
+        "fieldworkPeriod": "2026-01-05/2026-01-30",
+        "designSourceIds": [
+          "S51"
+        ],
+        "limitations": "No verified target cell variance, effective n or complete residency and remote-work criteria. Response rates unknown unless specified."
+      },
+      "independenceGroup": "JPSED-2026"
+    },
+    {
+      "sourceId": "S49",
+      "decision": "restricted",
+      "reasons": [
+        "March 31 erratum corrects March 3 basic sampling errors. For 2025 annual employed persons 6828 万人, corrected SE 7 万人, relative SE 0.1%, matching S50 Table 3. No transfer to 2026 cells."
+      ],
+      "surveyDesign": {
+        "publisher": "Statistics Bureau of Japan",
+        "artifact": {
+          "sourceId": "S49",
+          "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/sources/R4.bin",
+          "sha256": "37d25ed95f056c525e3ee23e7c84180e1e9899e336fe623b65d8905dfef9cc81",
+          "url": "https://www.stat.go.jp/english/data/roudou/pdf/resamplerr.pdf#page=1",
+          "locator": "PDF pp1–2 Tables 1–3",
+          "artifactKind": "original_document"
+        },
+        "publicationOrUpdateDate": "2026-03-31",
+        "cutoffEligibility": "verified",
+        "referencePeriod": "2025",
+        "fieldworkPeriod": null,
+        "designSourceIds": [
+          "S49",
+          "S50"
+        ],
+        "limitations": "No verified target cell variance, effective n or complete residency and remote-work criteria. Response rates unknown unless specified."
+      },
+      "independenceGroup": "LFS-method"
+    },
+    {
+      "sourceId": "S50",
+      "decision": "restricted",
+      "reasons": [
+        "Stratified two-stage census districts and dwellings, roughly 2900 districts monthly and 40000 households, rotating sample with overlap. Ratio estimation. Detailed tabulation exclusions differ. Tables concern 2025. Exact file revision date unverified."
+      ],
+      "surveyDesign": {
+        "publisher": "Statistics Bureau of Japan",
+        "artifact": {
+          "sourceId": "S50",
+          "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/sources/R5.bin",
+          "sha256": "7b684cfa11ec2df584bdf4693d54cc40f077fbd0e11efde1ed319a856638fc12",
+          "url": "https://www.stat.go.jp/english/data/roudou/pdf/samplerr.pdf#page=4",
+          "locator": "PDF pp1–2,4 Tables 3–5",
+          "artifactKind": "original_document"
+        },
+        "publicationOrUpdateDate": null,
+        "cutoffEligibility": "unknown, context only",
+        "referencePeriod": "2025",
+        "fieldworkPeriod": null,
+        "designSourceIds": [
+          "S49",
+          "S50"
+        ],
+        "limitations": "No verified target cell variance, effective n or complete residency and remote-work criteria. Response rates unknown unless specified."
+      },
+      "independenceGroup": "LFS-method"
+    },
+    {
+      "sourceId": "S51",
+      "decision": "restricted",
+      "reasons": [
+        "Nationwide ages 15+, INTAGE internet panel. LFS-based quotas by sex, age, work, region and education with underallocation in selected groups. Continuing 41955 (78.2%), new 8954 (53.3%), returning 4985 (14.3%). 55894 valid, 18 overseas exclusions noted. Weight-back patterns vary by work status and age. Appendix Q1 N=55912 differs from valid total. Do not equate weighted bases to raw returns or assume independent waves."
+      ],
+      "surveyDesign": {
+        "publisher": "Recruit Works Institute",
+        "artifact": {
+          "sourceId": "S51",
+          "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/sources/R6.bin",
+          "sha256": "451f3fd2a49c2e47ca62d38bf1bade3e562115da47fb76fde4c4e61acb212a10",
+          "url": "https://www.works-i.com/surveys/item/jpsed_sekkei2026.pdf#page=1",
+          "locator": "PDF pp1–2,10–11",
+          "artifactKind": "original_document"
+        },
+        "publicationOrUpdateDate": null,
+        "cutoffEligibility": "unknown, context only",
+        "referencePeriod": "2025",
+        "fieldworkPeriod": "2026-01-05/2026-01-30",
+        "designSourceIds": [
+          "S51"
+        ],
+        "limitations": "No verified target cell variance, effective n or complete residency and remote-work criteria. Response rates unknown unless specified."
+      },
+      "independenceGroup": "JPSED-2026"
+    }
+  ],
+  "observations": [
+    {
+      "observationId": "O1",
+      "sourceId": "S44",
+      "datasetId": "D1",
+      "url": "https://www.stat.go.jp/data/roudou/sokuhou/tsuki/index.html",
+      "locator": "L88-95",
+      "originalQuestion": null,
+      "translatedQuestion": null,
+      "population": "Japan: LFS national total",
+      "denominatorDefinition": "LFS national total",
+      "numeratorDefinition": "Employed persons",
+      "dimensions": {
+        "age": null,
+        "originalLabel": "就業者数",
+        "translatedLabel": "Employed persons"
+      },
+      "referencePeriod": "2026-10",
+      "fieldworkPeriod": null,
+      "frequency": null,
+      "aiScope": null,
+      "value": 6900,
+      "unit": "万人",
+      "sampleSize": null,
+      "effectiveSampleSize": null,
+      "rawSuccessCount": null,
+      "weighted": null,
+      "reportedUncertainty": null,
+      "classification": "proxy",
+      "permittedUses": [
+        "Context only"
+      ],
+      "limitations": [
+        "Same October release and total as S2. No separate sample.",
+        "No verified target cell precision. No conversion or pooling."
+      ]
+    },
+    {
+      "observationId": "O2",
+      "sourceId": "S24",
+      "datasetId": "D1",
+      "url": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=2&statInfId=000040525811#page=7",
+      "locator": "p1 L1-5",
+      "originalQuestion": null,
+      "translatedQuestion": null,
+      "population": "Japan: Q3 LFS",
+      "denominatorDefinition": "Q3 LFS",
+      "numeratorDefinition": "Employees excluding executives",
+      "dimensions": {
+        "age": null,
+        "originalLabel": "役員を除く雇用者",
+        "translatedLabel": "Employees excluding executives"
+      },
+      "referencePeriod": "2026 Q3",
+      "fieldworkPeriod": null,
+      "frequency": null,
+      "aiScope": null,
+      "value": 5879,
+      "unit": "万人",
+      "sampleSize": null,
+      "effectiveSampleSize": null,
+      "rawSuccessCount": null,
+      "weighted": null,
+      "reportedUncertainty": null,
+      "classification": "incompatible",
+      "permittedUses": [
+        "Context only"
+      ],
+      "limitations": [
+        "Q3 LFS excludes executives in headline employee series. Age tables for additional work seekers cannot supply employed totals. Monthly overlap unknown.",
+        "No verified target cell precision. No conversion or pooling."
+      ]
+    },
+    {
+      "observationId": "O3",
+      "sourceId": "S14",
+      "datasetId": "D3",
+      "url": "https://www.stat.go.jp/data/jinsui/pdf/202611.pdf#page=1",
+      "locator": "p1 L22, November provisional both sexes, L13-17,62-65",
+      "originalQuestion": null,
+      "translatedQuestion": null,
+      "population": "Japan: Both sexes, all employment statuses",
+      "denominatorDefinition": "Both sexes, all employment statuses",
+      "numeratorDefinition": "Total population",
+      "dimensions": {
+        "age": "15-19",
+        "originalLabel": "総人口",
+        "translatedLabel": "Total population"
+      },
+      "referencePeriod": "2026-11-01",
+      "fieldworkPeriod": null,
+      "frequency": null,
+      "aiScope": null,
+      "value": 551,
+      "unit": "万人",
+      "sampleSize": null,
+      "effectiveSampleSize": null,
+      "rawSuccessCount": null,
+      "weighted": null,
+      "reportedUncertainty": null,
+      "classification": "incompatible",
+      "permittedUses": [
+        "Optional coverage check only"
+      ],
+      "limitations": [
+        "November provisional five-year cells include 15-19. June final series uses different units. Exact release day from discovery only.",
+        "No verified target cell precision. No conversion or pooling."
+      ]
+    },
+    {
+      "observationId": "O4",
+      "sourceId": "S14",
+      "datasetId": "D3",
+      "url": "https://www.stat.go.jp/data/jinsui/pdf/202611.pdf#page=1",
+      "locator": "p1 L23, November provisional both sexes, L13-17,62-65",
+      "originalQuestion": null,
+      "translatedQuestion": null,
+      "population": "Japan: Both sexes, all employment statuses",
+      "denominatorDefinition": "Both sexes, all employment statuses",
+      "numeratorDefinition": "Total population",
+      "dimensions": {
+        "age": "20-24",
+        "originalLabel": "総人口",
+        "translatedLabel": "Total population"
+      },
+      "referencePeriod": "2026-11-01",
+      "fieldworkPeriod": null,
+      "frequency": null,
+      "aiScope": null,
+      "value": 622,
+      "unit": "万人",
+      "sampleSize": null,
+      "effectiveSampleSize": null,
+      "rawSuccessCount": null,
+      "weighted": null,
+      "reportedUncertainty": null,
+      "classification": "direct",
+      "permittedUses": [
+        "Optional coverage check only"
+      ],
+      "limitations": [
+        "November provisional five-year cells include 15-19. June final series uses different units. Exact release day from discovery only.",
+        "No verified target cell precision. No conversion or pooling."
+      ]
+    },
+    {
+      "observationId": "O5",
+      "sourceId": "S14",
+      "datasetId": "D3",
+      "url": "https://www.stat.go.jp/data/jinsui/pdf/202611.pdf#page=1",
+      "locator": "p1 L24, November provisional both sexes, L13-17,62-65",
+      "originalQuestion": null,
+      "translatedQuestion": null,
+      "population": "Japan: Both sexes, all employment statuses",
+      "denominatorDefinition": "Both sexes, all employment statuses",
+      "numeratorDefinition": "Total population",
+      "dimensions": {
+        "age": "25-29",
+        "originalLabel": "総人口",
+        "translatedLabel": "Total population"
+      },
+      "referencePeriod": "2026-11-01",
+      "fieldworkPeriod": null,
+      "frequency": null,
+      "aiScope": null,
+      "value": 659,
+      "unit": "万人",
+      "sampleSize": null,
+      "effectiveSampleSize": null,
+      "rawSuccessCount": null,
+      "weighted": null,
+      "reportedUncertainty": null,
+      "classification": "direct",
+      "permittedUses": [
+        "Optional coverage check only"
+      ],
+      "limitations": [
+        "November provisional five-year cells include 15-19. June final series uses different units. Exact release day from discovery only.",
+        "No verified target cell precision. No conversion or pooling."
+      ]
+    },
+    {
+      "observationId": "O6",
+      "sourceId": "S14",
+      "datasetId": "D3",
+      "url": "https://www.stat.go.jp/data/jinsui/pdf/202611.pdf#page=1",
+      "locator": "p1 L25, November provisional both sexes, L13-17,62-65",
+      "originalQuestion": null,
+      "translatedQuestion": null,
+      "population": "Japan: Both sexes, all employment statuses",
+      "denominatorDefinition": "Both sexes, all employment statuses",
+      "numeratorDefinition": "Total population",
+      "dimensions": {
+        "age": "30-34",
+        "originalLabel": "総人口",
+        "translatedLabel": "Total population"
+      },
+      "referencePeriod": "2026-11-01",
+      "fieldworkPeriod": null,
+      "frequency": null,
+      "aiScope": null,
+      "value": 642,
+      "unit": "万人",
+      "sampleSize": null,
+      "effectiveSampleSize": null,
+      "rawSuccessCount": null,
+      "weighted": null,
+      "reportedUncertainty": null,
+      "classification": "direct",
+      "permittedUses": [
+        "Optional coverage check only"
+      ],
+      "limitations": [
+        "November provisional five-year cells include 15-19. June final series uses different units. Exact release day from discovery only.",
+        "No verified target cell precision. No conversion or pooling."
+      ]
+    },
+    {
+      "observationId": "O7",
+      "sourceId": "S14",
+      "datasetId": "D3",
+      "url": "https://www.stat.go.jp/data/jinsui/pdf/202611.pdf#page=1",
+      "locator": "p1 L26, November provisional both sexes, L13-17,62-65",
+      "originalQuestion": null,
+      "translatedQuestion": null,
+      "population": "Japan: Both sexes, all employment statuses",
+      "denominatorDefinition": "Both sexes, all employment statuses",
+      "numeratorDefinition": "Total population",
+      "dimensions": {
+        "age": "35-39",
+        "originalLabel": "総人口",
+        "translatedLabel": "Total population"
+      },
+      "referencePeriod": "2026-11-01",
+      "fieldworkPeriod": null,
+      "frequency": null,
+      "aiScope": null,
+      "value": 657,
+      "unit": "万人",
+      "sampleSize": null,
+      "effectiveSampleSize": null,
+      "rawSuccessCount": null,
+      "weighted": null,
+      "reportedUncertainty": null,
+      "classification": "direct",
+      "permittedUses": [
+        "Optional coverage check only"
+      ],
+      "limitations": [
+        "November provisional five-year cells include 15-19. June final series uses different units. Exact release day from discovery only.",
+        "No verified target cell precision. No conversion or pooling."
+      ]
+    },
+    {
+      "observationId": "O8",
+      "sourceId": "S14",
+      "datasetId": "D3",
+      "url": "https://www.stat.go.jp/data/jinsui/pdf/202611.pdf#page=1",
+      "locator": "p1 L27, November provisional both sexes, L13-17,62-65",
+      "originalQuestion": null,
+      "translatedQuestion": null,
+      "population": "Japan: Both sexes, all employment statuses",
+      "denominatorDefinition": "Both sexes, all employment statuses",
+      "numeratorDefinition": "Total population",
+      "dimensions": {
+        "age": "40-44",
+        "originalLabel": "総人口",
+        "translatedLabel": "Total population"
+      },
+      "referencePeriod": "2026-11-01",
+      "fieldworkPeriod": null,
+      "frequency": null,
+      "aiScope": null,
+      "value": 734,
+      "unit": "万人",
+      "sampleSize": null,
+      "effectiveSampleSize": null,
+      "rawSuccessCount": null,
+      "weighted": null,
+      "reportedUncertainty": null,
+      "classification": "direct",
+      "permittedUses": [
+        "Optional coverage check only"
+      ],
+      "limitations": [
+        "November provisional five-year cells include 15-19. June final series uses different units. Exact release day from discovery only.",
+        "No verified target cell precision. No conversion or pooling."
+      ]
+    },
+    {
+      "observationId": "O9",
+      "sourceId": "S14",
+      "datasetId": "D3",
+      "url": "https://www.stat.go.jp/data/jinsui/pdf/202611.pdf#page=1",
+      "locator": "p1 L28, November provisional both sexes, L13-17,62-65",
+      "originalQuestion": null,
+      "translatedQuestion": null,
+      "population": "Japan: Both sexes, all employment statuses",
+      "denominatorDefinition": "Both sexes, all employment statuses",
+      "numeratorDefinition": "Total population",
+      "dimensions": {
+        "age": "45-49",
+        "originalLabel": "総人口",
+        "translatedLabel": "Total population"
+      },
+      "referencePeriod": "2026-11-01",
+      "fieldworkPeriod": null,
+      "frequency": null,
+      "aiScope": null,
+      "value": 812,
+      "unit": "万人",
+      "sampleSize": null,
+      "effectiveSampleSize": null,
+      "rawSuccessCount": null,
+      "weighted": null,
+      "reportedUncertainty": null,
+      "classification": "direct",
+      "permittedUses": [
+        "Optional coverage check only"
+      ],
+      "limitations": [
+        "November provisional five-year cells include 15-19. June final series uses different units. Exact release day from discovery only.",
+        "No verified target cell precision. No conversion or pooling."
+      ]
+    },
+    {
+      "observationId": "O10",
+      "sourceId": "S14",
+      "datasetId": "D3",
+      "url": "https://www.stat.go.jp/data/jinsui/pdf/202611.pdf#page=1",
+      "locator": "p1 L29, November provisional both sexes, L13-17,62-65",
+      "originalQuestion": null,
+      "translatedQuestion": null,
+      "population": "Japan: Both sexes, all employment statuses",
+      "denominatorDefinition": "Both sexes, all employment statuses",
+      "numeratorDefinition": "Total population",
+      "dimensions": {
+        "age": "50-54",
+        "originalLabel": "総人口",
+        "translatedLabel": "Total population"
+      },
+      "referencePeriod": "2026-11-01",
+      "fieldworkPeriod": null,
+      "frequency": null,
+      "aiScope": null,
+      "value": 964,
+      "unit": "万人",
+      "sampleSize": null,
+      "effectiveSampleSize": null,
+      "rawSuccessCount": null,
+      "weighted": null,
+      "reportedUncertainty": null,
+      "classification": "direct",
+      "permittedUses": [
+        "Optional coverage check only"
+      ],
+      "limitations": [
+        "November provisional five-year cells include 15-19. June final series uses different units. Exact release day from discovery only.",
+        "No verified target cell precision. No conversion or pooling."
+      ]
+    },
+    {
+      "observationId": "O11",
+      "sourceId": "S14",
+      "datasetId": "D3",
+      "url": "https://www.stat.go.jp/data/jinsui/pdf/202611.pdf#page=1",
+      "locator": "p1 L30, November provisional both sexes, L13-17,62-65",
+      "originalQuestion": null,
+      "translatedQuestion": null,
+      "population": "Japan: Both sexes, all employment statuses",
+      "denominatorDefinition": "Both sexes, all employment statuses",
+      "numeratorDefinition": "Total population",
+      "dimensions": {
+        "age": "55-59",
+        "originalLabel": "総人口",
+        "translatedLabel": "Total population"
+      },
+      "referencePeriod": "2026-11-01",
+      "fieldworkPeriod": null,
+      "frequency": null,
+      "aiScope": null,
+      "value": 920,
+      "unit": "万人",
+      "sampleSize": null,
+      "effectiveSampleSize": null,
+      "rawSuccessCount": null,
+      "weighted": null,
+      "reportedUncertainty": null,
+      "classification": "direct",
+      "permittedUses": [
+        "Optional coverage check only"
+      ],
+      "limitations": [
+        "November provisional five-year cells include 15-19. June final series uses different units. Exact release day from discovery only.",
+        "No verified target cell precision. No conversion or pooling."
+      ]
+    },
+    {
+      "observationId": "O12",
+      "sourceId": "S14",
+      "datasetId": "D3",
+      "url": "https://www.stat.go.jp/data/jinsui/pdf/202611.pdf#page=1",
+      "locator": "p1 L31, November provisional both sexes, L13-17,62-65",
+      "originalQuestion": null,
+      "translatedQuestion": null,
+      "population": "Japan: Both sexes, all employment statuses",
+      "denominatorDefinition": "Both sexes, all employment statuses",
+      "numeratorDefinition": "Total population",
+      "dimensions": {
+        "age": "60-64",
+        "originalLabel": "総人口",
+        "translatedLabel": "Total population"
+      },
+      "referencePeriod": "2026-11-01",
+      "fieldworkPeriod": null,
+      "frequency": null,
+      "aiScope": null,
+      "value": 767,
+      "unit": "万人",
+      "sampleSize": null,
+      "effectiveSampleSize": null,
+      "rawSuccessCount": null,
+      "weighted": null,
+      "reportedUncertainty": null,
+      "classification": "direct",
+      "permittedUses": [
+        "Optional coverage check only"
+      ],
+      "limitations": [
+        "November provisional five-year cells include 15-19. June final series uses different units. Exact release day from discovery only.",
+        "No verified target cell precision. No conversion or pooling."
+      ]
+    },
+    {
+      "observationId": "O13",
+      "sourceId": "S14",
+      "datasetId": "D3",
+      "url": "https://www.stat.go.jp/data/jinsui/pdf/202611.pdf#page=1",
+      "locator": "p1 L32, November provisional both sexes, L13-17,62-65",
+      "originalQuestion": null,
+      "translatedQuestion": null,
+      "population": "Japan: Both sexes, all employment statuses",
+      "denominatorDefinition": "Both sexes, all employment statuses",
+      "numeratorDefinition": "Total population",
+      "dimensions": {
+        "age": "65-69",
+        "originalLabel": "総人口",
+        "translatedLabel": "Total population"
+      },
+      "referencePeriod": "2026-11-01",
+      "fieldworkPeriod": null,
+      "frequency": null,
+      "aiScope": null,
+      "value": 716,
+      "unit": "万人",
+      "sampleSize": null,
+      "effectiveSampleSize": null,
+      "rawSuccessCount": null,
+      "weighted": null,
+      "reportedUncertainty": null,
+      "classification": "direct",
+      "permittedUses": [
+        "Optional coverage check only"
+      ],
+      "limitations": [
+        "November provisional five-year cells include 15-19. June final series uses different units. Exact release day from discovery only.",
+        "No verified target cell precision. No conversion or pooling."
+      ]
+    },
+    {
+      "observationId": "O14",
+      "sourceId": "S14",
+      "datasetId": "D3",
+      "url": "https://www.stat.go.jp/data/jinsui/pdf/202611.pdf#page=1",
+      "locator": "p1 L33, November provisional both sexes, L13-17,62-65",
+      "originalQuestion": null,
+      "translatedQuestion": null,
+      "population": "Japan: Both sexes, all employment statuses",
+      "denominatorDefinition": "Both sexes, all employment statuses",
+      "numeratorDefinition": "Total population",
+      "dimensions": {
+        "age": "70-74",
+        "originalLabel": "総人口",
+        "translatedLabel": "Total population"
+      },
+      "referencePeriod": "2026-11-01",
+      "fieldworkPeriod": null,
+      "frequency": null,
+      "aiScope": null,
+      "value": 741,
+      "unit": "万人",
+      "sampleSize": null,
+      "effectiveSampleSize": null,
+      "rawSuccessCount": null,
+      "weighted": null,
+      "reportedUncertainty": null,
+      "classification": "direct",
+      "permittedUses": [
+        "Optional coverage check only"
+      ],
+      "limitations": [
+        "November provisional five-year cells include 15-19. June final series uses different units. Exact release day from discovery only.",
+        "No verified target cell precision. No conversion or pooling."
+      ]
+    },
+    {
+      "observationId": "O15",
+      "sourceId": "S14",
+      "datasetId": "D3",
+      "url": "https://www.stat.go.jp/data/jinsui/pdf/202611.pdf#page=1",
+      "locator": "p1 L34, November provisional both sexes, L13-17,62-65",
+      "originalQuestion": null,
+      "translatedQuestion": null,
+      "population": "Japan: Both sexes, all employment statuses",
+      "denominatorDefinition": "Both sexes, all employment statuses",
+      "numeratorDefinition": "Total population",
+      "dimensions": {
+        "age": "75-79",
+        "originalLabel": "総人口",
+        "translatedLabel": "Total population"
+      },
+      "referencePeriod": "2026-11-01",
+      "fieldworkPeriod": null,
+      "frequency": null,
+      "aiScope": null,
+      "value": 876,
+      "unit": "万人",
+      "sampleSize": null,
+      "effectiveSampleSize": null,
+      "rawSuccessCount": null,
+      "weighted": null,
+      "reportedUncertainty": null,
+      "classification": "direct",
+      "permittedUses": [
+        "Optional coverage check only"
+      ],
+      "limitations": [
+        "November provisional five-year cells include 15-19. June final series uses different units. Exact release day from discovery only.",
+        "No verified target cell precision. No conversion or pooling."
+      ]
+    },
+    {
+      "observationId": "O16",
+      "sourceId": "S14",
+      "datasetId": "D3",
+      "url": "https://www.stat.go.jp/data/jinsui/pdf/202611.pdf#page=1",
+      "locator": "p1 L35, November provisional both sexes, L13-17,62-65",
+      "originalQuestion": null,
+      "translatedQuestion": null,
+      "population": "Japan: Both sexes, all employment statuses",
+      "denominatorDefinition": "Both sexes, all employment statuses",
+      "numeratorDefinition": "Total population",
+      "dimensions": {
+        "age": "80-84",
+        "originalLabel": "総人口",
+        "translatedLabel": "Total population"
+      },
+      "referencePeriod": "2026-11-01",
+      "fieldworkPeriod": null,
+      "frequency": null,
+      "aiScope": null,
+      "value": 569,
+      "unit": "万人",
+      "sampleSize": null,
+      "effectiveSampleSize": null,
+      "rawSuccessCount": null,
+      "weighted": null,
+      "reportedUncertainty": null,
+      "classification": "direct",
+      "permittedUses": [
+        "Optional coverage check only"
+      ],
+      "limitations": [
+        "November provisional five-year cells include 15-19. June final series uses different units. Exact release day from discovery only.",
+        "No verified target cell precision. No conversion or pooling."
+      ]
+    },
+    {
+      "observationId": "O17",
+      "sourceId": "S14",
+      "datasetId": "D3",
+      "url": "https://www.stat.go.jp/data/jinsui/pdf/202611.pdf#page=1",
+      "locator": "p1 L36, November provisional both sexes, L13-17,62-65",
+      "originalQuestion": null,
+      "translatedQuestion": null,
+      "population": "Japan: Both sexes, all employment statuses",
+      "denominatorDefinition": "Both sexes, all employment statuses",
+      "numeratorDefinition": "Total population",
+      "dimensions": {
+        "age": "85-89",
+        "originalLabel": "総人口",
+        "translatedLabel": "Total population"
+      },
+      "referencePeriod": "2026-11-01",
+      "fieldworkPeriod": null,
+      "frequency": null,
+      "aiScope": null,
+      "value": 417,
+      "unit": "万人",
+      "sampleSize": null,
+      "effectiveSampleSize": null,
+      "rawSuccessCount": null,
+      "weighted": null,
+      "reportedUncertainty": null,
+      "classification": "direct",
+      "permittedUses": [
+        "Optional coverage check only"
+      ],
+      "limitations": [
+        "November provisional five-year cells include 15-19. June final series uses different units. Exact release day from discovery only.",
+        "No verified target cell precision. No conversion or pooling."
+      ]
+    },
+    {
+      "observationId": "O18",
+      "sourceId": "S14",
+      "datasetId": "D3",
+      "url": "https://www.stat.go.jp/data/jinsui/pdf/202611.pdf#page=1",
+      "locator": "p1 L37, November provisional both sexes, L13-17,62-65",
+      "originalQuestion": null,
+      "translatedQuestion": null,
+      "population": "Japan: Both sexes, all employment statuses",
+      "denominatorDefinition": "Both sexes, all employment statuses",
+      "numeratorDefinition": "Total population",
+      "dimensions": {
+        "age": "90-94",
+        "originalLabel": "総人口",
+        "translatedLabel": "Total population"
+      },
+      "referencePeriod": "2026-11-01",
+      "fieldworkPeriod": null,
+      "frequency": null,
+      "aiScope": null,
+      "value": 223,
+      "unit": "万人",
+      "sampleSize": null,
+      "effectiveSampleSize": null,
+      "rawSuccessCount": null,
+      "weighted": null,
+      "reportedUncertainty": null,
+      "classification": "direct",
+      "permittedUses": [
+        "Optional coverage check only"
+      ],
+      "limitations": [
+        "November provisional five-year cells include 15-19. June final series uses different units. Exact release day from discovery only.",
+        "No verified target cell precision. No conversion or pooling."
+      ]
+    },
+    {
+      "observationId": "O19",
+      "sourceId": "S14",
+      "datasetId": "D3",
+      "url": "https://www.stat.go.jp/data/jinsui/pdf/202611.pdf#page=1",
+      "locator": "p1 L38, November provisional both sexes, L13-17,62-65",
+      "originalQuestion": null,
+      "translatedQuestion": null,
+      "population": "Japan: Both sexes, all employment statuses",
+      "denominatorDefinition": "Both sexes, all employment statuses",
+      "numeratorDefinition": "Total population",
+      "dimensions": {
+        "age": "95-99",
+        "originalLabel": "総人口",
+        "translatedLabel": "Total population"
+      },
+      "referencePeriod": "2026-11-01",
+      "fieldworkPeriod": null,
+      "frequency": null,
+      "aiScope": null,
+      "value": 65,
+      "unit": "万人",
+      "sampleSize": null,
+      "effectiveSampleSize": null,
+      "rawSuccessCount": null,
+      "weighted": null,
+      "reportedUncertainty": null,
+      "classification": "direct",
+      "permittedUses": [
+        "Optional coverage check only"
+      ],
+      "limitations": [
+        "November provisional five-year cells include 15-19. June final series uses different units. Exact release day from discovery only.",
+        "No verified target cell precision. No conversion or pooling."
+      ]
+    },
+    {
+      "observationId": "O20",
+      "sourceId": "S14",
+      "datasetId": "D3",
+      "url": "https://www.stat.go.jp/data/jinsui/pdf/202611.pdf#page=1",
+      "locator": "p1 L39, November provisional both sexes, L13-17,62-65",
+      "originalQuestion": null,
+      "translatedQuestion": null,
+      "population": "Japan: Both sexes, all employment statuses",
+      "denominatorDefinition": "Both sexes, all employment statuses",
+      "numeratorDefinition": "Total population",
+      "dimensions": {
+        "age": "100+",
+        "originalLabel": "総人口",
+        "translatedLabel": "Total population"
+      },
+      "referencePeriod": "2026-11-01",
+      "fieldworkPeriod": null,
+      "frequency": null,
+      "aiScope": null,
+      "value": 11,
+      "unit": "万人",
+      "sampleSize": null,
+      "effectiveSampleSize": null,
+      "rawSuccessCount": null,
+      "weighted": null,
+      "reportedUncertainty": null,
+      "classification": "direct",
+      "permittedUses": [
+        "Optional coverage check only"
+      ],
+      "limitations": [
+        "November provisional five-year cells include 15-19. June final series uses different units. Exact release day from discovery only.",
+        "No verified target cell precision. No conversion or pooling."
+      ]
+    },
+    {
+      "observationId": "O21",
+      "sourceId": "S32",
+      "datasetId": "D2",
+      "url": "https://www.nira.or.jp/paper/8f732c90eee5dc9a3b48239eefaa33c35119e648.pdf#page=48",
+      "locator": "p19 Q6, Fig 4-1 discussion, pp48-49",
+      "originalQuestion": "仕事で生成 AI（例:ChatGPT、Gemini、Claude など）を利用したことがありますか。利用したことがある場合は、およその利用頻度をお答えください。（ひとつだけ）",
+      "translatedQuestion": "Have you ever used generative AI (e.g. ChatGPT, Gemini, Claude) at work? If so, indicate approximate frequency (one answer).",
+      "population": "Japan: Employed respondents including nonusers",
+      "denominatorDefinition": "Employed respondents including nonusers",
+      "numeratorDefinition": "Work use: Almost daily",
+      "dimensions": {
+        "age": null,
+        "originalLabel": "ほぼ毎日利用している",
+        "translatedLabel": "Work use: Almost daily"
+      },
+      "referencePeriod": "2026-08",
+      "fieldworkPeriod": "2026-08-29/2026-10-05",
+      "frequency": "Almost daily",
+      "aiScope": "GenAI",
+      "value": 14,
+      "unit": "%",
+      "sampleSize": null,
+      "effectiveSampleSize": null,
+      "rawSuccessCount": null,
+      "weighted": true,
+      "reportedUncertainty": null,
+      "classification": "proxy",
+      "permittedUses": [
+        "Context only"
+      ],
+      "limitations": [
+        "Cross Marketing online panel, 11846 returns including 7582 repeat and 4264 new. New workers 15+. Profile includes nonworkers, self-employed and family help, 15-19 and 65+ boundaries. Q6 employed base includes never users. Weighted to 2025 LFS sex, six ages and five regions. No verified Q6 age cells or fixed recall. Almost daily is distinct from daily.",
+        "No verified target cell precision. No conversion or pooling."
+      ]
+    },
+    {
+      "observationId": "O22",
+      "sourceId": "S32",
+      "datasetId": "D2",
+      "url": "https://www.nira.or.jp/paper/8f732c90eee5dc9a3b48239eefaa33c35119e648.pdf#page=48",
+      "locator": "p19 Q6, Fig 4-1 discussion, pp48-49",
+      "originalQuestion": "仕事で生成 AI（例:ChatGPT、Gemini、Claude など）を利用したことがありますか。利用したことがある場合は、およその利用頻度をお答えください。（ひとつだけ）",
+      "translatedQuestion": "Have you ever used generative AI (e.g. ChatGPT, Gemini, Claude) at work? If so, indicate approximate frequency (one answer).",
+      "population": "Japan: Employed respondents including nonusers",
+      "denominatorDefinition": "Employed respondents including nonusers",
+      "numeratorDefinition": "Work use: About once a week",
+      "dimensions": {
+        "age": null,
+        "originalLabel": "週に 1 回程度利用している",
+        "translatedLabel": "Work use: About once a week"
+      },
+      "referencePeriod": "2026-08",
+      "fieldworkPeriod": "2026-08-29/2026-10-05",
+      "frequency": "About once a week",
+      "aiScope": "GenAI",
+      "value": 13,
+      "unit": "%",
+      "sampleSize": null,
+      "effectiveSampleSize": null,
+      "rawSuccessCount": null,
+      "weighted": true,
+      "reportedUncertainty": null,
+      "classification": "proxy",
+      "permittedUses": [
+        "Context only"
+      ],
+      "limitations": [
+        "Cross Marketing online panel, 11846 returns including 7582 repeat and 4264 new. New workers 15+. Profile includes nonworkers, self-employed and family help, 15-19 and 65+ boundaries. Q6 employed base includes never users. Weighted to 2025 LFS sex, six ages and five regions. No verified Q6 age cells or fixed recall. Almost daily is distinct from daily.",
+        "No verified target cell precision. No conversion or pooling."
+      ]
+    },
+    {
+      "observationId": "O23",
+      "sourceId": "S32",
+      "datasetId": "D2",
+      "url": "https://www.nira.or.jp/paper/8f732c90eee5dc9a3b48239eefaa33c35119e648.pdf#page=48",
+      "locator": "p19 Q6, Fig 4-1 discussion, pp48-49",
+      "originalQuestion": "仕事で生成 AI（例:ChatGPT、Gemini、Claude など）を利用したことがありますか。利用したことがある場合は、およその利用頻度をお答えください。（ひとつだけ）",
+      "translatedQuestion": "Have you ever used generative AI (e.g. ChatGPT, Gemini, Claude) at work? If so, indicate approximate frequency (one answer).",
+      "population": "Japan: Employed respondents including nonusers",
+      "denominatorDefinition": "Employed respondents including nonusers",
+      "numeratorDefinition": "Work use: Never",
+      "dimensions": {
+        "age": null,
+        "originalLabel": "まったく利用したことがない",
+        "translatedLabel": "Work use: Never"
+      },
+      "referencePeriod": "2026-08",
+      "fieldworkPeriod": "2026-08-29/2026-10-05",
+      "frequency": "Never",
+      "aiScope": "GenAI",
+      "value": 52,
+      "unit": "%",
+      "sampleSize": null,
+      "effectiveSampleSize": null,
+      "rawSuccessCount": null,
+      "weighted": true,
+      "reportedUncertainty": null,
+      "classification": "proxy",
+      "permittedUses": [
+        "Context only"
+      ],
+      "limitations": [
+        "Cross Marketing online panel, 11846 returns including 7582 repeat and 4264 new. New workers 15+. Profile includes nonworkers, self-employed and family help, 15-19 and 65+ boundaries. Q6 employed base includes never users. Weighted to 2025 LFS sex, six ages and five regions. No verified Q6 age cells or fixed recall. Almost daily is distinct from daily.",
+        "No verified target cell precision. No conversion or pooling."
+      ]
+    },
+    {
+      "observationId": "O24",
+      "sourceId": "S16",
+      "datasetId": "D2",
+      "url": "https://www.nira.or.jp/paper/research-report/2026/032605.html",
+      "locator": "Q6 paragraph before Fig 4-1",
+      "originalQuestion": "仕事で生成 AI（例:ChatGPT、Gemini、Claude など）を利用したことがありますか。利用したことがある場合は、およその利用頻度をお答えください。（ひとつだけ）",
+      "translatedQuestion": "Have you ever used generative AI (e.g. ChatGPT, Gemini, Claude) at work? If so, indicate approximate frequency (one answer).",
+      "population": "Japan: Wave 4 work-use item respondents, exact base unresolved",
+      "denominatorDefinition": "Wave 4 work-use item respondents, exact base unresolved",
+      "numeratorDefinition": "Work use: Almost daily",
+      "dimensions": {
+        "age": null,
+        "originalLabel": "ほぼ毎日利用している",
+        "translatedLabel": "Work use: Almost daily"
+      },
+      "referencePeriod": "2026-02",
+      "fieldworkPeriod": "2026-02-08/2026-03-23",
+      "frequency": "Almost daily",
+      "aiScope": "GenAI",
+      "value": 9,
+      "unit": "%",
+      "sampleSize": null,
+      "effectiveSampleSize": null,
+      "rawSuccessCount": null,
+      "weighted": null,
+      "reportedUncertainty": null,
+      "classification": "proxy",
+      "permittedUses": [
+        "Context only"
+      ],
+      "limitations": [
+        "Wave 4 February 8 to March 23, 8215 returning participants. Exact Q6 base and weights unresolved. Same panel as wave 5.",
+        "No verified target cell precision. No conversion or pooling."
+      ]
+    },
+    {
+      "observationId": "O25",
+      "sourceId": "S16",
+      "datasetId": "D2",
+      "url": "https://www.nira.or.jp/paper/research-report/2026/032605.html",
+      "locator": "Q6 paragraph before Fig 4-1",
+      "originalQuestion": "仕事で生成 AI（例:ChatGPT、Gemini、Claude など）を利用したことがありますか。利用したことがある場合は、およその利用頻度をお答えください。（ひとつだけ）",
+      "translatedQuestion": "Have you ever used generative AI (e.g. ChatGPT, Gemini, Claude) at work? If so, indicate approximate frequency (one answer).",
+      "population": "Japan: Wave 4 work-use item respondents, exact base unresolved",
+      "denominatorDefinition": "Wave 4 work-use item respondents, exact base unresolved",
+      "numeratorDefinition": "Work use: About once a week",
+      "dimensions": {
+        "age": null,
+        "originalLabel": "週に 1 回程度利用している",
+        "translatedLabel": "Work use: About once a week"
+      },
+      "referencePeriod": "2026-02",
+      "fieldworkPeriod": "2026-02-08/2026-03-23",
+      "frequency": "About once a week",
+      "aiScope": "GenAI",
+      "value": 11,
+      "unit": "%",
+      "sampleSize": null,
+      "effectiveSampleSize": null,
+      "rawSuccessCount": null,
+      "weighted": null,
+      "reportedUncertainty": null,
+      "classification": "proxy",
+      "permittedUses": [
+        "Context only"
+      ],
+      "limitations": [
+        "Wave 4 February 8 to March 23, 8215 returning participants. Exact Q6 base and weights unresolved. Same panel as wave 5.",
+        "No verified target cell precision. No conversion or pooling."
+      ]
+    },
+    {
+      "observationId": "O26",
+      "sourceId": "S15",
+      "datasetId": "D2",
+      "url": "https://rc.persol-group.co.jp/thinktank/data/ai-management/",
+      "locator": "L84",
+      "originalQuestion": null,
+      "translatedQuestion": null,
+      "population": "Japan: Regular employees",
+      "denominatorDefinition": "Regular employees",
+      "numeratorDefinition": "Work use any",
+      "dimensions": {
+        "age": null,
+        "originalLabel": "業務利用",
+        "translatedLabel": "Work use any"
+      },
+      "referencePeriod": "2026-05",
+      "fieldworkPeriod": "Returnees 2026-04-22/05-07, new 2026-04-23/05-07",
+      "frequency": null,
+      "aiScope": "GenAI",
+      "value": 54.3,
+      "unit": "%",
+      "sampleSize": null,
+      "effectiveSampleSize": null,
+      "rawSuccessCount": null,
+      "weighted": null,
+      "reportedUncertainty": null,
+      "classification": "proxy",
+      "permittedUses": [
+        "Context only"
+      ],
+      "limitations": [
+        "Online panel, LFS sex and decade screening quotas. October returnees and new recruits. Regular employees only for headline comparison. Four-plus days cannot identify daily. Fresh GET 404.",
+        "No verified target cell precision. No conversion or pooling."
+      ]
+    },
+    {
+      "observationId": "O27",
+      "sourceId": "S15",
+      "datasetId": "D2",
+      "url": "https://rc.persol-group.co.jp/thinktank/data/ai-management/",
+      "locator": "L84",
+      "originalQuestion": null,
+      "translatedQuestion": null,
+      "population": "Japan: Regular employees",
+      "denominatorDefinition": "Regular employees",
+      "numeratorDefinition": "Work use 4+ days/week",
+      "dimensions": {
+        "age": null,
+        "originalLabel": "週4日以上",
+        "translatedLabel": "Work use 4+ days/week"
+      },
+      "referencePeriod": "2026-05",
+      "fieldworkPeriod": "Returnees 2026-04-22/05-07, new 2026-04-23/05-07",
+      "frequency": "4+ days/week",
+      "aiScope": "GenAI",
+      "value": 21.1,
+      "unit": "%",
+      "sampleSize": null,
+      "effectiveSampleSize": null,
+      "rawSuccessCount": null,
+      "weighted": null,
+      "reportedUncertainty": null,
+      "classification": "proxy",
+      "permittedUses": [
+        "Context only"
+      ],
+      "limitations": [
+        "Online panel, LFS sex and decade screening quotas. October returnees and new recruits. Regular employees only for headline comparison. Four-plus days cannot identify daily. Fresh GET 404.",
+        "No verified target cell precision. No conversion or pooling."
+      ]
+    },
+    {
+      "observationId": "O28",
+      "sourceId": "S15",
+      "datasetId": "D2",
+      "url": "https://rc.persol-group.co.jp/thinktank/data/ai-management/",
+      "locator": "L84",
+      "originalQuestion": null,
+      "translatedQuestion": null,
+      "population": "Japan: Regular employees",
+      "denominatorDefinition": "Regular employees",
+      "numeratorDefinition": "Work use 1-3 days/week",
+      "dimensions": {
+        "age": null,
+        "originalLabel": "週1〜3日",
+        "translatedLabel": "Work use 1-3 days/week"
+      },
+      "referencePeriod": "2026-05",
+      "fieldworkPeriod": "Returnees 2026-04-22/05-07, new 2026-04-23/05-07",
+      "frequency": "1-3 days/week",
+      "aiScope": "GenAI",
+      "value": 20.7,
+      "unit": "%",
+      "sampleSize": null,
+      "effectiveSampleSize": null,
+      "rawSuccessCount": null,
+      "weighted": null,
+      "reportedUncertainty": null,
+      "classification": "proxy",
+      "permittedUses": [
+        "Context only"
+      ],
+      "limitations": [
+        "Online panel, LFS sex and decade screening quotas. October returnees and new recruits. Regular employees only for headline comparison. Four-plus days cannot identify daily. Fresh GET 404.",
+        "No verified target cell precision. No conversion or pooling."
+      ]
+    },
+    {
+      "observationId": "O29",
+      "sourceId": "S18",
+      "datasetId": "D2",
+      "url": "https://rc.persol-group.co.jp/thinktank/data/generative-ai/",
+      "locator": "L81",
+      "originalQuestion": null,
+      "translatedQuestion": null,
+      "population": "Japan: National worker summary",
+      "denominatorDefinition": "National worker summary",
+      "numeratorDefinition": "Work use any",
+      "dimensions": {
+        "age": null,
+        "originalLabel": "業務利用",
+        "translatedLabel": "Work use any"
+      },
+      "referencePeriod": "2025-10",
+      "fieldworkPeriod": "Users Oct 24-26, nonusers Oct 27-28, 2025",
+      "frequency": null,
+      "aiScope": "GenAI",
+      "value": 32.4,
+      "unit": "%",
+      "sampleSize": null,
+      "effectiveSampleSize": null,
+      "rawSuccessCount": null,
+      "weighted": null,
+      "reportedUncertainty": null,
+      "classification": "proxy",
+      "permittedUses": [
+        "Context only"
+      ],
+      "limitations": [
+        "Online screening quotas by sex and decade. October 2025 national worker summary includes nonusers. No verified frequency by age. Overlaps S15 baseline.",
+        "No verified target cell precision. No conversion or pooling."
+      ]
+    },
+    {
+      "observationId": "O30",
+      "sourceId": "S18",
+      "datasetId": "D2",
+      "url": "https://rc.persol-group.co.jp/thinktank/data/generative-ai/",
+      "locator": "L81",
+      "originalQuestion": null,
+      "translatedQuestion": null,
+      "population": "Japan: National worker summary",
+      "denominatorDefinition": "National worker summary",
+      "numeratorDefinition": "Work use 4+ days/week",
+      "dimensions": {
+        "age": null,
+        "originalLabel": "週4日以上",
+        "translatedLabel": "Work use 4+ days/week"
+      },
+      "referencePeriod": "2025-10",
+      "fieldworkPeriod": "Users Oct 24-26, nonusers Oct 27-28, 2025",
+      "frequency": "4+ days/week",
+      "aiScope": "GenAI",
+      "value": 11.7,
+      "unit": "%",
+      "sampleSize": null,
+      "effectiveSampleSize": null,
+      "rawSuccessCount": null,
+      "weighted": null,
+      "reportedUncertainty": null,
+      "classification": "proxy",
+      "permittedUses": [
+        "Context only"
+      ],
+      "limitations": [
+        "Online screening quotas by sex and decade. October 2025 national worker summary includes nonusers. No verified frequency by age. Overlaps S15 baseline.",
+        "No verified target cell precision. No conversion or pooling."
+      ]
+    },
+    {
+      "observationId": "O31",
+      "sourceId": "S18",
+      "datasetId": "D2",
+      "url": "https://rc.persol-group.co.jp/thinktank/data/generative-ai/",
+      "locator": "L81",
+      "originalQuestion": null,
+      "translatedQuestion": null,
+      "population": "Japan: National worker summary",
+      "denominatorDefinition": "National worker summary",
+      "numeratorDefinition": "Work use 1-3 days/week",
+      "dimensions": {
+        "age": null,
+        "originalLabel": "週１～３日",
+        "translatedLabel": "Work use 1-3 days/week"
+      },
+      "referencePeriod": "2025-10",
+      "fieldworkPeriod": "Users Oct 24-26, nonusers Oct 27-28, 2025",
+      "frequency": "1-3 days/week",
+      "aiScope": "GenAI",
+      "value": 12.4,
+      "unit": "%",
+      "sampleSize": null,
+      "effectiveSampleSize": null,
+      "rawSuccessCount": null,
+      "weighted": null,
+      "reportedUncertainty": null,
+      "classification": "proxy",
+      "permittedUses": [
+        "Context only"
+      ],
+      "limitations": [
+        "Online screening quotas by sex and decade. October 2025 national worker summary includes nonusers. No verified frequency by age. Overlaps S15 baseline.",
+        "No verified target cell precision. No conversion or pooling."
+      ]
+    },
+    {
+      "observationId": "O32",
+      "sourceId": "S18",
+      "datasetId": "D2",
+      "url": "https://rc.persol-group.co.jp/thinktank/data/generative-ai/",
+      "locator": "L81",
+      "originalQuestion": null,
+      "translatedQuestion": null,
+      "population": "Japan: National worker summary",
+      "denominatorDefinition": "National worker summary",
+      "numeratorDefinition": "Work use Several days/month or less",
+      "dimensions": {
+        "age": null,
+        "originalLabel": "月数日以下",
+        "translatedLabel": "Work use Several days/month or less"
+      },
+      "referencePeriod": "2025-10",
+      "fieldworkPeriod": "Users Oct 24-26, nonusers Oct 27-28, 2025",
+      "frequency": "Several days/month or less",
+      "aiScope": "GenAI",
+      "value": 8.4,
+      "unit": "%",
+      "sampleSize": null,
+      "effectiveSampleSize": null,
+      "rawSuccessCount": null,
+      "weighted": null,
+      "reportedUncertainty": null,
+      "classification": "proxy",
+      "permittedUses": [
+        "Context only"
+      ],
+      "limitations": [
+        "Online screening quotas by sex and decade. October 2025 national worker summary includes nonusers. No verified frequency by age. Overlaps S15 baseline.",
+        "No verified target cell precision. No conversion or pooling."
+      ]
+    },
+    {
+      "observationId": "O33",
+      "sourceId": "S12",
+      "datasetId": "D2",
+      "url": "https://www.glocom.ac.jp/wp-content/uploads/2026/04/InnovationNippon2026_report_full.pdf#page=156",
+      "locator": "p25 section 2.2 Fig 2.3",
+      "originalQuestion": null,
+      "translatedQuestion": null,
+      "population": "Japan: Survey-defined workers",
+      "denominatorDefinition": "Survey-defined workers",
+      "numeratorDefinition": "Any GenAI service at work",
+      "dimensions": {
+        "age": "20-69",
+        "originalLabel": "いずれかの生成 AI サービス",
+        "translatedLabel": "Any GenAI service at work"
+      },
+      "referencePeriod": null,
+      "fieldworkPeriod": "2025-10-17/2025-10-26",
+      "frequency": null,
+      "aiScope": "GenAI",
+      "value": 24.2,
+      "unit": "%",
+      "sampleSize": null,
+      "effectiveSampleSize": null,
+      "rawSuccessCount": null,
+      "weighted": null,
+      "reportedUncertainty": null,
+      "classification": "proxy",
+      "permittedUses": [
+        "Context only"
+      ],
+      "limitations": [
+        "MyVoice web panel aged 20-69. October 2025 screen 20000, main 5000, sex and age quotas. Work base excludes students, homemakers and unemployed or retired. Frequency conditional on users. April project listing S23, exact PDF release unknown.",
+        "No verified target cell precision. No conversion or pooling."
+      ]
+    },
+    {
+      "observationId": "O34",
+      "sourceId": "S12",
+      "datasetId": "D2",
+      "url": "https://www.glocom.ac.jp/wp-content/uploads/2026/04/InnovationNippon2026_report_full.pdf#page=156",
+      "locator": "pp32-33 Fig 2.12",
+      "originalQuestion": null,
+      "translatedQuestion": null,
+      "population": "Japan: GenAI users, work item",
+      "denominatorDefinition": "GenAI users, work item",
+      "numeratorDefinition": "Daily work use",
+      "dimensions": {
+        "age": "20-69",
+        "originalLabel": "毎日利用",
+        "translatedLabel": "Daily work use"
+      },
+      "referencePeriod": null,
+      "fieldworkPeriod": "2025-10-17/2025-10-26",
+      "frequency": "daily",
+      "aiScope": "GenAI",
+      "value": 32.9,
+      "unit": "%",
+      "sampleSize": null,
+      "effectiveSampleSize": null,
+      "rawSuccessCount": null,
+      "weighted": null,
+      "reportedUncertainty": null,
+      "classification": "incompatible",
+      "permittedUses": [
+        "Context only"
+      ],
+      "limitations": [
+        "MyVoice web panel aged 20-69. October 2025 screen 20000, main 5000, sex and age quotas. Work base excludes students, homemakers and unemployed or retired. Frequency conditional on users. April project listing S23, exact PDF release unknown.",
+        "No verified target cell precision. No conversion or pooling."
+      ]
+    },
+    {
+      "observationId": "O35",
+      "sourceId": "S13",
+      "datasetId": "D2",
+      "url": "https://www.glocom.ac.jp/wp-content/uploads/2026/01/GLOCOM%E5%A0%B1%E5%91%8A%E6%9B%B8_%E6%97%A5%E6%9C%AC%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E7%94%9F%E6%88%90AI%E5%88%A9%E7%94%A8%E3%82%92%E9%80%B2%E3%82%81%E3%82%8B%E3%81%9F%E3%82%81%E3%81%AB_v1.1.pdf#page=21",
+      "locator": "pp18-19 section 3-2",
+      "originalQuestion": null,
+      "translatedQuestion": null,
+      "population": "Japan: Screened workers",
+      "denominatorDefinition": "Screened workers",
+      "numeratorDefinition": "Work users in modes 1,2,4 as reported",
+      "dimensions": {
+        "age": "20-69",
+        "originalLabel": "業務利用",
+        "translatedLabel": "Work users in modes 1,2,4 as reported"
+      },
+      "referencePeriod": null,
+      "fieldworkPeriod": "2025-05-01/2025-05-10",
+      "frequency": null,
+      "aiScope": "GenAI",
+      "value": 11.2,
+      "unit": "%",
+      "sampleSize": 62468,
+      "effectiveSampleSize": null,
+      "rawSuccessCount": 6979,
+      "weighted": null,
+      "reportedUncertainty": null,
+      "classification": "proxy",
+      "permittedUses": [
+        "Context only"
+      ],
+      "limitations": [
+        "January 2026 report. Freeasy age and sex allocation, 99421 initial, 62468 analyzed aged 20-69. Overlapping modes explicitly grouped by publisher. Weekly times by purpose among users cannot identify person recurrence.",
+        "No verified target cell precision. No conversion or pooling."
+      ]
+    },
+    {
+      "observationId": "O36",
+      "sourceId": "S13",
+      "datasetId": "D2",
+      "url": "https://www.glocom.ac.jp/wp-content/uploads/2026/01/GLOCOM%E5%A0%B1%E5%91%8A%E6%9B%B8_%E6%97%A5%E6%9C%AC%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E7%94%9F%E6%88%90AI%E5%88%A9%E7%94%A8%E3%82%92%E9%80%B2%E3%82%81%E3%82%8B%E3%81%9F%E3%82%81%E3%81%AB_v1.1.pdf#page=21",
+      "locator": "p22 A",
+      "originalQuestion": "あなたは週に何回生成 AIをその用途で利用しますか？",
+      "translatedQuestion": "How many times per week do you use generative AI for that purpose?",
+      "population": "Japan: Work users by purpose",
+      "denominatorDefinition": "Work users by purpose",
+      "numeratorDefinition": "Approximate average uses by purpose",
+      "dimensions": {
+        "age": "20-69",
+        "originalLabel": "平均4回くらい",
+        "translatedLabel": "Approximate average uses by purpose"
+      },
+      "referencePeriod": null,
+      "fieldworkPeriod": "2025-05-01/2025-05-10",
+      "frequency": "times per week",
+      "aiScope": "GenAI",
+      "value": 4,
+      "unit": "approximate times/week",
+      "sampleSize": null,
+      "effectiveSampleSize": null,
+      "rawSuccessCount": null,
+      "weighted": null,
+      "reportedUncertainty": null,
+      "classification": "incompatible",
+      "permittedUses": [
+        "Context only"
+      ],
+      "limitations": [
+        "January 2026 report. Freeasy age and sex allocation, 99421 initial, 62468 analyzed aged 20-69. Overlapping modes explicitly grouped by publisher. Weekly times by purpose among users cannot identify person recurrence.",
+        "No verified target cell precision. No conversion or pooling."
+      ]
+    },
+    {
+      "observationId": "O37",
+      "sourceId": "S25",
+      "datasetId": "D2",
+      "url": "https://mmdlabo.jp/investigation/detail_2540.html",
+      "locator": "L112,165-168",
+      "originalQuestion": null,
+      "translatedQuestion": null,
+      "population": "Japan: Preliminary respondents",
+      "denominatorDefinition": "Preliminary respondents",
+      "numeratorDefinition": "Routine work use",
+      "dimensions": {
+        "age": "18-69",
+        "originalLabel": "日常的に（ほぼ毎日〜週数回）実務で利用している",
+        "translatedLabel": "Routine work use"
+      },
+      "referencePeriod": null,
+      "fieldworkPeriod": "2026-05-29/2026-06-04",
+      "frequency": "Almost daily to several times weekly",
+      "aiScope": "GenAI",
+      "value": 10.1,
+      "unit": "%",
+      "sampleSize": 2404,
+      "effectiveSampleSize": null,
+      "rawSuccessCount": null,
+      "weighted": null,
+      "reportedUncertainty": null,
+      "classification": "incompatible",
+      "permittedUses": [
+        "Context only"
+      ],
+      "limitations": [
+        "Web screen ages 18-69 includes people without verified employment. Main 503 selected for work use. Mixed frequency option.",
+        "No verified target cell precision. No conversion or pooling."
+      ]
+    },
+    {
+      "observationId": "O38",
+      "sourceId": "S26",
+      "datasetId": "D2",
+      "url": "https://www.pasonagroup.co.jp/news/index112.html?dispmid=798&itemid=5881",
+      "locator": "L50,55-67",
+      "originalQuestion": null,
+      "translatedQuestion": null,
+      "population": "Japan: Registrants in age group",
+      "denominatorDefinition": "Registrants in age group",
+      "numeratorDefinition": "Ever used",
+      "dimensions": {
+        "age": "60-69",
+        "originalLabel": "使ったことがある",
+        "translatedLabel": "Ever used"
+      },
+      "referencePeriod": null,
+      "fieldworkPeriod": "2026-05-28/2026-06-10",
+      "frequency": "Ever",
+      "aiScope": "GenAI",
+      "value": 77.1,
+      "unit": "%",
+      "sampleSize": 227,
+      "effectiveSampleSize": null,
+      "rawSuccessCount": null,
+      "weighted": null,
+      "reportedUncertainty": null,
+      "classification": "incompatible",
+      "permittedUses": [
+        "Context only"
+      ],
+      "limitations": [
+        "Pasona Masters web registrants, 312 including 82 nonworking. Experience by decade. Work follow-up conditional on 175 employed experienced users.",
+        "No verified target cell precision. No conversion or pooling."
+      ]
+    },
+    {
+      "observationId": "O39",
+      "sourceId": "S26",
+      "datasetId": "D2",
+      "url": "https://www.pasonagroup.co.jp/news/index112.html?dispmid=798&itemid=5881",
+      "locator": "L50,55-67",
+      "originalQuestion": null,
+      "translatedQuestion": null,
+      "population": "Japan: Registrants in age group",
+      "denominatorDefinition": "Registrants in age group",
+      "numeratorDefinition": "Ever used",
+      "dimensions": {
+        "age": "70-79",
+        "originalLabel": "使ったことがある",
+        "translatedLabel": "Ever used"
+      },
+      "referencePeriod": null,
+      "fieldworkPeriod": "2026-05-28/2026-06-10",
+      "frequency": "Ever",
+      "aiScope": "GenAI",
+      "value": 61.4,
+      "unit": "%",
+      "sampleSize": 44,
+      "effectiveSampleSize": null,
+      "rawSuccessCount": null,
+      "weighted": null,
+      "reportedUncertainty": null,
+      "classification": "incompatible",
+      "permittedUses": [
+        "Context only"
+      ],
+      "limitations": [
+        "Pasona Masters web registrants, 312 including 82 nonworking. Experience by decade. Work follow-up conditional on 175 employed experienced users.",
+        "No verified target cell precision. No conversion or pooling."
+      ]
+    },
+    {
+      "observationId": "O40",
+      "sourceId": "S38",
+      "datasetId": "D2",
+      "url": "https://www.jil.go.jp/institute/research/2025/256.html",
+      "locator": "L47,50 Fig 1",
+      "originalQuestion": null,
+      "translatedQuestion": null,
+      "population": "Japan: All valid employees",
+      "denominatorDefinition": "All valid employees",
+      "numeratorDefinition": "Personal AI use at employer",
+      "dimensions": {
+        "age": null,
+        "originalLabel": "自身がAIを利用している者",
+        "translatedLabel": "Personal AI use at employer"
+      },
+      "referencePeriod": null,
+      "fieldworkPeriod": "2024-05-27/2024-06-27",
+      "frequency": null,
+      "aiScope": "AI",
+      "value": 8.4,
+      "unit": "%",
+      "sampleSize": 22000,
+      "effectiveSampleSize": null,
+      "rawSuccessCount": 1854,
+      "weighted": null,
+      "reportedUncertainty": null,
+      "classification": "proxy",
+      "permittedUses": [
+        "Context only"
+      ],
+      "limitations": [
+        "May-June 2024 web monitors, employees including public sector. Census quotas by occupation, employment, sex, five ages and region. Frequency ignored per S39.",
+        "No verified target cell precision. No conversion or pooling."
+      ]
+    },
+    {
+      "observationId": "O41",
+      "sourceId": "S43",
+      "datasetId": "D2",
+      "url": "https://www.jil.go.jp/institute/research/2026/272.html",
+      "locator": "L51-64,77",
+      "originalQuestion": null,
+      "translatedQuestion": null,
+      "population": "Japan: Company survey, exact item base unknown",
+      "denominatorDefinition": "Company survey, exact item base unknown",
+      "numeratorDefinition": "Most or some workplaces using GenAI",
+      "dimensions": {
+        "age": null,
+        "originalLabel": "活用・計",
+        "translatedLabel": "Most or some workplaces using GenAI"
+      },
+      "referencePeriod": "End February 2026",
+      "fieldworkPeriod": "2026-03-17/2026-04-17",
+      "frequency": null,
+      "aiScope": "GenAI",
+      "value": 46.4,
+      "unit": "%",
+      "sampleSize": null,
+      "effectiveSampleSize": null,
+      "rawSuccessCount": null,
+      "weighted": null,
+      "reportedUncertainty": null,
+      "classification": "incompatible",
+      "permittedUses": [
+        "Context only"
+      ],
+      "limitations": [
+        "Firms with 30+ workers. 2354 firm returns (23.5%), 8720 regular worker returns (14.5%). Most/some/hardly any/unknown workplace use. Firm measure cannot identify recurring individual use.",
+        "No verified target cell precision. No conversion or pooling."
+      ]
+    },
+    {
+      "observationId": "O42",
+      "sourceId": "S46",
+      "datasetId": "D1",
+      "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040521673&fileKind=0",
+      "locator": "Sheet 1!O15, label M15, age row 10, unit row 11",
+      "originalQuestion": null,
+      "translatedQuestion": null,
+      "population": "Japan national LFS, both sexes",
+      "denominatorDefinition": "Population in published age stratum",
+      "numeratorDefinition": "Employed",
+      "dimensions": {
+        "age": "15歳以上人口",
+        "originalLabel": "(就業状態)就業者",
+        "translatedLabel": "Employed"
+      },
+      "referencePeriod": "2026-Q3",
+      "fieldworkPeriod": null,
+      "frequency": null,
+      "aiScope": null,
+      "value": 6865,
+      "unit": "万人",
+      "sampleSize": null,
+      "effectiveSampleSize": null,
+      "rawSuccessCount": null,
+      "weighted": true,
+      "reportedUncertainty": null,
+      "classification": "proxy",
+      "permittedUses": [
+        "Restricted contextual comparison only"
+      ],
+      "limitations": [
+        "Survey estimate in ten thousands, not a sample count. Overlapping totals and classes. October I-2 supplies separate 18–19 and 70+ and intervening components. No aggregation authorized. Resident and remote scope, qualifying family definition, revision status and 2026 cell precision remain unverified."
+      ]
+    },
+    {
+      "observationId": "O43",
+      "sourceId": "S46",
+      "datasetId": "D1",
+      "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040521673&fileKind=0",
+      "locator": "Sheet 1!Q15, label M15, age row 10, unit row 11",
+      "originalQuestion": null,
+      "translatedQuestion": null,
+      "population": "Japan national LFS, both sexes",
+      "denominatorDefinition": "Population in published age stratum",
+      "numeratorDefinition": "Employed",
+      "dimensions": {
+        "age": "15～19歳",
+        "originalLabel": "(就業状態)就業者",
+        "translatedLabel": "Employed"
+      },
+      "referencePeriod": "2026-Q3",
+      "fieldworkPeriod": null,
+      "frequency": null,
+      "aiScope": null,
+      "value": 120,
+      "unit": "万人",
+      "sampleSize": null,
+      "effectiveSampleSize": null,
+      "rawSuccessCount": null,
+      "weighted": true,
+      "reportedUncertainty": null,
+      "classification": "proxy",
+      "permittedUses": [
+        "Restricted contextual comparison only"
+      ],
+      "limitations": [
+        "Survey estimate in ten thousands, not a sample count. Overlapping totals and classes. October I-2 supplies separate 18–19 and 70+ and intervening components. No aggregation authorized. Resident and remote scope, qualifying family definition, revision status and 2026 cell precision remain unverified."
+      ]
+    },
+    {
+      "observationId": "O44",
+      "sourceId": "S46",
+      "datasetId": "D1",
+      "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040521673&fileKind=0",
+      "locator": "Sheet 1!AE15, label M15, age row 10, unit row 11",
+      "originalQuestion": null,
+      "translatedQuestion": null,
+      "population": "Japan national LFS, both sexes",
+      "denominatorDefinition": "Population in published age stratum",
+      "numeratorDefinition": "Employed",
+      "dimensions": {
+        "age": "65歳以上",
+        "originalLabel": "(就業状態)就業者",
+        "translatedLabel": "Employed"
+      },
+      "referencePeriod": "2026-Q3",
+      "fieldworkPeriod": null,
+      "frequency": null,
+      "aiScope": null,
+      "value": 964,
+      "unit": "万人",
+      "sampleSize": null,
+      "effectiveSampleSize": null,
+      "rawSuccessCount": null,
+      "weighted": true,
+      "reportedUncertainty": null,
+      "classification": "proxy",
+      "permittedUses": [
+        "Restricted contextual comparison only"
+      ],
+      "limitations": [
+        "Survey estimate in ten thousands, not a sample count. Overlapping totals and classes. October I-2 supplies separate 18–19 and 70+ and intervening components. No aggregation authorized. Resident and remote scope, qualifying family definition, revision status and 2026 cell precision remain unverified."
+      ]
+    },
+    {
+      "observationId": "O45",
+      "sourceId": "S47",
+      "datasetId": "D1",
+      "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040533437&fileKind=0",
+      "locator": "Sheet 1!O16, label M16, age row 12, unit row 13",
+      "originalQuestion": null,
+      "translatedQuestion": null,
+      "population": "Japan national LFS, both sexes",
+      "denominatorDefinition": "Population in published age stratum",
+      "numeratorDefinition": "Employed",
+      "dimensions": {
+        "age": "15歳以上人口",
+        "originalLabel": "就業者",
+        "translatedLabel": "Employed"
+      },
+      "referencePeriod": "2026-10",
+      "fieldworkPeriod": null,
+      "frequency": null,
+      "aiScope": null,
+      "value": 6900,
+      "unit": "万人",
+      "sampleSize": null,
+      "effectiveSampleSize": null,
+      "rawSuccessCount": null,
+      "weighted": true,
+      "reportedUncertainty": null,
+      "classification": "proxy",
+      "permittedUses": [
+        "Restricted contextual comparison only"
+      ],
+      "limitations": [
+        "Survey estimate in ten thousands, not a sample count. Overlapping totals and classes. October I-2 supplies separate 18–19 and 70+ and intervening components. No aggregation authorized. Resident and remote scope, qualifying family definition, revision status and 2026 cell precision remain unverified."
+      ]
+    },
+    {
+      "observationId": "O46",
+      "sourceId": "S47",
+      "datasetId": "D1",
+      "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040533437&fileKind=0",
+      "locator": "Sheet 1!T16, label M16, age row 12, unit row 13",
+      "originalQuestion": null,
+      "translatedQuestion": null,
+      "population": "Japan national LFS, both sexes",
+      "denominatorDefinition": "Population in published age stratum",
+      "numeratorDefinition": "Employed",
+      "dimensions": {
+        "age": "18・19歳",
+        "originalLabel": "就業者",
+        "translatedLabel": "Employed"
+      },
+      "referencePeriod": "2026-10",
+      "fieldworkPeriod": null,
+      "frequency": null,
+      "aiScope": null,
+      "value": 90,
+      "unit": "万人",
+      "sampleSize": null,
+      "effectiveSampleSize": null,
+      "rawSuccessCount": null,
+      "weighted": true,
+      "reportedUncertainty": null,
+      "classification": "proxy",
+      "permittedUses": [
+        "Restricted contextual comparison only"
+      ],
+      "limitations": [
+        "Survey estimate in ten thousands, not a sample count. Overlapping totals and classes. October I-2 supplies separate 18–19 and 70+ and intervening components. No aggregation authorized. Resident and remote scope, qualifying family definition, revision status and 2026 cell precision remain unverified."
+      ]
+    },
+    {
+      "observationId": "O47",
+      "sourceId": "S47",
+      "datasetId": "D1",
+      "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040533437&fileKind=0",
+      "locator": "Sheet 1!U16, label M16, age row 12, unit row 13",
+      "originalQuestion": null,
+      "translatedQuestion": null,
+      "population": "Japan national LFS, both sexes",
+      "denominatorDefinition": "Population in published age stratum",
+      "numeratorDefinition": "Employed",
+      "dimensions": {
+        "age": "20～24歳",
+        "originalLabel": "就業者",
+        "translatedLabel": "Employed"
+      },
+      "referencePeriod": "2026-10",
+      "fieldworkPeriod": null,
+      "frequency": null,
+      "aiScope": null,
+      "value": 473,
+      "unit": "万人",
+      "sampleSize": null,
+      "effectiveSampleSize": null,
+      "rawSuccessCount": null,
+      "weighted": true,
+      "reportedUncertainty": null,
+      "classification": "proxy",
+      "permittedUses": [
+        "Restricted contextual comparison only"
+      ],
+      "limitations": [
+        "Survey estimate in ten thousands, not a sample count. Overlapping totals and classes. October I-2 supplies separate 18–19 and 70+ and intervening components. No aggregation authorized. Resident and remote scope, qualifying family definition, revision status and 2026 cell precision remain unverified."
+      ]
+    },
+    {
+      "observationId": "O48",
+      "sourceId": "S47",
+      "datasetId": "D1",
+      "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040533437&fileKind=0",
+      "locator": "Sheet 1!Y16, label M16, age row 12, unit row 13",
+      "originalQuestion": null,
+      "translatedQuestion": null,
+      "population": "Japan national LFS, both sexes",
+      "denominatorDefinition": "Population in published age stratum",
+      "numeratorDefinition": "Employed",
+      "dimensions": {
+        "age": "25～29歳",
+        "originalLabel": "就業者",
+        "translatedLabel": "Employed"
+      },
+      "referencePeriod": "2026-10",
+      "fieldworkPeriod": null,
+      "frequency": null,
+      "aiScope": null,
+      "value": 591,
+      "unit": "万人",
+      "sampleSize": null,
+      "effectiveSampleSize": null,
+      "rawSuccessCount": null,
+      "weighted": true,
+      "reportedUncertainty": null,
+      "classification": "proxy",
+      "permittedUses": [
+        "Restricted contextual comparison only"
+      ],
+      "limitations": [
+        "Survey estimate in ten thousands, not a sample count. Overlapping totals and classes. October I-2 supplies separate 18–19 and 70+ and intervening components. No aggregation authorized. Resident and remote scope, qualifying family definition, revision status and 2026 cell precision remain unverified."
+      ]
+    },
+    {
+      "observationId": "O49",
+      "sourceId": "S47",
+      "datasetId": "D1",
+      "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040533437&fileKind=0",
+      "locator": "Sheet 1!Z16, label M16, age row 12, unit row 13",
+      "originalQuestion": null,
+      "translatedQuestion": null,
+      "population": "Japan national LFS, both sexes",
+      "denominatorDefinition": "Population in published age stratum",
+      "numeratorDefinition": "Employed",
+      "dimensions": {
+        "age": "30～34歳",
+        "originalLabel": "就業者",
+        "translatedLabel": "Employed"
+      },
+      "referencePeriod": "2026-10",
+      "fieldworkPeriod": null,
+      "frequency": null,
+      "aiScope": null,
+      "value": 579,
+      "unit": "万人",
+      "sampleSize": null,
+      "effectiveSampleSize": null,
+      "rawSuccessCount": null,
+      "weighted": true,
+      "reportedUncertainty": null,
+      "classification": "proxy",
+      "permittedUses": [
+        "Restricted contextual comparison only"
+      ],
+      "limitations": [
+        "Survey estimate in ten thousands, not a sample count. Overlapping totals and classes. October I-2 supplies separate 18–19 and 70+ and intervening components. No aggregation authorized. Resident and remote scope, qualifying family definition, revision status and 2026 cell precision remain unverified."
+      ]
+    },
+    {
+      "observationId": "O50",
+      "sourceId": "S47",
+      "datasetId": "D1",
+      "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040533437&fileKind=0",
+      "locator": "Sheet 1!AB16, label M16, age row 12, unit row 13",
+      "originalQuestion": null,
+      "translatedQuestion": null,
+      "population": "Japan national LFS, both sexes",
+      "denominatorDefinition": "Population in published age stratum",
+      "numeratorDefinition": "Employed",
+      "dimensions": {
+        "age": "35～39歳",
+        "originalLabel": "就業者",
+        "translatedLabel": "Employed"
+      },
+      "referencePeriod": "2026-10",
+      "fieldworkPeriod": null,
+      "frequency": null,
+      "aiScope": null,
+      "value": 578,
+      "unit": "万人",
+      "sampleSize": null,
+      "effectiveSampleSize": null,
+      "rawSuccessCount": null,
+      "weighted": true,
+      "reportedUncertainty": null,
+      "classification": "proxy",
+      "permittedUses": [
+        "Restricted contextual comparison only"
+      ],
+      "limitations": [
+        "Survey estimate in ten thousands, not a sample count. Overlapping totals and classes. October I-2 supplies separate 18–19 and 70+ and intervening components. No aggregation authorized. Resident and remote scope, qualifying family definition, revision status and 2026 cell precision remain unverified."
+      ]
+    },
+    {
+      "observationId": "O51",
+      "sourceId": "S47",
+      "datasetId": "D1",
+      "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040533437&fileKind=0",
+      "locator": "Sheet 1!AC16, label M16, age row 12, unit row 13",
+      "originalQuestion": null,
+      "translatedQuestion": null,
+      "population": "Japan national LFS, both sexes",
+      "denominatorDefinition": "Population in published age stratum",
+      "numeratorDefinition": "Employed",
+      "dimensions": {
+        "age": "40～44歳",
+        "originalLabel": "就業者",
+        "translatedLabel": "Employed"
+      },
+      "referencePeriod": "2026-10",
+      "fieldworkPeriod": null,
+      "frequency": null,
+      "aiScope": null,
+      "value": 655,
+      "unit": "万人",
+      "sampleSize": null,
+      "effectiveSampleSize": null,
+      "rawSuccessCount": null,
+      "weighted": true,
+      "reportedUncertainty": null,
+      "classification": "proxy",
+      "permittedUses": [
+        "Restricted contextual comparison only"
+      ],
+      "limitations": [
+        "Survey estimate in ten thousands, not a sample count. Overlapping totals and classes. October I-2 supplies separate 18–19 and 70+ and intervening components. No aggregation authorized. Resident and remote scope, qualifying family definition, revision status and 2026 cell precision remain unverified."
+      ]
+    },
+    {
+      "observationId": "O52",
+      "sourceId": "S47",
+      "datasetId": "D1",
+      "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040533437&fileKind=0",
+      "locator": "Sheet 1!AE16, label M16, age row 12, unit row 13",
+      "originalQuestion": null,
+      "translatedQuestion": null,
+      "population": "Japan national LFS, both sexes",
+      "denominatorDefinition": "Population in published age stratum",
+      "numeratorDefinition": "Employed",
+      "dimensions": {
+        "age": "45～49歳",
+        "originalLabel": "就業者",
+        "translatedLabel": "Employed"
+      },
+      "referencePeriod": "2026-10",
+      "fieldworkPeriod": null,
+      "frequency": null,
+      "aiScope": null,
+      "value": 731,
+      "unit": "万人",
+      "sampleSize": null,
+      "effectiveSampleSize": null,
+      "rawSuccessCount": null,
+      "weighted": true,
+      "reportedUncertainty": null,
+      "classification": "proxy",
+      "permittedUses": [
+        "Restricted contextual comparison only"
+      ],
+      "limitations": [
+        "Survey estimate in ten thousands, not a sample count. Overlapping totals and classes. October I-2 supplies separate 18–19 and 70+ and intervening components. No aggregation authorized. Resident and remote scope, qualifying family definition, revision status and 2026 cell precision remain unverified."
+      ]
+    },
+    {
+      "observationId": "O53",
+      "sourceId": "S47",
+      "datasetId": "D1",
+      "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040533437&fileKind=0",
+      "locator": "Sheet 1!AF16, label M16, age row 12, unit row 13",
+      "originalQuestion": null,
+      "translatedQuestion": null,
+      "population": "Japan national LFS, both sexes",
+      "denominatorDefinition": "Population in published age stratum",
+      "numeratorDefinition": "Employed",
+      "dimensions": {
+        "age": "50～54歳",
+        "originalLabel": "就業者",
+        "translatedLabel": "Employed"
+      },
+      "referencePeriod": "2026-10",
+      "fieldworkPeriod": null,
+      "frequency": null,
+      "aiScope": null,
+      "value": 849,
+      "unit": "万人",
+      "sampleSize": null,
+      "effectiveSampleSize": null,
+      "rawSuccessCount": null,
+      "weighted": true,
+      "reportedUncertainty": null,
+      "classification": "proxy",
+      "permittedUses": [
+        "Restricted contextual comparison only"
+      ],
+      "limitations": [
+        "Survey estimate in ten thousands, not a sample count. Overlapping totals and classes. October I-2 supplies separate 18–19 and 70+ and intervening components. No aggregation authorized. Resident and remote scope, qualifying family definition, revision status and 2026 cell precision remain unverified."
+      ]
+    },
+    {
+      "observationId": "O54",
+      "sourceId": "S47",
+      "datasetId": "D1",
+      "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040533437&fileKind=0",
+      "locator": "Sheet 1!AH16, label M16, age row 12, unit row 13",
+      "originalQuestion": null,
+      "translatedQuestion": null,
+      "population": "Japan national LFS, both sexes",
+      "denominatorDefinition": "Population in published age stratum",
+      "numeratorDefinition": "Employed",
+      "dimensions": {
+        "age": "55～59歳",
+        "originalLabel": "就業者",
+        "translatedLabel": "Employed"
+      },
+      "referencePeriod": "2026-10",
+      "fieldworkPeriod": null,
+      "frequency": null,
+      "aiScope": null,
+      "value": 778,
+      "unit": "万人",
+      "sampleSize": null,
+      "effectiveSampleSize": null,
+      "rawSuccessCount": null,
+      "weighted": true,
+      "reportedUncertainty": null,
+      "classification": "proxy",
+      "permittedUses": [
+        "Restricted contextual comparison only"
+      ],
+      "limitations": [
+        "Survey estimate in ten thousands, not a sample count. Overlapping totals and classes. October I-2 supplies separate 18–19 and 70+ and intervening components. No aggregation authorized. Resident and remote scope, qualifying family definition, revision status and 2026 cell precision remain unverified."
+      ]
+    },
+    {
+      "observationId": "O55",
+      "sourceId": "S47",
+      "datasetId": "D1",
+      "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040533437&fileKind=0",
+      "locator": "Sheet 1!AI16, label M16, age row 12, unit row 13",
+      "originalQuestion": null,
+      "translatedQuestion": null,
+      "population": "Japan national LFS, both sexes",
+      "denominatorDefinition": "Population in published age stratum",
+      "numeratorDefinition": "Employed",
+      "dimensions": {
+        "age": "60～64歳",
+        "originalLabel": "就業者",
+        "translatedLabel": "Employed"
+      },
+      "referencePeriod": "2026-10",
+      "fieldworkPeriod": null,
+      "frequency": null,
+      "aiScope": null,
+      "value": 582,
+      "unit": "万人",
+      "sampleSize": null,
+      "effectiveSampleSize": null,
+      "rawSuccessCount": null,
+      "weighted": true,
+      "reportedUncertainty": null,
+      "classification": "proxy",
+      "permittedUses": [
+        "Restricted contextual comparison only"
+      ],
+      "limitations": [
+        "Survey estimate in ten thousands, not a sample count. Overlapping totals and classes. October I-2 supplies separate 18–19 and 70+ and intervening components. No aggregation authorized. Resident and remote scope, qualifying family definition, revision status and 2026 cell precision remain unverified."
+      ]
+    },
+    {
+      "observationId": "O56",
+      "sourceId": "S47",
+      "datasetId": "D1",
+      "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040533437&fileKind=0",
+      "locator": "Sheet 1!AK16, label M16, age row 12, unit row 13",
+      "originalQuestion": null,
+      "translatedQuestion": null,
+      "population": "Japan national LFS, both sexes",
+      "denominatorDefinition": "Population in published age stratum",
+      "numeratorDefinition": "Employed",
+      "dimensions": {
+        "age": "65～69歳",
+        "originalLabel": "就業者",
+        "translatedLabel": "Employed"
+      },
+      "referencePeriod": "2026-10",
+      "fieldworkPeriod": null,
+      "frequency": null,
+      "aiScope": null,
+      "value": 398,
+      "unit": "万人",
+      "sampleSize": null,
+      "effectiveSampleSize": null,
+      "rawSuccessCount": null,
+      "weighted": true,
+      "reportedUncertainty": null,
+      "classification": "proxy",
+      "permittedUses": [
+        "Restricted contextual comparison only"
+      ],
+      "limitations": [
+        "Survey estimate in ten thousands, not a sample count. Overlapping totals and classes. October I-2 supplies separate 18–19 and 70+ and intervening components. No aggregation authorized. Resident and remote scope, qualifying family definition, revision status and 2026 cell precision remain unverified."
+      ]
+    },
+    {
+      "observationId": "O57",
+      "sourceId": "S47",
+      "datasetId": "D1",
+      "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040533437&fileKind=0",
+      "locator": "Sheet 1!AL16, label M16, age row 12, unit row 13",
+      "originalQuestion": null,
+      "translatedQuestion": null,
+      "population": "Japan national LFS, both sexes",
+      "denominatorDefinition": "Population in published age stratum",
+      "numeratorDefinition": "Employed",
+      "dimensions": {
+        "age": "70歳以上",
+        "originalLabel": "就業者",
+        "translatedLabel": "Employed"
+      },
+      "referencePeriod": "2026-10",
+      "fieldworkPeriod": null,
+      "frequency": null,
+      "aiScope": null,
+      "value": 569,
+      "unit": "万人",
+      "sampleSize": null,
+      "effectiveSampleSize": null,
+      "rawSuccessCount": null,
+      "weighted": true,
+      "reportedUncertainty": null,
+      "classification": "direct",
+      "permittedUses": [
+        "Restricted contextual comparison only"
+      ],
+      "limitations": [
+        "Survey estimate in ten thousands, not a sample count. Overlapping totals and classes. October I-2 supplies separate 18–19 and 70+ and intervening components. No aggregation authorized. Resident and remote scope, qualifying family definition, revision status and 2026 cell precision remain unverified."
+      ]
+    },
+    {
+      "observationId": "O58",
+      "sourceId": "S47",
+      "datasetId": "D1",
+      "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040533437&fileKind=0",
+      "locator": "Sheet 1!O24, label M24, age row 12, unit row 13",
+      "originalQuestion": null,
+      "translatedQuestion": null,
+      "population": "Japan national LFS, both sexes",
+      "denominatorDefinition": "Population in published age stratum",
+      "numeratorDefinition": "Self-employed",
+      "dimensions": {
+        "age": "15歳以上人口",
+        "originalLabel": "自営業主",
+        "translatedLabel": "Self-employed"
+      },
+      "referencePeriod": "2026-10",
+      "fieldworkPeriod": null,
+      "frequency": null,
+      "aiScope": null,
+      "value": 502,
+      "unit": "万人",
+      "sampleSize": null,
+      "effectiveSampleSize": null,
+      "rawSuccessCount": null,
+      "weighted": true,
+      "reportedUncertainty": null,
+      "classification": "proxy",
+      "permittedUses": [
+        "Restricted contextual comparison only"
+      ],
+      "limitations": [
+        "Survey estimate in ten thousands, not a sample count. Overlapping totals and classes. October I-2 supplies separate 18–19 and 70+ and intervening components. No aggregation authorized. Resident and remote scope, qualifying family definition, revision status and 2026 cell precision remain unverified."
+      ]
+    },
+    {
+      "observationId": "O59",
+      "sourceId": "S47",
+      "datasetId": "D1",
+      "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040533437&fileKind=0",
+      "locator": "Sheet 1!T24, label M24, age row 12, unit row 13",
+      "originalQuestion": null,
+      "translatedQuestion": null,
+      "population": "Japan national LFS, both sexes",
+      "denominatorDefinition": "Population in published age stratum",
+      "numeratorDefinition": "Self-employed",
+      "dimensions": {
+        "age": "18・19歳",
+        "originalLabel": "自営業主",
+        "translatedLabel": "Self-employed"
+      },
+      "referencePeriod": "2026-10",
+      "fieldworkPeriod": null,
+      "frequency": null,
+      "aiScope": null,
+      "value": 1,
+      "unit": "万人",
+      "sampleSize": null,
+      "effectiveSampleSize": null,
+      "rawSuccessCount": null,
+      "weighted": true,
+      "reportedUncertainty": null,
+      "classification": "proxy",
+      "permittedUses": [
+        "Restricted contextual comparison only"
+      ],
+      "limitations": [
+        "Survey estimate in ten thousands, not a sample count. Overlapping totals and classes. October I-2 supplies separate 18–19 and 70+ and intervening components. No aggregation authorized. Resident and remote scope, qualifying family definition, revision status and 2026 cell precision remain unverified."
+      ]
+    },
+    {
+      "observationId": "O60",
+      "sourceId": "S47",
+      "datasetId": "D1",
+      "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040533437&fileKind=0",
+      "locator": "Sheet 1!U24, label M24, age row 12, unit row 13",
+      "originalQuestion": null,
+      "translatedQuestion": null,
+      "population": "Japan national LFS, both sexes",
+      "denominatorDefinition": "Population in published age stratum",
+      "numeratorDefinition": "Self-employed",
+      "dimensions": {
+        "age": "20～24歳",
+        "originalLabel": "自営業主",
+        "translatedLabel": "Self-employed"
+      },
+      "referencePeriod": "2026-10",
+      "fieldworkPeriod": null,
+      "frequency": null,
+      "aiScope": null,
+      "value": 7,
+      "unit": "万人",
+      "sampleSize": null,
+      "effectiveSampleSize": null,
+      "rawSuccessCount": null,
+      "weighted": true,
+      "reportedUncertainty": null,
+      "classification": "proxy",
+      "permittedUses": [
+        "Restricted contextual comparison only"
+      ],
+      "limitations": [
+        "Survey estimate in ten thousands, not a sample count. Overlapping totals and classes. October I-2 supplies separate 18–19 and 70+ and intervening components. No aggregation authorized. Resident and remote scope, qualifying family definition, revision status and 2026 cell precision remain unverified."
+      ]
+    },
+    {
+      "observationId": "O61",
+      "sourceId": "S47",
+      "datasetId": "D1",
+      "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040533437&fileKind=0",
+      "locator": "Sheet 1!Y24, label M24, age row 12, unit row 13",
+      "originalQuestion": null,
+      "translatedQuestion": null,
+      "population": "Japan national LFS, both sexes",
+      "denominatorDefinition": "Population in published age stratum",
+      "numeratorDefinition": "Self-employed",
+      "dimensions": {
+        "age": "25～29歳",
+        "originalLabel": "自営業主",
+        "translatedLabel": "Self-employed"
+      },
+      "referencePeriod": "2026-10",
+      "fieldworkPeriod": null,
+      "frequency": null,
+      "aiScope": null,
+      "value": 16,
+      "unit": "万人",
+      "sampleSize": null,
+      "effectiveSampleSize": null,
+      "rawSuccessCount": null,
+      "weighted": true,
+      "reportedUncertainty": null,
+      "classification": "proxy",
+      "permittedUses": [
+        "Restricted contextual comparison only"
+      ],
+      "limitations": [
+        "Survey estimate in ten thousands, not a sample count. Overlapping totals and classes. October I-2 supplies separate 18–19 and 70+ and intervening components. No aggregation authorized. Resident and remote scope, qualifying family definition, revision status and 2026 cell precision remain unverified."
+      ]
+    },
+    {
+      "observationId": "O62",
+      "sourceId": "S47",
+      "datasetId": "D1",
+      "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040533437&fileKind=0",
+      "locator": "Sheet 1!Z24, label M24, age row 12, unit row 13",
+      "originalQuestion": null,
+      "translatedQuestion": null,
+      "population": "Japan national LFS, both sexes",
+      "denominatorDefinition": "Population in published age stratum",
+      "numeratorDefinition": "Self-employed",
+      "dimensions": {
+        "age": "30～34歳",
+        "originalLabel": "自営業主",
+        "translatedLabel": "Self-employed"
+      },
+      "referencePeriod": "2026-10",
+      "fieldworkPeriod": null,
+      "frequency": null,
+      "aiScope": null,
+      "value": 24,
+      "unit": "万人",
+      "sampleSize": null,
+      "effectiveSampleSize": null,
+      "rawSuccessCount": null,
+      "weighted": true,
+      "reportedUncertainty": null,
+      "classification": "proxy",
+      "permittedUses": [
+        "Restricted contextual comparison only"
+      ],
+      "limitations": [
+        "Survey estimate in ten thousands, not a sample count. Overlapping totals and classes. October I-2 supplies separate 18–19 and 70+ and intervening components. No aggregation authorized. Resident and remote scope, qualifying family definition, revision status and 2026 cell precision remain unverified."
+      ]
+    },
+    {
+      "observationId": "O63",
+      "sourceId": "S47",
+      "datasetId": "D1",
+      "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040533437&fileKind=0",
+      "locator": "Sheet 1!AB24, label M24, age row 12, unit row 13",
+      "originalQuestion": null,
+      "translatedQuestion": null,
+      "population": "Japan national LFS, both sexes",
+      "denominatorDefinition": "Population in published age stratum",
+      "numeratorDefinition": "Self-employed",
+      "dimensions": {
+        "age": "35～39歳",
+        "originalLabel": "自営業主",
+        "translatedLabel": "Self-employed"
+      },
+      "referencePeriod": "2026-10",
+      "fieldworkPeriod": null,
+      "frequency": null,
+      "aiScope": null,
+      "value": 31,
+      "unit": "万人",
+      "sampleSize": null,
+      "effectiveSampleSize": null,
+      "rawSuccessCount": null,
+      "weighted": true,
+      "reportedUncertainty": null,
+      "classification": "proxy",
+      "permittedUses": [
+        "Restricted contextual comparison only"
+      ],
+      "limitations": [
+        "Survey estimate in ten thousands, not a sample count. Overlapping totals and classes. October I-2 supplies separate 18–19 and 70+ and intervening components. No aggregation authorized. Resident and remote scope, qualifying family definition, revision status and 2026 cell precision remain unverified."
+      ]
+    },
+    {
+      "observationId": "O64",
+      "sourceId": "S47",
+      "datasetId": "D1",
+      "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040533437&fileKind=0",
+      "locator": "Sheet 1!AC24, label M24, age row 12, unit row 13",
+      "originalQuestion": null,
+      "translatedQuestion": null,
+      "population": "Japan national LFS, both sexes",
+      "denominatorDefinition": "Population in published age stratum",
+      "numeratorDefinition": "Self-employed",
+      "dimensions": {
+        "age": "40～44歳",
+        "originalLabel": "自営業主",
+        "translatedLabel": "Self-employed"
+      },
+      "referencePeriod": "2026-10",
+      "fieldworkPeriod": null,
+      "frequency": null,
+      "aiScope": null,
+      "value": 34,
+      "unit": "万人",
+      "sampleSize": null,
+      "effectiveSampleSize": null,
+      "rawSuccessCount": null,
+      "weighted": true,
+      "reportedUncertainty": null,
+      "classification": "proxy",
+      "permittedUses": [
+        "Restricted contextual comparison only"
+      ],
+      "limitations": [
+        "Survey estimate in ten thousands, not a sample count. Overlapping totals and classes. October I-2 supplies separate 18–19 and 70+ and intervening components. No aggregation authorized. Resident and remote scope, qualifying family definition, revision status and 2026 cell precision remain unverified."
+      ]
+    },
+    {
+      "observationId": "O65",
+      "sourceId": "S47",
+      "datasetId": "D1",
+      "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040533437&fileKind=0",
+      "locator": "Sheet 1!AE24, label M24, age row 12, unit row 13",
+      "originalQuestion": null,
+      "translatedQuestion": null,
+      "population": "Japan national LFS, both sexes",
+      "denominatorDefinition": "Population in published age stratum",
+      "numeratorDefinition": "Self-employed",
+      "dimensions": {
+        "age": "45～49歳",
+        "originalLabel": "自営業主",
+        "translatedLabel": "Self-employed"
+      },
+      "referencePeriod": "2026-10",
+      "fieldworkPeriod": null,
+      "frequency": null,
+      "aiScope": null,
+      "value": 45,
+      "unit": "万人",
+      "sampleSize": null,
+      "effectiveSampleSize": null,
+      "rawSuccessCount": null,
+      "weighted": true,
+      "reportedUncertainty": null,
+      "classification": "proxy",
+      "permittedUses": [
+        "Restricted contextual comparison only"
+      ],
+      "limitations": [
+        "Survey estimate in ten thousands, not a sample count. Overlapping totals and classes. October I-2 supplies separate 18–19 and 70+ and intervening components. No aggregation authorized. Resident and remote scope, qualifying family definition, revision status and 2026 cell precision remain unverified."
+      ]
+    },
+    {
+      "observationId": "O66",
+      "sourceId": "S47",
+      "datasetId": "D1",
+      "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040533437&fileKind=0",
+      "locator": "Sheet 1!AF24, label M24, age row 12, unit row 13",
+      "originalQuestion": null,
+      "translatedQuestion": null,
+      "population": "Japan national LFS, both sexes",
+      "denominatorDefinition": "Population in published age stratum",
+      "numeratorDefinition": "Self-employed",
+      "dimensions": {
+        "age": "50～54歳",
+        "originalLabel": "自営業主",
+        "translatedLabel": "Self-employed"
+      },
+      "referencePeriod": "2026-10",
+      "fieldworkPeriod": null,
+      "frequency": null,
+      "aiScope": null,
+      "value": 55,
+      "unit": "万人",
+      "sampleSize": null,
+      "effectiveSampleSize": null,
+      "rawSuccessCount": null,
+      "weighted": true,
+      "reportedUncertainty": null,
+      "classification": "proxy",
+      "permittedUses": [
+        "Restricted contextual comparison only"
+      ],
+      "limitations": [
+        "Survey estimate in ten thousands, not a sample count. Overlapping totals and classes. October I-2 supplies separate 18–19 and 70+ and intervening components. No aggregation authorized. Resident and remote scope, qualifying family definition, revision status and 2026 cell precision remain unverified."
+      ]
+    },
+    {
+      "observationId": "O67",
+      "sourceId": "S47",
+      "datasetId": "D1",
+      "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040533437&fileKind=0",
+      "locator": "Sheet 1!AH24, label M24, age row 12, unit row 13",
+      "originalQuestion": null,
+      "translatedQuestion": null,
+      "population": "Japan national LFS, both sexes",
+      "denominatorDefinition": "Population in published age stratum",
+      "numeratorDefinition": "Self-employed",
+      "dimensions": {
+        "age": "55～59歳",
+        "originalLabel": "自営業主",
+        "translatedLabel": "Self-employed"
+      },
+      "referencePeriod": "2026-10",
+      "fieldworkPeriod": null,
+      "frequency": null,
+      "aiScope": null,
+      "value": 56,
+      "unit": "万人",
+      "sampleSize": null,
+      "effectiveSampleSize": null,
+      "rawSuccessCount": null,
+      "weighted": true,
+      "reportedUncertainty": null,
+      "classification": "proxy",
+      "permittedUses": [
+        "Restricted contextual comparison only"
+      ],
+      "limitations": [
+        "Survey estimate in ten thousands, not a sample count. Overlapping totals and classes. October I-2 supplies separate 18–19 and 70+ and intervening components. No aggregation authorized. Resident and remote scope, qualifying family definition, revision status and 2026 cell precision remain unverified."
+      ]
+    },
+    {
+      "observationId": "O68",
+      "sourceId": "S47",
+      "datasetId": "D1",
+      "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040533437&fileKind=0",
+      "locator": "Sheet 1!AI24, label M24, age row 12, unit row 13",
+      "originalQuestion": null,
+      "translatedQuestion": null,
+      "population": "Japan national LFS, both sexes",
+      "denominatorDefinition": "Population in published age stratum",
+      "numeratorDefinition": "Self-employed",
+      "dimensions": {
+        "age": "60～64歳",
+        "originalLabel": "自営業主",
+        "translatedLabel": "Self-employed"
+      },
+      "referencePeriod": "2026-10",
+      "fieldworkPeriod": null,
+      "frequency": null,
+      "aiScope": null,
+      "value": 49,
+      "unit": "万人",
+      "sampleSize": null,
+      "effectiveSampleSize": null,
+      "rawSuccessCount": null,
+      "weighted": true,
+      "reportedUncertainty": null,
+      "classification": "proxy",
+      "permittedUses": [
+        "Restricted contextual comparison only"
+      ],
+      "limitations": [
+        "Survey estimate in ten thousands, not a sample count. Overlapping totals and classes. October I-2 supplies separate 18–19 and 70+ and intervening components. No aggregation authorized. Resident and remote scope, qualifying family definition, revision status and 2026 cell precision remain unverified."
+      ]
+    },
+    {
+      "observationId": "O69",
+      "sourceId": "S47",
+      "datasetId": "D1",
+      "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040533437&fileKind=0",
+      "locator": "Sheet 1!AK24, label M24, age row 12, unit row 13",
+      "originalQuestion": null,
+      "translatedQuestion": null,
+      "population": "Japan national LFS, both sexes",
+      "denominatorDefinition": "Population in published age stratum",
+      "numeratorDefinition": "Self-employed",
+      "dimensions": {
+        "age": "65～69歳",
+        "originalLabel": "自営業主",
+        "translatedLabel": "Self-employed"
+      },
+      "referencePeriod": "2026-10",
+      "fieldworkPeriod": null,
+      "frequency": null,
+      "aiScope": null,
+      "value": 47,
+      "unit": "万人",
+      "sampleSize": null,
+      "effectiveSampleSize": null,
+      "rawSuccessCount": null,
+      "weighted": true,
+      "reportedUncertainty": null,
+      "classification": "proxy",
+      "permittedUses": [
+        "Restricted contextual comparison only"
+      ],
+      "limitations": [
+        "Survey estimate in ten thousands, not a sample count. Overlapping totals and classes. October I-2 supplies separate 18–19 and 70+ and intervening components. No aggregation authorized. Resident and remote scope, qualifying family definition, revision status and 2026 cell precision remain unverified."
+      ]
+    },
+    {
+      "observationId": "O70",
+      "sourceId": "S47",
+      "datasetId": "D1",
+      "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040533437&fileKind=0",
+      "locator": "Sheet 1!AL24, label M24, age row 12, unit row 13",
+      "originalQuestion": null,
+      "translatedQuestion": null,
+      "population": "Japan national LFS, both sexes",
+      "denominatorDefinition": "Population in published age stratum",
+      "numeratorDefinition": "Self-employed",
+      "dimensions": {
+        "age": "70歳以上",
+        "originalLabel": "自営業主",
+        "translatedLabel": "Self-employed"
+      },
+      "referencePeriod": "2026-10",
+      "fieldworkPeriod": null,
+      "frequency": null,
+      "aiScope": null,
+      "value": 137,
+      "unit": "万人",
+      "sampleSize": null,
+      "effectiveSampleSize": null,
+      "rawSuccessCount": null,
+      "weighted": true,
+      "reportedUncertainty": null,
+      "classification": "proxy",
+      "permittedUses": [
+        "Restricted contextual comparison only"
+      ],
+      "limitations": [
+        "Survey estimate in ten thousands, not a sample count. Overlapping totals and classes. October I-2 supplies separate 18–19 and 70+ and intervening components. No aggregation authorized. Resident and remote scope, qualifying family definition, revision status and 2026 cell precision remain unverified."
+      ]
+    },
+    {
+      "observationId": "O71",
+      "sourceId": "S47",
+      "datasetId": "D1",
+      "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040533437&fileKind=0",
+      "locator": "Sheet 1!O29, label M29, age row 12, unit row 13",
+      "originalQuestion": null,
+      "translatedQuestion": null,
+      "population": "Japan national LFS, both sexes",
+      "denominatorDefinition": "Population in published age stratum",
+      "numeratorDefinition": "Family workers",
+      "dimensions": {
+        "age": "15歳以上人口",
+        "originalLabel": "家族従業者",
+        "translatedLabel": "Family workers"
+      },
+      "referencePeriod": "2026-10",
+      "fieldworkPeriod": null,
+      "frequency": null,
+      "aiScope": null,
+      "value": 103,
+      "unit": "万人",
+      "sampleSize": null,
+      "effectiveSampleSize": null,
+      "rawSuccessCount": null,
+      "weighted": true,
+      "reportedUncertainty": null,
+      "classification": "proxy",
+      "permittedUses": [
+        "Restricted contextual comparison only"
+      ],
+      "limitations": [
+        "Survey estimate in ten thousands, not a sample count. Overlapping totals and classes. October I-2 supplies separate 18–19 and 70+ and intervening components. No aggregation authorized. Resident and remote scope, qualifying family definition, revision status and 2026 cell precision remain unverified."
+      ]
+    },
+    {
+      "observationId": "O72",
+      "sourceId": "S47",
+      "datasetId": "D1",
+      "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040533437&fileKind=0",
+      "locator": "Sheet 1!T29, label M29, age row 12, unit row 13",
+      "originalQuestion": null,
+      "translatedQuestion": null,
+      "population": "Japan national LFS, both sexes",
+      "denominatorDefinition": "Population in published age stratum",
+      "numeratorDefinition": "Family workers",
+      "dimensions": {
+        "age": "18・19歳",
+        "originalLabel": "家族従業者",
+        "translatedLabel": "Family workers"
+      },
+      "referencePeriod": "2026-10",
+      "fieldworkPeriod": null,
+      "frequency": null,
+      "aiScope": null,
+      "value": 1,
+      "unit": "万人",
+      "sampleSize": null,
+      "effectiveSampleSize": null,
+      "rawSuccessCount": null,
+      "weighted": true,
+      "reportedUncertainty": null,
+      "classification": "proxy",
+      "permittedUses": [
+        "Restricted contextual comparison only"
+      ],
+      "limitations": [
+        "Survey estimate in ten thousands, not a sample count. Overlapping totals and classes. October I-2 supplies separate 18–19 and 70+ and intervening components. No aggregation authorized. Resident and remote scope, qualifying family definition, revision status and 2026 cell precision remain unverified."
+      ]
+    },
+    {
+      "observationId": "O73",
+      "sourceId": "S47",
+      "datasetId": "D1",
+      "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040533437&fileKind=0",
+      "locator": "Sheet 1!U29, label M29, age row 12, unit row 13",
+      "originalQuestion": null,
+      "translatedQuestion": null,
+      "population": "Japan national LFS, both sexes",
+      "denominatorDefinition": "Population in published age stratum",
+      "numeratorDefinition": "Family workers",
+      "dimensions": {
+        "age": "20～24歳",
+        "originalLabel": "家族従業者",
+        "translatedLabel": "Family workers"
+      },
+      "referencePeriod": "2026-10",
+      "fieldworkPeriod": null,
+      "frequency": null,
+      "aiScope": null,
+      "value": 1,
+      "unit": "万人",
+      "sampleSize": null,
+      "effectiveSampleSize": null,
+      "rawSuccessCount": null,
+      "weighted": true,
+      "reportedUncertainty": null,
+      "classification": "proxy",
+      "permittedUses": [
+        "Restricted contextual comparison only"
+      ],
+      "limitations": [
+        "Survey estimate in ten thousands, not a sample count. Overlapping totals and classes. October I-2 supplies separate 18–19 and 70+ and intervening components. No aggregation authorized. Resident and remote scope, qualifying family definition, revision status and 2026 cell precision remain unverified."
+      ]
+    },
+    {
+      "observationId": "O74",
+      "sourceId": "S47",
+      "datasetId": "D1",
+      "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040533437&fileKind=0",
+      "locator": "Sheet 1!Y29, label M29, age row 12, unit row 13",
+      "originalQuestion": null,
+      "translatedQuestion": null,
+      "population": "Japan national LFS, both sexes",
+      "denominatorDefinition": "Population in published age stratum",
+      "numeratorDefinition": "Family workers",
+      "dimensions": {
+        "age": "25～29歳",
+        "originalLabel": "家族従業者",
+        "translatedLabel": "Family workers"
+      },
+      "referencePeriod": "2026-10",
+      "fieldworkPeriod": null,
+      "frequency": null,
+      "aiScope": null,
+      "value": 3,
+      "unit": "万人",
+      "sampleSize": null,
+      "effectiveSampleSize": null,
+      "rawSuccessCount": null,
+      "weighted": true,
+      "reportedUncertainty": null,
+      "classification": "proxy",
+      "permittedUses": [
+        "Restricted contextual comparison only"
+      ],
+      "limitations": [
+        "Survey estimate in ten thousands, not a sample count. Overlapping totals and classes. October I-2 supplies separate 18–19 and 70+ and intervening components. No aggregation authorized. Resident and remote scope, qualifying family definition, revision status and 2026 cell precision remain unverified."
+      ]
+    },
+    {
+      "observationId": "O75",
+      "sourceId": "S47",
+      "datasetId": "D1",
+      "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040533437&fileKind=0",
+      "locator": "Sheet 1!Z29, label M29, age row 12, unit row 13",
+      "originalQuestion": null,
+      "translatedQuestion": null,
+      "population": "Japan national LFS, both sexes",
+      "denominatorDefinition": "Population in published age stratum",
+      "numeratorDefinition": "Family workers",
+      "dimensions": {
+        "age": "30～34歳",
+        "originalLabel": "家族従業者",
+        "translatedLabel": "Family workers"
+      },
+      "referencePeriod": "2026-10",
+      "fieldworkPeriod": null,
+      "frequency": null,
+      "aiScope": null,
+      "value": 3,
+      "unit": "万人",
+      "sampleSize": null,
+      "effectiveSampleSize": null,
+      "rawSuccessCount": null,
+      "weighted": true,
+      "reportedUncertainty": null,
+      "classification": "proxy",
+      "permittedUses": [
+        "Restricted contextual comparison only"
+      ],
+      "limitations": [
+        "Survey estimate in ten thousands, not a sample count. Overlapping totals and classes. October I-2 supplies separate 18–19 and 70+ and intervening components. No aggregation authorized. Resident and remote scope, qualifying family definition, revision status and 2026 cell precision remain unverified."
+      ]
+    },
+    {
+      "observationId": "O76",
+      "sourceId": "S47",
+      "datasetId": "D1",
+      "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040533437&fileKind=0",
+      "locator": "Sheet 1!AB29, label M29, age row 12, unit row 13",
+      "originalQuestion": null,
+      "translatedQuestion": null,
+      "population": "Japan national LFS, both sexes",
+      "denominatorDefinition": "Population in published age stratum",
+      "numeratorDefinition": "Family workers",
+      "dimensions": {
+        "age": "35～39歳",
+        "originalLabel": "家族従業者",
+        "translatedLabel": "Family workers"
+      },
+      "referencePeriod": "2026-10",
+      "fieldworkPeriod": null,
+      "frequency": null,
+      "aiScope": null,
+      "value": 4,
+      "unit": "万人",
+      "sampleSize": null,
+      "effectiveSampleSize": null,
+      "rawSuccessCount": null,
+      "weighted": true,
+      "reportedUncertainty": null,
+      "classification": "proxy",
+      "permittedUses": [
+        "Restricted contextual comparison only"
+      ],
+      "limitations": [
+        "Survey estimate in ten thousands, not a sample count. Overlapping totals and classes. October I-2 supplies separate 18–19 and 70+ and intervening components. No aggregation authorized. Resident and remote scope, qualifying family definition, revision status and 2026 cell precision remain unverified."
+      ]
+    },
+    {
+      "observationId": "O77",
+      "sourceId": "S47",
+      "datasetId": "D1",
+      "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040533437&fileKind=0",
+      "locator": "Sheet 1!AC29, label M29, age row 12, unit row 13",
+      "originalQuestion": null,
+      "translatedQuestion": null,
+      "population": "Japan national LFS, both sexes",
+      "denominatorDefinition": "Population in published age stratum",
+      "numeratorDefinition": "Family workers",
+      "dimensions": {
+        "age": "40～44歳",
+        "originalLabel": "家族従業者",
+        "translatedLabel": "Family workers"
+      },
+      "referencePeriod": "2026-10",
+      "fieldworkPeriod": null,
+      "frequency": null,
+      "aiScope": null,
+      "value": 5,
+      "unit": "万人",
+      "sampleSize": null,
+      "effectiveSampleSize": null,
+      "rawSuccessCount": null,
+      "weighted": true,
+      "reportedUncertainty": null,
+      "classification": "proxy",
+      "permittedUses": [
+        "Restricted contextual comparison only"
+      ],
+      "limitations": [
+        "Survey estimate in ten thousands, not a sample count. Overlapping totals and classes. October I-2 supplies separate 18–19 and 70+ and intervening components. No aggregation authorized. Resident and remote scope, qualifying family definition, revision status and 2026 cell precision remain unverified."
+      ]
+    },
+    {
+      "observationId": "O78",
+      "sourceId": "S47",
+      "datasetId": "D1",
+      "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040533437&fileKind=0",
+      "locator": "Sheet 1!AE29, label M29, age row 12, unit row 13",
+      "originalQuestion": null,
+      "translatedQuestion": null,
+      "population": "Japan national LFS, both sexes",
+      "denominatorDefinition": "Population in published age stratum",
+      "numeratorDefinition": "Family workers",
+      "dimensions": {
+        "age": "45～49歳",
+        "originalLabel": "家族従業者",
+        "translatedLabel": "Family workers"
+      },
+      "referencePeriod": "2026-10",
+      "fieldworkPeriod": null,
+      "frequency": null,
+      "aiScope": null,
+      "value": 10,
+      "unit": "万人",
+      "sampleSize": null,
+      "effectiveSampleSize": null,
+      "rawSuccessCount": null,
+      "weighted": true,
+      "reportedUncertainty": null,
+      "classification": "proxy",
+      "permittedUses": [
+        "Restricted contextual comparison only"
+      ],
+      "limitations": [
+        "Survey estimate in ten thousands, not a sample count. Overlapping totals and classes. October I-2 supplies separate 18–19 and 70+ and intervening components. No aggregation authorized. Resident and remote scope, qualifying family definition, revision status and 2026 cell precision remain unverified."
+      ]
+    },
+    {
+      "observationId": "O79",
+      "sourceId": "S47",
+      "datasetId": "D1",
+      "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040533437&fileKind=0",
+      "locator": "Sheet 1!AF29, label M29, age row 12, unit row 13",
+      "originalQuestion": null,
+      "translatedQuestion": null,
+      "population": "Japan national LFS, both sexes",
+      "denominatorDefinition": "Population in published age stratum",
+      "numeratorDefinition": "Family workers",
+      "dimensions": {
+        "age": "50～54歳",
+        "originalLabel": "家族従業者",
+        "translatedLabel": "Family workers"
+      },
+      "referencePeriod": "2026-10",
+      "fieldworkPeriod": null,
+      "frequency": null,
+      "aiScope": null,
+      "value": 10,
+      "unit": "万人",
+      "sampleSize": null,
+      "effectiveSampleSize": null,
+      "rawSuccessCount": null,
+      "weighted": true,
+      "reportedUncertainty": null,
+      "classification": "proxy",
+      "permittedUses": [
+        "Restricted contextual comparison only"
+      ],
+      "limitations": [
+        "Survey estimate in ten thousands, not a sample count. Overlapping totals and classes. October I-2 supplies separate 18–19 and 70+ and intervening components. No aggregation authorized. Resident and remote scope, qualifying family definition, revision status and 2026 cell precision remain unverified."
+      ]
+    },
+    {
+      "observationId": "O80",
+      "sourceId": "S47",
+      "datasetId": "D1",
+      "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040533437&fileKind=0",
+      "locator": "Sheet 1!AH29, label M29, age row 12, unit row 13",
+      "originalQuestion": null,
+      "translatedQuestion": null,
+      "population": "Japan national LFS, both sexes",
+      "denominatorDefinition": "Population in published age stratum",
+      "numeratorDefinition": "Family workers",
+      "dimensions": {
+        "age": "55～59歳",
+        "originalLabel": "家族従業者",
+        "translatedLabel": "Family workers"
+      },
+      "referencePeriod": "2026-10",
+      "fieldworkPeriod": null,
+      "frequency": null,
+      "aiScope": null,
+      "value": 7,
+      "unit": "万人",
+      "sampleSize": null,
+      "effectiveSampleSize": null,
+      "rawSuccessCount": null,
+      "weighted": true,
+      "reportedUncertainty": null,
+      "classification": "proxy",
+      "permittedUses": [
+        "Restricted contextual comparison only"
+      ],
+      "limitations": [
+        "Survey estimate in ten thousands, not a sample count. Overlapping totals and classes. October I-2 supplies separate 18–19 and 70+ and intervening components. No aggregation authorized. Resident and remote scope, qualifying family definition, revision status and 2026 cell precision remain unverified."
+      ]
+    },
+    {
+      "observationId": "O81",
+      "sourceId": "S47",
+      "datasetId": "D1",
+      "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040533437&fileKind=0",
+      "locator": "Sheet 1!AI29, label M29, age row 12, unit row 13",
+      "originalQuestion": null,
+      "translatedQuestion": null,
+      "population": "Japan national LFS, both sexes",
+      "denominatorDefinition": "Population in published age stratum",
+      "numeratorDefinition": "Family workers",
+      "dimensions": {
+        "age": "60～64歳",
+        "originalLabel": "家族従業者",
+        "translatedLabel": "Family workers"
+      },
+      "referencePeriod": "2026-10",
+      "fieldworkPeriod": null,
+      "frequency": null,
+      "aiScope": null,
+      "value": 8,
+      "unit": "万人",
+      "sampleSize": null,
+      "effectiveSampleSize": null,
+      "rawSuccessCount": null,
+      "weighted": true,
+      "reportedUncertainty": null,
+      "classification": "proxy",
+      "permittedUses": [
+        "Restricted contextual comparison only"
+      ],
+      "limitations": [
+        "Survey estimate in ten thousands, not a sample count. Overlapping totals and classes. October I-2 supplies separate 18–19 and 70+ and intervening components. No aggregation authorized. Resident and remote scope, qualifying family definition, revision status and 2026 cell precision remain unverified."
+      ]
+    },
+    {
+      "observationId": "O82",
+      "sourceId": "S47",
+      "datasetId": "D1",
+      "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040533437&fileKind=0",
+      "locator": "Sheet 1!AK29, label M29, age row 12, unit row 13",
+      "originalQuestion": null,
+      "translatedQuestion": null,
+      "population": "Japan national LFS, both sexes",
+      "denominatorDefinition": "Population in published age stratum",
+      "numeratorDefinition": "Family workers",
+      "dimensions": {
+        "age": "65～69歳",
+        "originalLabel": "家族従業者",
+        "translatedLabel": "Family workers"
+      },
+      "referencePeriod": "2026-10",
+      "fieldworkPeriod": null,
+      "frequency": null,
+      "aiScope": null,
+      "value": 11,
+      "unit": "万人",
+      "sampleSize": null,
+      "effectiveSampleSize": null,
+      "rawSuccessCount": null,
+      "weighted": true,
+      "reportedUncertainty": null,
+      "classification": "proxy",
+      "permittedUses": [
+        "Restricted contextual comparison only"
+      ],
+      "limitations": [
+        "Survey estimate in ten thousands, not a sample count. Overlapping totals and classes. October I-2 supplies separate 18–19 and 70+ and intervening components. No aggregation authorized. Resident and remote scope, qualifying family definition, revision status and 2026 cell precision remain unverified."
+      ]
+    },
+    {
+      "observationId": "O83",
+      "sourceId": "S47",
+      "datasetId": "D1",
+      "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040533437&fileKind=0",
+      "locator": "Sheet 1!AL29, label M29, age row 12, unit row 13",
+      "originalQuestion": null,
+      "translatedQuestion": null,
+      "population": "Japan national LFS, both sexes",
+      "denominatorDefinition": "Population in published age stratum",
+      "numeratorDefinition": "Family workers",
+      "dimensions": {
+        "age": "70歳以上",
+        "originalLabel": "家族従業者",
+        "translatedLabel": "Family workers"
+      },
+      "referencePeriod": "2026-10",
+      "fieldworkPeriod": null,
+      "frequency": null,
+      "aiScope": null,
+      "value": 40,
+      "unit": "万人",
+      "sampleSize": null,
+      "effectiveSampleSize": null,
+      "rawSuccessCount": null,
+      "weighted": true,
+      "reportedUncertainty": null,
+      "classification": "proxy",
+      "permittedUses": [
+        "Restricted contextual comparison only"
+      ],
+      "limitations": [
+        "Survey estimate in ten thousands, not a sample count. Overlapping totals and classes. October I-2 supplies separate 18–19 and 70+ and intervening components. No aggregation authorized. Resident and remote scope, qualifying family definition, revision status and 2026 cell precision remain unverified."
+      ]
+    },
+    {
+      "observationId": "O84",
+      "sourceId": "S47",
+      "datasetId": "D1",
+      "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040533437&fileKind=0",
+      "locator": "Sheet 1!O31, label M31, age row 12, unit row 13",
+      "originalQuestion": null,
+      "translatedQuestion": null,
+      "population": "Japan national LFS, both sexes",
+      "denominatorDefinition": "Population in published age stratum",
+      "numeratorDefinition": "Employees",
+      "dimensions": {
+        "age": "15歳以上人口",
+        "originalLabel": "雇用者",
+        "translatedLabel": "Employees"
+      },
+      "referencePeriod": "2026-10",
+      "fieldworkPeriod": null,
+      "frequency": null,
+      "aiScope": null,
+      "value": 6269,
+      "unit": "万人",
+      "sampleSize": null,
+      "effectiveSampleSize": null,
+      "rawSuccessCount": null,
+      "weighted": true,
+      "reportedUncertainty": null,
+      "classification": "proxy",
+      "permittedUses": [
+        "Restricted contextual comparison only"
+      ],
+      "limitations": [
+        "Survey estimate in ten thousands, not a sample count. Overlapping totals and classes. October I-2 supplies separate 18–19 and 70+ and intervening components. No aggregation authorized. Resident and remote scope, qualifying family definition, revision status and 2026 cell precision remain unverified."
+      ]
+    },
+    {
+      "observationId": "O85",
+      "sourceId": "S47",
+      "datasetId": "D1",
+      "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040533437&fileKind=0",
+      "locator": "Sheet 1!T31, label M31, age row 12, unit row 13",
+      "originalQuestion": null,
+      "translatedQuestion": null,
+      "population": "Japan national LFS, both sexes",
+      "denominatorDefinition": "Population in published age stratum",
+      "numeratorDefinition": "Employees",
+      "dimensions": {
+        "age": "18・19歳",
+        "originalLabel": "雇用者",
+        "translatedLabel": "Employees"
+      },
+      "referencePeriod": "2026-10",
+      "fieldworkPeriod": null,
+      "frequency": null,
+      "aiScope": null,
+      "value": 89,
+      "unit": "万人",
+      "sampleSize": null,
+      "effectiveSampleSize": null,
+      "rawSuccessCount": null,
+      "weighted": true,
+      "reportedUncertainty": null,
+      "classification": "proxy",
+      "permittedUses": [
+        "Restricted contextual comparison only"
+      ],
+      "limitations": [
+        "Survey estimate in ten thousands, not a sample count. Overlapping totals and classes. October I-2 supplies separate 18–19 and 70+ and intervening components. No aggregation authorized. Resident and remote scope, qualifying family definition, revision status and 2026 cell precision remain unverified."
+      ]
+    },
+    {
+      "observationId": "O86",
+      "sourceId": "S47",
+      "datasetId": "D1",
+      "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040533437&fileKind=0",
+      "locator": "Sheet 1!U31, label M31, age row 12, unit row 13",
+      "originalQuestion": null,
+      "translatedQuestion": null,
+      "population": "Japan national LFS, both sexes",
+      "denominatorDefinition": "Population in published age stratum",
+      "numeratorDefinition": "Employees",
+      "dimensions": {
+        "age": "20～24歳",
+        "originalLabel": "雇用者",
+        "translatedLabel": "Employees"
+      },
+      "referencePeriod": "2026-10",
+      "fieldworkPeriod": null,
+      "frequency": null,
+      "aiScope": null,
+      "value": 463,
+      "unit": "万人",
+      "sampleSize": null,
+      "effectiveSampleSize": null,
+      "rawSuccessCount": null,
+      "weighted": true,
+      "reportedUncertainty": null,
+      "classification": "proxy",
+      "permittedUses": [
+        "Restricted contextual comparison only"
+      ],
+      "limitations": [
+        "Survey estimate in ten thousands, not a sample count. Overlapping totals and classes. October I-2 supplies separate 18–19 and 70+ and intervening components. No aggregation authorized. Resident and remote scope, qualifying family definition, revision status and 2026 cell precision remain unverified."
+      ]
+    },
+    {
+      "observationId": "O87",
+      "sourceId": "S47",
+      "datasetId": "D1",
+      "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040533437&fileKind=0",
+      "locator": "Sheet 1!Y31, label M31, age row 12, unit row 13",
+      "originalQuestion": null,
+      "translatedQuestion": null,
+      "population": "Japan national LFS, both sexes",
+      "denominatorDefinition": "Population in published age stratum",
+      "numeratorDefinition": "Employees",
+      "dimensions": {
+        "age": "25～29歳",
+        "originalLabel": "雇用者",
+        "translatedLabel": "Employees"
+      },
+      "referencePeriod": "2026-10",
+      "fieldworkPeriod": null,
+      "frequency": null,
+      "aiScope": null,
+      "value": 570,
+      "unit": "万人",
+      "sampleSize": null,
+      "effectiveSampleSize": null,
+      "rawSuccessCount": null,
+      "weighted": true,
+      "reportedUncertainty": null,
+      "classification": "proxy",
+      "permittedUses": [
+        "Restricted contextual comparison only"
+      ],
+      "limitations": [
+        "Survey estimate in ten thousands, not a sample count. Overlapping totals and classes. October I-2 supplies separate 18–19 and 70+ and intervening components. No aggregation authorized. Resident and remote scope, qualifying family definition, revision status and 2026 cell precision remain unverified."
+      ]
+    },
+    {
+      "observationId": "O88",
+      "sourceId": "S47",
+      "datasetId": "D1",
+      "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040533437&fileKind=0",
+      "locator": "Sheet 1!Z31, label M31, age row 12, unit row 13",
+      "originalQuestion": null,
+      "translatedQuestion": null,
+      "population": "Japan national LFS, both sexes",
+      "denominatorDefinition": "Population in published age stratum",
+      "numeratorDefinition": "Employees",
+      "dimensions": {
+        "age": "30～34歳",
+        "originalLabel": "雇用者",
+        "translatedLabel": "Employees"
+      },
+      "referencePeriod": "2026-10",
+      "fieldworkPeriod": null,
+      "frequency": null,
+      "aiScope": null,
+      "value": 552,
+      "unit": "万人",
+      "sampleSize": null,
+      "effectiveSampleSize": null,
+      "rawSuccessCount": null,
+      "weighted": true,
+      "reportedUncertainty": null,
+      "classification": "proxy",
+      "permittedUses": [
+        "Restricted contextual comparison only"
+      ],
+      "limitations": [
+        "Survey estimate in ten thousands, not a sample count. Overlapping totals and classes. October I-2 supplies separate 18–19 and 70+ and intervening components. No aggregation authorized. Resident and remote scope, qualifying family definition, revision status and 2026 cell precision remain unverified."
+      ]
+    },
+    {
+      "observationId": "O89",
+      "sourceId": "S47",
+      "datasetId": "D1",
+      "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040533437&fileKind=0",
+      "locator": "Sheet 1!AB31, label M31, age row 12, unit row 13",
+      "originalQuestion": null,
+      "translatedQuestion": null,
+      "population": "Japan national LFS, both sexes",
+      "denominatorDefinition": "Population in published age stratum",
+      "numeratorDefinition": "Employees",
+      "dimensions": {
+        "age": "35～39歳",
+        "originalLabel": "雇用者",
+        "translatedLabel": "Employees"
+      },
+      "referencePeriod": "2026-10",
+      "fieldworkPeriod": null,
+      "frequency": null,
+      "aiScope": null,
+      "value": 540,
+      "unit": "万人",
+      "sampleSize": null,
+      "effectiveSampleSize": null,
+      "rawSuccessCount": null,
+      "weighted": true,
+      "reportedUncertainty": null,
+      "classification": "proxy",
+      "permittedUses": [
+        "Restricted contextual comparison only"
+      ],
+      "limitations": [
+        "Survey estimate in ten thousands, not a sample count. Overlapping totals and classes. October I-2 supplies separate 18–19 and 70+ and intervening components. No aggregation authorized. Resident and remote scope, qualifying family definition, revision status and 2026 cell precision remain unverified."
+      ]
+    },
+    {
+      "observationId": "O90",
+      "sourceId": "S47",
+      "datasetId": "D1",
+      "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040533437&fileKind=0",
+      "locator": "Sheet 1!AC31, label M31, age row 12, unit row 13",
+      "originalQuestion": null,
+      "translatedQuestion": null,
+      "population": "Japan national LFS, both sexes",
+      "denominatorDefinition": "Population in published age stratum",
+      "numeratorDefinition": "Employees",
+      "dimensions": {
+        "age": "40～44歳",
+        "originalLabel": "雇用者",
+        "translatedLabel": "Employees"
+      },
+      "referencePeriod": "2026-10",
+      "fieldworkPeriod": null,
+      "frequency": null,
+      "aiScope": null,
+      "value": 614,
+      "unit": "万人",
+      "sampleSize": null,
+      "effectiveSampleSize": null,
+      "rawSuccessCount": null,
+      "weighted": true,
+      "reportedUncertainty": null,
+      "classification": "proxy",
+      "permittedUses": [
+        "Restricted contextual comparison only"
+      ],
+      "limitations": [
+        "Survey estimate in ten thousands, not a sample count. Overlapping totals and classes. October I-2 supplies separate 18–19 and 70+ and intervening components. No aggregation authorized. Resident and remote scope, qualifying family definition, revision status and 2026 cell precision remain unverified."
+      ]
+    },
+    {
+      "observationId": "O91",
+      "sourceId": "S47",
+      "datasetId": "D1",
+      "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040533437&fileKind=0",
+      "locator": "Sheet 1!AE31, label M31, age row 12, unit row 13",
+      "originalQuestion": null,
+      "translatedQuestion": null,
+      "population": "Japan national LFS, both sexes",
+      "denominatorDefinition": "Population in published age stratum",
+      "numeratorDefinition": "Employees",
+      "dimensions": {
+        "age": "45～49歳",
+        "originalLabel": "雇用者",
+        "translatedLabel": "Employees"
+      },
+      "referencePeriod": "2026-10",
+      "fieldworkPeriod": null,
+      "frequency": null,
+      "aiScope": null,
+      "value": 674,
+      "unit": "万人",
+      "sampleSize": null,
+      "effectiveSampleSize": null,
+      "rawSuccessCount": null,
+      "weighted": true,
+      "reportedUncertainty": null,
+      "classification": "proxy",
+      "permittedUses": [
+        "Restricted contextual comparison only"
+      ],
+      "limitations": [
+        "Survey estimate in ten thousands, not a sample count. Overlapping totals and classes. October I-2 supplies separate 18–19 and 70+ and intervening components. No aggregation authorized. Resident and remote scope, qualifying family definition, revision status and 2026 cell precision remain unverified."
+      ]
+    },
+    {
+      "observationId": "O92",
+      "sourceId": "S47",
+      "datasetId": "D1",
+      "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040533437&fileKind=0",
+      "locator": "Sheet 1!AF31, label M31, age row 12, unit row 13",
+      "originalQuestion": null,
+      "translatedQuestion": null,
+      "population": "Japan national LFS, both sexes",
+      "denominatorDefinition": "Population in published age stratum",
+      "numeratorDefinition": "Employees",
+      "dimensions": {
+        "age": "50～54歳",
+        "originalLabel": "雇用者",
+        "translatedLabel": "Employees"
+      },
+      "referencePeriod": "2026-10",
+      "fieldworkPeriod": null,
+      "frequency": null,
+      "aiScope": null,
+      "value": 782,
+      "unit": "万人",
+      "sampleSize": null,
+      "effectiveSampleSize": null,
+      "rawSuccessCount": null,
+      "weighted": true,
+      "reportedUncertainty": null,
+      "classification": "proxy",
+      "permittedUses": [
+        "Restricted contextual comparison only"
+      ],
+      "limitations": [
+        "Survey estimate in ten thousands, not a sample count. Overlapping totals and classes. October I-2 supplies separate 18–19 and 70+ and intervening components. No aggregation authorized. Resident and remote scope, qualifying family definition, revision status and 2026 cell precision remain unverified."
+      ]
+    },
+    {
+      "observationId": "O93",
+      "sourceId": "S47",
+      "datasetId": "D1",
+      "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040533437&fileKind=0",
+      "locator": "Sheet 1!AH31, label M31, age row 12, unit row 13",
+      "originalQuestion": null,
+      "translatedQuestion": null,
+      "population": "Japan national LFS, both sexes",
+      "denominatorDefinition": "Population in published age stratum",
+      "numeratorDefinition": "Employees",
+      "dimensions": {
+        "age": "55～59歳",
+        "originalLabel": "雇用者",
+        "translatedLabel": "Employees"
+      },
+      "referencePeriod": "2026-10",
+      "fieldworkPeriod": null,
+      "frequency": null,
+      "aiScope": null,
+      "value": 713,
+      "unit": "万人",
+      "sampleSize": null,
+      "effectiveSampleSize": null,
+      "rawSuccessCount": null,
+      "weighted": true,
+      "reportedUncertainty": null,
+      "classification": "proxy",
+      "permittedUses": [
+        "Restricted contextual comparison only"
+      ],
+      "limitations": [
+        "Survey estimate in ten thousands, not a sample count. Overlapping totals and classes. October I-2 supplies separate 18–19 and 70+ and intervening components. No aggregation authorized. Resident and remote scope, qualifying family definition, revision status and 2026 cell precision remain unverified."
+      ]
+    },
+    {
+      "observationId": "O94",
+      "sourceId": "S47",
+      "datasetId": "D1",
+      "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040533437&fileKind=0",
+      "locator": "Sheet 1!AI31, label M31, age row 12, unit row 13",
+      "originalQuestion": null,
+      "translatedQuestion": null,
+      "population": "Japan national LFS, both sexes",
+      "denominatorDefinition": "Population in published age stratum",
+      "numeratorDefinition": "Employees",
+      "dimensions": {
+        "age": "60～64歳",
+        "originalLabel": "雇用者",
+        "translatedLabel": "Employees"
+      },
+      "referencePeriod": "2026-10",
+      "fieldworkPeriod": null,
+      "frequency": null,
+      "aiScope": null,
+      "value": 522,
+      "unit": "万人",
+      "sampleSize": null,
+      "effectiveSampleSize": null,
+      "rawSuccessCount": null,
+      "weighted": true,
+      "reportedUncertainty": null,
+      "classification": "proxy",
+      "permittedUses": [
+        "Restricted contextual comparison only"
+      ],
+      "limitations": [
+        "Survey estimate in ten thousands, not a sample count. Overlapping totals and classes. October I-2 supplies separate 18–19 and 70+ and intervening components. No aggregation authorized. Resident and remote scope, qualifying family definition, revision status and 2026 cell precision remain unverified."
+      ]
+    },
+    {
+      "observationId": "O95",
+      "sourceId": "S47",
+      "datasetId": "D1",
+      "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040533437&fileKind=0",
+      "locator": "Sheet 1!AK31, label M31, age row 12, unit row 13",
+      "originalQuestion": null,
+      "translatedQuestion": null,
+      "population": "Japan national LFS, both sexes",
+      "denominatorDefinition": "Population in published age stratum",
+      "numeratorDefinition": "Employees",
+      "dimensions": {
+        "age": "65～69歳",
+        "originalLabel": "雇用者",
+        "translatedLabel": "Employees"
+      },
+      "referencePeriod": "2026-10",
+      "fieldworkPeriod": null,
+      "frequency": null,
+      "aiScope": null,
+      "value": 338,
+      "unit": "万人",
+      "sampleSize": null,
+      "effectiveSampleSize": null,
+      "rawSuccessCount": null,
+      "weighted": true,
+      "reportedUncertainty": null,
+      "classification": "proxy",
+      "permittedUses": [
+        "Restricted contextual comparison only"
+      ],
+      "limitations": [
+        "Survey estimate in ten thousands, not a sample count. Overlapping totals and classes. October I-2 supplies separate 18–19 and 70+ and intervening components. No aggregation authorized. Resident and remote scope, qualifying family definition, revision status and 2026 cell precision remain unverified."
+      ]
+    },
+    {
+      "observationId": "O96",
+      "sourceId": "S47",
+      "datasetId": "D1",
+      "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040533437&fileKind=0",
+      "locator": "Sheet 1!AL31, label M31, age row 12, unit row 13",
+      "originalQuestion": null,
+      "translatedQuestion": null,
+      "population": "Japan national LFS, both sexes",
+      "denominatorDefinition": "Population in published age stratum",
+      "numeratorDefinition": "Employees",
+      "dimensions": {
+        "age": "70歳以上",
+        "originalLabel": "雇用者",
+        "translatedLabel": "Employees"
+      },
+      "referencePeriod": "2026-10",
+      "fieldworkPeriod": null,
+      "frequency": null,
+      "aiScope": null,
+      "value": 384,
+      "unit": "万人",
+      "sampleSize": null,
+      "effectiveSampleSize": null,
+      "rawSuccessCount": null,
+      "weighted": true,
+      "reportedUncertainty": null,
+      "classification": "proxy",
+      "permittedUses": [
+        "Restricted contextual comparison only"
+      ],
+      "limitations": [
+        "Survey estimate in ten thousands, not a sample count. Overlapping totals and classes. October I-2 supplies separate 18–19 and 70+ and intervening components. No aggregation authorized. Resident and remote scope, qualifying family definition, revision status and 2026 cell precision remain unverified."
+      ]
+    },
+    {
+      "observationId": "O97",
+      "sourceId": "S48",
+      "datasetId": "D2",
+      "url": "https://www.works-i.com/surveys/item/jpsed_tyousahyou2026.pdf#page=60",
+      "locator": "PDF p80 left Q105 option 1, p72 unit, p60 wording",
+      "originalQuestion": "あなたは、昨年12月についていた仕事において、生成AIをどのくらいの頻度で利用していましたか。",
+      "translatedQuestion": "How frequently did you use generative AI in your job last December?",
+      "population": "Japan JPSED 2026, survey ages 15+",
+      "denominatorDefinition": "Q105 published base N=35,044 including never users, raw subgroup count unverified",
+      "numeratorDefinition": "At least three times daily",
+      "dimensions": {
+        "age": null,
+        "originalLabel": "１日に３回以上利用していた",
+        "translatedLabel": "At least three times daily"
+      },
+      "referencePeriod": "2025-12",
+      "fieldworkPeriod": "2026-01-05/2026-01-30",
+      "frequency": "At least three times daily",
+      "aiScope": "GenAI",
+      "value": 4.9,
+      "unit": "%",
+      "sampleSize": null,
+      "effectiveSampleSize": null,
+      "rawSuccessCount": null,
+      "weighted": null,
+      "reportedUncertainty": null,
+      "classification": "proxy",
+      "permittedUses": [
+        "Restricted contextual comparison only"
+      ],
+      "limitations": [
+        "Q105 measures December 2025 work GenAI, with nonusers but no target age split or explicit once-weekly category. S32 Q6 is also GenAI. No verified 2026 all-model recurring work item with aligned age bases and precision.",
+        "Publication cutoff, routing, item weights and variance unverified. No conversion."
+      ]
+    },
+    {
+      "observationId": "O98",
+      "sourceId": "S48",
+      "datasetId": "D2",
+      "url": "https://www.works-i.com/surveys/item/jpsed_tyousahyou2026.pdf#page=60",
+      "locator": "PDF p80 left Q105 option 2, p72 unit, p60 wording",
+      "originalQuestion": "あなたは、昨年12月についていた仕事において、生成AIをどのくらいの頻度で利用していましたか。",
+      "translatedQuestion": "How frequently did you use generative AI in your job last December?",
+      "population": "Japan JPSED 2026, survey ages 15+",
+      "denominatorDefinition": "Q105 published base N=35,044 including never users, raw subgroup count unverified",
+      "numeratorDefinition": "About once or twice daily",
+      "dimensions": {
+        "age": null,
+        "originalLabel": "１日に１,２回程度利用していた",
+        "translatedLabel": "About once or twice daily"
+      },
+      "referencePeriod": "2025-12",
+      "fieldworkPeriod": "2026-01-05/2026-01-30",
+      "frequency": "About once or twice daily",
+      "aiScope": "GenAI",
+      "value": 4.0,
+      "unit": "%",
+      "sampleSize": null,
+      "effectiveSampleSize": null,
+      "rawSuccessCount": null,
+      "weighted": null,
+      "reportedUncertainty": null,
+      "classification": "proxy",
+      "permittedUses": [
+        "Restricted contextual comparison only"
+      ],
+      "limitations": [
+        "Q105 measures December 2025 work GenAI, with nonusers but no target age split or explicit once-weekly category. S32 Q6 is also GenAI. No verified 2026 all-model recurring work item with aligned age bases and precision.",
+        "Publication cutoff, routing, item weights and variance unverified. No conversion."
+      ]
+    },
+    {
+      "observationId": "O99",
+      "sourceId": "S48",
+      "datasetId": "D2",
+      "url": "https://www.works-i.com/surveys/item/jpsed_tyousahyou2026.pdf#page=60",
+      "locator": "PDF p80 left Q105 option 3, p72 unit, p60 wording",
+      "originalQuestion": "あなたは、昨年12月についていた仕事において、生成AIをどのくらいの頻度で利用していましたか。",
+      "translatedQuestion": "How frequently did you use generative AI in your job last December?",
+      "population": "Japan JPSED 2026, survey ages 15+",
+      "denominatorDefinition": "Q105 published base N=35,044 including never users, raw subgroup count unverified",
+      "numeratorDefinition": "Several times a week",
+      "dimensions": {
+        "age": null,
+        "originalLabel": "週に数回利用していた",
+        "translatedLabel": "Several times a week"
+      },
+      "referencePeriod": "2025-12",
+      "fieldworkPeriod": "2026-01-05/2026-01-30",
+      "frequency": "Several times a week",
+      "aiScope": "GenAI",
+      "value": 7.9,
+      "unit": "%",
+      "sampleSize": null,
+      "effectiveSampleSize": null,
+      "rawSuccessCount": null,
+      "weighted": null,
+      "reportedUncertainty": null,
+      "classification": "proxy",
+      "permittedUses": [
+        "Restricted contextual comparison only"
+      ],
+      "limitations": [
+        "Q105 measures December 2025 work GenAI, with nonusers but no target age split or explicit once-weekly category. S32 Q6 is also GenAI. No verified 2026 all-model recurring work item with aligned age bases and precision.",
+        "Publication cutoff, routing, item weights and variance unverified. No conversion."
+      ]
+    },
+    {
+      "observationId": "O100",
+      "sourceId": "S48",
+      "datasetId": "D2",
+      "url": "https://www.works-i.com/surveys/item/jpsed_tyousahyou2026.pdf#page=60",
+      "locator": "PDF p80 left Q105 option 4, p72 unit, p60 wording",
+      "originalQuestion": "あなたは、昨年12月についていた仕事において、生成AIをどのくらいの頻度で利用していましたか。",
+      "translatedQuestion": "How frequently did you use generative AI in your job last December?",
+      "population": "Japan JPSED 2026, survey ages 15+",
+      "denominatorDefinition": "Q105 published base N=35,044 including never users, raw subgroup count unverified",
+      "numeratorDefinition": "Several times a month",
+      "dimensions": {
+        "age": null,
+        "originalLabel": "月に数回利用していた",
+        "translatedLabel": "Several times a month"
+      },
+      "referencePeriod": "2025-12",
+      "fieldworkPeriod": "2026-01-05/2026-01-30",
+      "frequency": "Several times a month",
+      "aiScope": "GenAI",
+      "value": 6.9,
+      "unit": "%",
+      "sampleSize": null,
+      "effectiveSampleSize": null,
+      "rawSuccessCount": null,
+      "weighted": null,
+      "reportedUncertainty": null,
+      "classification": "proxy",
+      "permittedUses": [
+        "Restricted contextual comparison only"
+      ],
+      "limitations": [
+        "Q105 measures December 2025 work GenAI, with nonusers but no target age split or explicit once-weekly category. S32 Q6 is also GenAI. No verified 2026 all-model recurring work item with aligned age bases and precision.",
+        "Publication cutoff, routing, item weights and variance unverified. No conversion."
+      ]
+    },
+    {
+      "observationId": "O101",
+      "sourceId": "S48",
+      "datasetId": "D2",
+      "url": "https://www.works-i.com/surveys/item/jpsed_tyousahyou2026.pdf#page=60",
+      "locator": "PDF p80 left Q105 option 5, p72 unit, p60 wording",
+      "originalQuestion": "あなたは、昨年12月についていた仕事において、生成AIをどのくらいの頻度で利用していましたか。",
+      "translatedQuestion": "How frequently did you use generative AI in your job last December?",
+      "population": "Japan JPSED 2026, survey ages 15+",
+      "denominatorDefinition": "Q105 published base N=35,044 including never users, raw subgroup count unverified",
+      "numeratorDefinition": "Hardly ever",
+      "dimensions": {
+        "age": null,
+        "originalLabel": "ほとんど利用していなかった",
+        "translatedLabel": "Hardly ever"
+      },
+      "referencePeriod": "2025-12",
+      "fieldworkPeriod": "2026-01-05/2026-01-30",
+      "frequency": "Hardly ever",
+      "aiScope": "GenAI",
+      "value": 11.6,
+      "unit": "%",
+      "sampleSize": null,
+      "effectiveSampleSize": null,
+      "rawSuccessCount": null,
+      "weighted": null,
+      "reportedUncertainty": null,
+      "classification": "proxy",
+      "permittedUses": [
+        "Restricted contextual comparison only"
+      ],
+      "limitations": [
+        "Q105 measures December 2025 work GenAI, with nonusers but no target age split or explicit once-weekly category. S32 Q6 is also GenAI. No verified 2026 all-model recurring work item with aligned age bases and precision.",
+        "Publication cutoff, routing, item weights and variance unverified. No conversion."
+      ]
+    },
+    {
+      "observationId": "O102",
+      "sourceId": "S48",
+      "datasetId": "D2",
+      "url": "https://www.works-i.com/surveys/item/jpsed_tyousahyou2026.pdf#page=60",
+      "locator": "PDF p80 left Q105 option 6, p72 unit, p60 wording",
+      "originalQuestion": "あなたは、昨年12月についていた仕事において、生成AIをどのくらいの頻度で利用していましたか。",
+      "translatedQuestion": "How frequently did you use generative AI in your job last December?",
+      "population": "Japan JPSED 2026, survey ages 15+",
+      "denominatorDefinition": "Q105 published base N=35,044 including never users, raw subgroup count unverified",
+      "numeratorDefinition": "Never",
+      "dimensions": {
+        "age": null,
+        "originalLabel": "まったく利用していなかった",
+        "translatedLabel": "Never"
+      },
+      "referencePeriod": "2025-12",
+      "fieldworkPeriod": "2026-01-05/2026-01-30",
+      "frequency": "Never",
+      "aiScope": "GenAI",
+      "value": 64.7,
+      "unit": "%",
+      "sampleSize": null,
+      "effectiveSampleSize": null,
+      "rawSuccessCount": null,
+      "weighted": null,
+      "reportedUncertainty": null,
+      "classification": "proxy",
+      "permittedUses": [
+        "Restricted contextual comparison only"
+      ],
+      "limitations": [
+        "Q105 measures December 2025 work GenAI, with nonusers but no target age split or explicit once-weekly category. S32 Q6 is also GenAI. No verified 2026 all-model recurring work item with aligned age bases and precision.",
+        "Publication cutoff, routing, item weights and variance unverified. No conversion."
+      ]
+    }
+  ],
+  "coverageGaps": [
+    {
+      "gapId": "G001",
+      "datasetId": "D1",
+      "affectedAgeGroups": [
+        "18-29",
+        "30-39",
+        "40-49",
+        "50-59",
+        "60-69",
+        "70+"
+      ],
+      "gapType": "missing_data",
+      "priority": "high",
+      "requiredEvidence": {
+        "population": "All employed Japan residents aged 18+ including remote, self-employed and qualifying unpaid family workers",
+        "frequency": null,
+        "usageContext": null,
+        "description": "Official 2026 employed counts with age 18 boundary, employment classes, aligned dates, design precision and revisions"
+      },
+      "reason": "October I-2 supplies separate 18–19 and 70+ and intervening components. No aggregation authorized. Resident and remote scope, qualifying family definition, revision status and 2026 cell precision remain unverified.",
+      "sourceIds": [
+        "S2",
+        "S44",
+        "S24",
+        "S17",
+        "S46",
+        "S47",
+        "S49",
+        "S50"
+      ],
+      "observationIds": [
+        "O1",
+        "O2",
+        "O42",
+        "O43",
+        "O44",
+        "O45",
+        "O46",
+        "O47",
+        "O48",
+        "O49",
+        "O50",
+        "O51",
+        "O52",
+        "O53",
+        "O54",
+        "O55",
+        "O56",
+        "O57",
+        "O58",
+        "O59",
+        "O60",
+        "O61",
+        "O62",
+        "O63",
+        "O64",
+        "O65",
+        "O66",
+        "O67",
+        "O68",
+        "O69",
+        "O70",
+        "O71",
+        "O72",
+        "O73",
+        "O74",
+        "O75",
+        "O76",
+        "O77",
+        "O78",
+        "O79",
+        "O80",
+        "O81",
+        "O82",
+        "O83",
+        "O84",
+        "O85",
+        "O86",
+        "O87",
+        "O88",
+        "O89",
+        "O90",
+        "O91",
+        "O92",
+        "O93",
+        "O94",
+        "O95",
+        "O96"
+      ],
+      "resolutionStatus": "open"
+    },
+    {
+      "gapId": "G002",
+      "datasetId": "D2",
+      "affectedAgeGroups": [
+        "18-29",
+        "30-39",
+        "40-49",
+        "50-59",
+        "60-69",
+        "70+"
+      ],
+      "gapType": "incompatible_metric",
+      "priority": "high",
+      "requiredEvidence": {
+        "population": "All employed Japan residents aged 18+ including remote, self-employed and qualifying unpaid family workers",
+        "frequency": "Recurring at least weekly",
+        "usageContext": "Active professional use",
+        "description": "Weighted person-level any-model work frequency by age including nonusers, recall, separate daily and GenAI, cell sizes, variance and overlap identifiers"
+      },
+      "reason": "Q105 measures December 2025 work GenAI, with nonusers but no target age split or explicit once-weekly category. S32 Q6 is also GenAI. No verified 2026 all-model recurring work item with aligned age bases and precision.",
+      "sourceIds": [
+        "S11",
+        "S32",
+        "S16",
+        "S15",
+        "S18",
+        "S36",
+        "S23",
+        "S12",
+        "S13",
+        "S25",
+        "S26",
+        "S27",
+        "S38",
+        "S39",
+        "S45",
+        "S33",
+        "S43",
+        "S48",
+        "S51"
+      ],
+      "observationIds": [
+        "O21",
+        "O22",
+        "O23",
+        "O24",
+        "O25",
+        "O26",
+        "O27",
+        "O28",
+        "O29",
+        "O30",
+        "O31",
+        "O32",
+        "O33",
+        "O34",
+        "O35",
+        "O36",
+        "O37",
+        "O38",
+        "O39",
+        "O40",
+        "O41",
+        "O97",
+        "O98",
+        "O99",
+        "O100",
+        "O101",
+        "O102"
+      ],
+      "resolutionStatus": "open"
+    },
+    {
+      "gapId": "G003",
+      "datasetId": "D3",
+      "affectedAgeGroups": [
+        "18-29",
+        "30-39",
+        "40-49",
+        "50-59",
+        "60-69",
+        "70+"
+      ],
+      "gapType": "incompatible_age",
+      "priority": "low",
+      "requiredEvidence": {
+        "population": "Japan residents aged 18+",
+        "frequency": null,
+        "usageContext": null,
+        "description": "Optional aligned resident totals by single year with revision basis"
+      },
+      "reason": "November five-year strata only. Ages 15-19 cross the adult boundary. No aggregation performed.",
+      "sourceIds": [
+        "S14",
+        "S34",
+        "S35"
+      ],
+      "observationIds": [
+        "O3",
+        "O4",
+        "O5",
+        "O6",
+        "O7",
+        "O8",
+        "O9",
+        "O10",
+        "O11",
+        "O12",
+        "O13",
+        "O14",
+        "O15",
+        "O16",
+        "O17",
+        "O18",
+        "O19",
+        "O20"
+      ],
+      "resolutionStatus": "open"
+    }
+  ],
+  "rediscoveryRequests": [
+    {
+      "requestId": "Q001",
+      "gapIds": [
+        "G001"
+      ],
+      "suggestedSearchQueries": [
+        {
+          "language": "ja",
+          "query": "労働力調査 2026 就業者 各歳 18歳 従業上の地位"
+        }
+      ],
+      "requestedEvidence": "Official 2026 employed counts with age 18 boundary, employment classes, aligned dates, design precision and revisions"
+    },
+    {
+      "requestId": "Q002",
+      "gapIds": [
+        "G002"
+      ],
+      "suggestedSearchQueries": [
+        {
+          "language": "ja",
+          "query": "2026 就業者 AI 業務利用 週1回以上 年齢別 未利用者 調査票"
+        }
+      ],
+      "requestedEvidence": "Weighted person-level any-model work frequency by age including nonusers, recall, separate daily and GenAI, cell sizes, variance and overlap identifiers"
+    },
+    {
+      "requestId": "Q003",
+      "gapIds": [
+        "G003"
+      ],
+      "suggestedSearchQueries": [
+        {
+          "language": "ja",
+          "query": "人口推計 2026 各歳 18歳 総人口"
+        }
+      ],
+      "requestedEvidence": "Optional aligned resident totals by single year with revision basis"
+    }
+  ]
+}

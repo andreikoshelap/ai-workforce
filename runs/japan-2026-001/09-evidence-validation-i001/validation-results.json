@@ -1,0 +1,10 @@
+{
+  "localChecks": "passed",
+  "formalSchemaValidation": false,
+  "preservedAssessments": 24,
+  "preservedObservations": 41,
+  "verifiedLineage": 102,
+  "coverageCells": 18,
+  "exactGapProjection": true,
+  "unchangedDeferredGap": true
+}

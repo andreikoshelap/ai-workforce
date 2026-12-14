@@ -1,0 +1,57 @@
+{
+  "approvalId": "japan-2026-001-plan-approval-001",
+  "researchId": "japan-ai-adoption-2026",
+  "runId": "japan-2026-001",
+  "stage": "research-plan-approval",
+  "approvalDate": "2026-12-14",
+  "approvedBy": {
+    "type": "human",
+    "name": "Andrei Koshelap",
+    "channel": "ChatGPT"
+  },
+  "approvalStatement": "Я окончательно утверждаю Research Plan Revision 1 с SHA-256 aaed370822334e9379597557e1c7b0a9b0eedad0e8623c894d4a5e993f10b3f2 и разрешаю переход к Source Discovery. Подготовь approval.json.",
+  "status": "approved",
+  "planApproved": true,
+  "discoveryAuthorized": true,
+  "authorizedNextStage": "source-discovery",
+  "approvedPlan": {
+    "revision": 1,
+    "attempt": 2,
+    "path": "runs/japan-2026-001/04-revision-i001-a002/research-plan.json",
+    "sha256": "aaed370822334e9379597557e1c7b0a9b0eedad0e8623c894d4a5e993f10b3f2"
+  },
+  "review": {
+    "experimentId": "004",
+    "path": "runs/japan-2026-001/05-re-review-i001/research-plan-review.json",
+    "sha256": "a93f0f14d3ded9e220f02580a1ae58aa26aec4fd19a025f56c831bfcaf1b3c79",
+    "recommendation": "approve",
+    "resolvedFindings": [
+      "R01",
+      "R02",
+      "R03",
+      "R04",
+      "R05",
+      "R06"
+    ],
+    "openFindings": 0
+  },
+  "inputManifest": {
+    "path": "runs/japan-2026-001/05-re-review-i001/inputs/manifest.json",
+    "sha256": "3a6c88957c27c351f2a3fd851e8ba8d5e2e06a7ef64ff4e8daa8bcda76f28a9f"
+  },
+  "revisionPolicy": {
+    "maxRevisionCycles": 3,
+    "onBudgetExhausted": "escalate_to_human",
+    "completedRevisions": 1,
+    "remainingRevisionCycles": 2,
+    "requireHumanApproval": true
+  },
+  "limitations": [
+    "Authorization is limited to Source Discovery; no estimation or later-stage authorization is granted.",
+    "Formal JSON Schema validation has not been performed.",
+    "Source availability and empirical identifiability remain unverified.",
+    "Original reviewer linkage is human-attested and hash-checked.",
+    "Approval date recorded without an exact message timestamp."
+  ],
+  "preflightRequired": true
+}

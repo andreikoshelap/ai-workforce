@@ -1,0 +1,669 @@
+{
+  "researchId": "japan-ai-adoption-2026",
+  "sources": [
+    {
+      "sourceId": "S2",
+      "datasetIds": [
+        "D1"
+      ],
+      "title": "労働力調査(基本集計)2026年(令和8年)10月分",
+      "publisher": "Statistics Bureau of Japan",
+      "url": "https://www.stat.go.jp/data/roudou/sokuhou/tsuki/pdf/gaiyou.pdf#page=24",
+      "primarySourceUrl": null,
+      "language": "ja",
+      "publicationDate": "2026-12-01",
+      "fieldworkPeriod": null,
+      "referencePeriod": "2026-10",
+      "accessStatus": "accessible",
+      "sourceType": "official statistics",
+      "candidateRelevance": "Monthly Labour Force Survey basic results, release L88-101 and summary p1. Rolling URL changed from September search to October open. Broad working ages alone insufficient.",
+      "potentialDuplicateGroup": "LFS-Oct",
+      "retrievedArtifactRef": "sources/op2.json"
+    },
+    {
+      "sourceId": "S44",
+      "datasetIds": [
+        "D1"
+      ],
+      "title": "統計局ホームページ/労働力調査（基本集計）月次結果",
+      "publisher": "Statistics Bureau of Japan",
+      "url": "https://www.stat.go.jp/data/roudou/sokuhou/tsuki/index.html",
+      "primarySourceUrl": null,
+      "language": "ja",
+      "publicationDate": "2026-12-01",
+      "fieldworkPeriod": null,
+      "referencePeriod": "2026-10",
+      "accessStatus": "accessible",
+      "sourceType": "official statistics",
+      "candidateRelevance": "Monthly Labour Force Survey basic results, release L88-101 and summary p1. Rolling URL changed from September search to October open. Broad working ages alone insufficient.",
+      "potentialDuplicateGroup": "LFS-Oct",
+      "retrievedArtifactRef": "sources/op44.json"
+    },
+    {
+      "sourceId": "S24",
+      "datasetIds": [
+        "D1"
+      ],
+      "title": "労働力調査(詳細集計)2026年(令和8年)7～9月期平均",
+      "publisher": "Statistics Bureau of Japan",
+      "url": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=2&statInfId=000040525811#page=7",
+      "primarySourceUrl": null,
+      "language": "ja",
+      "publicationDate": "2026-11-10",
+      "fieldworkPeriod": null,
+      "referencePeriod": "2026-Q3",
+      "accessStatus": "accessible",
+      "sourceType": "official statistics",
+      "candidateRelevance": "Detailed quarterly Labour Force Survey p1 and catalogue lead. Check employment class by age and panel overlap with monthly series. Date from PDF, catalogue inaccessible.",
+      "potentialDuplicateGroup": "LFS-Q3",
+      "retrievedArtifactRef": "sources/op24.json"
+    },
+    {
+      "sourceId": "S17",
+      "datasetIds": [
+        "D1"
+      ],
+      "title": "調査一覧",
+      "publisher": "Statistics Bureau of Japan",
+      "url": "https://www.e-stat.go.jp/en/stat-search/files?cycle=2&layout=datalist&month=23070900&page=1&result_back=1&result_page=1&tclass1=000001226584&tclass2=000001226627&tclass3val=0&toukei=00200531&tstat=000001226583&year=20260",
+      "primarySourceUrl": null,
+      "language": "en",
+      "publicationDate": null,
+      "fieldworkPeriod": null,
+      "referencePeriod": "2026-Q3",
+      "accessStatus": "inaccessible",
+      "sourceType": "official statistics",
+      "candidateRelevance": "Detailed quarterly Labour Force Survey p1 and catalogue lead. Check employment class by age and panel overlap with monthly series. Date from PDF, catalogue inaccessible.",
+      "potentialDuplicateGroup": "LFS-Q3",
+      "retrievedArtifactRef": null
+    },
+    {
+      "sourceId": "S14",
+      "datasetIds": [
+        "D3"
+      ],
+      "title": "2026年（令和８年）11月報",
+      "publisher": "Statistics Bureau of Japan",
+      "url": "https://www.stat.go.jp/data/jinsui/pdf/202611.pdf#page=1",
+      "primarySourceUrl": null,
+      "language": "ja",
+      "publicationDate": "2026-11-20",
+      "fieldworkPeriod": null,
+      "referencePeriod": "2026-11-01 provisional / 2026-06-01 final",
+      "accessStatus": "accessible",
+      "sourceType": "official statistics",
+      "candidateRelevance": "November bulletin p1, total residents by five-year age group. Consistency only.",
+      "potentialDuplicateGroup": "Population estimates",
+      "retrievedArtifactRef": "sources/op14.json"
+    },
+    {
+      "sourceId": "S34",
+      "datasetIds": [
+        "D3"
+      ],
+      "title": "2026年（令和８年）11月報 別冊",
+      "publisher": "Statistics Bureau of Japan",
+      "url": "https://www.stat.go.jp/data/jinsui/pdf/202510-202605.pdf#page=6",
+      "primarySourceUrl": null,
+      "language": "ja",
+      "publicationDate": "2026-11",
+      "fieldworkPeriod": null,
+      "referencePeriod": "2025-10 to 2026-05",
+      "accessStatus": "accessible",
+      "sourceType": "official statistics",
+      "candidateRelevance": "November supplement p1, census rebasing of older months by five-year groups. Check revisions before comparisons.",
+      "potentialDuplicateGroup": "Population estimates",
+      "retrievedArtifactRef": "sources/op34.json"
+    },
+    {
+      "sourceId": "S35",
+      "datasetIds": [
+        "D3"
+      ],
+      "title": "Population Estimates Population Estimates by Age (Five-Year Groups) and Sex - April 1, 2026 (Final estimates based on the 2020 Population Census), September 1, 2026(Provisional estimates) | File | Browse Statistics | 政府統計の総合窓口",
+      "publisher": "Statistics Bureau of Japan",
+      "url": "https://www.e-stat.go.jp/en/stat-search/files?stat_infid=000040501636",
+      "primarySourceUrl": null,
+      "language": "en",
+      "publicationDate": "2026-09-24",
+      "fieldworkPeriod": null,
+      "referencePeriod": "2026-04-01 final / 2026-09-01 provisional",
+      "accessStatus": "accessible",
+      "sourceType": "official statistics",
+      "candidateRelevance": "Table metadata L308-316. Older census base for April, overlaps revisions.",
+      "potentialDuplicateGroup": "Population estimates",
+      "retrievedArtifactRef": "sources/op35.json"
+    },
+    {
+      "sourceId": "S11",
+      "datasetIds": [
+        "D2"
+      ],
+      "title": "第5回デジタル経済・社会に関する就業者実態調査（速報）｜NIRA総合研究開発機構",
+      "publisher": "NIRA / Keio",
+      "url": "https://www.nira.or.jp/paper/research-report/2026/162611.html",
+      "primarySourceUrl": null,
+      "language": "ja",
+      "publicationDate": "2026-11-26",
+      "fieldworkPeriod": "2026-08-29/2026-10-05",
+      "referencePeriod": null,
+      "accessStatus": "accessible",
+      "sourceType": "survey publication",
+      "candidateRelevance": "Wave 5 worker survey, PDF pp1-2 section 4 points to generative AI. Returning respondents. Frequency table unresolved, deeper open failed.",
+      "potentialDuplicateGroup": "NIRA panel",
+      "retrievedArtifactRef": "sources/op11.json"
+    },
+    {
+      "sourceId": "S32",
+      "datasetIds": [
+        "D2"
+      ],
+      "title": "第 5 回デジタル経済・社会に関する就業者実態調査（速報）",
+      "publisher": "NIRA / Keio",
+      "url": "https://www.nira.or.jp/paper/8f732c90eee5dc9a3b48239eefaa33c35119e648.pdf#page=48",
+      "primarySourceUrl": null,
+      "language": "ja",
+      "publicationDate": "2026-11-26",
+      "fieldworkPeriod": "2026-08-29/2026-10-05",
+      "referencePeriod": null,
+      "accessStatus": "accessible",
+      "sourceType": "survey publication",
+      "candidateRelevance": "Wave 5 worker survey, PDF pp1-2 section 4 points to generative AI. Returning respondents. Frequency table unresolved, deeper open failed.",
+      "potentialDuplicateGroup": "NIRA panel",
+      "retrievedArtifactRef": "sources/op32.json"
+    },
+    {
+      "sourceId": "S16",
+      "datasetIds": [
+        "D2"
+      ],
+      "title": "第4回デジタル経済・社会に関する就業者実態調査（速報）｜NIRA総合研究開発機構",
+      "publisher": "NIRA / Keio",
+      "url": "https://www.nira.or.jp/paper/research-report/2026/032605.html",
+      "primarySourceUrl": null,
+      "language": "ja",
+      "publicationDate": "2026-05-01",
+      "fieldworkPeriod": "2026-02-08/2026-03-23",
+      "referencePeriod": null,
+      "accessStatus": "accessible",
+      "sourceType": "survey publication",
+      "candidateRelevance": "Wave 4 worker panel L197, prior participants only. Check AI frequency items and overlap.",
+      "potentialDuplicateGroup": "NIRA panel",
+      "retrievedArtifactRef": "sources/op16.json"
+    },
+    {
+      "sourceId": "S15",
+      "datasetIds": [
+        "D2"
+      ],
+      "title": "AI環境における人材とマネジメントに関する定量調査 - パーソル総合研究所",
+      "publisher": "PERSOL Research and Consulting",
+      "url": "https://rc.persol-group.co.jp/thinktank/data/ai-management/",
+      "primarySourceUrl": null,
+      "language": "ja",
+      "publicationDate": "2026-07-22",
+      "fieldworkPeriod": "2026-04-22/2026-05-07",
+      "referencePeriod": null,
+      "accessStatus": "accessible",
+      "sourceType": "survey publication",
+      "candidateRelevance": "AI management survey L30-44,84. Internet panel with returning October participants and new recruits. Weekly generative work categories for regular employees, four-plus days cannot establish daily.",
+      "potentialDuplicateGroup": "PERSOL panel",
+      "retrievedArtifactRef": "sources/op15.json"
+    },
+    {
+      "sourceId": "S18",
+      "datasetIds": [
+        "D2"
+      ],
+      "title": "生成AIとはたらき方に関する実態調査 - パーソル総合研究所",
+      "publisher": "PERSOL Research and Consulting",
+      "url": "https://rc.persol-group.co.jp/thinktank/data/generative-ai/",
+      "primarySourceUrl": null,
+      "language": "ja",
+      "publicationDate": "2026-02-03",
+      "fieldworkPeriod": "2025-10-24/2025-10-28",
+      "referencePeriod": null,
+      "accessStatus": "accessible",
+      "sourceType": "survey publication",
+      "candidateRelevance": "Generative AI and work, PDF pp3-4. Online quota screening, weekly work categories, earlier wave only. Check subgroup weights.",
+      "potentialDuplicateGroup": "PERSOL panel",
+      "retrievedArtifactRef": "sources/op18.json"
+    },
+    {
+      "sourceId": "S36",
+      "datasetIds": [
+        "D2"
+      ],
+      "title": "生成AIとはたらき方に関する実態調査",
+      "publisher": "PERSOL Research and Consulting",
+      "url": "https://rc.persol-group.co.jp/wp-content/uploads/thinktank/data/generative-ai.pdf#page=24",
+      "primarySourceUrl": null,
+      "language": "ja",
+      "publicationDate": "2026-02-03",
+      "fieldworkPeriod": "2025-10-24/2025-10-28",
+      "referencePeriod": null,
+      "accessStatus": "accessible",
+      "sourceType": "survey publication",
+      "candidateRelevance": "Generative AI and work, PDF pp3-4. Online quota screening, weekly work categories, earlier wave only. Check subgroup weights.",
+      "potentialDuplicateGroup": "PERSOL panel",
+      "retrievedArtifactRef": "sources/op36.json"
+    },
+    {
+      "sourceId": "S23",
+      "datasetIds": [
+        "D2"
+      ],
+      "title": "Innovation Nippon「生成AIと日本2026」 - 国際大学グローバル・コミュニケーション・センター",
+      "publisher": "IUJ GLOCOM",
+      "url": "https://www.glocom.ac.jp/activities/project/11634",
+      "primarySourceUrl": null,
+      "language": "ja",
+      "publicationDate": "2026-04-10",
+      "fieldworkPeriod": null,
+      "referencePeriod": null,
+      "accessStatus": "accessible",
+      "sourceType": "survey publication",
+      "candidateRelevance": "Generative AI and Japan project L96-102. Date of landing page. Project duration is not fieldwork. Full report open failed. Worker base unknown.",
+      "potentialDuplicateGroup": "Innovation Nippon 2026",
+      "retrievedArtifactRef": "sources/op23.json"
+    },
+    {
+      "sourceId": "S12",
+      "datasetIds": [
+        "D2"
+      ],
+      "title": "「Innovation Nippon 生成 AI と日本 2026」報告書",
+      "publisher": "IUJ GLOCOM",
+      "url": "https://www.glocom.ac.jp/wp-content/uploads/2026/04/InnovationNippon2026_report_full.pdf#page=156",
+      "primarySourceUrl": null,
+      "language": "ja",
+      "publicationDate": null,
+      "fieldworkPeriod": null,
+      "referencePeriod": null,
+      "accessStatus": "inaccessible",
+      "sourceType": "survey publication",
+      "candidateRelevance": "Generative AI and Japan project L96-102. Date of landing page. Project duration is not fieldwork. Full report open failed. Worker base unknown.",
+      "potentialDuplicateGroup": "Innovation Nippon 2026",
+      "retrievedArtifactRef": null
+    },
+    {
+      "sourceId": "S13",
+      "datasetIds": [
+        "D2"
+      ],
+      "title": "日本における生成AI利用を進めるために  【調査報告書】",
+      "publisher": "IUJ GLOCOM",
+      "url": "https://www.glocom.ac.jp/wp-content/uploads/2026/01/GLOCOM%E5%A0%B1%E5%91%8A%E6%9B%B8_%E6%97%A5%E6%9C%AC%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E7%94%9F%E6%88%90AI%E5%88%A9%E7%94%A8%E3%82%92%E9%80%B2%E3%82%81%E3%82%8B%E3%81%9F%E3%82%81%E3%81%AB_v1.1.pdf#page=21",
+      "primarySourceUrl": null,
+      "language": "ja",
+      "publicationDate": null,
+      "fieldworkPeriod": null,
+      "referencePeriod": null,
+      "accessStatus": "inaccessible",
+      "sourceType": "survey publication",
+      "candidateRelevance": "Promoting generative AI use in Japan. Search lead only, date and sample unresolved. Exclude pending cutoff check.",
+      "potentialDuplicateGroup": null,
+      "retrievedArtifactRef": null
+    },
+    {
+      "sourceId": "S25",
+      "datasetIds": [
+        "D2"
+      ],
+      "title": "ビジネスにおけるAI活用状況に関する調査",
+      "publisher": "MMD Institute",
+      "url": "https://mmdlabo.jp/investigation/detail_2540.html",
+      "primarySourceUrl": null,
+      "language": "ja",
+      "publicationDate": "2026-06-17",
+      "fieldworkPeriod": "2026-05-29/2026-06-04",
+      "referencePeriod": null,
+      "accessStatus": "accessible",
+      "sourceType": "survey publication",
+      "candidateRelevance": "Business AI survey L94. Ages 18-69, main sample selected on generative work use. Missing non-users.",
+      "potentialDuplicateGroup": null,
+      "retrievedArtifactRef": "sources/op25.json"
+    },
+    {
+      "sourceId": "S26",
+      "datasetIds": [
+        "D2"
+      ],
+      "title": "パソナマスターズ 『2026年度 ミドル・シニア人材の生成AI利用実態アンケート』 ～生成AIの利用経験、60代77.1％・70代61.4％　シニア世代に広がる生成AI利用～ | パソナグループニュース | パソナグループ",
+      "publisher": "Pasona Masters",
+      "url": "https://www.pasonagroup.co.jp/news/index112.html?dispmid=798&itemid=5881",
+      "primarySourceUrl": null,
+      "language": "ja",
+      "publicationDate": "2026-10-14",
+      "fieldworkPeriod": "2026-05-28/2026-06-10",
+      "referencePeriod": null,
+      "accessStatus": "accessible",
+      "sourceType": "survey publication",
+      "candidateRelevance": "Senior registrant survey L49-81. Experience including people in their seventies, selected frame and no matching recurring work denominator.",
+      "potentialDuplicateGroup": null,
+      "retrievedArtifactRef": "sources/op26.json"
+    },
+    {
+      "sourceId": "S27",
+      "datasetIds": [
+        "D2"
+      ],
+      "title": "Artificial Intelligence and the Labour Market in Japan (EN)",
+      "publisher": "OECD",
+      "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2025/11/artificial-intelligence-and-the-labour-market-in-japan_a67a343c/b825563e-en.pdf#page=21",
+      "primarySourceUrl": null,
+      "language": "en",
+      "publicationDate": "2025",
+      "fieldworkPeriod": null,
+      "referencePeriod": null,
+      "accessStatus": "accessible",
+      "sourceType": "secondary synthesis",
+      "candidateRelevance": "Japan labour market review pp4-6. Earlier context, traced JILPT as possible underlying publisher. Sample identity unconfirmed.",
+      "potentialDuplicateGroup": "Possible JILPT linkage",
+      "retrievedArtifactRef": "sources/op27.json"
+    },
+    {
+      "sourceId": "S38",
+      "datasetIds": [
+        "D2"
+      ],
+      "title": "調査シリーズNo.256「ＡＩの職場導入による働き方への影響等に関する調査（労働者Webアンケート）結果」｜労働政策研究・研修機構（JILPT）",
+      "publisher": "JILPT",
+      "url": "https://www.jil.go.jp/institute/research/2025/256.html",
+      "primarySourceUrl": null,
+      "language": "ja",
+      "publicationDate": "2025-05-23",
+      "fieldworkPeriod": "2024-05-27/2024-06-27",
+      "referencePeriod": null,
+      "accessStatus": "accessible",
+      "sourceType": "survey publication",
+      "candidateRelevance": "Workplace AI employee web survey No.256 L47. Stratified quotas, earlier employee proxy. Check linkage to OECD before reuse.",
+      "potentialDuplicateGroup": "JILPT 256",
+      "retrievedArtifactRef": "sources/op38.json"
+    },
+    {
+      "sourceId": "S39",
+      "datasetIds": [
+        "D2"
+      ],
+      "title": "調査シリーズNo.256『ＡＩの職場導入による働き方への影響等に関する調査（労働者Webアンケート）結果』｜労働政策研究・研修機構（JILPT）",
+      "publisher": "JILPT",
+      "url": "https://www.jil.go.jp/institute/research/2025/documents/0256.pdf#page=360",
+      "primarySourceUrl": null,
+      "language": "ja",
+      "publicationDate": null,
+      "fieldworkPeriod": "2024-05-27/2024-06-27",
+      "referencePeriod": null,
+      "accessStatus": "inaccessible",
+      "sourceType": "survey publication",
+      "candidateRelevance": "Workplace AI employee web survey No.256 L47. Stratified quotas, earlier employee proxy. Check linkage to OECD before reuse.",
+      "potentialDuplicateGroup": "JILPT 256",
+      "retrievedArtifactRef": null
+    },
+    {
+      "sourceId": "S45",
+      "datasetIds": [
+        "D2"
+      ],
+      "title": "調査シリーズNo.256【本文】『ＡＩの職場導入による働き方への影響等に関する調査（労働者Webアンケート）結果』｜労働政策研究・研修機構（JILPT）",
+      "publisher": "JILPT",
+      "url": "https://www.jil.go.jp/institute/research/2025/documents/0256_01.pdf#page=28",
+      "primarySourceUrl": null,
+      "language": "ja",
+      "publicationDate": "2025-05-23",
+      "fieldworkPeriod": "2024-05-27/2024-06-27",
+      "referencePeriod": null,
+      "accessStatus": "accessible",
+      "sourceType": "survey publication",
+      "candidateRelevance": "Workplace AI employee web survey No.256 L47. Stratified quotas, earlier employee proxy. Check linkage to OECD before reuse.",
+      "potentialDuplicateGroup": "JILPT 256",
+      "retrievedArtifactRef": "sources/op45.json"
+    },
+    {
+      "sourceId": "S33",
+      "datasetIds": [
+        "D2"
+      ],
+      "title": "調査シリーズNo.272『労働者の働き方の現状と意識の変化に関する調査（企業調査・労働者調査）』｜労働政策研究・研修機構（JILPT）",
+      "publisher": "JILPT",
+      "url": "https://www.jil.go.jp/institute/research/2026/documents/0272.pdf#page=191",
+      "primarySourceUrl": null,
+      "language": "ja",
+      "publicationDate": "2026-12-02",
+      "fieldworkPeriod": "2026-03-17/2026-04-17",
+      "referencePeriod": "end February 2026",
+      "accessStatus": "accessible",
+      "sourceType": "survey publication",
+      "candidateRelevance": "Work attitudes No.272 L50-78. Firms with at least 30 staff and regular employees. Workplace adoption cannot establish person frequency.",
+      "potentialDuplicateGroup": "JILPT 272",
+      "retrievedArtifactRef": "sources/op33.json"
+    },
+    {
+      "sourceId": "S43",
+      "datasetIds": [
+        "D2"
+      ],
+      "title": "調査シリーズNo.272「労働者の働き方の現状と意識の変化に関する調査（企業調査・労働者調査）」｜労働政策研究・研修機構（JILPT）",
+      "publisher": "JILPT",
+      "url": "https://www.jil.go.jp/institute/research/2026/272.html",
+      "primarySourceUrl": null,
+      "language": "ja",
+      "publicationDate": "2026-12-02",
+      "fieldworkPeriod": "2026-03-17/2026-04-17",
+      "referencePeriod": "end February 2026",
+      "accessStatus": "accessible",
+      "sourceType": "survey publication",
+      "candidateRelevance": "Work attitudes No.272 L50-78. Firms with at least 30 staff and regular employees. Workplace adoption cannot establish person frequency.",
+      "potentialDuplicateGroup": "JILPT 272",
+      "retrievedArtifactRef": "sources/op43.json"
+    },
+    {
+      "sourceId": "S46",
+      "datasetIds": [
+        "D1"
+      ],
+      "title": "調査一覧",
+      "publisher": "Statistics Bureau of Japan",
+      "url": "https://www.e-stat.go.jp/stat-search/files?cycle=2&layout=datalist&month=23070900&page=1&tclass1=000001226847&tclass2=000001226848&toukei=00200531&tstat=000001226583&year=20260",
+      "primarySourceUrl": null,
+      "language": "ja",
+      "publicationDate": null,
+      "fieldworkPeriod": null,
+      "referencePeriod": "2026-Q3",
+      "accessStatus": "accessible",
+      "sourceType": "official table index",
+      "candidateRelevance": "Detailed LFS listing for age and status. Compare S17 and S24 for common quarter. No table cells extracted.",
+      "potentialDuplicateGroup": "LFS-Q3-S17-S24",
+      "retrievedArtifactRef": "sources/R1.bin",
+      "gapIds": [
+        "G001"
+      ],
+      "priorSourceId": null,
+      "artifactRefs": [
+        "sources/Q1.json",
+        "sources/R1.bin"
+      ]
+    },
+    {
+      "sourceId": "S47",
+      "datasetIds": [
+        "D1"
+      ],
+      "title": "調査一覧",
+      "publisher": "Statistics Bureau of Japan",
+      "url": "https://www.e-stat.go.jp/stat-search/files?cycle=1&layout=datalist&month=24101210&page=1&tclass1=000001226584&tclass2=000001226585&tclass3val=0&toukei=00200531&tstat=000001226583&year=20260",
+      "primarySourceUrl": null,
+      "language": "ja",
+      "publicationDate": null,
+      "fieldworkPeriod": null,
+      "referencePeriod": "2026-10",
+      "accessStatus": "accessible",
+      "sourceType": "official table index",
+      "candidateRelevance": "October basic LFS age and employment classes. Compare S2 and S44. Index alone cannot establish single years.",
+      "potentialDuplicateGroup": "LFS-Oct",
+      "retrievedArtifactRef": "sources/R2.bin",
+      "gapIds": [
+        "G001"
+      ],
+      "priorSourceId": null,
+      "artifactRefs": [
+        "sources/Q1.json",
+        "sources/R2.bin"
+      ]
+    },
+    {
+      "sourceId": "S48",
+      "datasetIds": [
+        "D2"
+      ],
+      "title": "全国就業実態パネル調査2026調査票",
+      "publisher": "Recruit Works Institute",
+      "url": "https://www.works-i.com/surveys/item/jpsed_tyousahyou2026.pdf#page=60",
+      "primarySourceUrl": null,
+      "language": "ja",
+      "publicationDate": null,
+      "fieldworkPeriod": null,
+      "referencePeriod": "2025-12",
+      "accessStatus": "accessible",
+      "sourceType": "questionnaire",
+      "candidateRelevance": "Page 60 asks about frequency of generative AI at work last December. Historical proxy only. Original wording in Q3. The 2026 wave does not establish 2026 use.",
+      "potentialDuplicateGroup": "JPSED-2026",
+      "retrievedArtifactRef": "sources/R3.bin",
+      "gapIds": [
+        "G002"
+      ],
+      "priorSourceId": null,
+      "artifactRefs": [
+        "sources/Q3.json",
+        "sources/R3.bin"
+      ]
+    },
+    {
+      "sourceId": "S49",
+      "datasetIds": [
+        "D1"
+      ],
+      "title": "Regarding Standard Errors of Estimates (errata)",
+      "publisher": "Statistics Bureau of Japan",
+      "url": "https://www.stat.go.jp/english/data/roudou/pdf/resamplerr.pdf#page=1",
+      "primarySourceUrl": null,
+      "language": "en",
+      "publicationDate": "2026-03-31",
+      "fieldworkPeriod": null,
+      "referencePeriod": null,
+      "accessStatus": "accessible",
+      "sourceType": "erratum",
+      "candidateRelevance": "Correction to basic tabulation sampling errors. Check applicability before using any precision measures.",
+      "potentialDuplicateGroup": "LFS-method",
+      "retrievedArtifactRef": "sources/R4.bin",
+      "gapIds": [
+        "G001"
+      ],
+      "priorSourceId": null,
+      "artifactRefs": [
+        "sources/Q6.json",
+        "sources/R4.bin"
+      ]
+    },
+    {
+      "sourceId": "S50",
+      "datasetIds": [
+        "D1"
+      ],
+      "title": "Sampling Method, Estimation Method, and Sampling Errors of Estimates",
+      "publisher": "Statistics Bureau of Japan",
+      "url": "https://www.stat.go.jp/english/data/roudou/pdf/samplerr.pdf#page=4",
+      "primarySourceUrl": null,
+      "language": "en",
+      "publicationDate": null,
+      "fieldworkPeriod": null,
+      "referencePeriod": null,
+      "accessStatus": "accessible",
+      "sourceType": "sampling methodology",
+      "candidateRelevance": "Estimation and sampling error documentation. Pair with S49. Age-cell uncertainty unknown.",
+      "potentialDuplicateGroup": "LFS-method",
+      "retrievedArtifactRef": "sources/R5.bin",
+      "gapIds": [
+        "G001"
+      ],
+      "priorSourceId": null,
+      "artifactRefs": [
+        "sources/Q6.json",
+        "sources/R5.bin"
+      ]
+    },
+    {
+      "sourceId": "S51",
+      "datasetIds": [
+        "D2"
+      ],
+      "title": "全国就業実態パネル調査の調査設計",
+      "publisher": "Recruit Works Institute",
+      "url": "https://www.works-i.com/surveys/item/jpsed_sekkei2026.pdf#page=1",
+      "primarySourceUrl": null,
+      "language": "ja",
+      "publicationDate": null,
+      "fieldworkPeriod": null,
+      "referencePeriod": null,
+      "accessStatus": "accessible",
+      "sourceType": "panel methodology",
+      "candidateRelevance": "Design companion to S48. Check quotas, returning panel members and weights before comparing waves.",
+      "potentialDuplicateGroup": "JPSED-2026",
+      "retrievedArtifactRef": "sources/R6.bin",
+      "gapIds": [
+        "G002"
+      ],
+      "priorSourceId": null,
+      "artifactRefs": [
+        "sources/Q7.json",
+        "sources/R6.bin"
+      ]
+    }
+  ],
+  "provenance": [
+    {
+      "base": "runs/japan-2026-001/08-targeted-discovery-i001-a002/inputs/runs/japan-2026-001/06-source-discovery",
+      "register": "runs/japan-2026-001/08-targeted-discovery-i001-a002/inputs/runs/japan-2026-001/06-source-discovery/discovered-sources.json",
+      "sha256": "e8f7bcdee8a118c2bb6e9096056225a535b2a70beb9a46206161bf32c77d31c0",
+      "ids": [
+        "S2",
+        "S44",
+        "S24",
+        "S17",
+        "S14",
+        "S34",
+        "S35",
+        "S11",
+        "S32",
+        "S16",
+        "S15",
+        "S18",
+        "S36",
+        "S23",
+        "S12",
+        "S13",
+        "S25",
+        "S26",
+        "S27",
+        "S38",
+        "S39",
+        "S45",
+        "S33",
+        "S43"
+      ]
+    },
+    {
+      "base": "runs/japan-2026-001/08-targeted-discovery-i001-a002",
+      "register": "runs/japan-2026-001/08-targeted-discovery-i001-a002/targeted-discovered-sources.json",
+      "sha256": "4c6c1689c2ed741659d33f244cbb827c5325ca185bfe2eee9e7f6888a2a05eb5",
+      "ids": [
+        "S46",
+        "S47",
+        "S48",
+        "S49",
+        "S50",
+        "S51"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,261 @@
+{
+  "researchId": "japan-ai-adoption-2026",
+  "status": "partial",
+  "issues": [
+    "Listings are not extracted tables. No linked downloads followed.",
+    "Panel item is GenAI-specific and refers to the previous December. No confirmed aligned any-model instrument.",
+    "Search excerpts include out-of-window hits excluded from candidate selection. Exact publication dates often unknown."
+  ],
+  "searchLog": [
+    {
+      "query": "site:e-stat.go.jp 労働力調査 2026 年齢 従業上の地位 就業者 表 15～19歳",
+      "language": "ja",
+      "outcome": "Indexed excerpts returned. Quarterly and monthly listings"
+    },
+    {
+      "query": "Japan Labour Force Survey 2026 age status employment table site:stat.go.jp",
+      "language": "en",
+      "outcome": "Indexed excerpts returned. LFS releases and yearbooks"
+    },
+    {
+      "query": "日本 仕事 AI 利用頻度 週に 調査票 就業者 2026 調査 PDF",
+      "language": "ja",
+      "outcome": "Indexed excerpts returned. Panel work-frequency instrument"
+    },
+    {
+      "query": "Japan workers AI use at work weekly questionnaire survey Japan 2026 nonusers",
+      "language": "en",
+      "outcome": "Indexed excerpts returned. Mixed country and worker scopes"
+    },
+    {
+      "query": "site:e-stat.go.jp 労働力調査 \"18歳\" 各歳 年齢 就業者 自営業主 家族従業者 2026",
+      "language": "ja",
+      "outcome": "Indexed excerpts returned. No confirmed age-18 split"
+    },
+    {
+      "query": "site:stat.go.jp labour force survey Japan sampling error age estimates weights revisions 2026",
+      "language": "en",
+      "outcome": "Indexed excerpts returned. Sampling method and correction"
+    },
+    {
+      "query": "site:works-i.com 全国就業実態パネル調査 2026 ウエイト 継続 標本 調査概要",
+      "language": "ja",
+      "outcome": "Indexed excerpts returned. Panel design and recurring respondents"
+    },
+    {
+      "query": "Japan AI models weekly use at work survey employed adults weighting never age 2026 questionnaire before:2026-12-11",
+      "language": "en",
+      "outcome": "Indexed excerpts returned. No confirmed all-model item"
+    },
+    {
+      "query": "\"AI\" \"週に\" \"仕事\" 利用頻度 非利用 年代別 生成AI以外 2026 調査 就業者 before:2026-12-11",
+      "language": "ja",
+      "outcome": "Indexed excerpts returned. GenAI waves and panel mirror"
+    }
+  ],
+  "sources": [
+    {
+      "sourceId": "S46",
+      "datasetIds": [
+        "D1"
+      ],
+      "title": "調査一覧",
+      "publisher": "Statistics Bureau of Japan",
+      "url": "https://www.e-stat.go.jp/stat-search/files?cycle=2&layout=datalist&month=23070900&page=1&tclass1=000001226847&tclass2=000001226848&toukei=00200531&tstat=000001226583&year=20260",
+      "primarySourceUrl": null,
+      "language": "ja",
+      "publicationDate": null,
+      "fieldworkPeriod": null,
+      "referencePeriod": "2026-Q3",
+      "accessStatus": "accessible",
+      "sourceType": "official table index",
+      "candidateRelevance": "Detailed LFS listing for age and status. Compare S17 and S24 for common quarter. No table cells extracted.",
+      "potentialDuplicateGroup": "LFS-Q3-S17-S24",
+      "retrievedArtifactRef": "sources/R1.bin",
+      "gapIds": [
+        "G001"
+      ],
+      "priorSourceId": null,
+      "artifactRefs": [
+        "sources/Q1.json",
+        "sources/R1.bin"
+      ]
+    },
+    {
+      "sourceId": "S47",
+      "datasetIds": [
+        "D1"
+      ],
+      "title": "調査一覧",
+      "publisher": "Statistics Bureau of Japan",
+      "url": "https://www.e-stat.go.jp/stat-search/files?cycle=1&layout=datalist&month=24101210&page=1&tclass1=000001226584&tclass2=000001226585&tclass3val=0&toukei=00200531&tstat=000001226583&year=20260",
+      "primarySourceUrl": null,
+      "language": "ja",
+      "publicationDate": null,
+      "fieldworkPeriod": null,
+      "referencePeriod": "2026-10",
+      "accessStatus": "accessible",
+      "sourceType": "official table index",
+      "candidateRelevance": "October basic LFS age and employment classes. Compare S2 and S44. Index alone cannot establish single years.",
+      "potentialDuplicateGroup": "LFS-Oct",
+      "retrievedArtifactRef": "sources/R2.bin",
+      "gapIds": [
+        "G001"
+      ],
+      "priorSourceId": null,
+      "artifactRefs": [
+        "sources/Q1.json",
+        "sources/R2.bin"
+      ]
+    },
+    {
+      "sourceId": "S48",
+      "datasetIds": [
+        "D2"
+      ],
+      "title": "全国就業実態パネル調査2026調査票",
+      "publisher": "Recruit Works Institute",
+      "url": "https://www.works-i.com/surveys/item/jpsed_tyousahyou2026.pdf#page=60",
+      "primarySourceUrl": null,
+      "language": "ja",
+      "publicationDate": null,
+      "fieldworkPeriod": null,
+      "referencePeriod": "2025-12",
+      "accessStatus": "accessible",
+      "sourceType": "questionnaire",
+      "candidateRelevance": "Page 60 asks about frequency of generative AI at work last December. Historical proxy only. Original wording in Q3. The 2026 wave does not establish 2026 use.",
+      "potentialDuplicateGroup": "JPSED-2026",
+      "retrievedArtifactRef": "sources/R3.bin",
+      "gapIds": [
+        "G002"
+      ],
+      "priorSourceId": null,
+      "artifactRefs": [
+        "sources/Q3.json",
+        "sources/R3.bin"
+      ]
+    },
+    {
+      "sourceId": "S49",
+      "datasetIds": [
+        "D1"
+      ],
+      "title": "Regarding Standard Errors of Estimates (errata)",
+      "publisher": "Statistics Bureau of Japan",
+      "url": "https://www.stat.go.jp/english/data/roudou/pdf/resamplerr.pdf#page=1",
+      "primarySourceUrl": null,
+      "language": "en",
+      "publicationDate": "2026-03-31",
+      "fieldworkPeriod": null,
+      "referencePeriod": null,
+      "accessStatus": "accessible",
+      "sourceType": "erratum",
+      "candidateRelevance": "Correction to basic tabulation sampling errors. Check applicability before using any precision measures.",
+      "potentialDuplicateGroup": "LFS-method",
+      "retrievedArtifactRef": "sources/R4.bin",
+      "gapIds": [
+        "G001"
+      ],
+      "priorSourceId": null,
+      "artifactRefs": [
+        "sources/Q6.json",
+        "sources/R4.bin"
+      ]
+    },
+    {
+      "sourceId": "S50",
+      "datasetIds": [
+        "D1"
+      ],
+      "title": "Sampling Method, Estimation Method, and Sampling Errors of Estimates",
+      "publisher": "Statistics Bureau of Japan",
+      "url": "https://www.stat.go.jp/english/data/roudou/pdf/samplerr.pdf#page=4",
+      "primarySourceUrl": null,
+      "language": "en",
+      "publicationDate": null,
+      "fieldworkPeriod": null,
+      "referencePeriod": null,
+      "accessStatus": "accessible",
+      "sourceType": "sampling methodology",
+      "candidateRelevance": "Estimation and sampling error documentation. Pair with S49. Age-cell uncertainty unknown.",
+      "potentialDuplicateGroup": "LFS-method",
+      "retrievedArtifactRef": "sources/R5.bin",
+      "gapIds": [
+        "G001"
+      ],
+      "priorSourceId": null,
+      "artifactRefs": [
+        "sources/Q6.json",
+        "sources/R5.bin"
+      ]
+    },
+    {
+      "sourceId": "S51",
+      "datasetIds": [
+        "D2"
+      ],
+      "title": "全国就業実態パネル調査の調査設計",
+      "publisher": "Recruit Works Institute",
+      "url": "https://www.works-i.com/surveys/item/jpsed_sekkei2026.pdf#page=1",
+      "primarySourceUrl": null,
+      "language": "ja",
+      "publicationDate": null,
+      "fieldworkPeriod": null,
+      "referencePeriod": null,
+      "accessStatus": "accessible",
+      "sourceType": "panel methodology",
+      "candidateRelevance": "Design companion to S48. Check quotas, returning panel members and weights before comparing waves.",
+      "potentialDuplicateGroup": "JPSED-2026",
+      "retrievedArtifactRef": "sources/R6.bin",
+      "gapIds": [
+        "G002"
+      ],
+      "priorSourceId": null,
+      "artifactRefs": [
+        "sources/Q7.json",
+        "sources/R6.bin"
+      ]
+    }
+  ],
+  "gapProgress": [
+    {
+      "gapId": "G001",
+      "requestIds": [
+        "Q001"
+      ],
+      "candidateSourceIds": [
+        "S46",
+        "S47",
+        "S49",
+        "S50"
+      ],
+      "remainingFacets": [
+        "18 and 19 separately from 15-17 and all six bands",
+        "resident employment classes including family workers",
+        "aligned 2026 window and revisions",
+        "weights and cell precision"
+      ],
+      "status": "partial"
+    },
+    {
+      "gapId": "G002",
+      "requestIds": [
+        "Q002"
+      ],
+      "candidateSourceIds": [
+        "S48",
+        "S51"
+      ],
+      "remainingFacets": [
+        "2026 recurring weekly any-model professional use and recall",
+        "daily and GenAI separately",
+        "all eligible workers including nonusers and remote workers",
+        "six age bands and cell sizes",
+        "weights and uncertainty",
+        "person, job and wave overlap"
+      ],
+      "status": "partial"
+    }
+  ],
+  "nextQueries": []
+}

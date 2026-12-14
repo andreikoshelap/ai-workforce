@@ -1,0 +1,18 @@
+version: "1.0"
+experiment: "009"
+java: 21
+build: maven
+artifacts: [L1, L2, L3]
+observation_range: [O42, O96]
+search_queries: 0
+network_retrievals: 0
+maven_offline: true
+llm_at_runtime: false
+formula_evaluation: false
+max_input_bytes: 20000000
+max_cells_per_workbook: 1000000
+max_heap_mb: 512
+max_seconds_per_run: 120
+allow_normalization: false
+allow_estimation: false
+allow_historical_modification: false

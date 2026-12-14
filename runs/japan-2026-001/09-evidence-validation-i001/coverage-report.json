@@ -1,0 +1,191 @@
+{
+  "cells": [
+    {
+      "datasetId": "D1",
+      "ageGroup": "18-29",
+      "required": true,
+      "status": "restricted",
+      "observationIds": [
+        "O46",
+        "O47",
+        "O48"
+      ],
+      "reason": "October I-2 supplies separate 18–19 and 70+ and intervening components. No aggregation authorized. Resident and remote scope, qualifying family definition, revision status and 2026 cell precision remain unverified."
+    },
+    {
+      "datasetId": "D1",
+      "ageGroup": "30-39",
+      "required": true,
+      "status": "restricted",
+      "observationIds": [
+        "O49",
+        "O50"
+      ],
+      "reason": "October I-2 supplies separate 18–19 and 70+ and intervening components. No aggregation authorized. Resident and remote scope, qualifying family definition, revision status and 2026 cell precision remain unverified."
+    },
+    {
+      "datasetId": "D1",
+      "ageGroup": "40-49",
+      "required": true,
+      "status": "restricted",
+      "observationIds": [
+        "O51",
+        "O52"
+      ],
+      "reason": "October I-2 supplies separate 18–19 and 70+ and intervening components. No aggregation authorized. Resident and remote scope, qualifying family definition, revision status and 2026 cell precision remain unverified."
+    },
+    {
+      "datasetId": "D1",
+      "ageGroup": "50-59",
+      "required": true,
+      "status": "restricted",
+      "observationIds": [
+        "O53",
+        "O54"
+      ],
+      "reason": "October I-2 supplies separate 18–19 and 70+ and intervening components. No aggregation authorized. Resident and remote scope, qualifying family definition, revision status and 2026 cell precision remain unverified."
+    },
+    {
+      "datasetId": "D1",
+      "ageGroup": "60-69",
+      "required": true,
+      "status": "restricted",
+      "observationIds": [
+        "O55",
+        "O56"
+      ],
+      "reason": "October I-2 supplies separate 18–19 and 70+ and intervening components. No aggregation authorized. Resident and remote scope, qualifying family definition, revision status and 2026 cell precision remain unverified."
+    },
+    {
+      "datasetId": "D1",
+      "ageGroup": "70+",
+      "required": true,
+      "status": "restricted",
+      "observationIds": [
+        "O57"
+      ],
+      "reason": "October I-2 supplies separate 18–19 and 70+ and intervening components. No aggregation authorized. Resident and remote scope, qualifying family definition, revision status and 2026 cell precision remain unverified."
+    },
+    {
+      "datasetId": "D2",
+      "ageGroup": "18-29",
+      "required": true,
+      "status": "unresolved",
+      "observationIds": [],
+      "reason": "Q105 measures December 2025 work GenAI, with nonusers but no target age split or explicit once-weekly category. S32 Q6 is also GenAI. No verified 2026 all-model recurring work item with aligned age bases and precision."
+    },
+    {
+      "datasetId": "D2",
+      "ageGroup": "30-39",
+      "required": true,
+      "status": "unresolved",
+      "observationIds": [],
+      "reason": "Q105 measures December 2025 work GenAI, with nonusers but no target age split or explicit once-weekly category. S32 Q6 is also GenAI. No verified 2026 all-model recurring work item with aligned age bases and precision."
+    },
+    {
+      "datasetId": "D2",
+      "ageGroup": "40-49",
+      "required": true,
+      "status": "unresolved",
+      "observationIds": [],
+      "reason": "Q105 measures December 2025 work GenAI, with nonusers but no target age split or explicit once-weekly category. S32 Q6 is also GenAI. No verified 2026 all-model recurring work item with aligned age bases and precision."
+    },
+    {
+      "datasetId": "D2",
+      "ageGroup": "50-59",
+      "required": true,
+      "status": "unresolved",
+      "observationIds": [],
+      "reason": "Q105 measures December 2025 work GenAI, with nonusers but no target age split or explicit once-weekly category. S32 Q6 is also GenAI. No verified 2026 all-model recurring work item with aligned age bases and precision."
+    },
+    {
+      "datasetId": "D2",
+      "ageGroup": "60-69",
+      "required": true,
+      "status": "unresolved",
+      "observationIds": [],
+      "reason": "Q105 measures December 2025 work GenAI, with nonusers but no target age split or explicit once-weekly category. S32 Q6 is also GenAI. No verified 2026 all-model recurring work item with aligned age bases and precision."
+    },
+    {
+      "datasetId": "D2",
+      "ageGroup": "70+",
+      "required": true,
+      "status": "unresolved",
+      "observationIds": [],
+      "reason": "Q105 measures December 2025 work GenAI, with nonusers but no target age split or explicit once-weekly category. S32 Q6 is also GenAI. No verified 2026 all-model recurring work item with aligned age bases and precision."
+    },
+    {
+      "datasetId": "D3",
+      "ageGroup": "18-29",
+      "required": false,
+      "status": "restricted",
+      "observationIds": [
+        "O3",
+        "O4",
+        "O5"
+      ],
+      "reason": "November five-year strata only. Ages 15-19 cross the adult boundary. No aggregation performed."
+    },
+    {
+      "datasetId": "D3",
+      "ageGroup": "30-39",
+      "required": false,
+      "status": "restricted",
+      "observationIds": [
+        "O6",
+        "O7"
+      ],
+      "reason": "November five-year strata only. Ages 15-19 cross the adult boundary. No aggregation performed."
+    },
+    {
+      "datasetId": "D3",
+      "ageGroup": "40-49",
+      "required": false,
+      "status": "restricted",
+      "observationIds": [
+        "O8",
+        "O9"
+      ],
+      "reason": "November five-year strata only. Ages 15-19 cross the adult boundary. No aggregation performed."
+    },
+    {
+      "datasetId": "D3",
+      "ageGroup": "50-59",
+      "required": false,
+      "status": "restricted",
+      "observationIds": [
+        "O10",
+        "O11"
+      ],
+      "reason": "November five-year strata only. Ages 15-19 cross the adult boundary. No aggregation performed."
+    },
+    {
+      "datasetId": "D3",
+      "ageGroup": "60-69",
+      "required": false,
+      "status": "restricted",
+      "observationIds": [
+        "O12",
+        "O13"
+      ],
+      "reason": "November five-year strata only. Ages 15-19 cross the adult boundary. No aggregation performed."
+    },
+    {
+      "datasetId": "D3",
+      "ageGroup": "70+",
+      "required": false,
+      "status": "restricted",
+      "observationIds": [
+        "O14",
+        "O15",
+        "O16",
+        "O17",
+        "O18",
+        "O19",
+        "O20"
+      ],
+      "reason": "November five-year strata only. Ages 15-19 cross the adult boundary. No aggregation performed."
+    }
+  ],
+  "scope": "D1 IDs identify published components only. No summation. D2 marginals remain unallocated. D3 unchanged."
+}

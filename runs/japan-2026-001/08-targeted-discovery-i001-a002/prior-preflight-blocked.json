@@ -1,0 +1,2281 @@
+{
+  "status": "blocked",
+  "timestampUtc": "2026-12-14T20:14:52.586919+00:00",
+  "approvalId": "japan-2026-001-targeted-discovery-approval-001",
+  "approvalSha256": "508f5b76db76a4cb8c159540d4a9de346a58e68c53070e57663ed3212ac68078",
+  "authorization": {
+    "version": "1.0",
+    "status": "approved",
+    "experiment": "007",
+    "iteration": "001",
+    "selected_gap_ids": [
+      "G001",
+      "G002"
+    ],
+    "deferred_gap_ids": [
+      "G003"
+    ],
+    "budget": {
+      "max_search_queries": 24,
+      "max_document_retrievals": 40,
+      "max_rounds": 2,
+      "max_feedback_iterations_authorized": 0
+    },
+    "linked_artifact_retrieval": false,
+    "on_exhaustion": "escalate_to_human",
+    "automatic_extension": false,
+    "subsequent_validation_authorized": false,
+    "research_id": "japan-ai-adoption-2026",
+    "run_id": "japan-2026-001",
+    "selected_request_ids": [
+      "Q001",
+      "Q002"
+    ],
+    "deferred_request_ids": [
+      "Q003"
+    ],
+    "allow_normalization": false,
+    "allow_estimation": false,
+    "allow_gap_resolution": false,
+    "count_failed_attempts": true,
+    "allow_direct_retrieval_of_search_results": true
+  },
+  "scopeReview": "Approved transcription, no signature verification. Policy and approval scope agree. Only setup files present. Six template placeholders checked.",
+  "tools": "web.run callable and curl.exe available locally with redirects off by default. No network test.",
+  "reason": "65 required snapshot files absent and five raw binding hashes differ. All 65 Experiment 006 manifest snapshot paths resolve from that stage to the originals themselves. Its current output hashes agree internally but cannot override approved bindings.",
+  "counts": {
+    "approval": {
+      "match": 2
+    },
+    "binding": {
+      "match": 23,
+      "mismatch": 5,
+      "missing": 65
+    },
+    "boundSnapshot": {
+      "missing": 65
+    },
+    "gap": {
+      "match": 1
+    },
+    "manifestSnapshot": {
+      "match": 65
+    },
+    "original": {
+      "match": 65
+    },
+    "output": {
+      "match": 13
+    },
+    "source": {
+      "match": 10
+    }
+  },
+  "checks": [
+    {
+      "group": "approval",
+      "path": "runs/japan-2026-001/08-targeted-discovery-i001/input-bindings.json",
+      "expected": "a05c1e1dd4324e2e4aa6a22fe165b9bf2431dd3041001c6ff024ec7f62243ede",
+      "actual": "a05c1e1dd4324e2e4aa6a22fe165b9bf2431dd3041001c6ff024ec7f62243ede",
+      "result": "match"
+    },
+    {
+      "group": "approval",
+      "path": "runs/japan-2026-001/08-targeted-discovery-i001/execution-prompt.md",
+      "expected": "26dd0fc0a669f5a1cad3eb23cdf1149e0f56914d19edb143a27089021854dc3a",
+      "actual": "26dd0fc0a669f5a1cad3eb23cdf1149e0f56914d19edb143a27089021854dc3a",
+      "result": "match"
+    },
+    {
+      "group": "binding",
+      "path": "runs/japan-2026-001/07-evidence-validation/validated-evidence.json",
+      "expected": "afbccdc1869eb3aaf5454d338c4382662313cd74393608ec1bab49ba658d9255",
+      "actual": "afbccdc1869eb3aaf5454d338c4382662313cd74393608ec1bab49ba658d9255",
+      "result": "match"
+    },
+    {
+      "group": "binding",
+      "path": "runs/japan-2026-001/07-evidence-validation/evidence-gap-report.json",
+      "expected": "b1fcac12b95c642a0d2da6dacf58d49a6aa8e5c590d2e24fb11acdc1e827166b",
+      "actual": "b1fcac12b95c642a0d2da6dacf58d49a6aa8e5c590d2e24fb11acdc1e827166b",
+      "result": "match"
+    },
+    {
+      "group": "binding",
+      "path": "runs/japan-2026-001/07-evidence-validation/execution-summary.json",
+      "expected": "e8ec2dc416a2085bfb51188b60d077519d98fdf19818f1fb2405a001388ebcda",
+      "actual": "e8ec2dc416a2085bfb51188b60d077519d98fdf19818f1fb2405a001388ebcda",
+      "result": "match"
+    },
+    {
+      "group": "binding",
+      "path": "runs/japan-2026-001/07-evidence-validation/validation-results.json",
+      "expected": "27dd18269fd3e00497d67a7fdbae7acbc05e5609f2f21e6996068c87d657c286",
+      "actual": "19adf06757333ea707b6a7e68eb11b7b920db41e9757f5903b6c5809ef1e4001",
+      "result": "mismatch"
+    },
+    {
+      "group": "binding",
+      "path": "runs/japan-2026-001/07-evidence-validation/inputs/manifest.json",
+      "expected": "a8db541798aaf57d5107a8cf3499f3766fd5c5890ee24818e178a66b2c673c58",
+      "actual": "ef4204bfcebe194d7bd2693d67ce8f0e4dc899966baeca1bb0a3b60f8588c2f8",
+      "result": "mismatch"
+    },
+    {
+      "group": "binding",
+      "path": "runs/japan-2026-001/07-evidence-validation/inputs/runs/japan-2026-001/06-source-discovery/discovered-sources.json",
+      "expected": "e8f7bcdee8a118c2bb6e9096056225a535b2a70beb9a46206161bf32c77d31c0",
+      "actual": null,
+      "result": "missing"
+    },
+    {
+      "group": "binding",
+      "path": "runs/japan-2026-001/07-evidence-validation/inputs/runs/japan-2026-001/06-source-discovery/inputs/research-plan.json",
+      "expected": "aaed370822334e9379597557e1c7b0a9b0eedad0e8623c894d4a5e993f10b3f2",
+      "actual": null,
+      "result": "missing"
+    },
+    {
+      "group": "binding",
+      "path": "runs/japan-2026-001/07-evidence-validation/inputs/runs/japan-2026-001/06-source-discovery/inputs/research-config.yaml",
+      "expected": "4c271b9c1e38642f0bf9dadbff716c6b547e03431f153677d6a4568ee4fdbc03",
+      "actual": null,
+      "result": "missing"
+    },
+    {
+      "group": "binding",
+      "path": "runs/japan-2026-001/07-evidence-validation/build-gap-report.py",
+      "expected": "2feef42782916c5a652acc7e23a14be8edc954edccb6fbd569096b4fd8d4bdde",
+      "actual": "2147ce1bb11b03ae4e8ddf685ee0b82c8f944dd7d6aed696997f614ade51d3e7",
+      "result": "mismatch"
+    },
+    {
+      "group": "binding",
+      "path": "runs/japan-2026-001/07-evidence-validation/conversation-history.md",
+      "expected": "f5c6a755692eda0d4aa17d588ec5e5953d3896e2f82df680c4aa2f2c336e8eb0",
+      "actual": "f5c6a755692eda0d4aa17d588ec5e5953d3896e2f82df680c4aa2f2c336e8eb0",
+      "result": "match"
+    },
+    {
+      "group": "binding",
+      "path": "runs/japan-2026-001/07-evidence-validation/coverage-report.json",
+      "expected": "1ef959c95f663fe78fae3379fad6d1493ce14a35c74c95a9fe7d2eb74099f59a",
+      "actual": "1ef959c95f663fe78fae3379fad6d1493ce14a35c74c95a9fe7d2eb74099f59a",
+      "result": "match"
+    },
+    {
+      "group": "binding",
+      "path": "runs/japan-2026-001/07-evidence-validation/evidence-lineage.json",
+      "expected": "e76e462ef50680811b11ce2e4c6aa0425d0f44d0c7178dc5e8e26c9e3014ede2",
+      "actual": "21f5542faaf878ef3910465c19d96a7b5913c2b871208e562e38d9b26f0fca7c",
+      "result": "mismatch"
+    },
+    {
+      "group": "binding",
+      "path": "runs/japan-2026-001/07-evidence-validation/execution-log.md",
+      "expected": "f071c55c4525728f13e51fc3c2b830b093800bbc548f5410888eef9bdda9d884",
+      "actual": "f071c55c4525728f13e51fc3c2b830b093800bbc548f5410888eef9bdda9d884",
+      "result": "match"
+    },
+    {
+      "group": "binding",
+      "path": "runs/japan-2026-001/07-evidence-validation/execution-prompt.md",
+      "expected": "63e146c243553f5b2088c40312a97d6efd7ef0365c55c5df1b27934d140cbec0",
+      "actual": "63e146c243553f5b2088c40312a97d6efd7ef0365c55c5df1b27934d140cbec0",
+      "result": "match"
+    },
+    {
+      "group": "binding",
+      "path": "runs/japan-2026-001/07-evidence-validation/gap-report-contract.md",
+      "expected": "00624c4abdd27d17a882e3df068a2736f51c7a300721dfe8355b9646590cad4e",
+      "actual": "00624c4abdd27d17a882e3df068a2736f51c7a300721dfe8355b9646590cad4e",
+      "result": "match"
+    },
+    {
+      "group": "binding",
+      "path": "runs/japan-2026-001/07-evidence-validation/rendered-prompt.md",
+      "expected": "5cba94887ddb33f3c5a842e24e701cb110f52fcf85c0cf79d9d4ac066d983a59",
+      "actual": "5cba94887ddb33f3c5a842e24e701cb110f52fcf85c0cf79d9d4ac066d983a59",
+      "result": "match"
+    },
+    {
+      "group": "binding",
+      "path": "runs/japan-2026-001/07-evidence-validation/retrieve.py",
+      "expected": "f0923d88bebfe561f00997ca91b94e8e367952b8bd402dc69a6c67593d79d47d",
+      "actual": "2fb03dc0cf931aa6b111f6d5167c6625009e019ec26405b2e069c9a5ec9c10b4",
+      "result": "mismatch"
+    },
+    {
+      "group": "binding",
+      "path": "runs/japan-2026-001/07-evidence-validation/tool-log.jsonl",
+      "expected": "f96cb6b18d3674c906c2bbac1b7430798379c7c6ebb10cf6eb613b7872e4382f",
+      "actual": "f96cb6b18d3674c906c2bbac1b7430798379c7c6ebb10cf6eb613b7872e4382f",
+      "result": "match"
+    },
+    {
+      "group": "binding",
+      "path": "runs/japan-2026-001/07-evidence-validation/inputs/prompts/03-evidence-validation.md",
+      "expected": "ca9fa561568de8d89d914e9010ec6abe341877123f920f92c347a2352c91e16f",
+      "actual": null,
+      "result": "missing"
+    },
+    {
+      "group": "binding",
+      "path": "runs/japan-2026-001/07-evidence-validation/inputs/runs/japan-2026-001/validation-approval.json",
+      "expected": "c78214f08455040646134c4a547beffbb6382b47cb06632fc835da92550a1379",
+      "actual": null,
+      "result": "missing"
+    },
+    {
+      "group": "binding",
+      "path": "runs/japan-2026-001/07-evidence-validation/inputs/runs/japan-2026-001/validation-policy.yaml",
+      "expected": "94e0cdaf896b225ad40ecfb2dd3b422cde9c25a21aedd452a1b976e3daec6318",
+      "actual": null,
+      "result": "missing"
+    },
+    {
+      "group": "binding",
+      "path": "runs/japan-2026-001/07-evidence-validation/inputs/runs/japan-2026-001/06-source-discovery/coverage-report.json",
+      "expected": "5f24b39175622399d2dafbafa7e12a9c1e1cba3d48f5000f63a3b0725f2816aa",
+      "actual": null,
+      "result": "missing"
+    },
+    {
+      "group": "binding",
+      "path": "runs/japan-2026-001/07-evidence-validation/inputs/runs/japan-2026-001/06-source-discovery/execution-summary.json",
+      "expected": "d37f86c336e2ec8b210b2ff3a02afbf6c2e4798a4afb8290398e5c02d8c39ead",
+      "actual": null,
+      "result": "missing"
+    },
+    {
+      "group": "binding",
+      "path": "runs/japan-2026-001/07-evidence-validation/inputs/runs/japan-2026-001/06-source-discovery/tool-log.jsonl",
+      "expected": "b25d73fc79576ef935be7e36554c97d96c64f087d7790aed477e694459106bbb",
+      "actual": null,
+      "result": "missing"
+    },
+    {
+      "group": "binding",
+      "path": "runs/japan-2026-001/07-evidence-validation/inputs/runs/japan-2026-001/06-source-discovery/inputs/approval-record.json",
+      "expected": "27aa92a7807286115598533dfa06522f1514d446c70e7a9c1dd2f840cfd9c81b",
+      "actual": null,
+      "result": "missing"
+    },
+    {
+      "group": "binding",
+      "path": "runs/japan-2026-001/07-evidence-validation/inputs/runs/japan-2026-001/06-source-discovery/inputs/discovery-policy.yaml",
+      "expected": "a87e5c213b0b35ceb56831489894110e1a502dc69f1814ff75dbce5c38625639",
+      "actual": null,
+      "result": "missing"
+    },
+    {
+      "group": "binding",
+      "path": "runs/japan-2026-001/07-evidence-validation/inputs/runs/japan-2026-001/06-source-discovery/inputs/human-decisions.json",
+      "expected": "4781dfe6b8f7f17423afbe54649c4469a5f8e49a93c42d9e997a95485147a0b1",
+      "actual": null,
+      "result": "missing"
+    },
+    {
+      "group": "binding",
+      "path": "runs/japan-2026-001/07-evidence-validation/inputs/runs/japan-2026-001/06-source-discovery/inputs/manifest.json",
+      "expected": "0cd93a005125d4086fded55d09b17c8dedef76faeaf230c7f62efd206b8eee37",
+      "actual": null,
+      "result": "missing"
+    },
+    {
+      "group": "binding",
+      "path": "runs/japan-2026-001/07-evidence-validation/inputs/runs/japan-2026-001/06-source-discovery/inputs/plan-review.json",
+      "expected": "a93f0f14d3ded9e220f02580a1ae58aa26aec4fd19a025f56c831bfcaf1b3c79",
+      "actual": null,
+      "result": "missing"
+    },
+    {
+      "group": "binding",
+      "path": "runs/japan-2026-001/07-evidence-validation/inputs/runs/japan-2026-001/06-source-discovery/inputs/review-manifest.json",
+      "expected": "3a6c88957c27c351f2a3fd851e8ba8d5e2e06a7ef64ff4e8daa8bcda76f28a9f",
+      "actual": null,
+      "result": "missing"
+    },
+    {
+      "group": "binding",
+      "path": "runs/japan-2026-001/07-evidence-validation/inputs/runs/japan-2026-001/06-source-discovery/inputs/template.md",
+      "expected": "b1877f7524fe2536a09fdd065789c46dc815db06dd7f1c875f0d7500872f3b91",
+      "actual": null,
+      "result": "missing"
+    },
+    {
+      "group": "binding",
+      "path": "runs/japan-2026-001/07-evidence-validation/inputs/runs/japan-2026-001/06-source-discovery/sources/manifest.json",
+      "expected": "8f63574abdcab67b65c94abce1ee6e228d510cc11e673c5ef934f1278552cce1",
+      "actual": null,
+      "result": "missing"
+    },
+    {
+      "group": "binding",
+      "path": "runs/japan-2026-001/07-evidence-validation/inputs/runs/japan-2026-001/06-source-discovery/sources/op1.json",
+      "expected": "4b8dc3b2ca010d15a717cb0b19d5d165e4af47e2fae3e1b2123c2897e9d513aa",
+      "actual": null,
+      "result": "missing"
+    },
+    {
+      "group": "binding",
+      "path": "runs/japan-2026-001/07-evidence-validation/inputs/runs/japan-2026-001/06-source-discovery/sources/op10.json",
+      "expected": "631e1d3f97b87a3da6439794a504adcf6dbc3c6de6e28df52200fb5543840f3d",
+      "actual": null,
+      "result": "missing"
+    },
+    {
+      "group": "binding",
+      "path": "runs/japan-2026-001/07-evidence-validation/inputs/runs/japan-2026-001/06-source-discovery/sources/op11.json",
+      "expected": "d871c7fc218c2630de53fdbe12e7d230aea1251474e9393df5e1bfd5155bfe5f",
+      "actual": null,
+      "result": "missing"
+    },
+    {
+      "group": "binding",
+      "path": "runs/japan-2026-001/07-evidence-validation/inputs/runs/japan-2026-001/06-source-discovery/sources/op12.json",
+      "expected": "b7387e1d340e352d7bf885a4d850e0d7e0d5eef47c8152a7e054b39a2018836d",
+      "actual": null,
+      "result": "missing"
+    },
+    {
+      "group": "binding",
+      "path": "runs/japan-2026-001/07-evidence-validation/inputs/runs/japan-2026-001/06-source-discovery/sources/op13.json",
+      "expected": "a205656095b18d7dfd380f80f191d02922a4ad2cf694ee44c42132dadd42c1d7",
+      "actual": null,
+      "result": "missing"
+    },
+    {
+      "group": "binding",
+      "path": "runs/japan-2026-001/07-evidence-validation/inputs/runs/japan-2026-001/06-source-discovery/sources/op14.json",
+      "expected": "e1402cd09fb6219e5a49122582ba87bd329df9355c285cd34cae621edff6f532",
+      "actual": null,
+      "result": "missing"
+    },
+    {
+      "group": "binding",
+      "path": "runs/japan-2026-001/07-evidence-validation/inputs/runs/japan-2026-001/06-source-discovery/sources/op15.json",
+      "expected": "eeb7c586f463ce8f96c7d03f9b2b71f1e70a4694289188653f8c8db4bd7ce284",
+      "actual": null,
+      "result": "missing"
+    },
+    {
+      "group": "binding",
+      "path": "runs/japan-2026-001/07-evidence-validation/inputs/runs/japan-2026-001/06-source-discovery/sources/op16.json",
+      "expected": "778106cbb258df44d442df0ffe82658f8b161ecb3e9b8581ae4c3165e87c4500",
+      "actual": null,
+      "result": "missing"
+    },
+    {
+      "group": "binding",
+      "path": "runs/japan-2026-001/07-evidence-validation/inputs/runs/japan-2026-001/06-source-discovery/sources/op17.json",
+      "expected": "ebcba6c88e56e8d33812c323baef3d8699a965006e1cbd44dfe45be34ab9952e",
+      "actual": null,
+      "result": "missing"
+    },
+    {
+      "group": "binding",
+      "path": "runs/japan-2026-001/07-evidence-validation/inputs/runs/japan-2026-001/06-source-discovery/sources/op18.json",
+      "expected": "e4133426e0611d5f15cdad8a477b181a28579704e3723ce60c285f194e4b6633",
+      "actual": null,
+      "result": "missing"
+    },
+    {
+      "group": "binding",
+      "path": "runs/japan-2026-001/07-evidence-validation/inputs/runs/japan-2026-001/06-source-discovery/sources/op19.json",
+      "expected": "1ed9167378c791a8e6d88dc9f1a76ab3aa2752613ef5032e64b0869f98df7792",
+      "actual": null,
+      "result": "missing"
+    },
+    {
+      "group": "binding",
+      "path": "runs/japan-2026-001/07-evidence-validation/inputs/runs/japan-2026-001/06-source-discovery/sources/op2.json",
+      "expected": "1fc4132cf7a2efaec6ce3ddff53328a059ed8e868d50753a629213346a76d3a0",
+      "actual": null,
+      "result": "missing"
+    },
+    {
+      "group": "binding",
+      "path": "runs/japan-2026-001/07-evidence-validation/inputs/runs/japan-2026-001/06-source-discovery/sources/op20.json",
+      "expected": "8ffd889f446ae7e4009404f27119d6bf00fde1df86a6bbcffabad03eeebb2f23",
+      "actual": null,
+      "result": "missing"
+    },
+    {
+      "group": "binding",
+      "path": "runs/japan-2026-001/07-evidence-validation/inputs/runs/japan-2026-001/06-source-discovery/sources/op21.json",
+      "expected": "61694955fd6e542648de1af500fd1946910ef90ffcd1d09b395e995a3eacd793",
+      "actual": null,
+      "result": "missing"
+    },
+    {
+      "group": "binding",
+      "path": "runs/japan-2026-001/07-evidence-validation/inputs/runs/japan-2026-001/06-source-discovery/sources/op22.json",
+      "expected": "a0de13d3236727975c198091fb01c716af5e74289905941b2a96c5895f6028ca",
+      "actual": null,
+      "result": "missing"
+    },
+    {
+      "group": "binding",
+      "path": "runs/japan-2026-001/07-evidence-validation/inputs/runs/japan-2026-001/06-source-discovery/sources/op23.json",
+      "expected": "7e286f4ef453b3811a347abd82abaf6a111e8b9dc602c9502753781a00c25592",
+      "actual": null,
+      "result": "missing"
+    },
+    {
+      "group": "binding",
+      "path": "runs/japan-2026-001/07-evidence-validation/inputs/runs/japan-2026-001/06-source-discovery/sources/op24.json",
+      "expected": "aed359bb638158ed2bbb98603616bcd77a6eb6084a19d88e4702f182094a0c03",
+      "actual": null,
+      "result": "missing"
+    },
+    {
+      "group": "binding",
+      "path": "runs/japan-2026-001/07-evidence-validation/inputs/runs/japan-2026-001/06-source-discovery/sources/op25.json",
+      "expected": "a6cfcb84cad6a508b94c4a134508efb51e0bf6eba8f66f796427acdee033acae",
+      "actual": null,
+      "result": "missing"
+    },
+    {
+      "group": "binding",
+      "path": "runs/japan-2026-001/07-evidence-validation/inputs/runs/japan-2026-001/06-source-discovery/sources/op26.json",
+      "expected": "6f72a3e8eeb5a2d1c09453eb650e72c7b6797ea77615c1c7a99c61e64faf8e67",
+      "actual": null,
+      "result": "missing"
+    },
+    {
+      "group": "binding",
+      "path": "runs/japan-2026-001/07-evidence-validation/inputs/runs/japan-2026-001/06-source-discovery/sources/op27.json",
+      "expected": "8fe83054c2c3864f9d6ecf7bcc6bd7794ee07fb132d757bbbffc996467c391cc",
+      "actual": null,
+      "result": "missing"
+    },
+    {
+      "group": "binding",
+      "path": "runs/japan-2026-001/07-evidence-validation/inputs/runs/japan-2026-001/06-source-discovery/sources/op28.json",
+      "expected": "3d96e7f8c0868a1957a42987fd308b7f57210d558197ade8ec64d9c369dde5c5",
+      "actual": null,
+      "result": "missing"
+    },
+    {
+      "group": "binding",
+      "path": "runs/japan-2026-001/07-evidence-validation/inputs/runs/japan-2026-001/06-source-discovery/sources/op29.json",
+      "expected": "5c3169a812a3ebaec8e4d69ca3dfe51e8e15a40cf0c4a4fd66a336cddf4b6c7c",
+      "actual": null,
+      "result": "missing"
+    },
+    {
+      "group": "binding",
+      "path": "runs/japan-2026-001/07-evidence-validation/inputs/runs/japan-2026-001/06-source-discovery/sources/op3.json",
+      "expected": "3b454ad8a112f83647fbad5d828914f8c5a1b6bfe981a7852e2a8ec73fa71484",
+      "actual": null,
+      "result": "missing"
+    },
+    {
+      "group": "binding",
+      "path": "runs/japan-2026-001/07-evidence-validation/inputs/runs/japan-2026-001/06-source-discovery/sources/op30.json",
+      "expected": "879e2b4d33a7c52c20958aa3fdf245f19913017c49fea8a0c03bbef01466aaca",
+      "actual": null,
+      "result": "missing"
+    },
+    {
+      "group": "binding",
+      "path": "runs/japan-2026-001/07-evidence-validation/inputs/runs/japan-2026-001/06-source-discovery/sources/op31.json",
+      "expected": "172df4c2e7678eff3fc07b4f3536a80227266b254ca0459d1dc4499e57c915ee",
+      "actual": null,
+      "result": "missing"
+    },
+    {
+      "group": "binding",
+      "path": "runs/japan-2026-001/07-evidence-validation/inputs/runs/japan-2026-001/06-source-discovery/sources/op32.json",
+      "expected": "856f0a8c04ccbeab5de0a42160f17156123390b6643ac896b8ad6dc6321068d5",
+      "actual": null,
+      "result": "missing"
+    },
+    {
+      "group": "binding",
+      "path": "runs/japan-2026-001/07-evidence-validation/inputs/runs/japan-2026-001/06-source-discovery/sources/op33.json",
+      "expected": "8b3f1055dfd83ba1600db92d1197e974f422980677e66c4f1faa64c21064964b",
+      "actual": null,
+      "result": "missing"
+    },
+    {
+      "group": "binding",
+      "path": "runs/japan-2026-001/07-evidence-validation/inputs/runs/japan-2026-001/06-source-discovery/sources/op34.json",
+      "expected": "df2c42a06428042edb222181f71bc0710f8cac834f31af309aecc0588c724808",
+      "actual": null,
+      "result": "missing"
+    },
+    {
+      "group": "binding",
+      "path": "runs/japan-2026-001/07-evidence-validation/inputs/runs/japan-2026-001/06-source-discovery/sources/op35.json",
+      "expected": "c6409f447dac7cfc65385de87b01508ef3d0fba469cd0b870f7f1e856b38a5ce",
+      "actual": null,
+      "result": "missing"
+    },
+    {
+      "group": "binding",
+      "path": "runs/japan-2026-001/07-evidence-validation/inputs/runs/japan-2026-001/06-source-discovery/sources/op36.json",
+      "expected": "0dd4099cf8415c7be7868788b1531861787a2a9768d351baff2ad1b8682592bd",
+      "actual": null,
+      "result": "missing"
+    },
+    {
+      "group": "binding",
+      "path": "runs/japan-2026-001/07-evidence-validation/inputs/runs/japan-2026-001/06-source-discovery/sources/op37.json",
+      "expected": "9533825e3f6434f11d5a77c6bc7675316f657bd97a4754099114a1438a751603",
+      "actual": null,
+      "result": "missing"
+    },
+    {
+      "group": "binding",
+      "path": "runs/japan-2026-001/07-evidence-validation/inputs/runs/japan-2026-001/06-source-discovery/sources/op38.json",
+      "expected": "40cd5e2abb8856be952ca3e40a984297d0e67476cba78109701f9d0c50092f6d",
+      "actual": null,
+      "result": "missing"
+    },
+    {
+      "group": "binding",
+      "path": "runs/japan-2026-001/07-evidence-validation/inputs/runs/japan-2026-001/06-source-discovery/sources/op39.json",
+      "expected": "e6651806d5a11250e1204530de33c4e0053522716d0e53625cab7a5e5748bc8a",
+      "actual": null,
+      "result": "missing"
+    },
+    {
+      "group": "binding",
+      "path": "runs/japan-2026-001/07-evidence-validation/inputs/runs/japan-2026-001/06-source-discovery/sources/op4.json",
+      "expected": "666278849322bee0ae17cef943cbcc836c6cade4c20b29013b052d1e0e9a5bb1",
+      "actual": null,
+      "result": "missing"
+    },
+    {
+      "group": "binding",
+      "path": "runs/japan-2026-001/07-evidence-validation/inputs/runs/japan-2026-001/06-source-discovery/sources/op40.json",
+      "expected": "9888d46e8a02bae0fb6269e4b1c659ad00ce7c3f6368791d90cfffe912c77ae2",
+      "actual": null,
+      "result": "missing"
+    },
+    {
+      "group": "binding",
+      "path": "runs/japan-2026-001/07-evidence-validation/inputs/runs/japan-2026-001/06-source-discovery/sources/op41.json",
+      "expected": "42c7159fff881bb9b047142072ed1d3253792b000be8c2e8db1b7396d9eac67f",
+      "actual": null,
+      "result": "missing"
+    },
+    {
+      "group": "binding",
+      "path": "runs/japan-2026-001/07-evidence-validation/inputs/runs/japan-2026-001/06-source-discovery/sources/op42.json",
+      "expected": "2a63b8737091409493a7e08893c344dd24ca1214803ae96814b0aad0548100c9",
+      "actual": null,
+      "result": "missing"
+    },
+    {
+      "group": "binding",
+      "path": "runs/japan-2026-001/07-evidence-validation/inputs/runs/japan-2026-001/06-source-discovery/sources/op43.json",
+      "expected": "f59806fb7d87e62e4e18cfbfc67dac4cad075f206b1d6912312584927405fb7d",
+      "actual": null,
+      "result": "missing"
+    },
+    {
+      "group": "binding",
+      "path": "runs/japan-2026-001/07-evidence-validation/inputs/runs/japan-2026-001/06-source-discovery/sources/op44.json",
+      "expected": "c44226db4aaeba1c7573a8bf650cfd6597435aa486058f1f8f38ca98f98c2d8c",
+      "actual": null,
+      "result": "missing"
+    },
+    {
+      "group": "binding",
+      "path": "runs/japan-2026-001/07-evidence-validation/inputs/runs/japan-2026-001/06-source-discovery/sources/op45.json",
+      "expected": "c5695540df09f0526d5c818fcb2bb8c8a4df969229dcc8fe6dd31d79504e9d21",
+      "actual": null,
+      "result": "missing"
+    },
+    {
+      "group": "binding",
+      "path": "runs/japan-2026-001/07-evidence-validation/inputs/runs/japan-2026-001/06-source-discovery/sources/op5.json",
+      "expected": "6990e2be496da947c9829611961260399a887eb79e1a0e64dc41ddb0ac44140f",
+      "actual": null,
+      "result": "missing"
+    },
+    {
+      "group": "binding",
+      "path": "runs/japan-2026-001/07-evidence-validation/inputs/runs/japan-2026-001/06-source-discovery/sources/op6.json",
+      "expected": "3c4a0242203ffb55f9084a8418d5574aa080200232c81d6752776f1785aba40a",
+      "actual": null,
+      "result": "missing"
+    },
+    {
+      "group": "binding",
+      "path": "runs/japan-2026-001/07-evidence-validation/inputs/runs/japan-2026-001/06-source-discovery/sources/op7.json",
+      "expected": "7228047fb43083362158e0aa754d076651587127e006c2c7d3becd01d4fdcfd7",
+      "actual": null,
+      "result": "missing"
+    },
+    {
+      "group": "binding",
+      "path": "runs/japan-2026-001/07-evidence-validation/inputs/runs/japan-2026-001/06-source-discovery/sources/op8.json",
+      "expected": "1692b1983108abece4ddb80c1ea4bc40038993c6570222fe68850a84536733dd",
+      "actual": null,
+      "result": "missing"
+    },
+    {
+      "group": "binding",
+      "path": "runs/japan-2026-001/07-evidence-validation/inputs/runs/japan-2026-001/06-source-discovery/sources/op9.json",
+      "expected": "1ff7f6a2b089e59399dbb520349aea2e773edaad479bf5254fc82184a7df6fe1",
+      "actual": null,
+      "result": "missing"
+    },
+    {
+      "group": "binding",
+      "path": "runs/japan-2026-001/07-evidence-validation/inputs/runs/japan-2026-001/06-source-discovery/sources/requests.json",
+      "expected": "ba5abaa895d806d3b817381393dca960cfc046e65fdbb19a7260dcc3b2222859",
+      "actual": null,
+      "result": "missing"
+    },
+    {
+      "group": "binding",
+      "path": "runs/japan-2026-001/07-evidence-validation/inputs/runs/japan-2026-001/07-evidence-validation/execution-prompt.md",
+      "expected": "63e146c243553f5b2088c40312a97d6efd7ef0365c55c5df1b27934d140cbec0",
+      "actual": null,
+      "result": "missing"
+    },
+    {
+      "group": "binding",
+      "path": "runs/japan-2026-001/07-evidence-validation/inputs/runs/japan-2026-001/07-evidence-validation/gap-report-contract.md",
+      "expected": "00624c4abdd27d17a882e3df068a2736f51c7a300721dfe8355b9646590cad4e",
+      "actual": null,
+      "result": "missing"
+    },
+    {
+      "group": "binding",
+      "path": "runs/japan-2026-001/07-evidence-validation/sources/manifest.json",
+      "expected": "377703a13185001522689ebd06b1661305ab8ed74c6ee0659f1dbe08e8485ec3",
+      "actual": "377703a13185001522689ebd06b1661305ab8ed74c6ee0659f1dbe08e8485ec3",
+      "result": "match"
+    },
+    {
+      "group": "binding",
+      "path": "runs/japan-2026-001/07-evidence-validation/sources/S11.bin",
+      "expected": "fc07d1ae79f201809b0e125d67114d820308e4edc88b80a6b7ed1f8517cd8588",
+      "actual": "fc07d1ae79f201809b0e125d67114d820308e4edc88b80a6b7ed1f8517cd8588",
+      "result": "match"
+    },
+    {
+      "group": "binding",
+      "path": "runs/japan-2026-001/07-evidence-validation/sources/S12.bin",
+      "expected": "1816e9a6012e1fca5662187d7cbd9f34d67fa093f3d1721883dc4130e65de230",
+      "actual": "1816e9a6012e1fca5662187d7cbd9f34d67fa093f3d1721883dc4130e65de230",
+      "result": "match"
+    },
+    {
+      "group": "binding",
+      "path": "runs/japan-2026-001/07-evidence-validation/sources/S13.bin",
+      "expected": "99517b7a0e2501436a52bed5458eca66cf78741ab5ce67cf3b7a4b838730f38f",
+      "actual": "99517b7a0e2501436a52bed5458eca66cf78741ab5ce67cf3b7a4b838730f38f",
+      "result": "match"
+    },
+    {
+      "group": "binding",
+      "path": "runs/japan-2026-001/07-evidence-validation/sources/S15.bin",
+      "expected": "0d8246473629ca174fc7955a67ee5494472c748811c3d60b1f8c93219afba920",
+      "actual": "0d8246473629ca174fc7955a67ee5494472c748811c3d60b1f8c93219afba920",
+      "result": "match"
+    },
+    {
+      "group": "binding",
+      "path": "runs/japan-2026-001/07-evidence-validation/sources/S16.bin",
+      "expected": "c39393932dc61f8ea89db0b47fcd120d3a7c0728b980e5c56650f1a0f54c05d2",
+      "actual": "c39393932dc61f8ea89db0b47fcd120d3a7c0728b980e5c56650f1a0f54c05d2",
+      "result": "match"
+    },
+    {
+      "group": "binding",
+      "path": "runs/japan-2026-001/07-evidence-validation/sources/S17.bin",
+      "expected": "43369a49786a215eb078e79b4519fcc5a3a4af303c5fbe52c02238f8031d2e78",
+      "actual": "43369a49786a215eb078e79b4519fcc5a3a4af303c5fbe52c02238f8031d2e78",
+      "result": "match"
+    },
+    {
+      "group": "binding",
+      "path": "runs/japan-2026-001/07-evidence-validation/sources/S2.bin",
+      "expected": "606194abc6d7f345aa5f657e2a1eb2c53341263428d098fb4a5866839ea79d1c",
+      "actual": "606194abc6d7f345aa5f657e2a1eb2c53341263428d098fb4a5866839ea79d1c",
+      "result": "match"
+    },
+    {
+      "group": "binding",
+      "path": "runs/japan-2026-001/07-evidence-validation/sources/S24.bin",
+      "expected": "c6b46b4c141772aa515d34bce9b25dafa0fc8d89ed134d73e8feb56e515ad7d6",
+      "actual": "c6b46b4c141772aa515d34bce9b25dafa0fc8d89ed134d73e8feb56e515ad7d6",
+      "result": "match"
+    },
+    {
+      "group": "binding",
+      "path": "runs/japan-2026-001/07-evidence-validation/sources/S32.bin",
+      "expected": "044657eaa16c6e27d4963bab28ac1651e832564e33e43fbbf30b1d01f744c6e4",
+      "actual": "044657eaa16c6e27d4963bab28ac1651e832564e33e43fbbf30b1d01f744c6e4",
+      "result": "match"
+    },
+    {
+      "group": "binding",
+      "path": "runs/japan-2026-001/07-evidence-validation/sources/S39.bin",
+      "expected": "138b9fa29adb319598d1e54fb3b6e9af11c858ecf6c914996eb8b495b04b9d84",
+      "actual": "138b9fa29adb319598d1e54fb3b6e9af11c858ecf6c914996eb8b495b04b9d84",
+      "result": "match"
+    },
+    {
+      "group": "binding",
+      "path": "runs/japan-2026-001/targeted-discovery-policy.yaml",
+      "expected": "05e6cd01a656314f53dfeccc708336951aa6ec45b964cc9ab7b08848a1c0b7fc",
+      "actual": "05e6cd01a656314f53dfeccc708336951aa6ec45b964cc9ab7b08848a1c0b7fc",
+      "result": "match"
+    },
+    {
+      "group": "binding",
+      "path": "prompts/05-targeted-source-discovery.md",
+      "expected": "ab489bbe6e4573ca4c75ee089829ca565642acda2e5477aa39a3d2f8cbc826a4",
+      "actual": "ab489bbe6e4573ca4c75ee089829ca565642acda2e5477aa39a3d2f8cbc826a4",
+      "result": "match"
+    },
+    {
+      "group": "original",
+      "path": "runs/japan-2026-001/06-source-discovery/discovered-sources.json",
+      "expected": "e8f7bcdee8a118c2bb6e9096056225a535b2a70beb9a46206161bf32c77d31c0",
+      "actual": "e8f7bcdee8a118c2bb6e9096056225a535b2a70beb9a46206161bf32c77d31c0",
+      "result": "match"
+    },
+    {
+      "group": "manifestSnapshot",
+      "path": "runs/japan-2026-001/07-evidence-validation/../06-source-discovery/discovered-sources.json",
+      "expected": "e8f7bcdee8a118c2bb6e9096056225a535b2a70beb9a46206161bf32c77d31c0",
+      "actual": "e8f7bcdee8a118c2bb6e9096056225a535b2a70beb9a46206161bf32c77d31c0",
+      "result": "match"
+    },
+    {
+      "group": "boundSnapshot",
+      "path": "runs/japan-2026-001/07-evidence-validation/inputs/runs/japan-2026-001/06-source-discovery/discovered-sources.json",
+      "expected": "e8f7bcdee8a118c2bb6e9096056225a535b2a70beb9a46206161bf32c77d31c0",
+      "actual": null,
+      "result": "missing"
+    },
+    {
+      "group": "original",
+      "path": "runs/japan-2026-001/06-source-discovery/coverage-report.json",
+      "expected": "5f24b39175622399d2dafbafa7e12a9c1e1cba3d48f5000f63a3b0725f2816aa",
+      "actual": "5f24b39175622399d2dafbafa7e12a9c1e1cba3d48f5000f63a3b0725f2816aa",
+      "result": "match"
+    },
+    {
+      "group": "manifestSnapshot",
+      "path": "runs/japan-2026-001/07-evidence-validation/../06-source-discovery/coverage-report.json",
+      "expected": "5f24b39175622399d2dafbafa7e12a9c1e1cba3d48f5000f63a3b0725f2816aa",
+      "actual": "5f24b39175622399d2dafbafa7e12a9c1e1cba3d48f5000f63a3b0725f2816aa",
+      "result": "match"
+    },
+    {
+      "group": "boundSnapshot",
+      "path": "runs/japan-2026-001/07-evidence-validation/inputs/runs/japan-2026-001/06-source-discovery/coverage-report.json",
+      "expected": "5f24b39175622399d2dafbafa7e12a9c1e1cba3d48f5000f63a3b0725f2816aa",
+      "actual": null,
+      "result": "missing"
+    },
+    {
+      "group": "original",
+      "path": "runs/japan-2026-001/06-source-discovery/execution-summary.json",
+      "expected": "d37f86c336e2ec8b210b2ff3a02afbf6c2e4798a4afb8290398e5c02d8c39ead",
+      "actual": "d37f86c336e2ec8b210b2ff3a02afbf6c2e4798a4afb8290398e5c02d8c39ead",
+      "result": "match"
+    },
+    {
+      "group": "manifestSnapshot",
+      "path": "runs/japan-2026-001/07-evidence-validation/../06-source-discovery/execution-summary.json",
+      "expected": "d37f86c336e2ec8b210b2ff3a02afbf6c2e4798a4afb8290398e5c02d8c39ead",
+      "actual": "d37f86c336e2ec8b210b2ff3a02afbf6c2e4798a4afb8290398e5c02d8c39ead",
+      "result": "match"
+    },
+    {
+      "group": "boundSnapshot",
+      "path": "runs/japan-2026-001/07-evidence-validation/inputs/runs/japan-2026-001/06-source-discovery/execution-summary.json",
+      "expected": "d37f86c336e2ec8b210b2ff3a02afbf6c2e4798a4afb8290398e5c02d8c39ead",
+      "actual": null,
+      "result": "missing"
+    },
+    {
+      "group": "original",
+      "path": "runs/japan-2026-001/06-source-discovery/inputs/manifest.json",
+      "expected": "0cd93a005125d4086fded55d09b17c8dedef76faeaf230c7f62efd206b8eee37",
+      "actual": "0cd93a005125d4086fded55d09b17c8dedef76faeaf230c7f62efd206b8eee37",
+      "result": "match"
+    },
+    {
+      "group": "manifestSnapshot",
+      "path": "runs/japan-2026-001/07-evidence-validation/../06-source-discovery/inputs/manifest.json",
+      "expected": "0cd93a005125d4086fded55d09b17c8dedef76faeaf230c7f62efd206b8eee37",
+      "actual": "0cd93a005125d4086fded55d09b17c8dedef76faeaf230c7f62efd206b8eee37",
+      "result": "match"
+    },
+    {
+      "group": "boundSnapshot",
+      "path": "runs/japan-2026-001/07-evidence-validation/inputs/runs/japan-2026-001/06-source-discovery/inputs/manifest.json",
+      "expected": "0cd93a005125d4086fded55d09b17c8dedef76faeaf230c7f62efd206b8eee37",
+      "actual": null,
+      "result": "missing"
+    },
+    {
+      "group": "original",
+      "path": "runs/japan-2026-001/06-source-discovery/sources/manifest.json",
+      "expected": "8f63574abdcab67b65c94abce1ee6e228d510cc11e673c5ef934f1278552cce1",
+      "actual": "8f63574abdcab67b65c94abce1ee6e228d510cc11e673c5ef934f1278552cce1",
+      "result": "match"
+    },
+    {
+      "group": "manifestSnapshot",
+      "path": "runs/japan-2026-001/07-evidence-validation/../06-source-discovery/sources/manifest.json",
+      "expected": "8f63574abdcab67b65c94abce1ee6e228d510cc11e673c5ef934f1278552cce1",
+      "actual": "8f63574abdcab67b65c94abce1ee6e228d510cc11e673c5ef934f1278552cce1",
+      "result": "match"
+    },
+    {
+      "group": "boundSnapshot",
+      "path": "runs/japan-2026-001/07-evidence-validation/inputs/runs/japan-2026-001/06-source-discovery/sources/manifest.json",
+      "expected": "8f63574abdcab67b65c94abce1ee6e228d510cc11e673c5ef934f1278552cce1",
+      "actual": null,
+      "result": "missing"
+    },
+    {
+      "group": "original",
+      "path": "runs/japan-2026-001/06-source-discovery/sources/requests.json",
+      "expected": "ba5abaa895d806d3b817381393dca960cfc046e65fdbb19a7260dcc3b2222859",
+      "actual": "ba5abaa895d806d3b817381393dca960cfc046e65fdbb19a7260dcc3b2222859",
+      "result": "match"
+    },
+    {
+      "group": "manifestSnapshot",
+      "path": "runs/japan-2026-001/07-evidence-validation/../06-source-discovery/sources/requests.json",
+      "expected": "ba5abaa895d806d3b817381393dca960cfc046e65fdbb19a7260dcc3b2222859",
+      "actual": "ba5abaa895d806d3b817381393dca960cfc046e65fdbb19a7260dcc3b2222859",
+      "result": "match"
+    },
+    {
+      "group": "boundSnapshot",
+      "path": "runs/japan-2026-001/07-evidence-validation/inputs/runs/japan-2026-001/06-source-discovery/sources/requests.json",
+      "expected": "ba5abaa895d806d3b817381393dca960cfc046e65fdbb19a7260dcc3b2222859",
+      "actual": null,
+      "result": "missing"
+    },
+    {
+      "group": "original",
+      "path": "runs/japan-2026-001/06-source-discovery/tool-log.jsonl",
+      "expected": "b25d73fc79576ef935be7e36554c97d96c64f087d7790aed477e694459106bbb",
+      "actual": "b25d73fc79576ef935be7e36554c97d96c64f087d7790aed477e694459106bbb",
+      "result": "match"
+    },
+    {
+      "group": "manifestSnapshot",
+      "path": "runs/japan-2026-001/07-evidence-validation/../06-source-discovery/tool-log.jsonl",
+      "expected": "b25d73fc79576ef935be7e36554c97d96c64f087d7790aed477e694459106bbb",
+      "actual": "b25d73fc79576ef935be7e36554c97d96c64f087d7790aed477e694459106bbb",
+      "result": "match"
+    },
+    {
+      "group": "boundSnapshot",
+      "path": "runs/japan-2026-001/07-evidence-validation/inputs/runs/japan-2026-001/06-source-discovery/tool-log.jsonl",
+      "expected": "b25d73fc79576ef935be7e36554c97d96c64f087d7790aed477e694459106bbb",
+      "actual": null,
+      "result": "missing"
+    },
+    {
+      "group": "original",
+      "path": "runs/japan-2026-001/06-source-discovery/inputs/template.md",
+      "expected": "b1877f7524fe2536a09fdd065789c46dc815db06dd7f1c875f0d7500872f3b91",
+      "actual": "b1877f7524fe2536a09fdd065789c46dc815db06dd7f1c875f0d7500872f3b91",
+      "result": "match"
+    },
+    {
+      "group": "manifestSnapshot",
+      "path": "runs/japan-2026-001/07-evidence-validation/../06-source-discovery/inputs/template.md",
+      "expected": "b1877f7524fe2536a09fdd065789c46dc815db06dd7f1c875f0d7500872f3b91",
+      "actual": "b1877f7524fe2536a09fdd065789c46dc815db06dd7f1c875f0d7500872f3b91",
+      "result": "match"
+    },
+    {
+      "group": "boundSnapshot",
+      "path": "runs/japan-2026-001/07-evidence-validation/inputs/runs/japan-2026-001/06-source-discovery/inputs/template.md",
+      "expected": "b1877f7524fe2536a09fdd065789c46dc815db06dd7f1c875f0d7500872f3b91",
+      "actual": null,
+      "result": "missing"
+    },
+    {
+      "group": "original",
+      "path": "runs/japan-2026-001/06-source-discovery/inputs/research-config.yaml",
+      "expected": "4c271b9c1e38642f0bf9dadbff716c6b547e03431f153677d6a4568ee4fdbc03",
+      "actual": "4c271b9c1e38642f0bf9dadbff716c6b547e03431f153677d6a4568ee4fdbc03",
+      "result": "match"
+    },
+    {
+      "group": "manifestSnapshot",
+      "path": "runs/japan-2026-001/07-evidence-validation/../06-source-discovery/inputs/research-config.yaml",
+      "expected": "4c271b9c1e38642f0bf9dadbff716c6b547e03431f153677d6a4568ee4fdbc03",
+      "actual": "4c271b9c1e38642f0bf9dadbff716c6b547e03431f153677d6a4568ee4fdbc03",
+      "result": "match"
+    },
+    {
+      "group": "boundSnapshot",
+      "path": "runs/japan-2026-001/07-evidence-validation/inputs/runs/japan-2026-001/06-source-discovery/inputs/research-config.yaml",
+      "expected": "4c271b9c1e38642f0bf9dadbff716c6b547e03431f153677d6a4568ee4fdbc03",
+      "actual": null,
+      "result": "missing"
+    },
+    {
+      "group": "original",
+      "path": "runs/japan-2026-001/06-source-discovery/inputs/research-plan.json",
+      "expected": "aaed370822334e9379597557e1c7b0a9b0eedad0e8623c894d4a5e993f10b3f2",
+      "actual": "aaed370822334e9379597557e1c7b0a9b0eedad0e8623c894d4a5e993f10b3f2",
+      "result": "match"
+    },
+    {
+      "group": "manifestSnapshot",
+      "path": "runs/japan-2026-001/07-evidence-validation/../06-source-discovery/inputs/research-plan.json",
+      "expected": "aaed370822334e9379597557e1c7b0a9b0eedad0e8623c894d4a5e993f10b3f2",
+      "actual": "aaed370822334e9379597557e1c7b0a9b0eedad0e8623c894d4a5e993f10b3f2",
+      "result": "match"
+    },
+    {
+      "group": "boundSnapshot",
+      "path": "runs/japan-2026-001/07-evidence-validation/inputs/runs/japan-2026-001/06-source-discovery/inputs/research-plan.json",
+      "expected": "aaed370822334e9379597557e1c7b0a9b0eedad0e8623c894d4a5e993f10b3f2",
+      "actual": null,
+      "result": "missing"
+    },
+    {
+      "group": "original",
+      "path": "runs/japan-2026-001/06-source-discovery/inputs/approval-record.json",
+      "expected": "27aa92a7807286115598533dfa06522f1514d446c70e7a9c1dd2f840cfd9c81b",
+      "actual": "27aa92a7807286115598533dfa06522f1514d446c70e7a9c1dd2f840cfd9c81b",
+      "result": "match"
+    },
+    {
+      "group": "manifestSnapshot",
+      "path": "runs/japan-2026-001/07-evidence-validation/../06-source-discovery/inputs/approval-record.json",
+      "expected": "27aa92a7807286115598533dfa06522f1514d446c70e7a9c1dd2f840cfd9c81b",
+      "actual": "27aa92a7807286115598533dfa06522f1514d446c70e7a9c1dd2f840cfd9c81b",
+      "result": "match"
+    },
+    {
+      "group": "boundSnapshot",
+      "path": "runs/japan-2026-001/07-evidence-validation/inputs/runs/japan-2026-001/06-source-discovery/inputs/approval-record.json",
+      "expected": "27aa92a7807286115598533dfa06522f1514d446c70e7a9c1dd2f840cfd9c81b",
+      "actual": null,
+      "result": "missing"
+    },
+    {
+      "group": "original",
+      "path": "runs/japan-2026-001/06-source-discovery/inputs/discovery-policy.yaml",
+      "expected": "a87e5c213b0b35ceb56831489894110e1a502dc69f1814ff75dbce5c38625639",
+      "actual": "a87e5c213b0b35ceb56831489894110e1a502dc69f1814ff75dbce5c38625639",
+      "result": "match"
+    },
+    {
+      "group": "manifestSnapshot",
+      "path": "runs/japan-2026-001/07-evidence-validation/../06-source-discovery/inputs/discovery-policy.yaml",
+      "expected": "a87e5c213b0b35ceb56831489894110e1a502dc69f1814ff75dbce5c38625639",
+      "actual": "a87e5c213b0b35ceb56831489894110e1a502dc69f1814ff75dbce5c38625639",
+      "result": "match"
+    },
+    {
+      "group": "boundSnapshot",
+      "path": "runs/japan-2026-001/07-evidence-validation/inputs/runs/japan-2026-001/06-source-discovery/inputs/discovery-policy.yaml",
+      "expected": "a87e5c213b0b35ceb56831489894110e1a502dc69f1814ff75dbce5c38625639",
+      "actual": null,
+      "result": "missing"
+    },
+    {
+      "group": "original",
+      "path": "runs/japan-2026-001/06-source-discovery/inputs/plan-review.json",
+      "expected": "a93f0f14d3ded9e220f02580a1ae58aa26aec4fd19a025f56c831bfcaf1b3c79",
+      "actual": "a93f0f14d3ded9e220f02580a1ae58aa26aec4fd19a025f56c831bfcaf1b3c79",
+      "result": "match"
+    },
+    {
+      "group": "manifestSnapshot",
+      "path": "runs/japan-2026-001/07-evidence-validation/../06-source-discovery/inputs/plan-review.json",
+      "expected": "a93f0f14d3ded9e220f02580a1ae58aa26aec4fd19a025f56c831bfcaf1b3c79",
+      "actual": "a93f0f14d3ded9e220f02580a1ae58aa26aec4fd19a025f56c831bfcaf1b3c79",
+      "result": "match"
+    },
+    {
+      "group": "boundSnapshot",
+      "path": "runs/japan-2026-001/07-evidence-validation/inputs/runs/japan-2026-001/06-source-discovery/inputs/plan-review.json",
+      "expected": "a93f0f14d3ded9e220f02580a1ae58aa26aec4fd19a025f56c831bfcaf1b3c79",
+      "actual": null,
+      "result": "missing"
+    },
+    {
+      "group": "original",
+      "path": "runs/japan-2026-001/06-source-discovery/inputs/review-manifest.json",
+      "expected": "3a6c88957c27c351f2a3fd851e8ba8d5e2e06a7ef64ff4e8daa8bcda76f28a9f",
+      "actual": "3a6c88957c27c351f2a3fd851e8ba8d5e2e06a7ef64ff4e8daa8bcda76f28a9f",
+      "result": "match"
+    },
+    {
+      "group": "manifestSnapshot",
+      "path": "runs/japan-2026-001/07-evidence-validation/../06-source-discovery/inputs/review-manifest.json",
+      "expected": "3a6c88957c27c351f2a3fd851e8ba8d5e2e06a7ef64ff4e8daa8bcda76f28a9f",
+      "actual": "3a6c88957c27c351f2a3fd851e8ba8d5e2e06a7ef64ff4e8daa8bcda76f28a9f",
+      "result": "match"
+    },
+    {
+      "group": "boundSnapshot",
+      "path": "runs/japan-2026-001/07-evidence-validation/inputs/runs/japan-2026-001/06-source-discovery/inputs/review-manifest.json",
+      "expected": "3a6c88957c27c351f2a3fd851e8ba8d5e2e06a7ef64ff4e8daa8bcda76f28a9f",
+      "actual": null,
+      "result": "missing"
+    },
+    {
+      "group": "original",
+      "path": "runs/japan-2026-001/06-source-discovery/inputs/human-decisions.json",
+      "expected": "4781dfe6b8f7f17423afbe54649c4469a5f8e49a93c42d9e997a95485147a0b1",
+      "actual": "4781dfe6b8f7f17423afbe54649c4469a5f8e49a93c42d9e997a95485147a0b1",
+      "result": "match"
+    },
+    {
+      "group": "manifestSnapshot",
+      "path": "runs/japan-2026-001/07-evidence-validation/../06-source-discovery/inputs/human-decisions.json",
+      "expected": "4781dfe6b8f7f17423afbe54649c4469a5f8e49a93c42d9e997a95485147a0b1",
+      "actual": "4781dfe6b8f7f17423afbe54649c4469a5f8e49a93c42d9e997a95485147a0b1",
+      "result": "match"
+    },
+    {
+      "group": "boundSnapshot",
+      "path": "runs/japan-2026-001/07-evidence-validation/inputs/runs/japan-2026-001/06-source-discovery/inputs/human-decisions.json",
+      "expected": "4781dfe6b8f7f17423afbe54649c4469a5f8e49a93c42d9e997a95485147a0b1",
+      "actual": null,
+      "result": "missing"
+    },
+    {
+      "group": "original",
+      "path": "prompts/03-evidence-validation.md",
+      "expected": "ca9fa561568de8d89d914e9010ec6abe341877123f920f92c347a2352c91e16f",
+      "actual": "ca9fa561568de8d89d914e9010ec6abe341877123f920f92c347a2352c91e16f",
+      "result": "match"
+    },
+    {
+      "group": "manifestSnapshot",
+      "path": "runs/japan-2026-001/07-evidence-validation/../../../prompts/03-evidence-validation.md",
+      "expected": "ca9fa561568de8d89d914e9010ec6abe341877123f920f92c347a2352c91e16f",
+      "actual": "ca9fa561568de8d89d914e9010ec6abe341877123f920f92c347a2352c91e16f",
+      "result": "match"
+    },
+    {
+      "group": "boundSnapshot",
+      "path": "runs/japan-2026-001/07-evidence-validation/inputs/prompts/03-evidence-validation.md",
+      "expected": "ca9fa561568de8d89d914e9010ec6abe341877123f920f92c347a2352c91e16f",
+      "actual": null,
+      "result": "missing"
+    },
+    {
+      "group": "original",
+      "path": "runs/japan-2026-001/validation-policy.yaml",
+      "expected": "94e0cdaf896b225ad40ecfb2dd3b422cde9c25a21aedd452a1b976e3daec6318",
+      "actual": "94e0cdaf896b225ad40ecfb2dd3b422cde9c25a21aedd452a1b976e3daec6318",
+      "result": "match"
+    },
+    {
+      "group": "manifestSnapshot",
+      "path": "runs/japan-2026-001/07-evidence-validation/../validation-policy.yaml",
+      "expected": "94e0cdaf896b225ad40ecfb2dd3b422cde9c25a21aedd452a1b976e3daec6318",
+      "actual": "94e0cdaf896b225ad40ecfb2dd3b422cde9c25a21aedd452a1b976e3daec6318",
+      "result": "match"
+    },
+    {
+      "group": "boundSnapshot",
+      "path": "runs/japan-2026-001/07-evidence-validation/inputs/runs/japan-2026-001/validation-policy.yaml",
+      "expected": "94e0cdaf896b225ad40ecfb2dd3b422cde9c25a21aedd452a1b976e3daec6318",
+      "actual": null,
+      "result": "missing"
+    },
+    {
+      "group": "original",
+      "path": "runs/japan-2026-001/07-evidence-validation/gap-report-contract.md",
+      "expected": "00624c4abdd27d17a882e3df068a2736f51c7a300721dfe8355b9646590cad4e",
+      "actual": "00624c4abdd27d17a882e3df068a2736f51c7a300721dfe8355b9646590cad4e",
+      "result": "match"
+    },
+    {
+      "group": "manifestSnapshot",
+      "path": "runs/japan-2026-001/07-evidence-validation/gap-report-contract.md",
+      "expected": "00624c4abdd27d17a882e3df068a2736f51c7a300721dfe8355b9646590cad4e",
+      "actual": "00624c4abdd27d17a882e3df068a2736f51c7a300721dfe8355b9646590cad4e",
+      "result": "match"
+    },
+    {
+      "group": "boundSnapshot",
+      "path": "runs/japan-2026-001/07-evidence-validation/inputs/runs/japan-2026-001/07-evidence-validation/gap-report-contract.md",
+      "expected": "00624c4abdd27d17a882e3df068a2736f51c7a300721dfe8355b9646590cad4e",
+      "actual": null,
+      "result": "missing"
+    },
+    {
+      "group": "original",
+      "path": "runs/japan-2026-001/validation-approval.json",
+      "expected": "c78214f08455040646134c4a547beffbb6382b47cb06632fc835da92550a1379",
+      "actual": "c78214f08455040646134c4a547beffbb6382b47cb06632fc835da92550a1379",
+      "result": "match"
+    },
+    {
+      "group": "manifestSnapshot",
+      "path": "runs/japan-2026-001/07-evidence-validation/../validation-approval.json",
+      "expected": "c78214f08455040646134c4a547beffbb6382b47cb06632fc835da92550a1379",
+      "actual": "c78214f08455040646134c4a547beffbb6382b47cb06632fc835da92550a1379",
+      "result": "match"
+    },
+    {
+      "group": "boundSnapshot",
+      "path": "runs/japan-2026-001/07-evidence-validation/inputs/runs/japan-2026-001/validation-approval.json",
+      "expected": "c78214f08455040646134c4a547beffbb6382b47cb06632fc835da92550a1379",
+      "actual": null,
+      "result": "missing"
+    },
+    {
+      "group": "original",
+      "path": "runs/japan-2026-001/07-evidence-validation/execution-prompt.md",
+      "expected": "63e146c243553f5b2088c40312a97d6efd7ef0365c55c5df1b27934d140cbec0",
+      "actual": "63e146c243553f5b2088c40312a97d6efd7ef0365c55c5df1b27934d140cbec0",
+      "result": "match"
+    },
+    {
+      "group": "manifestSnapshot",
+      "path": "runs/japan-2026-001/07-evidence-validation/execution-prompt.md",
+      "expected": "63e146c243553f5b2088c40312a97d6efd7ef0365c55c5df1b27934d140cbec0",
+      "actual": "63e146c243553f5b2088c40312a97d6efd7ef0365c55c5df1b27934d140cbec0",
+      "result": "match"
+    },
+    {
+      "group": "boundSnapshot",
+      "path": "runs/japan-2026-001/07-evidence-validation/inputs/runs/japan-2026-001/07-evidence-validation/execution-prompt.md",
+      "expected": "63e146c243553f5b2088c40312a97d6efd7ef0365c55c5df1b27934d140cbec0",
+      "actual": null,
+      "result": "missing"
+    },
+    {
+      "group": "original",
+      "path": "runs/japan-2026-001/06-source-discovery/sources/op1.json",
+      "expected": "4b8dc3b2ca010d15a717cb0b19d5d165e4af47e2fae3e1b2123c2897e9d513aa",
+      "actual": "4b8dc3b2ca010d15a717cb0b19d5d165e4af47e2fae3e1b2123c2897e9d513aa",
+      "result": "match"
+    },
+    {
+      "group": "manifestSnapshot",
+      "path": "runs/japan-2026-001/07-evidence-validation/../06-source-discovery/sources/op1.json",
+      "expected": "4b8dc3b2ca010d15a717cb0b19d5d165e4af47e2fae3e1b2123c2897e9d513aa",
+      "actual": "4b8dc3b2ca010d15a717cb0b19d5d165e4af47e2fae3e1b2123c2897e9d513aa",
+      "result": "match"
+    },
+    {
+      "group": "boundSnapshot",
+      "path": "runs/japan-2026-001/07-evidence-validation/inputs/runs/japan-2026-001/06-source-discovery/sources/op1.json",
+      "expected": "4b8dc3b2ca010d15a717cb0b19d5d165e4af47e2fae3e1b2123c2897e9d513aa",
+      "actual": null,
+      "result": "missing"
+    },
+    {
+      "group": "original",
+      "path": "runs/japan-2026-001/06-source-discovery/sources/op2.json",
+      "expected": "1fc4132cf7a2efaec6ce3ddff53328a059ed8e868d50753a629213346a76d3a0",
+      "actual": "1fc4132cf7a2efaec6ce3ddff53328a059ed8e868d50753a629213346a76d3a0",
+      "result": "match"
+    },
+    {
+      "group": "manifestSnapshot",
+      "path": "runs/japan-2026-001/07-evidence-validation/../06-source-discovery/sources/op2.json",
+      "expected": "1fc4132cf7a2efaec6ce3ddff53328a059ed8e868d50753a629213346a76d3a0",
+      "actual": "1fc4132cf7a2efaec6ce3ddff53328a059ed8e868d50753a629213346a76d3a0",
+      "result": "match"
+    },
+    {
+      "group": "boundSnapshot",
+      "path": "runs/japan-2026-001/07-evidence-validation/inputs/runs/japan-2026-001/06-source-discovery/sources/op2.json",
+      "expected": "1fc4132cf7a2efaec6ce3ddff53328a059ed8e868d50753a629213346a76d3a0",
+      "actual": null,
+      "result": "missing"
+    },
+    {
+      "group": "original",
+      "path": "runs/japan-2026-001/06-source-discovery/sources/op3.json",
+      "expected": "3b454ad8a112f83647fbad5d828914f8c5a1b6bfe981a7852e2a8ec73fa71484",
+      "actual": "3b454ad8a112f83647fbad5d828914f8c5a1b6bfe981a7852e2a8ec73fa71484",
+      "result": "match"
+    },
+    {
+      "group": "manifestSnapshot",
+      "path": "runs/japan-2026-001/07-evidence-validation/../06-source-discovery/sources/op3.json",
+      "expected": "3b454ad8a112f83647fbad5d828914f8c5a1b6bfe981a7852e2a8ec73fa71484",
+      "actual": "3b454ad8a112f83647fbad5d828914f8c5a1b6bfe981a7852e2a8ec73fa71484",
+      "result": "match"
+    },
+    {
+      "group": "boundSnapshot",
+      "path": "runs/japan-2026-001/07-evidence-validation/inputs/runs/japan-2026-001/06-source-discovery/sources/op3.json",
+      "expected": "3b454ad8a112f83647fbad5d828914f8c5a1b6bfe981a7852e2a8ec73fa71484",
+      "actual": null,
+      "result": "missing"
+    },
+    {
+      "group": "original",
+      "path": "runs/japan-2026-001/06-source-discovery/sources/op4.json",
+      "expected": "666278849322bee0ae17cef943cbcc836c6cade4c20b29013b052d1e0e9a5bb1",
+      "actual": "666278849322bee0ae17cef943cbcc836c6cade4c20b29013b052d1e0e9a5bb1",
+      "result": "match"
+    },
+    {
+      "group": "manifestSnapshot",
+      "path": "runs/japan-2026-001/07-evidence-validation/../06-source-discovery/sources/op4.json",
+      "expected": "666278849322bee0ae17cef943cbcc836c6cade4c20b29013b052d1e0e9a5bb1",
+      "actual": "666278849322bee0ae17cef943cbcc836c6cade4c20b29013b052d1e0e9a5bb1",
+      "result": "match"
+    },
+    {
+      "group": "boundSnapshot",
+      "path": "runs/japan-2026-001/07-evidence-validation/inputs/runs/japan-2026-001/06-source-discovery/sources/op4.json",
+      "expected": "666278849322bee0ae17cef943cbcc836c6cade4c20b29013b052d1e0e9a5bb1",
+      "actual": null,
+      "result": "missing"
+    },
+    {
+      "group": "original",
+      "path": "runs/japan-2026-001/06-source-discovery/sources/op5.json",
+      "expected": "6990e2be496da947c9829611961260399a887eb79e1a0e64dc41ddb0ac44140f",
+      "actual": "6990e2be496da947c9829611961260399a887eb79e1a0e64dc41ddb0ac44140f",
+      "result": "match"
+    },
+    {
+      "group": "manifestSnapshot",
+      "path": "runs/japan-2026-001/07-evidence-validation/../06-source-discovery/sources/op5.json",
+      "expected": "6990e2be496da947c9829611961260399a887eb79e1a0e64dc41ddb0ac44140f",
+      "actual": "6990e2be496da947c9829611961260399a887eb79e1a0e64dc41ddb0ac44140f",
+      "result": "match"
+    },
+    {
+      "group": "boundSnapshot",
+      "path": "runs/japan-2026-001/07-evidence-validation/inputs/runs/japan-2026-001/06-source-discovery/sources/op5.json",
+      "expected": "6990e2be496da947c9829611961260399a887eb79e1a0e64dc41ddb0ac44140f",
+      "actual": null,
+      "result": "missing"
+    },
+    {
+      "group": "original",
+      "path": "runs/japan-2026-001/06-source-discovery/sources/op6.json",
+      "expected": "3c4a0242203ffb55f9084a8418d5574aa080200232c81d6752776f1785aba40a",
+      "actual": "3c4a0242203ffb55f9084a8418d5574aa080200232c81d6752776f1785aba40a",
+      "result": "match"
+    },
+    {
+      "group": "manifestSnapshot",
+      "path": "runs/japan-2026-001/07-evidence-validation/../06-source-discovery/sources/op6.json",
+      "expected": "3c4a0242203ffb55f9084a8418d5574aa080200232c81d6752776f1785aba40a",
+      "actual": "3c4a0242203ffb55f9084a8418d5574aa080200232c81d6752776f1785aba40a",
+      "result": "match"
+    },
+    {
+      "group": "boundSnapshot",
+      "path": "runs/japan-2026-001/07-evidence-validation/inputs/runs/japan-2026-001/06-source-discovery/sources/op6.json",
+      "expected": "3c4a0242203ffb55f9084a8418d5574aa080200232c81d6752776f1785aba40a",
+      "actual": null,
+      "result": "missing"
+    },
+    {
+      "group": "original",
+      "path": "runs/japan-2026-001/06-source-discovery/sources/op7.json",
+      "expected": "7228047fb43083362158e0aa754d076651587127e006c2c7d3becd01d4fdcfd7",
+      "actual": "7228047fb43083362158e0aa754d076651587127e006c2c7d3becd01d4fdcfd7",
+      "result": "match"
+    },
+    {
+      "group": "manifestSnapshot",
+      "path": "runs/japan-2026-001/07-evidence-validation/../06-source-discovery/sources/op7.json",
+      "expected": "7228047fb43083362158e0aa754d076651587127e006c2c7d3becd01d4fdcfd7",
+      "actual": "7228047fb43083362158e0aa754d076651587127e006c2c7d3becd01d4fdcfd7",
+      "result": "match"
+    },
+    {
+      "group": "boundSnapshot",
+      "path": "runs/japan-2026-001/07-evidence-validation/inputs/runs/japan-2026-001/06-source-discovery/sources/op7.json",
+      "expected": "7228047fb43083362158e0aa754d076651587127e006c2c7d3becd01d4fdcfd7",
+      "actual": null,
+      "result": "missing"
+    },
+    {
+      "group": "original",
+      "path": "runs/japan-2026-001/06-source-discovery/sources/op8.json",
+      "expected": "1692b1983108abece4ddb80c1ea4bc40038993c6570222fe68850a84536733dd",
+      "actual": "1692b1983108abece4ddb80c1ea4bc40038993c6570222fe68850a84536733dd",
+      "result": "match"
+    },
+    {
+      "group": "manifestSnapshot",
+      "path": "runs/japan-2026-001/07-evidence-validation/../06-source-discovery/sources/op8.json",
+      "expected": "1692b1983108abece4ddb80c1ea4bc40038993c6570222fe68850a84536733dd",
+      "actual": "1692b1983108abece4ddb80c1ea4bc40038993c6570222fe68850a84536733dd",
+      "result": "match"
+    },
+    {
+      "group": "boundSnapshot",
+      "path": "runs/japan-2026-001/07-evidence-validation/inputs/runs/japan-2026-001/06-source-discovery/sources/op8.json",
+      "expected": "1692b1983108abece4ddb80c1ea4bc40038993c6570222fe68850a84536733dd",
+      "actual": null,
+      "result": "missing"
+    },
+    {
+      "group": "original",
+      "path": "runs/japan-2026-001/06-source-discovery/sources/op9.json",
+      "expected": "1ff7f6a2b089e59399dbb520349aea2e773edaad479bf5254fc82184a7df6fe1",
+      "actual": "1ff7f6a2b089e59399dbb520349aea2e773edaad479bf5254fc82184a7df6fe1",
+      "result": "match"
+    },
+    {
+      "group": "manifestSnapshot",
+      "path": "runs/japan-2026-001/07-evidence-validation/../06-source-discovery/sources/op9.json",
+      "expected": "1ff7f6a2b089e59399dbb520349aea2e773edaad479bf5254fc82184a7df6fe1",
+      "actual": "1ff7f6a2b089e59399dbb520349aea2e773edaad479bf5254fc82184a7df6fe1",
+      "result": "match"
+    },
+    {
+      "group": "boundSnapshot",
+      "path": "runs/japan-2026-001/07-evidence-validation/inputs/runs/japan-2026-001/06-source-discovery/sources/op9.json",
+      "expected": "1ff7f6a2b089e59399dbb520349aea2e773edaad479bf5254fc82184a7df6fe1",
+      "actual": null,
+      "result": "missing"
+    },
+    {
+      "group": "original",
+      "path": "runs/japan-2026-001/06-source-discovery/sources/op10.json",
+      "expected": "631e1d3f97b87a3da6439794a504adcf6dbc3c6de6e28df52200fb5543840f3d",
+      "actual": "631e1d3f97b87a3da6439794a504adcf6dbc3c6de6e28df52200fb5543840f3d",
+      "result": "match"
+    },
+    {
+      "group": "manifestSnapshot",
+      "path": "runs/japan-2026-001/07-evidence-validation/../06-source-discovery/sources/op10.json",
+      "expected": "631e1d3f97b87a3da6439794a504adcf6dbc3c6de6e28df52200fb5543840f3d",
+      "actual": "631e1d3f97b87a3da6439794a504adcf6dbc3c6de6e28df52200fb5543840f3d",
+      "result": "match"
+    },
+    {
+      "group": "boundSnapshot",
+      "path": "runs/japan-2026-001/07-evidence-validation/inputs/runs/japan-2026-001/06-source-discovery/sources/op10.json",
+      "expected": "631e1d3f97b87a3da6439794a504adcf6dbc3c6de6e28df52200fb5543840f3d",
+      "actual": null,
+      "result": "missing"
+    },
+    {
+      "group": "original",
+      "path": "runs/japan-2026-001/06-source-discovery/sources/op11.json",
+      "expected": "d871c7fc218c2630de53fdbe12e7d230aea1251474e9393df5e1bfd5155bfe5f",
+      "actual": "d871c7fc218c2630de53fdbe12e7d230aea1251474e9393df5e1bfd5155bfe5f",
+      "result": "match"
+    },
+    {
+      "group": "manifestSnapshot",
+      "path": "runs/japan-2026-001/07-evidence-validation/../06-source-discovery/sources/op11.json",
+      "expected": "d871c7fc218c2630de53fdbe12e7d230aea1251474e9393df5e1bfd5155bfe5f",
+      "actual": "d871c7fc218c2630de53fdbe12e7d230aea1251474e9393df5e1bfd5155bfe5f",
+      "result": "match"
+    },
+    {
+      "group": "boundSnapshot",
+      "path": "runs/japan-2026-001/07-evidence-validation/inputs/runs/japan-2026-001/06-source-discovery/sources/op11.json",
+      "expected": "d871c7fc218c2630de53fdbe12e7d230aea1251474e9393df5e1bfd5155bfe5f",
+      "actual": null,
+      "result": "missing"
+    },
+    {
+      "group": "original",
+      "path": "runs/japan-2026-001/06-source-discovery/sources/op12.json",
+      "expected": "b7387e1d340e352d7bf885a4d850e0d7e0d5eef47c8152a7e054b39a2018836d",
+      "actual": "b7387e1d340e352d7bf885a4d850e0d7e0d5eef47c8152a7e054b39a2018836d",
+      "result": "match"
+    },
+    {
+      "group": "manifestSnapshot",
+      "path": "runs/japan-2026-001/07-evidence-validation/../06-source-discovery/sources/op12.json",
+      "expected": "b7387e1d340e352d7bf885a4d850e0d7e0d5eef47c8152a7e054b39a2018836d",
+      "actual": "b7387e1d340e352d7bf885a4d850e0d7e0d5eef47c8152a7e054b39a2018836d",
+      "result": "match"
+    },
+    {
+      "group": "boundSnapshot",
+      "path": "runs/japan-2026-001/07-evidence-validation/inputs/runs/japan-2026-001/06-source-discovery/sources/op12.json",
+      "expected": "b7387e1d340e352d7bf885a4d850e0d7e0d5eef47c8152a7e054b39a2018836d",
+      "actual": null,
+      "result": "missing"
+    },
+    {
+      "group": "original",
+      "path": "runs/japan-2026-001/06-source-discovery/sources/op13.json",
+      "expected": "a205656095b18d7dfd380f80f191d02922a4ad2cf694ee44c42132dadd42c1d7",
+      "actual": "a205656095b18d7dfd380f80f191d02922a4ad2cf694ee44c42132dadd42c1d7",
+      "result": "match"
+    },
+    {
+      "group": "manifestSnapshot",
+      "path": "runs/japan-2026-001/07-evidence-validation/../06-source-discovery/sources/op13.json",
+      "expected": "a205656095b18d7dfd380f80f191d02922a4ad2cf694ee44c42132dadd42c1d7",
+      "actual": "a205656095b18d7dfd380f80f191d02922a4ad2cf694ee44c42132dadd42c1d7",
+      "result": "match"
+    },
+    {
+      "group": "boundSnapshot",
+      "path": "runs/japan-2026-001/07-evidence-validation/inputs/runs/japan-2026-001/06-source-discovery/sources/op13.json",
+      "expected": "a205656095b18d7dfd380f80f191d02922a4ad2cf694ee44c42132dadd42c1d7",
+      "actual": null,
+      "result": "missing"
+    },
+    {
+      "group": "original",
+      "path": "runs/japan-2026-001/06-source-discovery/sources/op14.json",
+      "expected": "e1402cd09fb6219e5a49122582ba87bd329df9355c285cd34cae621edff6f532",
+      "actual": "e1402cd09fb6219e5a49122582ba87bd329df9355c285cd34cae621edff6f532",
+      "result": "match"
+    },
+    {
+      "group": "manifestSnapshot",
+      "path": "runs/japan-2026-001/07-evidence-validation/../06-source-discovery/sources/op14.json",
+      "expected": "e1402cd09fb6219e5a49122582ba87bd329df9355c285cd34cae621edff6f532",
+      "actual": "e1402cd09fb6219e5a49122582ba87bd329df9355c285cd34cae621edff6f532",
+      "result": "match"
+    },
+    {
+      "group": "boundSnapshot",
+      "path": "runs/japan-2026-001/07-evidence-validation/inputs/runs/japan-2026-001/06-source-discovery/sources/op14.json",
+      "expected": "e1402cd09fb6219e5a49122582ba87bd329df9355c285cd34cae621edff6f532",
+      "actual": null,
+      "result": "missing"
+    },
+    {
+      "group": "original",
+      "path": "runs/japan-2026-001/06-source-discovery/sources/op15.json",
+      "expected": "eeb7c586f463ce8f96c7d03f9b2b71f1e70a4694289188653f8c8db4bd7ce284",
+      "actual": "eeb7c586f463ce8f96c7d03f9b2b71f1e70a4694289188653f8c8db4bd7ce284",
+      "result": "match"
+    },
+    {
+      "group": "manifestSnapshot",
+      "path": "runs/japan-2026-001/07-evidence-validation/../06-source-discovery/sources/op15.json",
+      "expected": "eeb7c586f463ce8f96c7d03f9b2b71f1e70a4694289188653f8c8db4bd7ce284",
+      "actual": "eeb7c586f463ce8f96c7d03f9b2b71f1e70a4694289188653f8c8db4bd7ce284",
+      "result": "match"
+    },
+    {
+      "group": "boundSnapshot",
+      "path": "runs/japan-2026-001/07-evidence-validation/inputs/runs/japan-2026-001/06-source-discovery/sources/op15.json",
+      "expected": "eeb7c586f463ce8f96c7d03f9b2b71f1e70a4694289188653f8c8db4bd7ce284",
+      "actual": null,
+      "result": "missing"
+    },
+    {
+      "group": "original",
+      "path": "runs/japan-2026-001/06-source-discovery/sources/op16.json",
+      "expected": "778106cbb258df44d442df0ffe82658f8b161ecb3e9b8581ae4c3165e87c4500",
+      "actual": "778106cbb258df44d442df0ffe82658f8b161ecb3e9b8581ae4c3165e87c4500",
+      "result": "match"
+    },
+    {
+      "group": "manifestSnapshot",
+      "path": "runs/japan-2026-001/07-evidence-validation/../06-source-discovery/sources/op16.json",
+      "expected": "778106cbb258df44d442df0ffe82658f8b161ecb3e9b8581ae4c3165e87c4500",
+      "actual": "778106cbb258df44d442df0ffe82658f8b161ecb3e9b8581ae4c3165e87c4500",
+      "result": "match"
+    },
+    {
+      "group": "boundSnapshot",
+      "path": "runs/japan-2026-001/07-evidence-validation/inputs/runs/japan-2026-001/06-source-discovery/sources/op16.json",
+      "expected": "778106cbb258df44d442df0ffe82658f8b161ecb3e9b8581ae4c3165e87c4500",
+      "actual": null,
+      "result": "missing"
+    },
+    {
+      "group": "original",
+      "path": "runs/japan-2026-001/06-source-discovery/sources/op17.json",
+      "expected": "ebcba6c88e56e8d33812c323baef3d8699a965006e1cbd44dfe45be34ab9952e",
+      "actual": "ebcba6c88e56e8d33812c323baef3d8699a965006e1cbd44dfe45be34ab9952e",
+      "result": "match"
+    },
+    {
+      "group": "manifestSnapshot",
+      "path": "runs/japan-2026-001/07-evidence-validation/../06-source-discovery/sources/op17.json",
+      "expected": "ebcba6c88e56e8d33812c323baef3d8699a965006e1cbd44dfe45be34ab9952e",
+      "actual": "ebcba6c88e56e8d33812c323baef3d8699a965006e1cbd44dfe45be34ab9952e",
+      "result": "match"
+    },
+    {
+      "group": "boundSnapshot",
+      "path": "runs/japan-2026-001/07-evidence-validation/inputs/runs/japan-2026-001/06-source-discovery/sources/op17.json",
+      "expected": "ebcba6c88e56e8d33812c323baef3d8699a965006e1cbd44dfe45be34ab9952e",
+      "actual": null,
+      "result": "missing"
+    },
+    {
+      "group": "original",
+      "path": "runs/japan-2026-001/06-source-discovery/sources/op18.json",
+      "expected": "e4133426e0611d5f15cdad8a477b181a28579704e3723ce60c285f194e4b6633",
+      "actual": "e4133426e0611d5f15cdad8a477b181a28579704e3723ce60c285f194e4b6633",
+      "result": "match"
+    },
+    {
+      "group": "manifestSnapshot",
+      "path": "runs/japan-2026-001/07-evidence-validation/../06-source-discovery/sources/op18.json",
+      "expected": "e4133426e0611d5f15cdad8a477b181a28579704e3723ce60c285f194e4b6633",
+      "actual": "e4133426e0611d5f15cdad8a477b181a28579704e3723ce60c285f194e4b6633",
+      "result": "match"
+    },
+    {
+      "group": "boundSnapshot",
+      "path": "runs/japan-2026-001/07-evidence-validation/inputs/runs/japan-2026-001/06-source-discovery/sources/op18.json",
+      "expected": "e4133426e0611d5f15cdad8a477b181a28579704e3723ce60c285f194e4b6633",
+      "actual": null,
+      "result": "missing"
+    },
+    {
+      "group": "original",
+      "path": "runs/japan-2026-001/06-source-discovery/sources/op19.json",
+      "expected": "1ed9167378c791a8e6d88dc9f1a76ab3aa2752613ef5032e64b0869f98df7792",
+      "actual": "1ed9167378c791a8e6d88dc9f1a76ab3aa2752613ef5032e64b0869f98df7792",
+      "result": "match"
+    },
+    {
+      "group": "manifestSnapshot",
+      "path": "runs/japan-2026-001/07-evidence-validation/../06-source-discovery/sources/op19.json",
+      "expected": "1ed9167378c791a8e6d88dc9f1a76ab3aa2752613ef5032e64b0869f98df7792",
+      "actual": "1ed9167378c791a8e6d88dc9f1a76ab3aa2752613ef5032e64b0869f98df7792",
+      "result": "match"
+    },
+    {
+      "group": "boundSnapshot",
+      "path": "runs/japan-2026-001/07-evidence-validation/inputs/runs/japan-2026-001/06-source-discovery/sources/op19.json",
+      "expected": "1ed9167378c791a8e6d88dc9f1a76ab3aa2752613ef5032e64b0869f98df7792",
+      "actual": null,
+      "result": "missing"
+    },
+    {
+      "group": "original",
+      "path": "runs/japan-2026-001/06-source-discovery/sources/op20.json",
+      "expected": "8ffd889f446ae7e4009404f27119d6bf00fde1df86a6bbcffabad03eeebb2f23",
+      "actual": "8ffd889f446ae7e4009404f27119d6bf00fde1df86a6bbcffabad03eeebb2f23",
+      "result": "match"
+    },
+    {
+      "group": "manifestSnapshot",
+      "path": "runs/japan-2026-001/07-evidence-validation/../06-source-discovery/sources/op20.json",
+      "expected": "8ffd889f446ae7e4009404f27119d6bf00fde1df86a6bbcffabad03eeebb2f23",
+      "actual": "8ffd889f446ae7e4009404f27119d6bf00fde1df86a6bbcffabad03eeebb2f23",
+      "result": "match"
+    },
+    {
+      "group": "boundSnapshot",
+      "path": "runs/japan-2026-001/07-evidence-validation/inputs/runs/japan-2026-001/06-source-discovery/sources/op20.json",
+      "expected": "8ffd889f446ae7e4009404f27119d6bf00fde1df86a6bbcffabad03eeebb2f23",
+      "actual": null,
+      "result": "missing"
+    },
+    {
+      "group": "original",
+      "path": "runs/japan-2026-001/06-source-discovery/sources/op21.json",
+      "expected": "61694955fd6e542648de1af500fd1946910ef90ffcd1d09b395e995a3eacd793",
+      "actual": "61694955fd6e542648de1af500fd1946910ef90ffcd1d09b395e995a3eacd793",
+      "result": "match"
+    },
+    {
+      "group": "manifestSnapshot",
+      "path": "runs/japan-2026-001/07-evidence-validation/../06-source-discovery/sources/op21.json",
+      "expected": "61694955fd6e542648de1af500fd1946910ef90ffcd1d09b395e995a3eacd793",
+      "actual": "61694955fd6e542648de1af500fd1946910ef90ffcd1d09b395e995a3eacd793",
+      "result": "match"
+    },
+    {
+      "group": "boundSnapshot",
+      "path": "runs/japan-2026-001/07-evidence-validation/inputs/runs/japan-2026-001/06-source-discovery/sources/op21.json",
+      "expected": "61694955fd6e542648de1af500fd1946910ef90ffcd1d09b395e995a3eacd793",
+      "actual": null,
+      "result": "missing"
+    },
+    {
+      "group": "original",
+      "path": "runs/japan-2026-001/06-source-discovery/sources/op22.json",
+      "expected": "a0de13d3236727975c198091fb01c716af5e74289905941b2a96c5895f6028ca",
+      "actual": "a0de13d3236727975c198091fb01c716af5e74289905941b2a96c5895f6028ca",
+      "result": "match"
+    },
+    {
+      "group": "manifestSnapshot",
+      "path": "runs/japan-2026-001/07-evidence-validation/../06-source-discovery/sources/op22.json",
+      "expected": "a0de13d3236727975c198091fb01c716af5e74289905941b2a96c5895f6028ca",
+      "actual": "a0de13d3236727975c198091fb01c716af5e74289905941b2a96c5895f6028ca",
+      "result": "match"
+    },
+    {
+      "group": "boundSnapshot",
+      "path": "runs/japan-2026-001/07-evidence-validation/inputs/runs/japan-2026-001/06-source-discovery/sources/op22.json",
+      "expected": "a0de13d3236727975c198091fb01c716af5e74289905941b2a96c5895f6028ca",
+      "actual": null,
+      "result": "missing"
+    },
+    {
+      "group": "original",
+      "path": "runs/japan-2026-001/06-source-discovery/sources/op23.json",
+      "expected": "7e286f4ef453b3811a347abd82abaf6a111e8b9dc602c9502753781a00c25592",
+      "actual": "7e286f4ef453b3811a347abd82abaf6a111e8b9dc602c9502753781a00c25592",
+      "result": "match"
+    },
+    {
+      "group": "manifestSnapshot",
+      "path": "runs/japan-2026-001/07-evidence-validation/../06-source-discovery/sources/op23.json",
+      "expected": "7e286f4ef453b3811a347abd82abaf6a111e8b9dc602c9502753781a00c25592",
+      "actual": "7e286f4ef453b3811a347abd82abaf6a111e8b9dc602c9502753781a00c25592",
+      "result": "match"
+    },
+    {
+      "group": "boundSnapshot",
+      "path": "runs/japan-2026-001/07-evidence-validation/inputs/runs/japan-2026-001/06-source-discovery/sources/op23.json",
+      "expected": "7e286f4ef453b3811a347abd82abaf6a111e8b9dc602c9502753781a00c25592",
+      "actual": null,
+      "result": "missing"
+    },
+    {
+      "group": "original",
+      "path": "runs/japan-2026-001/06-source-discovery/sources/op24.json",
+      "expected": "aed359bb638158ed2bbb98603616bcd77a6eb6084a19d88e4702f182094a0c03",
+      "actual": "aed359bb638158ed2bbb98603616bcd77a6eb6084a19d88e4702f182094a0c03",
+      "result": "match"
+    },
+    {
+      "group": "manifestSnapshot",
+      "path": "runs/japan-2026-001/07-evidence-validation/../06-source-discovery/sources/op24.json",
+      "expected": "aed359bb638158ed2bbb98603616bcd77a6eb6084a19d88e4702f182094a0c03",
+      "actual": "aed359bb638158ed2bbb98603616bcd77a6eb6084a19d88e4702f182094a0c03",
+      "result": "match"
+    },
+    {
+      "group": "boundSnapshot",
+      "path": "runs/japan-2026-001/07-evidence-validation/inputs/runs/japan-2026-001/06-source-discovery/sources/op24.json",
+      "expected": "aed359bb638158ed2bbb98603616bcd77a6eb6084a19d88e4702f182094a0c03",
+      "actual": null,
+      "result": "missing"
+    },
+    {
+      "group": "original",
+      "path": "runs/japan-2026-001/06-source-discovery/sources/op25.json",
+      "expected": "a6cfcb84cad6a508b94c4a134508efb51e0bf6eba8f66f796427acdee033acae",
+      "actual": "a6cfcb84cad6a508b94c4a134508efb51e0bf6eba8f66f796427acdee033acae",
+      "result": "match"
+    },
+    {
+      "group": "manifestSnapshot",
+      "path": "runs/japan-2026-001/07-evidence-validation/../06-source-discovery/sources/op25.json",
+      "expected": "a6cfcb84cad6a508b94c4a134508efb51e0bf6eba8f66f796427acdee033acae",
+      "actual": "a6cfcb84cad6a508b94c4a134508efb51e0bf6eba8f66f796427acdee033acae",
+      "result": "match"
+    },
+    {
+      "group": "boundSnapshot",
+      "path": "runs/japan-2026-001/07-evidence-validation/inputs/runs/japan-2026-001/06-source-discovery/sources/op25.json",
+      "expected": "a6cfcb84cad6a508b94c4a134508efb51e0bf6eba8f66f796427acdee033acae",
+      "actual": null,
+      "result": "missing"
+    },
+    {
+      "group": "original",
+      "path": "runs/japan-2026-001/06-source-discovery/sources/op26.json",
+      "expected": "6f72a3e8eeb5a2d1c09453eb650e72c7b6797ea77615c1c7a99c61e64faf8e67",
+      "actual": "6f72a3e8eeb5a2d1c09453eb650e72c7b6797ea77615c1c7a99c61e64faf8e67",
+      "result": "match"
+    },
+    {
+      "group": "manifestSnapshot",
+      "path": "runs/japan-2026-001/07-evidence-validation/../06-source-discovery/sources/op26.json",
+      "expected": "6f72a3e8eeb5a2d1c09453eb650e72c7b6797ea77615c1c7a99c61e64faf8e67",
+      "actual": "6f72a3e8eeb5a2d1c09453eb650e72c7b6797ea77615c1c7a99c61e64faf8e67",
+      "result": "match"
+    },
+    {
+      "group": "boundSnapshot",
+      "path": "runs/japan-2026-001/07-evidence-validation/inputs/runs/japan-2026-001/06-source-discovery/sources/op26.json",
+      "expected": "6f72a3e8eeb5a2d1c09453eb650e72c7b6797ea77615c1c7a99c61e64faf8e67",
+      "actual": null,
+      "result": "missing"
+    },
+    {
+      "group": "original",
+      "path": "runs/japan-2026-001/06-source-discovery/sources/op27.json",
+      "expected": "8fe83054c2c3864f9d6ecf7bcc6bd7794ee07fb132d757bbbffc996467c391cc",
+      "actual": "8fe83054c2c3864f9d6ecf7bcc6bd7794ee07fb132d757bbbffc996467c391cc",
+      "result": "match"
+    },
+    {
+      "group": "manifestSnapshot",
+      "path": "runs/japan-2026-001/07-evidence-validation/../06-source-discovery/sources/op27.json",
+      "expected": "8fe83054c2c3864f9d6ecf7bcc6bd7794ee07fb132d757bbbffc996467c391cc",
+      "actual": "8fe83054c2c3864f9d6ecf7bcc6bd7794ee07fb132d757bbbffc996467c391cc",
+      "result": "match"
+    },
+    {
+      "group": "boundSnapshot",
+      "path": "runs/japan-2026-001/07-evidence-validation/inputs/runs/japan-2026-001/06-source-discovery/sources/op27.json",
+      "expected": "8fe83054c2c3864f9d6ecf7bcc6bd7794ee07fb132d757bbbffc996467c391cc",
+      "actual": null,
+      "result": "missing"
+    },
+    {
+      "group": "original",
+      "path": "runs/japan-2026-001/06-source-discovery/sources/op28.json",
+      "expected": "3d96e7f8c0868a1957a42987fd308b7f57210d558197ade8ec64d9c369dde5c5",
+      "actual": "3d96e7f8c0868a1957a42987fd308b7f57210d558197ade8ec64d9c369dde5c5",
+      "result": "match"
+    },
+    {
+      "group": "manifestSnapshot",
+      "path": "runs/japan-2026-001/07-evidence-validation/../06-source-discovery/sources/op28.json",
+      "expected": "3d96e7f8c0868a1957a42987fd308b7f57210d558197ade8ec64d9c369dde5c5",
+      "actual": "3d96e7f8c0868a1957a42987fd308b7f57210d558197ade8ec64d9c369dde5c5",
+      "result": "match"
+    },
+    {
+      "group": "boundSnapshot",
+      "path": "runs/japan-2026-001/07-evidence-validation/inputs/runs/japan-2026-001/06-source-discovery/sources/op28.json",
+      "expected": "3d96e7f8c0868a1957a42987fd308b7f57210d558197ade8ec64d9c369dde5c5",
+      "actual": null,
+      "result": "missing"
+    },
+    {
+      "group": "original",
+      "path": "runs/japan-2026-001/06-source-discovery/sources/op29.json",
+      "expected": "5c3169a812a3ebaec8e4d69ca3dfe51e8e15a40cf0c4a4fd66a336cddf4b6c7c",
+      "actual": "5c3169a812a3ebaec8e4d69ca3dfe51e8e15a40cf0c4a4fd66a336cddf4b6c7c",
+      "result": "match"
+    },
+    {
+      "group": "manifestSnapshot",
+      "path": "runs/japan-2026-001/07-evidence-validation/../06-source-discovery/sources/op29.json",
+      "expected": "5c3169a812a3ebaec8e4d69ca3dfe51e8e15a40cf0c4a4fd66a336cddf4b6c7c",
+      "actual": "5c3169a812a3ebaec8e4d69ca3dfe51e8e15a40cf0c4a4fd66a336cddf4b6c7c",
+      "result": "match"
+    },
+    {
+      "group": "boundSnapshot",
+      "path": "runs/japan-2026-001/07-evidence-validation/inputs/runs/japan-2026-001/06-source-discovery/sources/op29.json",
+      "expected": "5c3169a812a3ebaec8e4d69ca3dfe51e8e15a40cf0c4a4fd66a336cddf4b6c7c",
+      "actual": null,
+      "result": "missing"
+    },
+    {
+      "group": "original",
+      "path": "runs/japan-2026-001/06-source-discovery/sources/op30.json",
+      "expected": "879e2b4d33a7c52c20958aa3fdf245f19913017c49fea8a0c03bbef01466aaca",
+      "actual": "879e2b4d33a7c52c20958aa3fdf245f19913017c49fea8a0c03bbef01466aaca",
+      "result": "match"
+    },
+    {
+      "group": "manifestSnapshot",
+      "path": "runs/japan-2026-001/07-evidence-validation/../06-source-discovery/sources/op30.json",
+      "expected": "879e2b4d33a7c52c20958aa3fdf245f19913017c49fea8a0c03bbef01466aaca",
+      "actual": "879e2b4d33a7c52c20958aa3fdf245f19913017c49fea8a0c03bbef01466aaca",
+      "result": "match"
+    },
+    {
+      "group": "boundSnapshot",
+      "path": "runs/japan-2026-001/07-evidence-validation/inputs/runs/japan-2026-001/06-source-discovery/sources/op30.json",
+      "expected": "879e2b4d33a7c52c20958aa3fdf245f19913017c49fea8a0c03bbef01466aaca",
+      "actual": null,
+      "result": "missing"
+    },
+    {
+      "group": "original",
+      "path": "runs/japan-2026-001/06-source-discovery/sources/op31.json",
+      "expected": "172df4c2e7678eff3fc07b4f3536a80227266b254ca0459d1dc4499e57c915ee",
+      "actual": "172df4c2e7678eff3fc07b4f3536a80227266b254ca0459d1dc4499e57c915ee",
+      "result": "match"
+    },
+    {
+      "group": "manifestSnapshot",
+      "path": "runs/japan-2026-001/07-evidence-validation/../06-source-discovery/sources/op31.json",
+      "expected": "172df4c2e7678eff3fc07b4f3536a80227266b254ca0459d1dc4499e57c915ee",
+      "actual": "172df4c2e7678eff3fc07b4f3536a80227266b254ca0459d1dc4499e57c915ee",
+      "result": "match"
+    },
+    {
+      "group": "boundSnapshot",
+      "path": "runs/japan-2026-001/07-evidence-validation/inputs/runs/japan-2026-001/06-source-discovery/sources/op31.json",
+      "expected": "172df4c2e7678eff3fc07b4f3536a80227266b254ca0459d1dc4499e57c915ee",
+      "actual": null,
+      "result": "missing"
+    },
+    {
+      "group": "original",
+      "path": "runs/japan-2026-001/06-source-discovery/sources/op32.json",
+      "expected": "856f0a8c04ccbeab5de0a42160f17156123390b6643ac896b8ad6dc6321068d5",
+      "actual": "856f0a8c04ccbeab5de0a42160f17156123390b6643ac896b8ad6dc6321068d5",
+      "result": "match"
+    },
+    {
+      "group": "manifestSnapshot",
+      "path": "runs/japan-2026-001/07-evidence-validation/../06-source-discovery/sources/op32.json",
+      "expected": "856f0a8c04ccbeab5de0a42160f17156123390b6643ac896b8ad6dc6321068d5",
+      "actual": "856f0a8c04ccbeab5de0a42160f17156123390b6643ac896b8ad6dc6321068d5",
+      "result": "match"
+    },
+    {
+      "group": "boundSnapshot",
+      "path": "runs/japan-2026-001/07-evidence-validation/inputs/runs/japan-2026-001/06-source-discovery/sources/op32.json",
+      "expected": "856f0a8c04ccbeab5de0a42160f17156123390b6643ac896b8ad6dc6321068d5",
+      "actual": null,
+      "result": "missing"
+    },
+    {
+      "group": "original",
+      "path": "runs/japan-2026-001/06-source-discovery/sources/op33.json",
+      "expected": "8b3f1055dfd83ba1600db92d1197e974f422980677e66c4f1faa64c21064964b",
+      "actual": "8b3f1055dfd83ba1600db92d1197e974f422980677e66c4f1faa64c21064964b",
+      "result": "match"
+    },
+    {
+      "group": "manifestSnapshot",
+      "path": "runs/japan-2026-001/07-evidence-validation/../06-source-discovery/sources/op33.json",
+      "expected": "8b3f1055dfd83ba1600db92d1197e974f422980677e66c4f1faa64c21064964b",
+      "actual": "8b3f1055dfd83ba1600db92d1197e974f422980677e66c4f1faa64c21064964b",
+      "result": "match"
+    },
+    {
+      "group": "boundSnapshot",
+      "path": "runs/japan-2026-001/07-evidence-validation/inputs/runs/japan-2026-001/06-source-discovery/sources/op33.json",
+      "expected": "8b3f1055dfd83ba1600db92d1197e974f422980677e66c4f1faa64c21064964b",
+      "actual": null,
+      "result": "missing"
+    },
+    {
+      "group": "original",
+      "path": "runs/japan-2026-001/06-source-discovery/sources/op34.json",
+      "expected": "df2c42a06428042edb222181f71bc0710f8cac834f31af309aecc0588c724808",
+      "actual": "df2c42a06428042edb222181f71bc0710f8cac834f31af309aecc0588c724808",
+      "result": "match"
+    },
+    {
+      "group": "manifestSnapshot",
+      "path": "runs/japan-2026-001/07-evidence-validation/../06-source-discovery/sources/op34.json",
+      "expected": "df2c42a06428042edb222181f71bc0710f8cac834f31af309aecc0588c724808",
+      "actual": "df2c42a06428042edb222181f71bc0710f8cac834f31af309aecc0588c724808",
+      "result": "match"
+    },
+    {
+      "group": "boundSnapshot",
+      "path": "runs/japan-2026-001/07-evidence-validation/inputs/runs/japan-2026-001/06-source-discovery/sources/op34.json",
+      "expected": "df2c42a06428042edb222181f71bc0710f8cac834f31af309aecc0588c724808",
+      "actual": null,
+      "result": "missing"
+    },
+    {
+      "group": "original",
+      "path": "runs/japan-2026-001/06-source-discovery/sources/op35.json",
+      "expected": "c6409f447dac7cfc65385de87b01508ef3d0fba469cd0b870f7f1e856b38a5ce",
+      "actual": "c6409f447dac7cfc65385de87b01508ef3d0fba469cd0b870f7f1e856b38a5ce",
+      "result": "match"
+    },
+    {
+      "group": "manifestSnapshot",
+      "path": "runs/japan-2026-001/07-evidence-validation/../06-source-discovery/sources/op35.json",
+      "expected": "c6409f447dac7cfc65385de87b01508ef3d0fba469cd0b870f7f1e856b38a5ce",
+      "actual": "c6409f447dac7cfc65385de87b01508ef3d0fba469cd0b870f7f1e856b38a5ce",
+      "result": "match"
+    },
+    {
+      "group": "boundSnapshot",
+      "path": "runs/japan-2026-001/07-evidence-validation/inputs/runs/japan-2026-001/06-source-discovery/sources/op35.json",
+      "expected": "c6409f447dac7cfc65385de87b01508ef3d0fba469cd0b870f7f1e856b38a5ce",
+      "actual": null,
+      "result": "missing"
+    },
+    {
+      "group": "original",
+      "path": "runs/japan-2026-001/06-source-discovery/sources/op36.json",
+      "expected": "0dd4099cf8415c7be7868788b1531861787a2a9768d351baff2ad1b8682592bd",
+      "actual": "0dd4099cf8415c7be7868788b1531861787a2a9768d351baff2ad1b8682592bd",
+      "result": "match"
+    },
+    {
+      "group": "manifestSnapshot",
+      "path": "runs/japan-2026-001/07-evidence-validation/../06-source-discovery/sources/op36.json",
+      "expected": "0dd4099cf8415c7be7868788b1531861787a2a9768d351baff2ad1b8682592bd",
+      "actual": "0dd4099cf8415c7be7868788b1531861787a2a9768d351baff2ad1b8682592bd",
+      "result": "match"
+    },
+    {
+      "group": "boundSnapshot",
+      "path": "runs/japan-2026-001/07-evidence-validation/inputs/runs/japan-2026-001/06-source-discovery/sources/op36.json",
+      "expected": "0dd4099cf8415c7be7868788b1531861787a2a9768d351baff2ad1b8682592bd",
+      "actual": null,
+      "result": "missing"
+    },
+    {
+      "group": "original",
+      "path": "runs/japan-2026-001/06-source-discovery/sources/op37.json",
+      "expected": "9533825e3f6434f11d5a77c6bc7675316f657bd97a4754099114a1438a751603",
+      "actual": "9533825e3f6434f11d5a77c6bc7675316f657bd97a4754099114a1438a751603",
+      "result": "match"
+    },
+    {
+      "group": "manifestSnapshot",
+      "path": "runs/japan-2026-001/07-evidence-validation/../06-source-discovery/sources/op37.json",
+      "expected": "9533825e3f6434f11d5a77c6bc7675316f657bd97a4754099114a1438a751603",
+      "actual": "9533825e3f6434f11d5a77c6bc7675316f657bd97a4754099114a1438a751603",
+      "result": "match"
+    },
+    {
+      "group": "boundSnapshot",
+      "path": "runs/japan-2026-001/07-evidence-validation/inputs/runs/japan-2026-001/06-source-discovery/sources/op37.json",
+      "expected": "9533825e3f6434f11d5a77c6bc7675316f657bd97a4754099114a1438a751603",
+      "actual": null,
+      "result": "missing"
+    },
+    {
+      "group": "original",
+      "path": "runs/japan-2026-001/06-source-discovery/sources/op38.json",
+      "expected": "40cd5e2abb8856be952ca3e40a984297d0e67476cba78109701f9d0c50092f6d",
+      "actual": "40cd5e2abb8856be952ca3e40a984297d0e67476cba78109701f9d0c50092f6d",
+      "result": "match"
+    },
+    {
+      "group": "manifestSnapshot",
+      "path": "runs/japan-2026-001/07-evidence-validation/../06-source-discovery/sources/op38.json",
+      "expected": "40cd5e2abb8856be952ca3e40a984297d0e67476cba78109701f9d0c50092f6d",
+      "actual": "40cd5e2abb8856be952ca3e40a984297d0e67476cba78109701f9d0c50092f6d",
+      "result": "match"
+    },
+    {
+      "group": "boundSnapshot",
+      "path": "runs/japan-2026-001/07-evidence-validation/inputs/runs/japan-2026-001/06-source-discovery/sources/op38.json",
+      "expected": "40cd5e2abb8856be952ca3e40a984297d0e67476cba78109701f9d0c50092f6d",
+      "actual": null,
+      "result": "missing"
+    },
+    {
+      "group": "original",
+      "path": "runs/japan-2026-001/06-source-discovery/sources/op39.json",
+      "expected": "e6651806d5a11250e1204530de33c4e0053522716d0e53625cab7a5e5748bc8a",
+      "actual": "e6651806d5a11250e1204530de33c4e0053522716d0e53625cab7a5e5748bc8a",
+      "result": "match"
+    },
+    {
+      "group": "manifestSnapshot",
+      "path": "runs/japan-2026-001/07-evidence-validation/../06-source-discovery/sources/op39.json",
+      "expected": "e6651806d5a11250e1204530de33c4e0053522716d0e53625cab7a5e5748bc8a",
+      "actual": "e6651806d5a11250e1204530de33c4e0053522716d0e53625cab7a5e5748bc8a",
+      "result": "match"
+    },
+    {
+      "group": "boundSnapshot",
+      "path": "runs/japan-2026-001/07-evidence-validation/inputs/runs/japan-2026-001/06-source-discovery/sources/op39.json",
+      "expected": "e6651806d5a11250e1204530de33c4e0053522716d0e53625cab7a5e5748bc8a",
+      "actual": null,
+      "result": "missing"
+    },
+    {
+      "group": "original",
+      "path": "runs/japan-2026-001/06-source-discovery/sources/op40.json",
+      "expected": "9888d46e8a02bae0fb6269e4b1c659ad00ce7c3f6368791d90cfffe912c77ae2",
+      "actual": "9888d46e8a02bae0fb6269e4b1c659ad00ce7c3f6368791d90cfffe912c77ae2",
+      "result": "match"
+    },
+    {
+      "group": "manifestSnapshot",
+      "path": "runs/japan-2026-001/07-evidence-validation/../06-source-discovery/sources/op40.json",
+      "expected": "9888d46e8a02bae0fb6269e4b1c659ad00ce7c3f6368791d90cfffe912c77ae2",
+      "actual": "9888d46e8a02bae0fb6269e4b1c659ad00ce7c3f6368791d90cfffe912c77ae2",
+      "result": "match"
+    },
+    {
+      "group": "boundSnapshot",
+      "path": "runs/japan-2026-001/07-evidence-validation/inputs/runs/japan-2026-001/06-source-discovery/sources/op40.json",
+      "expected": "9888d46e8a02bae0fb6269e4b1c659ad00ce7c3f6368791d90cfffe912c77ae2",
+      "actual": null,
+      "result": "missing"
+    },
+    {
+      "group": "original",
+      "path": "runs/japan-2026-001/06-source-discovery/sources/op41.json",
+      "expected": "42c7159fff881bb9b047142072ed1d3253792b000be8c2e8db1b7396d9eac67f",
+      "actual": "42c7159fff881bb9b047142072ed1d3253792b000be8c2e8db1b7396d9eac67f",
+      "result": "match"
+    },
+    {
+      "group": "manifestSnapshot",
+      "path": "runs/japan-2026-001/07-evidence-validation/../06-source-discovery/sources/op41.json",
+      "expected": "42c7159fff881bb9b047142072ed1d3253792b000be8c2e8db1b7396d9eac67f",
+      "actual": "42c7159fff881bb9b047142072ed1d3253792b000be8c2e8db1b7396d9eac67f",
+      "result": "match"
+    },
+    {
+      "group": "boundSnapshot",
+      "path": "runs/japan-2026-001/07-evidence-validation/inputs/runs/japan-2026-001/06-source-discovery/sources/op41.json",
+      "expected": "42c7159fff881bb9b047142072ed1d3253792b000be8c2e8db1b7396d9eac67f",
+      "actual": null,
+      "result": "missing"
+    },
+    {
+      "group": "original",
+      "path": "runs/japan-2026-001/06-source-discovery/sources/op42.json",
+      "expected": "2a63b8737091409493a7e08893c344dd24ca1214803ae96814b0aad0548100c9",
+      "actual": "2a63b8737091409493a7e08893c344dd24ca1214803ae96814b0aad0548100c9",
+      "result": "match"
+    },
+    {
+      "group": "manifestSnapshot",
+      "path": "runs/japan-2026-001/07-evidence-validation/../06-source-discovery/sources/op42.json",
+      "expected": "2a63b8737091409493a7e08893c344dd24ca1214803ae96814b0aad0548100c9",
+      "actual": "2a63b8737091409493a7e08893c344dd24ca1214803ae96814b0aad0548100c9",
+      "result": "match"
+    },
+    {
+      "group": "boundSnapshot",
+      "path": "runs/japan-2026-001/07-evidence-validation/inputs/runs/japan-2026-001/06-source-discovery/sources/op42.json",
+      "expected": "2a63b8737091409493a7e08893c344dd24ca1214803ae96814b0aad0548100c9",
+      "actual": null,
+      "result": "missing"
+    },
+    {
+      "group": "original",
+      "path": "runs/japan-2026-001/06-source-discovery/sources/op43.json",
+      "expected": "f59806fb7d87e62e4e18cfbfc67dac4cad075f206b1d6912312584927405fb7d",
+      "actual": "f59806fb7d87e62e4e18cfbfc67dac4cad075f206b1d6912312584927405fb7d",
+      "result": "match"
+    },
+    {
+      "group": "manifestSnapshot",
+      "path": "runs/japan-2026-001/07-evidence-validation/../06-source-discovery/sources/op43.json",
+      "expected": "f59806fb7d87e62e4e18cfbfc67dac4cad075f206b1d6912312584927405fb7d",
+      "actual": "f59806fb7d87e62e4e18cfbfc67dac4cad075f206b1d6912312584927405fb7d",
+      "result": "match"
+    },
+    {
+      "group": "boundSnapshot",
+      "path": "runs/japan-2026-001/07-evidence-validation/inputs/runs/japan-2026-001/06-source-discovery/sources/op43.json",
+      "expected": "f59806fb7d87e62e4e18cfbfc67dac4cad075f206b1d6912312584927405fb7d",
+      "actual": null,
+      "result": "missing"
+    },
+    {
+      "group": "original",
+      "path": "runs/japan-2026-001/06-source-discovery/sources/op44.json",
+      "expected": "c44226db4aaeba1c7573a8bf650cfd6597435aa486058f1f8f38ca98f98c2d8c",
+      "actual": "c44226db4aaeba1c7573a8bf650cfd6597435aa486058f1f8f38ca98f98c2d8c",
+      "result": "match"
+    },
+    {
+      "group": "manifestSnapshot",
+      "path": "runs/japan-2026-001/07-evidence-validation/../06-source-discovery/sources/op44.json",
+      "expected": "c44226db4aaeba1c7573a8bf650cfd6597435aa486058f1f8f38ca98f98c2d8c",
+      "actual": "c44226db4aaeba1c7573a8bf650cfd6597435aa486058f1f8f38ca98f98c2d8c",
+      "result": "match"
+    },
+    {
+      "group": "boundSnapshot",
+      "path": "runs/japan-2026-001/07-evidence-validation/inputs/runs/japan-2026-001/06-source-discovery/sources/op44.json",
+      "expected": "c44226db4aaeba1c7573a8bf650cfd6597435aa486058f1f8f38ca98f98c2d8c",
+      "actual": null,
+      "result": "missing"
+    },
+    {
+      "group": "original",
+      "path": "runs/japan-2026-001/06-source-discovery/sources/op45.json",
+      "expected": "c5695540df09f0526d5c818fcb2bb8c8a4df969229dcc8fe6dd31d79504e9d21",
+      "actual": "c5695540df09f0526d5c818fcb2bb8c8a4df969229dcc8fe6dd31d79504e9d21",
+      "result": "match"
+    },
+    {
+      "group": "manifestSnapshot",
+      "path": "runs/japan-2026-001/07-evidence-validation/../06-source-discovery/sources/op45.json",
+      "expected": "c5695540df09f0526d5c818fcb2bb8c8a4df969229dcc8fe6dd31d79504e9d21",
+      "actual": "c5695540df09f0526d5c818fcb2bb8c8a4df969229dcc8fe6dd31d79504e9d21",
+      "result": "match"
+    },
+    {
+      "group": "boundSnapshot",
+      "path": "runs/japan-2026-001/07-evidence-validation/inputs/runs/japan-2026-001/06-source-discovery/sources/op45.json",
+      "expected": "c5695540df09f0526d5c818fcb2bb8c8a4df969229dcc8fe6dd31d79504e9d21",
+      "actual": null,
+      "result": "missing"
+    },
+    {
+      "group": "source",
+      "path": "runs/japan-2026-001/07-evidence-validation/sources/S17.bin",
+      "expected": "43369a49786a215eb078e79b4519fcc5a3a4af303c5fbe52c02238f8031d2e78",
+      "actual": "43369a49786a215eb078e79b4519fcc5a3a4af303c5fbe52c02238f8031d2e78",
+      "result": "match"
+    },
+    {
+      "group": "source",
+      "path": "runs/japan-2026-001/07-evidence-validation/sources/S12.bin",
+      "expected": "1816e9a6012e1fca5662187d7cbd9f34d67fa093f3d1721883dc4130e65de230",
+      "actual": "1816e9a6012e1fca5662187d7cbd9f34d67fa093f3d1721883dc4130e65de230",
+      "result": "match"
+    },
+    {
+      "group": "source",
+      "path": "runs/japan-2026-001/07-evidence-validation/sources/S13.bin",
+      "expected": "99517b7a0e2501436a52bed5458eca66cf78741ab5ce67cf3b7a4b838730f38f",
+      "actual": "99517b7a0e2501436a52bed5458eca66cf78741ab5ce67cf3b7a4b838730f38f",
+      "result": "match"
+    },
+    {
+      "group": "source",
+      "path": "runs/japan-2026-001/07-evidence-validation/sources/S39.bin",
+      "expected": "138b9fa29adb319598d1e54fb3b6e9af11c858ecf6c914996eb8b495b04b9d84",
+      "actual": "138b9fa29adb319598d1e54fb3b6e9af11c858ecf6c914996eb8b495b04b9d84",
+      "result": "match"
+    },
+    {
+      "group": "source",
+      "path": "runs/japan-2026-001/07-evidence-validation/sources/S32.bin",
+      "expected": "044657eaa16c6e27d4963bab28ac1651e832564e33e43fbbf30b1d01f744c6e4",
+      "actual": "044657eaa16c6e27d4963bab28ac1651e832564e33e43fbbf30b1d01f744c6e4",
+      "result": "match"
+    },
+    {
+      "group": "source",
+      "path": "runs/japan-2026-001/07-evidence-validation/sources/S24.bin",
+      "expected": "c6b46b4c141772aa515d34bce9b25dafa0fc8d89ed134d73e8feb56e515ad7d6",
+      "actual": "c6b46b4c141772aa515d34bce9b25dafa0fc8d89ed134d73e8feb56e515ad7d6",
+      "result": "match"
+    },
+    {
+      "group": "source",
+      "path": "runs/japan-2026-001/07-evidence-validation/sources/S2.bin",
+      "expected": "606194abc6d7f345aa5f657e2a1eb2c53341263428d098fb4a5866839ea79d1c",
+      "actual": "606194abc6d7f345aa5f657e2a1eb2c53341263428d098fb4a5866839ea79d1c",
+      "result": "match"
+    },
+    {
+      "group": "source",
+      "path": "runs/japan-2026-001/07-evidence-validation/sources/S15.bin",
+      "expected": "0d8246473629ca174fc7955a67ee5494472c748811c3d60b1f8c93219afba920",
+      "actual": "0d8246473629ca174fc7955a67ee5494472c748811c3d60b1f8c93219afba920",
+      "result": "match"
+    },
+    {
+      "group": "source",
+      "path": "runs/japan-2026-001/07-evidence-validation/sources/S11.bin",
+      "expected": "fc07d1ae79f201809b0e125d67114d820308e4edc88b80a6b7ed1f8517cd8588",
+      "actual": "fc07d1ae79f201809b0e125d67114d820308e4edc88b80a6b7ed1f8517cd8588",
+      "result": "match"
+    },
+    {
+      "group": "source",
+      "path": "runs/japan-2026-001/07-evidence-validation/sources/S16.bin",
+      "expected": "c39393932dc61f8ea89db0b47fcd120d3a7c0728b980e5c56650f1a0f54c05d2",
+      "actual": "c39393932dc61f8ea89db0b47fcd120d3a7c0728b980e5c56650f1a0f54c05d2",
+      "result": "match"
+    },
+    {
+      "group": "output",
+      "path": "runs/japan-2026-001/07-evidence-validation/build-gap-report.py",
+      "expected": "2147ce1bb11b03ae4e8ddf685ee0b82c8f944dd7d6aed696997f614ade51d3e7",
+      "actual": "2147ce1bb11b03ae4e8ddf685ee0b82c8f944dd7d6aed696997f614ade51d3e7",
+      "result": "match"
+    },
+    {
+      "group": "output",
+      "path": "runs/japan-2026-001/07-evidence-validation/conversation-history.md",
+      "expected": "f5c6a755692eda0d4aa17d588ec5e5953d3896e2f82df680c4aa2f2c336e8eb0",
+      "actual": "f5c6a755692eda0d4aa17d588ec5e5953d3896e2f82df680c4aa2f2c336e8eb0",
+      "result": "match"
+    },
+    {
+      "group": "output",
+      "path": "runs/japan-2026-001/07-evidence-validation/coverage-report.json",
+      "expected": "1ef959c95f663fe78fae3379fad6d1493ce14a35c74c95a9fe7d2eb74099f59a",
+      "actual": "1ef959c95f663fe78fae3379fad6d1493ce14a35c74c95a9fe7d2eb74099f59a",
+      "result": "match"
+    },
+    {
+      "group": "output",
+      "path": "runs/japan-2026-001/07-evidence-validation/evidence-gap-report.json",
+      "expected": "b1fcac12b95c642a0d2da6dacf58d49a6aa8e5c590d2e24fb11acdc1e827166b",
+      "actual": "b1fcac12b95c642a0d2da6dacf58d49a6aa8e5c590d2e24fb11acdc1e827166b",
+      "result": "match"
+    },
+    {
+      "group": "output",
+      "path": "runs/japan-2026-001/07-evidence-validation/evidence-lineage.json",
+      "expected": "21f5542faaf878ef3910465c19d96a7b5913c2b871208e562e38d9b26f0fca7c",
+      "actual": "21f5542faaf878ef3910465c19d96a7b5913c2b871208e562e38d9b26f0fca7c",
+      "result": "match"
+    },
+    {
+      "group": "output",
+      "path": "runs/japan-2026-001/07-evidence-validation/execution-log.md",
+      "expected": "f071c55c4525728f13e51fc3c2b830b093800bbc548f5410888eef9bdda9d884",
+      "actual": "f071c55c4525728f13e51fc3c2b830b093800bbc548f5410888eef9bdda9d884",
+      "result": "match"
+    },
+    {
+      "group": "output",
+      "path": "runs/japan-2026-001/07-evidence-validation/execution-prompt.md",
+      "expected": "63e146c243553f5b2088c40312a97d6efd7ef0365c55c5df1b27934d140cbec0",
+      "actual": "63e146c243553f5b2088c40312a97d6efd7ef0365c55c5df1b27934d140cbec0",
+      "result": "match"
+    },
+    {
+      "group": "output",
+      "path": "runs/japan-2026-001/07-evidence-validation/execution-summary.json",
+      "expected": "e8ec2dc416a2085bfb51188b60d077519d98fdf19818f1fb2405a001388ebcda",
+      "actual": "e8ec2dc416a2085bfb51188b60d077519d98fdf19818f1fb2405a001388ebcda",
+      "result": "match"
+    },
+    {
+      "group": "output",
+      "path": "runs/japan-2026-001/07-evidence-validation/gap-report-contract.md",
+      "expected": "00624c4abdd27d17a882e3df068a2736f51c7a300721dfe8355b9646590cad4e",
+      "actual": "00624c4abdd27d17a882e3df068a2736f51c7a300721dfe8355b9646590cad4e",
+      "result": "match"
+    },
+    {
+      "group": "output",
+      "path": "runs/japan-2026-001/07-evidence-validation/rendered-prompt.md",
+      "expected": "5cba94887ddb33f3c5a842e24e701cb110f52fcf85c0cf79d9d4ac066d983a59",
+      "actual": "5cba94887ddb33f3c5a842e24e701cb110f52fcf85c0cf79d9d4ac066d983a59",
+      "result": "match"
+    },
+    {
+      "group": "output",
+      "path": "runs/japan-2026-001/07-evidence-validation/retrieve.py",
+      "expected": "2fb03dc0cf931aa6b111f6d5167c6625009e019ec26405b2e069c9a5ec9c10b4",
+      "actual": "2fb03dc0cf931aa6b111f6d5167c6625009e019ec26405b2e069c9a5ec9c10b4",
+      "result": "match"
+    },
+    {
+      "group": "output",
+      "path": "runs/japan-2026-001/07-evidence-validation/tool-log.jsonl",
+      "expected": "f96cb6b18d3674c906c2bbac1b7430798379c7c6ebb10cf6eb613b7872e4382f",
+      "actual": "f96cb6b18d3674c906c2bbac1b7430798379c7c6ebb10cf6eb613b7872e4382f",
+      "result": "match"
+    },
+    {
+      "group": "output",
+      "path": "runs/japan-2026-001/07-evidence-validation/validated-evidence.json",
+      "expected": "afbccdc1869eb3aaf5454d338c4382662313cd74393608ec1bab49ba658d9255",
+      "actual": "afbccdc1869eb3aaf5454d338c4382662313cd74393608ec1bab49ba658d9255",
+      "result": "match"
+    },
+    {
+      "group": "gap",
+      "path": "runs/japan-2026-001/07-evidence-validation/validated-evidence.json",
+      "expected": "afbccdc1869eb3aaf5454d338c4382662313cd74393608ec1bab49ba658d9255",
+      "actual": "afbccdc1869eb3aaf5454d338c4382662313cd74393608ec1bab49ba658d9255",
+      "result": "match"
+    }
+  ],
+  "searchQueries": 0,
+  "documentRetrievals": 0,
+  "rounds": 0,
+  "downstreamAuthorized": false,
+  "action": "Stopped before snapshot or rendering. Return to human for reconciliation of approved inputs.",
+  "userPrompt": "Execute Experiment 007 — Targeted Source Discovery, Iteration 001, strictly according to:\n\nruns/japan-2026-001/08-targeted-discovery-i001/execution-prompt.md\n\nPerform all preflight checks before execution.\n\nRespect the approved policy, input bindings and authorization scope. Preserve all historical artifacts and record the actual execution audit trail.\n\nDo not execute subsequent Evidence Validation or any other stage.",
+  "auditScope": "Local preflight record only, no full chat export. Inspected Git status, controls, stage inventory, prior manifests and records. PyYAML unavailable, policy reviewed directly and checked against approved digest. Repeated raw SHA-256 checks for this record."
+}

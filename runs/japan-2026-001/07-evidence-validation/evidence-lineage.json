@@ -1,0 +1,412 @@
+{
+  "O1": [
+    {
+      "path": "../06-source-discovery/sources/op44.json",
+      "sha256": "c44226db4aaeba1c7573a8bf650cfd6597435aa486058f1f8f38ca98f98c2d8c",
+      "sourceId": "S44",
+      "url": "https://www.stat.go.jp/data/roudou/sokuhou/tsuki/index.html",
+      "locator": "L88-95",
+      "artifactKind": "publisher_excerpt"
+    }
+  ],
+  "O2": [
+    {
+      "path": "../06-source-discovery/sources/op24.json",
+      "sha256": "aed359bb638158ed2bbb98603616bcd77a6eb6084a19d88e4702f182094a0c03",
+      "sourceId": "S24",
+      "url": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=2&statInfId=000040525811#page=7",
+      "locator": "p1 L1-5",
+      "artifactKind": "publisher_excerpt"
+    }
+  ],
+  "O3": [
+    {
+      "path": "../06-source-discovery/sources/op14.json",
+      "sha256": "e1402cd09fb6219e5a49122582ba87bd329df9355c285cd34cae621edff6f532",
+      "sourceId": "S14",
+      "url": "https://www.stat.go.jp/data/jinsui/pdf/202611.pdf#page=1",
+      "locator": "p1 L22, November provisional both sexes, L13-17,62-65",
+      "artifactKind": "publisher_excerpt"
+    }
+  ],
+  "O4": [
+    {
+      "path": "../06-source-discovery/sources/op14.json",
+      "sha256": "e1402cd09fb6219e5a49122582ba87bd329df9355c285cd34cae621edff6f532",
+      "sourceId": "S14",
+      "url": "https://www.stat.go.jp/data/jinsui/pdf/202611.pdf#page=1",
+      "locator": "p1 L23, November provisional both sexes, L13-17,62-65",
+      "artifactKind": "publisher_excerpt"
+    }
+  ],
+  "O5": [
+    {
+      "path": "../06-source-discovery/sources/op14.json",
+      "sha256": "e1402cd09fb6219e5a49122582ba87bd329df9355c285cd34cae621edff6f532",
+      "sourceId": "S14",
+      "url": "https://www.stat.go.jp/data/jinsui/pdf/202611.pdf#page=1",
+      "locator": "p1 L24, November provisional both sexes, L13-17,62-65",
+      "artifactKind": "publisher_excerpt"
+    }
+  ],
+  "O6": [
+    {
+      "path": "../06-source-discovery/sources/op14.json",
+      "sha256": "e1402cd09fb6219e5a49122582ba87bd329df9355c285cd34cae621edff6f532",
+      "sourceId": "S14",
+      "url": "https://www.stat.go.jp/data/jinsui/pdf/202611.pdf#page=1",
+      "locator": "p1 L25, November provisional both sexes, L13-17,62-65",
+      "artifactKind": "publisher_excerpt"
+    }
+  ],
+  "O7": [
+    {
+      "path": "../06-source-discovery/sources/op14.json",
+      "sha256": "e1402cd09fb6219e5a49122582ba87bd329df9355c285cd34cae621edff6f532",
+      "sourceId": "S14",
+      "url": "https://www.stat.go.jp/data/jinsui/pdf/202611.pdf#page=1",
+      "locator": "p1 L26, November provisional both sexes, L13-17,62-65",
+      "artifactKind": "publisher_excerpt"
+    }
+  ],
+  "O8": [
+    {
+      "path": "../06-source-discovery/sources/op14.json",
+      "sha256": "e1402cd09fb6219e5a49122582ba87bd329df9355c285cd34cae621edff6f532",
+      "sourceId": "S14",
+      "url": "https://www.stat.go.jp/data/jinsui/pdf/202611.pdf#page=1",
+      "locator": "p1 L27, November provisional both sexes, L13-17,62-65",
+      "artifactKind": "publisher_excerpt"
+    }
+  ],
+  "O9": [
+    {
+      "path": "../06-source-discovery/sources/op14.json",
+      "sha256": "e1402cd09fb6219e5a49122582ba87bd329df9355c285cd34cae621edff6f532",
+      "sourceId": "S14",
+      "url": "https://www.stat.go.jp/data/jinsui/pdf/202611.pdf#page=1",
+      "locator": "p1 L28, November provisional both sexes, L13-17,62-65",
+      "artifactKind": "publisher_excerpt"
+    }
+  ],
+  "O10": [
+    {
+      "path": "../06-source-discovery/sources/op14.json",
+      "sha256": "e1402cd09fb6219e5a49122582ba87bd329df9355c285cd34cae621edff6f532",
+      "sourceId": "S14",
+      "url": "https://www.stat.go.jp/data/jinsui/pdf/202611.pdf#page=1",
+      "locator": "p1 L29, November provisional both sexes, L13-17,62-65",
+      "artifactKind": "publisher_excerpt"
+    }
+  ],
+  "O11": [
+    {
+      "path": "../06-source-discovery/sources/op14.json",
+      "sha256": "e1402cd09fb6219e5a49122582ba87bd329df9355c285cd34cae621edff6f532",
+      "sourceId": "S14",
+      "url": "https://www.stat.go.jp/data/jinsui/pdf/202611.pdf#page=1",
+      "locator": "p1 L30, November provisional both sexes, L13-17,62-65",
+      "artifactKind": "publisher_excerpt"
+    }
+  ],
+  "O12": [
+    {
+      "path": "../06-source-discovery/sources/op14.json",
+      "sha256": "e1402cd09fb6219e5a49122582ba87bd329df9355c285cd34cae621edff6f532",
+      "sourceId": "S14",
+      "url": "https://www.stat.go.jp/data/jinsui/pdf/202611.pdf#page=1",
+      "locator": "p1 L31, November provisional both sexes, L13-17,62-65",
+      "artifactKind": "publisher_excerpt"
+    }
+  ],
+  "O13": [
+    {
+      "path": "../06-source-discovery/sources/op14.json",
+      "sha256": "e1402cd09fb6219e5a49122582ba87bd329df9355c285cd34cae621edff6f532",
+      "sourceId": "S14",
+      "url": "https://www.stat.go.jp/data/jinsui/pdf/202611.pdf#page=1",
+      "locator": "p1 L32, November provisional both sexes, L13-17,62-65",
+      "artifactKind": "publisher_excerpt"
+    }
+  ],
+  "O14": [
+    {
+      "path": "../06-source-discovery/sources/op14.json",
+      "sha256": "e1402cd09fb6219e5a49122582ba87bd329df9355c285cd34cae621edff6f532",
+      "sourceId": "S14",
+      "url": "https://www.stat.go.jp/data/jinsui/pdf/202611.pdf#page=1",
+      "locator": "p1 L33, November provisional both sexes, L13-17,62-65",
+      "artifactKind": "publisher_excerpt"
+    }
+  ],
+  "O15": [
+    {
+      "path": "../06-source-discovery/sources/op14.json",
+      "sha256": "e1402cd09fb6219e5a49122582ba87bd329df9355c285cd34cae621edff6f532",
+      "sourceId": "S14",
+      "url": "https://www.stat.go.jp/data/jinsui/pdf/202611.pdf#page=1",
+      "locator": "p1 L34, November provisional both sexes, L13-17,62-65",
+      "artifactKind": "publisher_excerpt"
+    }
+  ],
+  "O16": [
+    {
+      "path": "../06-source-discovery/sources/op14.json",
+      "sha256": "e1402cd09fb6219e5a49122582ba87bd329df9355c285cd34cae621edff6f532",
+      "sourceId": "S14",
+      "url": "https://www.stat.go.jp/data/jinsui/pdf/202611.pdf#page=1",
+      "locator": "p1 L35, November provisional both sexes, L13-17,62-65",
+      "artifactKind": "publisher_excerpt"
+    }
+  ],
+  "O17": [
+    {
+      "path": "../06-source-discovery/sources/op14.json",
+      "sha256": "e1402cd09fb6219e5a49122582ba87bd329df9355c285cd34cae621edff6f532",
+      "sourceId": "S14",
+      "url": "https://www.stat.go.jp/data/jinsui/pdf/202611.pdf#page=1",
+      "locator": "p1 L36, November provisional both sexes, L13-17,62-65",
+      "artifactKind": "publisher_excerpt"
+    }
+  ],
+  "O18": [
+    {
+      "path": "../06-source-discovery/sources/op14.json",
+      "sha256": "e1402cd09fb6219e5a49122582ba87bd329df9355c285cd34cae621edff6f532",
+      "sourceId": "S14",
+      "url": "https://www.stat.go.jp/data/jinsui/pdf/202611.pdf#page=1",
+      "locator": "p1 L37, November provisional both sexes, L13-17,62-65",
+      "artifactKind": "publisher_excerpt"
+    }
+  ],
+  "O19": [
+    {
+      "path": "../06-source-discovery/sources/op14.json",
+      "sha256": "e1402cd09fb6219e5a49122582ba87bd329df9355c285cd34cae621edff6f532",
+      "sourceId": "S14",
+      "url": "https://www.stat.go.jp/data/jinsui/pdf/202611.pdf#page=1",
+      "locator": "p1 L38, November provisional both sexes, L13-17,62-65",
+      "artifactKind": "publisher_excerpt"
+    }
+  ],
+  "O20": [
+    {
+      "path": "../06-source-discovery/sources/op14.json",
+      "sha256": "e1402cd09fb6219e5a49122582ba87bd329df9355c285cd34cae621edff6f532",
+      "sourceId": "S14",
+      "url": "https://www.stat.go.jp/data/jinsui/pdf/202611.pdf#page=1",
+      "locator": "p1 L39, November provisional both sexes, L13-17,62-65",
+      "artifactKind": "publisher_excerpt"
+    }
+  ],
+  "O21": [
+    {
+      "path": "sources/S32.bin",
+      "sha256": "044657eaa16c6e27d4963bab28ac1651e832564e33e43fbbf30b1d01f744c6e4",
+      "sourceId": "S32",
+      "url": "https://www.nira.or.jp/paper/8f732c90eee5dc9a3b48239eefaa33c35119e648.pdf#page=48",
+      "locator": "p19 Q6, Fig 4-1 discussion, pp48-49",
+      "artifactKind": "original_document"
+    }
+  ],
+  "O22": [
+    {
+      "path": "sources/S32.bin",
+      "sha256": "044657eaa16c6e27d4963bab28ac1651e832564e33e43fbbf30b1d01f744c6e4",
+      "sourceId": "S32",
+      "url": "https://www.nira.or.jp/paper/8f732c90eee5dc9a3b48239eefaa33c35119e648.pdf#page=48",
+      "locator": "p19 Q6, Fig 4-1 discussion, pp48-49",
+      "artifactKind": "original_document"
+    }
+  ],
+  "O23": [
+    {
+      "path": "sources/S32.bin",
+      "sha256": "044657eaa16c6e27d4963bab28ac1651e832564e33e43fbbf30b1d01f744c6e4",
+      "sourceId": "S32",
+      "url": "https://www.nira.or.jp/paper/8f732c90eee5dc9a3b48239eefaa33c35119e648.pdf#page=48",
+      "locator": "p19 Q6, Fig 4-1 discussion, pp48-49",
+      "artifactKind": "original_document"
+    }
+  ],
+  "O24": [
+    {
+      "path": "sources/S16.bin",
+      "sha256": "c39393932dc61f8ea89db0b47fcd120d3a7c0728b980e5c56650f1a0f54c05d2",
+      "sourceId": "S16",
+      "url": "https://www.nira.or.jp/paper/research-report/2026/032605.html",
+      "locator": "Q6 paragraph before Fig 4-1",
+      "artifactKind": "original_document"
+    }
+  ],
+  "O25": [
+    {
+      "path": "sources/S16.bin",
+      "sha256": "c39393932dc61f8ea89db0b47fcd120d3a7c0728b980e5c56650f1a0f54c05d2",
+      "sourceId": "S16",
+      "url": "https://www.nira.or.jp/paper/research-report/2026/032605.html",
+      "locator": "Q6 paragraph before Fig 4-1",
+      "artifactKind": "original_document"
+    }
+  ],
+  "O26": [
+    {
+      "path": "../06-source-discovery/sources/op15.json",
+      "sha256": "eeb7c586f463ce8f96c7d03f9b2b71f1e70a4694289188653f8c8db4bd7ce284",
+      "sourceId": "S15",
+      "url": "https://rc.persol-group.co.jp/thinktank/data/ai-management/",
+      "locator": "L84",
+      "artifactKind": "publisher_excerpt"
+    }
+  ],
+  "O27": [
+    {
+      "path": "../06-source-discovery/sources/op15.json",
+      "sha256": "eeb7c586f463ce8f96c7d03f9b2b71f1e70a4694289188653f8c8db4bd7ce284",
+      "sourceId": "S15",
+      "url": "https://rc.persol-group.co.jp/thinktank/data/ai-management/",
+      "locator": "L84",
+      "artifactKind": "publisher_excerpt"
+    }
+  ],
+  "O28": [
+    {
+      "path": "../06-source-discovery/sources/op15.json",
+      "sha256": "eeb7c586f463ce8f96c7d03f9b2b71f1e70a4694289188653f8c8db4bd7ce284",
+      "sourceId": "S15",
+      "url": "https://rc.persol-group.co.jp/thinktank/data/ai-management/",
+      "locator": "L84",
+      "artifactKind": "publisher_excerpt"
+    }
+  ],
+  "O29": [
+    {
+      "path": "../06-source-discovery/sources/op18.json",
+      "sha256": "e4133426e0611d5f15cdad8a477b181a28579704e3723ce60c285f194e4b6633",
+      "sourceId": "S18",
+      "url": "https://rc.persol-group.co.jp/thinktank/data/generative-ai/",
+      "locator": "L81",
+      "artifactKind": "publisher_excerpt"
+    }
+  ],
+  "O30": [
+    {
+      "path": "../06-source-discovery/sources/op18.json",
+      "sha256": "e4133426e0611d5f15cdad8a477b181a28579704e3723ce60c285f194e4b6633",
+      "sourceId": "S18",
+      "url": "https://rc.persol-group.co.jp/thinktank/data/generative-ai/",
+      "locator": "L81",
+      "artifactKind": "publisher_excerpt"
+    }
+  ],
+  "O31": [
+    {
+      "path": "../06-source-discovery/sources/op18.json",
+      "sha256": "e4133426e0611d5f15cdad8a477b181a28579704e3723ce60c285f194e4b6633",
+      "sourceId": "S18",
+      "url": "https://rc.persol-group.co.jp/thinktank/data/generative-ai/",
+      "locator": "L81",
+      "artifactKind": "publisher_excerpt"
+    }
+  ],
+  "O32": [
+    {
+      "path": "../06-source-discovery/sources/op18.json",
+      "sha256": "e4133426e0611d5f15cdad8a477b181a28579704e3723ce60c285f194e4b6633",
+      "sourceId": "S18",
+      "url": "https://rc.persol-group.co.jp/thinktank/data/generative-ai/",
+      "locator": "L81",
+      "artifactKind": "publisher_excerpt"
+    }
+  ],
+  "O33": [
+    {
+      "path": "sources/S12.bin",
+      "sha256": "1816e9a6012e1fca5662187d7cbd9f34d67fa093f3d1721883dc4130e65de230",
+      "sourceId": "S12",
+      "url": "https://www.glocom.ac.jp/wp-content/uploads/2026/04/InnovationNippon2026_report_full.pdf#page=156",
+      "locator": "p25 section 2.2 Fig 2.3",
+      "artifactKind": "original_document"
+    }
+  ],
+  "O34": [
+    {
+      "path": "sources/S12.bin",
+      "sha256": "1816e9a6012e1fca5662187d7cbd9f34d67fa093f3d1721883dc4130e65de230",
+      "sourceId": "S12",
+      "url": "https://www.glocom.ac.jp/wp-content/uploads/2026/04/InnovationNippon2026_report_full.pdf#page=156",
+      "locator": "pp32-33 Fig 2.12",
+      "artifactKind": "original_document"
+    }
+  ],
+  "O35": [
+    {
+      "path": "sources/S13.bin",
+      "sha256": "99517b7a0e2501436a52bed5458eca66cf78741ab5ce67cf3b7a4b838730f38f",
+      "sourceId": "S13",
+      "url": "https://www.glocom.ac.jp/wp-content/uploads/2026/01/GLOCOM%E5%A0%B1%E5%91%8A%E6%9B%B8_%E6%97%A5%E6%9C%AC%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E7%94%9F%E6%88%90AI%E5%88%A9%E7%94%A8%E3%82%92%E9%80%B2%E3%82%81%E3%82%8B%E3%81%9F%E3%82%81%E3%81%AB_v1.1.pdf#page=21",
+      "locator": "pp18-19 section 3-2",
+      "artifactKind": "original_document"
+    }
+  ],
+  "O36": [
+    {
+      "path": "sources/S13.bin",
+      "sha256": "99517b7a0e2501436a52bed5458eca66cf78741ab5ce67cf3b7a4b838730f38f",
+      "sourceId": "S13",
+      "url": "https://www.glocom.ac.jp/wp-content/uploads/2026/01/GLOCOM%E5%A0%B1%E5%91%8A%E6%9B%B8_%E6%97%A5%E6%9C%AC%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E7%94%9F%E6%88%90AI%E5%88%A9%E7%94%A8%E3%82%92%E9%80%B2%E3%82%81%E3%82%8B%E3%81%9F%E3%82%81%E3%81%AB_v1.1.pdf#page=21",
+      "locator": "p22 A",
+      "artifactKind": "original_document"
+    }
+  ],
+  "O37": [
+    {
+      "path": "../06-source-discovery/sources/op25.json",
+      "sha256": "a6cfcb84cad6a508b94c4a134508efb51e0bf6eba8f66f796427acdee033acae",
+      "sourceId": "S25",
+      "url": "https://mmdlabo.jp/investigation/detail_2540.html",
+      "locator": "L112,165-168",
+      "artifactKind": "publisher_excerpt"
+    }
+  ],
+  "O38": [
+    {
+      "path": "../06-source-discovery/sources/op26.json",
+      "sha256": "6f72a3e8eeb5a2d1c09453eb650e72c7b6797ea77615c1c7a99c61e64faf8e67",
+      "sourceId": "S26",
+      "url": "https://www.pasonagroup.co.jp/news/index112.html?dispmid=798&itemid=5881",
+      "locator": "L50,55-67",
+      "artifactKind": "publisher_excerpt"
+    }
+  ],
+  "O39": [
+    {
+      "path": "../06-source-discovery/sources/op26.json",
+      "sha256": "6f72a3e8eeb5a2d1c09453eb650e72c7b6797ea77615c1c7a99c61e64faf8e67",
+      "sourceId": "S26",
+      "url": "https://www.pasonagroup.co.jp/news/index112.html?dispmid=798&itemid=5881",
+      "locator": "L50,55-67",
+      "artifactKind": "publisher_excerpt"
+    }
+  ],
+  "O40": [
+    {
+      "path": "../06-source-discovery/sources/op38.json",
+      "sha256": "40cd5e2abb8856be952ca3e40a984297d0e67476cba78109701f9d0c50092f6d",
+      "sourceId": "S38",
+      "url": "https://www.jil.go.jp/institute/research/2025/256.html",
+      "locator": "L47,50 Fig 1",
+      "artifactKind": "publisher_excerpt"
+    }
+  ],
+  "O41": [
+    {
+      "path": "../06-source-discovery/sources/op43.json",
+      "sha256": "f59806fb7d87e62e4e18cfbfc67dac4cad075f206b1d6912312584927405fb7d",
+      "sourceId": "S43",
+      "url": "https://www.jil.go.jp/institute/research/2026/272.html",
+      "locator": "L51-64,77",
+      "artifactKind": "publisher_excerpt"
+    }
+  ]
+}

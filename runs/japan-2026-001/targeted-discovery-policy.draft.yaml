@@ -1,0 +1,15 @@
+version: "1.0"
+status: proposed
+experiment: "007"
+iteration: "001"
+selected_gap_ids: [G001, G002]
+deferred_gap_ids: [G003]
+budget:
+  max_search_queries: 24
+  max_document_retrievals: 40
+  max_rounds: 2
+  max_feedback_iterations_authorized: 0
+linked_artifact_retrieval: false
+on_exhaustion: escalate_to_human
+automatic_extension: false
+subsequent_validation_authorized: false

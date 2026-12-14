@@ -1,0 +1,110 @@
+{
+  "pathBase": "attempt_002_stage",
+  "files": [
+    {
+      "path": "sources/Q1.json",
+      "sha256": "fa6eb55dc64e8835f43c427ea633e9e2a9c7665a7ec28b06066a570a47f6a6be",
+      "kind": "JSON string of search excerpts"
+    },
+    {
+      "path": "sources/Q2.json",
+      "sha256": "c282b399c3170e3e1cce439b1fac71fb2e413b7b4766f49b9dcda7fe21b15f24",
+      "kind": "JSON string of search excerpts"
+    },
+    {
+      "path": "sources/Q3.json",
+      "sha256": "fe905d6764aee91687bf6a85d57f12865cbabaa00656f32219b07d87b7e912ae",
+      "kind": "JSON string of search excerpts"
+    },
+    {
+      "path": "sources/Q4.json",
+      "sha256": "d9eb07fcc09b07d43fbd6d0629470c5279c4cb1083fe01526a4a94f867599583",
+      "kind": "JSON string of search excerpts"
+    },
+    {
+      "path": "sources/Q5.json",
+      "sha256": "0cf0aeedce25dfba48a0d63c72409a5f740778ec2891e8181fc6f10c08f9a81d",
+      "kind": "JSON string of search excerpts"
+    },
+    {
+      "path": "sources/Q6.json",
+      "sha256": "0e361bdf9f41152372e9f87c69ac865061c722878b91201483265104a24939f0",
+      "kind": "JSON string of search excerpts"
+    },
+    {
+      "path": "sources/Q7.json",
+      "sha256": "0a83b7d5deee34877406cad5d768175ab5bb4fd9d386afe66db50f0612c49289",
+      "kind": "JSON string of search excerpts"
+    },
+    {
+      "path": "sources/Q8.json",
+      "sha256": "54d1b1f7bba3aecb6736bba74f32e636aaa63ec9efb30e2c86f158666f85a31a",
+      "kind": "JSON string of search excerpts"
+    },
+    {
+      "path": "sources/Q9.json",
+      "sha256": "93c280c0543d74d93ed989ad4ae9297eb1b04dda2d75bd63a63c996b9a215063",
+      "kind": "JSON string of search excerpts"
+    },
+    {
+      "path": "sources/R1.bin",
+      "sha256": "1d4f5feb7302619168762235e926fbcfbe38bf886be4ae0ca73bc9042e793504",
+      "kind": "original HTTP response body"
+    },
+    {
+      "path": "sources/R1.json",
+      "sha256": "d77a553a075faaa7118a6b3f3acbb3bef2b47f7392e3c6a8716ca54132e6ee85",
+      "kind": "curl response metadata"
+    },
+    {
+      "path": "sources/R2.bin",
+      "sha256": "b1bd7feba939a5a89e948e90a5ecef8c1fc3d418355e139ef5c273c0936190e2",
+      "kind": "original HTTP response body"
+    },
+    {
+      "path": "sources/R2.json",
+      "sha256": "e75a3fc0e7e065f1613bea83fe64920f0eb67abb72c4b541eb0d7aef78e22001",
+      "kind": "curl response metadata"
+    },
+    {
+      "path": "sources/R3.bin",
+      "sha256": "353eb2723e36c8cddfdf9e8caf2b7371218ae0e8698b5a7b88c0b458b407efcb",
+      "kind": "original HTTP response body"
+    },
+    {
+      "path": "sources/R3.json",
+      "sha256": "68b507f14bc4885019d2b192100e67846afbf8d2ca1b6bb9edcfbb89b9c64c50",
+      "kind": "curl response metadata"
+    },
+    {
+      "path": "sources/R4.bin",
+      "sha256": "37d25ed95f056c525e3ee23e7c84180e1e9899e336fe623b65d8905dfef9cc81",
+      "kind": "original HTTP response body"
+    },
+    {
+      "path": "sources/R4.json",
+      "sha256": "688c28bd1ea441bdc99bb5cc82c1c3c7378e7aade54fbe471f6cb22dc42889af",
+      "kind": "curl response metadata"
+    },
+    {
+      "path": "sources/R5.bin",
+      "sha256": "7b684cfa11ec2df584bdf4693d54cc40f077fbd0e11efde1ed319a856638fc12",
+      "kind": "original HTTP response body"
+    },
+    {
+      "path": "sources/R5.json",
+      "sha256": "d599a31cc8fc1b969eb0da58fa88fb8cdd338c1585d3a70d8b69ed6ec0b00601",
+      "kind": "curl response metadata"
+    },
+    {
+      "path": "sources/R6.bin",
+      "sha256": "451f3fd2a49c2e47ca62d38bf1bade3e562115da47fb76fde4c4e61acb212a10",
+      "kind": "original HTTP response body"
+    },
+    {
+      "path": "sources/R6.json",
+      "sha256": "09e8db962e5159a2531cd4e24983ade904bf7269e9675bb92c6543c7d21a0af4",
+      "kind": "curl response metadata"
+    }
+  ]
+}

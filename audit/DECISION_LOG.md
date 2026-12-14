@@ -83,3 +83,55 @@
 - Proposed contract: evidence-gap-report.json, with stable gap identity, dataset and affected dimensions, reason, required evidence, priority, candidate references, suggested queries and resolution state. Contract and cycle budget remain to be designed; validator confirms closure.
 - Alternatives: immediate discovery extension (A), rejected in favor of validation-first (B). Benefit: search guided by verified gaps rather than speculative coverage; cost: additional coordination and artifact versioning.
 - Gate: design acceptance is not execution authorization. Experiment 006 requires separate permission. Further discovery requires separate budget authorization. If gaps cannot be resolved, report limits/bounds or non-identifiability; never fabricate estimates.
+
+## ADR-021 — Artifact Identity, Path Resolution and Reconciliation
+
+Date: 2026-12-14
+Status: Accepted — design; runtime implementation pending.
+
+### Context
+Experiment 007 iteration 001 attempt 001 blocked on 65 missing snapshot paths and five changed hashes. Comparison of the original Experiment 006 archive and reconciliation archive confirms relocation of 65 inputs, 32 lineage paths, two script base paths and three dependent hashes. Migration actor and time are unknown.
+
+### Decision
+Separate logical artifact identity (producer run, stage, role and version), content identity (SHA-256 of exact bytes), and storage location. A physical snapshot and a reference are distinct storage modes. Each manifest entry declares storage mode, path base, relative path and expected digest. Resolve paths deterministically against the declared base; reject absolute paths, repository escapes and unsafe symlink resolution. Never infer a snapshot prefix or silently fall back to another location. Verify raw bytes, not normalized text. Deduplication may share immutable content but must preserve provenance and availability. Historical manifests and approvals are immutable; relocation produces a new version and reconciliation record with old/new paths and hashes, reasons and dependent changes. A changed approved binding requires explicit human reauthorization. Preserve blocked attempts and use a new attempt identity without resetting consumed budget. Fail closed on missing, ambiguous or mismatched artifacts. Implement resolution and verification in deterministic Java components, not LLM prompts.
+
+### Consequences
+Less duplication and explicit provenance, at the cost of manifest versioning and retention management. Existing Experiment 006 versions must be preserved; current reconciliation is not execution approval. ADR-016 is refined, not replaced. No runtime enforcement is claimed.
+
+## ADR-018 — Evidence Acquisition Feedback Loop: Experiment 006 addendum
+
+Status: design accepted; partially exercised. Source assessment and observation classification remain distinct. The validator emitted coverageGaps and rediscoveryRequests; a deterministic builder projected them into a hash-bound gap report. Experiment 006 stopped partial at the round cap; D1/D2 remain unresolved. The return edge from targeted discovery to validation is not yet exercised. Separate stage budgets and explicit authorization remain mandatory. See audit/reviews/experiment006-independent-review.md.
+
+## ADR-020 — Linked Artifact Retrieval Policy
+
+Status: Proposed; not implemented or authorized for execution. Context: Experiment 006 retrieved a catalogue but its linked tables were outside the approved URL scope. Distinguish search, direct retrieval and linked artifact retrieval. Proposed linked retrieval: only explicit links in an authorized retrieved original, same publisher verified (same domain alone is insufficient), depth <= 1 from an approved root, relevant table/questionnaire/methodology, HTTPS only, no credentials or private network targets. Record parent URL, artifact hash, exact link locator, target URL, publisher, depth and outcome. Check redirects individually before following; deny unknown destinations, count each HTTP attempt including failures and redirects against shared retrieval cap. No crawling or guessed URLs. Uncertain publisher or scope: stop and request authorization. No automatic budget extension. Enforce at tool boundary in future Java runtime; IDE counters alone are not enforcement. Existing Experiment 006 authorization is unchanged. Consequence: fewer unnecessary discovery cycles, with auditable bounded traversal; requires explicit policy approval and tests for redirect, depth, scope and budget failures.
+
+## ADR-021 — Artifact Identity, Path Resolution and Reconciliation
+
+Date: 2026-12-14
+Status: Accepted — design; runtime implementation pending.
+
+### Context
+Experiment 007 iteration 001 attempt 001 blocked on 65 missing snapshot paths and five changed hashes. Comparison of the original Experiment 006 archive and reconciliation archive confirms relocation of 65 inputs, 32 lineage paths, two script base paths and three dependent hashes. Migration actor and time are unknown.
+
+### Decision
+Separate logical artifact identity (producer run, stage, role and version), content identity (SHA-256 of exact bytes), and storage location. A physical snapshot and a reference are distinct storage modes. Each manifest entry declares storage mode, path base, relative path and expected digest. Resolve paths deterministically against the declared base; reject absolute paths, repository escapes and unsafe symlink resolution. Never infer a snapshot prefix or silently fall back to another location. Verify raw bytes, not normalized text. Deduplication may share immutable content but must preserve provenance and availability. Historical manifests and approvals are immutable; relocation produces a new version and reconciliation record with old/new paths and hashes, reasons and dependent changes. A changed approved binding requires explicit human reauthorization. Preserve blocked attempts and use a new attempt identity without resetting consumed budget. Fail closed on missing, ambiguous or mismatched artifacts. Implement resolution and verification in deterministic Java components, not LLM prompts.
+
+### Consequences
+Less duplication and explicit provenance, at the cost of manifest versioning and retention management. Existing Experiment 006 versions must be preserved; current reconciliation is not execution approval. ADR-016 is refined, not replaced. No runtime enforcement is claimed.
+
+
+## ADR-018 — Experiment 007 addendum (2026-12-14)
+Accepted design, partially exercised. The gap report → human gate → targeted discovery edge was exercised; six candidates returned, G001/G002 remain open, G003 deferred. The return to validation is approved for Experiment 008 but not yet executed. No automatic feedback iteration or budget reset.
+
+## ADR-020 — Approval addendum (2026-12-14)
+Accepted — design; authorized only for Experiment 008 under its policy. Maximum linked depth 1 from an authorized root, same verified publisher (domain alone insufficient), explicit link in original artifact, relevant tables/questionnaires/methodology only. HTTPS; reject credentials, private/local/reserved destinations, unsafe redirects, guessed URLs and crawling. Every request including failure or redirect counts against shared 40 retrievals. Redirects require explicit independent scope and safety verification before following; do not follow automatically. Record root and parent IDs, exact parent hash, link locator, target, publisher evidence, depth, outcome and body hash. Unknown scope or publication cutoff: restrict or escalate. No searches. Runtime controller remains future work; no retroactive permission.
+
+## ADR-021 — Experiment 007 addendum (2026-12-14)
+Accepted design, prototype exercised. Attempt 001 blocked; authorized reconciliation of 65 paths and five hashes enabled attempt 002, with 98 bindings and 101 physical snapshots. Preserve both attempts. Explicit path bases and storage mode are required; verify exact bytes and canonical repository containment. Historical reference paths resolve against their original declared stage, never the copied manifest directory. No silent fallback or mutation. Java preflight reported, reusable implementation not retained. Production implementation pending.
+
+## ADR-022 — Deterministic Document Parsing and Structured Evidence Extraction
+Date: 2026-12-14. Status: Accepted — Design; implementation pending.
+Context: Experiment 008 retrieved L1/L2 XLSX and L3 OLE/XLS; legacy cells were not verified. Separate byte integrity, format detection, parsing, extraction and methodological validation.
+Decision: Java 21, Maven, Apache POI HSSF/XSSF, JUnit 5 for prototype. Use read-only original bytes, exact SHA-256, format signatures and workbook validation. Preserve sheet/cell coordinates, raw typed values, display format, formula and cached result, merged ranges, labels, units and footnotes. Never evaluate formulas or external links, execute macros, infer missing cells or change evidence classifications. Apply resource limits and fail closed on unsupported/encrypted/malformed input. Parsing is deterministic; LLM remains responsible for methodological interpretation, not runtime extraction. PDF/HTML/CSV adapters deferred. No Spring dependency in prototype.
+Consequences: reproducible cell-level evidence; additional format-specific tests and resource controls. Experiment 009 tests this decision offline. Experiment 008 review remains pending; no gap closure or estimation authorized.

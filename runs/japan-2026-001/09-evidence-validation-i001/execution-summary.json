@@ -1,0 +1,40 @@
+{
+  "runId": "japan-2026-001",
+  "experimentId": "008",
+  "iteration": "001",
+  "status": "partial",
+  "preflight": "passed",
+  "assessed": [
+    "S46",
+    "S47",
+    "S48",
+    "S49",
+    "S50",
+    "S51"
+  ],
+  "open": [
+    "G001",
+    "G002"
+  ],
+  "deferred": [
+    "G003"
+  ],
+  "budgetUsed": {
+    "searchQueries": 0,
+    "documentRetrievals": 3,
+    "linked": 3,
+    "maxDepth": 1,
+    "validationRounds": 2
+  },
+  "newObservations": 61,
+  "priorObservations": 41,
+  "limitations": [
+    "October I-2 supplies separate 18–19 and 70+ and intervening components. No aggregation authorized. Resident and remote scope, qualifying family definition, revision status and 2026 cell precision remain unverified.",
+    "Q105 measures December 2025 work GenAI, with nonusers but no target age split or explicit once-weekly category. S32 Q6 is also GenAI. No verified 2026 all-model recurring work item with aligned age bases and precision.",
+    "November five-year strata only. Ages 15-19 cross the adult boundary. No aggregation performed.",
+    "S17 linked I-3 (L3) is legacy binary XLS. No reliable cell decoder verified. No values used."
+  ],
+  "stopReason": "Round cap reached. Human review required.",
+  "rediscoveryAuthorized": false,
+  "formalSchemaValidation": false
+}

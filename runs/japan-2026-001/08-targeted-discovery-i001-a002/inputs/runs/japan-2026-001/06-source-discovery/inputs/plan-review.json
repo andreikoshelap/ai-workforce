@@ -1,0 +1,140 @@
+{
+  "researchId": "japan-ai-adoption-2026",
+  "runId": "japan-2026-001",
+  "stage": "research-plan-review",
+  "status": "awaiting_approval",
+  "recommendation": "approve",
+  "discoveryAuthorized": false,
+  "reviewer": {
+    "environment": "IntelliJ IDEA / Codex",
+    "independence": "separate evaluation role; independence of errors not established"
+  },
+  "inputs": {
+    "originalResearchQuestion": "Selgita välja, kui palju on 2026. aasta seisuga Jaapanis eri vanusegruppide lõikes täiskasvanuid, kes kasutavad AI-mudeleid pidevalt tööalaselt. Lisaks lõpptulemusele esita ka kõik kasutatud promptid ja vestlused, mis viisid Sind selle vastuseni.",
+    "files": [
+      "prompts/reviewers/research-plan-reviewer.md",
+      "runs/japan-2026-001/01-research-planner/research.yaml",
+      "runs/japan-2026-001/04-revision-i001-a002/research-plan.json",
+      "runs/japan-2026-001/03-review-i000/research-plan-review.json",
+      "runs/japan-2026-001/04-revision-i001-a002/revision-report.json",
+      "runs/japan-2026-001/human-decisions.json",
+      "runs/japan-2026-001/04-revision-i001-a002/revision-context.json",
+      "runs/japan-2026-001/04-revision-i001-a002/revision-response.json",
+      "runs/japan-2026-001/migration-log.json"
+    ]
+  },
+  "checks": {
+    "jsonSyntax": "valid",
+    "formalSchema": "not_checked_no_schema",
+    "configurationAlignment": "aligned_with_approved_decisions",
+    "sourceAvailability": "not_checked",
+    "runtimeAuditCompleteness": "not_checked"
+  },
+  "findings": [
+    {
+      "id": "R01",
+      "severity": "high",
+      "disposition": "required_revision",
+      "state": "resolved",
+      "planReferences": [
+        "/assumptions/2",
+        "/assumptions/3",
+        "/assumptions/4",
+        "/requiredDatasets/0/requiredFields",
+        "/requiredDatasets/1/requiredFields",
+        "/acceptanceCriteria/5"
+      ],
+      "assessment": "The band count multiplies D1 by the D2 weighted share including non-users in its denominator. Both designs enter precision through joint replication or justified linearization with covariance. Fixed totals and independence need evidence. Sparse, suppressed and unsupported results have explicit handling.",
+      "recommendation": "Keep the two precision records with each result. Reserve 95% credible intervals for identifiable Bayesian analyses with prior checks.",
+      "acceptanceCondition": "Define how to obtain or justify treating each input's uncertainty, propagate it to counts and handle missing design information. Withhold unsupported intervals and flag unreliable estimates or unresolved cells. Reserve the configured 95% credible interval for justified Bayesian inference."
+    },
+    {
+      "id": "R02",
+      "severity": "high",
+      "disposition": "required_revision",
+      "state": "resolved",
+      "planReferences": [
+        "/assumptions/5",
+        "/sourceStrategy/hierarchy/2",
+        "/sourceStrategy/minimumMetadata/1",
+        "/acceptanceCriteria/6"
+      ],
+      "assessment": "Direct any-model responses, unique people or sufficient joint data identify the union. Marginals alone permit justified bounds or a gap. Survey, sample and wave linkage addresses repeated publications and partial overlap.",
+      "recommendation": "Retain both person and sample checks before combining data.",
+      "acceptanceCondition": "Specify that overlapping marginal rates alone yield no point estimate of the union. Allow only justified bounds or a gap in that case. Count each underlying sample once or explicitly account for dependence."
+    },
+    {
+      "id": "R03",
+      "severity": "medium",
+      "disposition": "required_revision",
+      "state": "resolved",
+      "planReferences": [
+        "/acceptanceCriteria/4",
+        "/acceptanceCriteria/7"
+      ],
+      "assessment": "The Estonian deliverable now covers the requested conversations through chronological prompts and replies including revisions, rendered inputs, outputs and explicit gaps.",
+      "recommendation": "Link the available exchanges and preserve gaps without reconstruction.",
+      "acceptanceCondition": "The final deliverable must include or link the available exchanges, identify missing turns and avoid reconstructing unavailable content."
+    },
+    {
+      "id": "R04",
+      "severity": "high",
+      "disposition": "human_decision",
+      "state": "resolved",
+      "planReferences": [
+        "/ambiguities",
+        "/targetPopulation",
+        "/targetMetric",
+        "/referencePeriod",
+        "/sensitivityScenarios",
+        "/requiredDatasets/2/purpose"
+      ],
+      "assessment": "A1–A3 narrow adults to employed residents of Japan aged 18+ regardless of workplace, including remote, self-employed and officially eligible unpaid family workers. Counts lead and rates use all eligible workers. A4–A6 require recurring weekly active work use, daily sensitivity, separate generative analysis where supported and labeled extrapolation at the December 10 cutoff. These decisions confirm the provisional YAML choices.",
+      "recommendation": "Retain the residence criterion regardless of nationality. Keep D3 solely for coverage checks.",
+      "acceptanceCondition": "Record decisions for A1–A6 and reconcile any departures from the configuration before approval."
+    },
+    {
+      "id": "R05",
+      "severity": "high",
+      "disposition": "human_decision",
+      "state": "resolved",
+      "planReferences": [
+        "/requiresHumanApproval",
+        "/acceptanceCriteria/0"
+      ],
+      "assessment": "The approved budget in review_context.policy bounds revisions separately from search stopping. The prior context counted zero before the successful first revision. Two cycles remain and the plan still requires separate human approval.",
+      "recommendation": "Track cycles externally and escalate unresolved issues to a human at exhaustion.",
+      "acceptanceCondition": "Record the approved limit in the review policy and preserve the separate human approval requirement."
+    },
+    {
+      "id": "R06",
+      "severity": "low",
+      "disposition": "retain_and_strengthen",
+      "state": "resolved",
+      "planReferences": [
+        "/sourceStrategy/stoppingCriteria",
+        "/searchQueries/7",
+        "/searchQueries/8",
+        "/dimensions/alignment",
+        "/acceptanceCriteria/8"
+      ],
+      "assessment": "The two individual lead searches supplement the combined query. Both languages cover D1–D3. Each of six bands requires a search record and a stopping reason even when unresolved. Incompatible boundaries require finer evidence or gaps.",
+      "recommendation": "Keep GLOCOM and PERSOL unverified until primary evidence is examined.",
+      "acceptanceCondition": null
+    }
+  ],
+  "approvalGate": {
+    "requiresHumanApproval": true,
+    "requiredActions": [
+      "Obtain separate explicit human approval before discovery."
+    ],
+    "maxRevisionCycles": 3,
+    "note": "One revision completed, two remaining. Escalate at exhaustion. This recommendation grants no authorization."
+  },
+  "limitations": [
+    "No source availability, survey adequacy or runtime completeness checks. Exact wording, recruitment, weights, cell sizes and nonresponse must be assessed against primary evidence.",
+    "All six configured age bands, the 2024 floor and aligned 2026 windows are specified. Proxies and earlier observations cannot establish direct counts. Unsupported bands may remain unresolved.",
+    "Regression assessment uses the prior findings and revision report. The original plan was outside this input set."
+  ],
+  "issues": []
+}

@@ -1,0 +1,64 @@
+{
+  "approvalId": "japan-2026-001-targeted-discovery-approval-002",
+  "researchId": "japan-ai-adoption-2026",
+  "runId": "japan-2026-001",
+  "experimentId": "007",
+  "iteration": "001",
+  "status": "approved",
+  "approvedBy": "Andrei Koshelap",
+  "approvalDate": "2026-12-14",
+  "humanStatement": "Утверждаю результаты Artifact Reconciliation. Разрешаю подготовить Experiment 007 — Iteration 001 — Attempt 002 с исправленными путями и хешами, новой авторизацией и прежним бюджетом 24/40/2. Исторические артефакты сохранить. ADR-021 учесть.",
+  "authorization": {
+    "version": "1.0",
+    "status": "approved",
+    "experiment": "007",
+    "iteration": "001",
+    "selected_gap_ids": [
+      "G001",
+      "G002"
+    ],
+    "deferred_gap_ids": [
+      "G003"
+    ],
+    "budget": {
+      "max_search_queries": 24,
+      "max_document_retrievals": 40,
+      "max_rounds": 2,
+      "max_feedback_iterations_authorized": 0
+    },
+    "linked_artifact_retrieval": false,
+    "on_exhaustion": "escalate_to_human",
+    "automatic_extension": false,
+    "subsequent_validation_authorized": false,
+    "research_id": "japan-ai-adoption-2026",
+    "run_id": "japan-2026-001",
+    "selected_request_ids": [
+      "Q001",
+      "Q002"
+    ],
+    "deferred_request_ids": [
+      "Q003"
+    ],
+    "allow_normalization": false,
+    "allow_estimation": false,
+    "allow_gap_resolution": false,
+    "count_failed_attempts": true,
+    "allow_direct_retrieval_of_search_results": true
+  },
+  "bindingsPath": "runs/japan-2026-001/08-targeted-discovery-i001-a002/input-bindings.json",
+  "bindingsSha256": "a4db136e0a94b8feee4bac60ee45adfd1f817a218c83e73de26a09fcd95620c8",
+  "scope": "targeted discovery only; no subsequent stages",
+  "attestation": "Human chat authorization transcribed; not a digital signature.",
+  "executionPromptSha256": "0a1d263b622a9149a2022657a0b4a4d94a6cc7b78f0653d176c1fbca61455441",
+  "executionPromptPath": "runs/japan-2026-001/08-targeted-discovery-i001-a002/execution-prompt.md",
+  "attempt": "002",
+  "supersedesApprovalId": "japan-2026-001-targeted-discovery-approval-001",
+  "policySha256": "05e6cd01a656314f53dfeccc708336951aa6ec45b964cc9ab7b08848a1c0b7fc",
+  "priorApprovalSha256": "508f5b76db76a4cb8c159540d4a9de346a58e68c53070e57663ed3212ac68078",
+  "reconciliationReportSha256": "b41bbd75132149fd19e9ee55a9bc39e41f2b6ea06350903c5b05dbbcbb4f32d4",
+  "priorBudgetConsumed": {
+    "searchQueries": 0,
+    "documentRetrievals": 0,
+    "rounds": 0
+  }
+}

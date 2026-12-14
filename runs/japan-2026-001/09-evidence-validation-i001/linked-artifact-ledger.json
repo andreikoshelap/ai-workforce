@@ -1,0 +1,90 @@
+{
+  "attempts": 3,
+  "links": [
+    {
+      "rootSourceId": "S46",
+      "parentArtifactId": "R1",
+      "parentPath": "runs/japan-2026-001/08-targeted-discovery-i001-a002/sources/R1.bin",
+      "parentSha256": "1d4f5feb7302619168762235e926fbcfbe38bf886be4ae0ca73bc9042e793504",
+      "parentUrl": "https://www.e-stat.go.jp/stat-search/files?cycle=2&layout=datalist&month=23070900&page=1&tclass1=000001226847&tclass2=000001226848&toukei=00200531&tstat=000001226583&year=20260",
+      "locator": "HTML line 1454",
+      "href": "/stat-search/file-download?statInfId=000040521673&fileKind=0",
+      "resolvedTargetUrl": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040521673&fileKind=0",
+      "publisherVerification": "Official e-Stat LFS 00200531 survey catalogue, internal export control within the same MIC survey table row, no third-party handoff",
+      "title": "労働力調査 労働力調査（公表資料、時系列結果など） 地域別結果（結果原表） 基本集計 四半期 2026年7～9月期 | ファイル | 統計データを探す | 政府統計の総合窓口",
+      "row": "表番号 1 就業状態・主な活動状態・従業上の地位・雇用契約期間・産業，年齢階級別15歳以上人口 全国 調査年月 2026年7～9月期 公開（更新）日 2026-10-30 EXCEL EXCEL 閲覧用 DB",
+      "depth": 1,
+      "round": 2,
+      "artifactId": "L1",
+      "authorization": "approved",
+      "httpOutcome": 200,
+      "responseSha256": "e467e205b6c84f8e303a845b4e8fa6c8db154eb3d40fc57820b8102e288d4a70",
+      "dns": [
+        "192.29.183.38",
+        "192.29.56.104",
+        "192.29.61.251"
+      ],
+      "location": null,
+      "contentType": "application/octet-stream",
+      "path": "runs/japan-2026-001/09-evidence-validation-i001/sources/L1.bin",
+      "bytes": 63326
+    },
+    {
+      "rootSourceId": "S47",
+      "parentArtifactId": "R2",
+      "parentPath": "runs/japan-2026-001/08-targeted-discovery-i001-a002/sources/R2.bin",
+      "parentSha256": "b1bd7feba939a5a89e948e90a5ecef8c1fc3d418355e139ef5c273c0936190e2",
+      "parentUrl": "https://www.e-stat.go.jp/stat-search/files?cycle=1&layout=datalist&month=24101210&page=1&tclass1=000001226584&tclass2=000001226585&tclass3val=0&toukei=00200531&tstat=000001226583&year=20260",
+      "locator": "HTML line 1511",
+      "href": "/stat-search/file-download?statInfId=000040533437&fileKind=0",
+      "resolvedTargetUrl": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040533437&fileKind=0",
+      "publisherVerification": "Official e-Stat LFS 00200531 survey catalogue, internal export control within the same MIC survey table row, no third-party handoff",
+      "title": "労働力調査 労働力調査（公表資料、時系列結果など） 結果原表（各期の最も詳細な結果）※全国結果のみ 基本集計 月次 2026年10月 | ファイル | 統計データを探す | 政府統計の総合窓口",
+      "row": "表番号 I-2 就業状態・従業上の地位・雇用形態(非農林業雇用者については従業者規模)・雇用契約期間・主な活動状態・農林業・非農林業・世帯の種類・世帯の家族類型，年齢階級別15歳以上人口 調査年月 2026年10月 公開（更新）日 2026-12-01 EXCEL EXCEL 閲覧用 DB",
+      "depth": 1,
+      "round": 2,
+      "artifactId": "L2",
+      "authorization": "approved",
+      "httpOutcome": 200,
+      "responseSha256": "88ec5dc83616e101a6b3f4b202d7f6b9890ea766d0137881c6cf9082085a076b",
+      "dns": [
+        "192.29.183.38",
+        "192.29.56.104",
+        "192.29.61.251"
+      ],
+      "location": null,
+      "contentType": "application/octet-stream",
+      "path": "runs/japan-2026-001/09-evidence-validation-i001/sources/L2.bin",
+      "bytes": 115398
+    },
+    {
+      "rootSourceId": "S17",
+      "parentArtifactId": "S17",
+      "parentPath": "runs/japan-2026-001/08-targeted-discovery-i001-a002/inputs/runs/japan-2026-001/07-evidence-validation/sources/S17.bin",
+      "parentSha256": "43369a49786a215eb078e79b4519fcc5a3a4af303c5fbe52c02238f8031d2e78",
+      "parentUrl": "https://www.e-stat.go.jp/en/stat-search/files?cycle=2&layout=datalist&month=23070900&page=1&result_back=1&result_page=1&tclass1=000001226584&tclass2=000001226627&tclass3val=0&toukei=00200531&tstat=000001226583&year=20260",
+      "locator": "HTML line 1191",
+      "href": "/en/stat-search/file-download?statInfId=000040525537&fileKind=4",
+      "resolvedTargetUrl": "https://www.e-stat.go.jp/en/stat-search/file-download?statInfId=000040525537&fileKind=4",
+      "publisherVerification": "Official e-Stat LFS 00200531 survey catalogue, internal export control within the same MIC survey table row, no third-party handoff",
+      "title": "Labour Force Survey Labour force survey (Public documents, Historical data) Statistical tables (Most detailed figures for each period) *National results only Detailed tabulation Quarterly 2026Jul.-Sep. | File | Browse Statistics | 政府統計の総合窓口",
+      "row": "Table number I-3 Population aged 15 years old and over by labour force status, status in employment, type of employment, agri-/non-agriculture, reason for seeking a job, reason for leaving the previous job, kind of job sought, whether wishing to work, reason not to seek a job, age, education and relationship to the head of household Survey date 2026Jul.-Sep. Update date 2026-11-10 EXCEL Report",
+      "depth": 1,
+      "round": 2,
+      "artifactId": "L3",
+      "authorization": "approved",
+      "httpOutcome": 200,
+      "responseSha256": "bcb3158bffffe2530a9291eb1743c56e474b9303334a6d8f9b6c843b9e815b60",
+      "dns": [
+        "192.29.183.38",
+        "192.29.56.104",
+        "192.29.61.251"
+      ],
+      "location": null,
+      "contentType": "application/octet-stream",
+      "path": "runs/japan-2026-001/09-evidence-validation-i001/sources/L3.bin",
+      "bytes": 1014784
+    }
+  ],
+  "denied": []
+}

@@ -1,0 +1,111 @@
+{
+  "pathBase": "repository_root",
+  "scope": "Stage except this manifest and module sources including build and audit scripts, excluding target",
+  "files": [
+    {
+      "path": "modules/document-parser/.gitignore",
+      "storageType": "reference",
+      "sha256": "517b2c5ebb94b4ec644cc7999710d327942ee37d73168930b0c6f5f4b44bf6ae"
+    },
+    {
+      "path": "modules/document-parser/check.py",
+      "storageType": "reference",
+      "sha256": "758356952160b57be1eea5f140554e65fc9ba5e6fce1a31250866a2427776eca"
+    },
+    {
+      "path": "modules/document-parser/pom.xml",
+      "storageType": "reference",
+      "sha256": "f7ec850d54243ba56dafceedae2f7ff1ef7c09a1464c3755326b07cf2ad041fd"
+    },
+    {
+      "path": "modules/document-parser/run.py",
+      "storageType": "reference",
+      "sha256": "17486c9e93fdea7a572151088af88a297b3405143316ee60aea12c57e57fdb0a"
+    },
+    {
+      "path": "modules/document-parser/src/main/java/Parser.java",
+      "storageType": "reference",
+      "sha256": "e490fd2abf90d0c225e939aafa7533aa66f115fc100c25a11a83add76ebd21b6"
+    },
+    {
+      "path": "modules/document-parser/src/test/java/ParserTest.java",
+      "storageType": "reference",
+      "sha256": "af644e8f919fc071f1f61f82e604af9ed88e33580905681b11cfc575b30d228a"
+    },
+    {
+      "path": "modules/document-parser/verify.py",
+      "storageType": "reference",
+      "sha256": "3bc2499daba89601edbdc3ab7b1176609a65a0d1d8cddf030c96bd0758a872ac"
+    },
+    {
+      "path": "runs/japan-2026-001/10-deterministic-document-parsing/approval.json",
+      "storageType": "reference",
+      "sha256": "372abf0af3c3e51268488109ec04174c705291b7c09952c2d9e1e041e2e94f67"
+    },
+    {
+      "path": "runs/japan-2026-001/10-deterministic-document-parsing/conversation-history.md",
+      "storageType": "reference",
+      "sha256": "d585abd447a5ca92e591d4e73005223538687dbc8dea6365ce2ae1bfff939428"
+    },
+    {
+      "path": "runs/japan-2026-001/10-deterministic-document-parsing/discrepancy-report.json",
+      "storageType": "reference",
+      "sha256": "f028fc4cca5553b943abc490ef635e2ded86362c881f137bbfd65e14b0dfebae"
+    },
+    {
+      "path": "runs/japan-2026-001/10-deterministic-document-parsing/execution-log.md",
+      "storageType": "reference",
+      "sha256": "c41b01e20ab2d63683f34b87ec9dc40c94eb239dd11a4f94174f6e9321270119"
+    },
+    {
+      "path": "runs/japan-2026-001/10-deterministic-document-parsing/execution-prompt.md",
+      "storageType": "reference",
+      "sha256": "2b70619f78bd3efe623e6785dcf3df7ee89c228901b375f95621e69e440bb2fd"
+    },
+    {
+      "path": "runs/japan-2026-001/10-deterministic-document-parsing/execution-summary.json",
+      "storageType": "reference",
+      "sha256": "9ed304223cdb40ba7d1084bcc7ec9fd1f624abc5fc9247d9fbf8688b5580cb16"
+    },
+    {
+      "path": "runs/japan-2026-001/10-deterministic-document-parsing/extracted-cells.json",
+      "storageType": "reference",
+      "sha256": "52c2e362704f53e2ef0361970f26560f555cb3704ce05a66c5efd8ad3cc4cc14"
+    },
+    {
+      "path": "runs/japan-2026-001/10-deterministic-document-parsing/input-bindings.json",
+      "storageType": "reference",
+      "sha256": "69d58321a5f6c6b43c6ab1472de7c62dbad8aad9dfe7ecbe26c8b3accfd4a788"
+    },
+    {
+      "path": "runs/japan-2026-001/10-deterministic-document-parsing/observation-verification.json",
+      "storageType": "reference",
+      "sha256": "bb8533fa3500e0180eceef3353d3c10c7214ded6b760bce1607c56c029037a25"
+    },
+    {
+      "path": "runs/japan-2026-001/10-deterministic-document-parsing/parsed-documents.json",
+      "storageType": "reference",
+      "sha256": "1c3997832c6892d40fa2e53911aa885196314f359615999ba379e225188f184d"
+    },
+    {
+      "path": "runs/japan-2026-001/10-deterministic-document-parsing/parsing-policy.yaml",
+      "storageType": "reference",
+      "sha256": "72ca77e5a4a1fb8bb21c6410d506df63a5ebdc07ddd19977dc20a656e44fa5ca"
+    },
+    {
+      "path": "runs/japan-2026-001/10-deterministic-document-parsing/preflight.json",
+      "storageType": "reference",
+      "sha256": "b4ed1b2a953b0b3d1c1e31b5c2563169ca7d049a3b228a1bdb8c2a7f099f2985"
+    },
+    {
+      "path": "runs/japan-2026-001/10-deterministic-document-parsing/reproducibility-report.json",
+      "storageType": "reference",
+      "sha256": "60f6a83c3e23fcd3c2a5466b20b7a0974cbd2fabf9676516d8c24cc73d136747"
+    },
+    {
+      "path": "runs/japan-2026-001/10-deterministic-document-parsing/test-results.json",
+      "storageType": "reference",
+      "sha256": "0462516ada3e0842b02e95b5927042ed592527a2799c417a0951369f078ad62f"
+    }
+  ]
+}

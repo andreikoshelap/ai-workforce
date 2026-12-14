@@ -60,3 +60,19 @@ flowchart TD
 Separate planning Evaluator–Optimizer loop remains unchanged. Discovery finds candidates; validation assesses evidence and identifies gaps; deterministic orchestrator controls authorization, tool budgets and artifact lineage. The proposed gap contract and maximum feedback cycles are pending. Validation of existing materials does not authorize unrestricted search. Additional retrieval permissions must be explicitly scoped. Preserve prior evidence and version each cycle. No automatic budget extension. If evidence remains insufficient, report bounds or non-identifiability rather than force estimation.
 
 ADR-017 prototype: separate discovery-policy.yaml, 40 queries / 60 retrievals / 3 rounds; actual 20 / 25 / 3, partial and escalated. Hard enforcement in Java remains pending. ADR-018 accepted design only; Experiment 006 not yet authorized.
+
+
+## Architecture v0.4
+
+![Architecture v0.4](audit/diagrams/v0.4/architecture.svg)
+
+Gap builder exercised; targeted discovery and linked retrieval remain proposed. Human authorization required at every subsequent stage.
+
+
+### v0.5 — Evidence feedback and artifact reconciliation
+Experiment 007 reviewed; ADR-020 accepted for 008 only. ADR-018 return to validation pending execution; ADR-021 prototype exercised. See audit/diagrams/v0.5/architecture.svg and the independent review.
+
+## v0.6 — ADR-022
+ Java 21, Maven, Apache POI HSSF/XSSF, JUnit 5 for prototype. Use read-only original bytes, exact SHA-256, format signatures and workbook validation. Preserve sheet/cell coordinates, raw typed values, display format, formula and cached result, merged ranges, labels, units and footnotes. Never evaluate formulas or external links, execute macros, infer missing cells or change evidence classifications. Apply resource limits and fail closed on unsupported/encrypted/malformed input. Parsing is deterministic; LLM remains responsible for methodological interpretation, not runtime extraction. PDF/HTML/CSV adapters deferred. No Spring dependency in prototype.
+
+See audit/diagrams/v0.6/architecture.svg.

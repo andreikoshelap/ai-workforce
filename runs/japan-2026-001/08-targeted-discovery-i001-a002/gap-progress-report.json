@@ -1,0 +1,57 @@
+{
+  "selected": [
+    {
+      "gapId": "G001",
+      "requestIds": [
+        "Q001"
+      ],
+      "candidateSourceIds": [
+        "S46",
+        "S47",
+        "S49",
+        "S50"
+      ],
+      "remainingFacets": [
+        "18 and 19 separately from 15-17 and all six bands",
+        "resident employment classes including family workers",
+        "aligned 2026 window and revisions",
+        "weights and cell precision"
+      ],
+      "status": "partial"
+    },
+    {
+      "gapId": "G002",
+      "requestIds": [
+        "Q002"
+      ],
+      "candidateSourceIds": [
+        "S48",
+        "S51"
+      ],
+      "remainingFacets": [
+        "2026 recurring weekly any-model professional use and recall",
+        "daily and GenAI separately",
+        "all eligible workers including nonusers and remote workers",
+        "six age bands and cell sizes",
+        "weights and uncertainty",
+        "person, job and wave overlap"
+      ],
+      "status": "partial"
+    }
+  ],
+  "deferred": [
+    {
+      "gapId": "G003",
+      "requestIds": [
+        "Q003"
+      ],
+      "status": "open"
+    }
+  ],
+  "resolved": [],
+  "leadsForLaterAuthorization": [
+    "Underlying e-Stat downloads on R1 and R2. No links traversed.",
+    "Q9 panel mirror may duplicate S48."
+  ],
+  "priorSourceRegister": "inputs/runs/japan-2026-001/06-source-discovery/discovered-sources.json"
+}

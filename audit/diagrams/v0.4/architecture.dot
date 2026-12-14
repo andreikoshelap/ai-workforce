@@ -1,0 +1,20 @@
+digraph Architecture {
+ graph [rankdir=TB, bgcolor="white", label="Architecture v0.4 | Experiment 006 reviewed", labelloc=t, fontsize=22, fontname="Arial", pad=.3];
+ node [shape=box, style="rounded,filled", fillcolor="#e0f2f1", color="#0f766e", fontname="Arial", margin=".18,.12"];
+ edge [fontname="Arial", fontsize=10, color="#475569"];
+ P [label="Research Planner / Review / Revision\nApproved plan"];
+ D [label="Source Discovery | 005\nPartial"];
+ V [label="Evidence Validation | 006\nPartial"];
+ E [label="Validated evidence + lineage"];
+ G [label="Deterministic Gap Report Builder\n3 open gaps"];
+ H [label="Human decision gate\nCurrent state", fillcolor="#fef3c7",color="#b45309"];
+ node [style="rounded,dashed,filled",fillcolor="#fff7ed",color="#b45309"];
+ T [label="Targeted Discovery | 007\nProposed"];
+ L [label="Linked Artifact Retrieval\nADR-020 proposed"];
+ N [label="Normalization / Estimation\nSeparate authorization"];
+ R [label="Insufficient evidence report"];
+ P -> D -> V -> E -> G -> H;
+ H -> T [label="New approval + budget",style=dashed]; T -> V [label="New validation approval",style=dashed];
+ V -> L [label="Future policy only",style=dashed];
+ H -> N [label="Sufficient + approved",style=dashed]; H -> R [label="Stop",style=dashed];
+}

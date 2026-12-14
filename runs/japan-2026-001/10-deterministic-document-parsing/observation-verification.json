@@ -1,0 +1,2422 @@
+[
+  {
+    "observationId": "O42",
+    "artifact": "L1",
+    "path": "runs/japan-2026-001/09-evidence-validation-i001/sources/L1.bin",
+    "sha256": "e467e205b6c84f8e303a845b4e8fa6c8db154eb3d40fc57820b8102e288d4a70",
+    "sheet": "1",
+    "locator": "Sheet 1!O15, label M15, age row 10, unit row 11",
+    "lineageMatch": true,
+    "fields": {
+      "value": {
+        "address": "O15",
+        "expected": 6865,
+        "actual": 6865.0,
+        "type": "NUMERIC",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      },
+      "originalLabel": {
+        "address": "M15",
+        "expected": "(就業状態)就業者",
+        "actual": "(就業状態)就業者",
+        "type": "STRING",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      },
+      "age": {
+        "address": "O10",
+        "expected": "15歳以上人口",
+        "actual": "15歳以上人口",
+        "type": "STRING",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      },
+      "unit": {
+        "address": "O11",
+        "expected": "万人",
+        "actual": "万人",
+        "type": "STRING",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      }
+    },
+    "status": "match"
+  },
+  {
+    "observationId": "O43",
+    "artifact": "L1",
+    "path": "runs/japan-2026-001/09-evidence-validation-i001/sources/L1.bin",
+    "sha256": "e467e205b6c84f8e303a845b4e8fa6c8db154eb3d40fc57820b8102e288d4a70",
+    "sheet": "1",
+    "locator": "Sheet 1!Q15, label M15, age row 10, unit row 11",
+    "lineageMatch": true,
+    "fields": {
+      "value": {
+        "address": "Q15",
+        "expected": 120,
+        "actual": 120.0,
+        "type": "NUMERIC",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      },
+      "originalLabel": {
+        "address": "M15",
+        "expected": "(就業状態)就業者",
+        "actual": "(就業状態)就業者",
+        "type": "STRING",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      },
+      "age": {
+        "address": "Q10",
+        "expected": "15～19歳",
+        "actual": "15～19歳",
+        "type": "STRING",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      },
+      "unit": {
+        "address": "Q11",
+        "expected": "万人",
+        "actual": "万人",
+        "type": "STRING",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      }
+    },
+    "status": "match"
+  },
+  {
+    "observationId": "O44",
+    "artifact": "L1",
+    "path": "runs/japan-2026-001/09-evidence-validation-i001/sources/L1.bin",
+    "sha256": "e467e205b6c84f8e303a845b4e8fa6c8db154eb3d40fc57820b8102e288d4a70",
+    "sheet": "1",
+    "locator": "Sheet 1!AE15, label M15, age row 10, unit row 11",
+    "lineageMatch": true,
+    "fields": {
+      "value": {
+        "address": "AE15",
+        "expected": 964,
+        "actual": 964.0,
+        "type": "NUMERIC",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      },
+      "originalLabel": {
+        "address": "M15",
+        "expected": "(就業状態)就業者",
+        "actual": "(就業状態)就業者",
+        "type": "STRING",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      },
+      "age": {
+        "address": "AE10",
+        "expected": "65歳以上",
+        "actual": "65歳以上",
+        "type": "STRING",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      },
+      "unit": {
+        "address": "AE11",
+        "expected": "万人",
+        "actual": "万人",
+        "type": "STRING",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      }
+    },
+    "status": "match"
+  },
+  {
+    "observationId": "O45",
+    "artifact": "L2",
+    "path": "runs/japan-2026-001/09-evidence-validation-i001/sources/L2.bin",
+    "sha256": "88ec5dc83616e101a6b3f4b202d7f6b9890ea766d0137881c6cf9082085a076b",
+    "sheet": "1",
+    "locator": "Sheet 1!O16, label M16, age row 12, unit row 13",
+    "lineageMatch": true,
+    "fields": {
+      "value": {
+        "address": "O16",
+        "expected": 6900,
+        "actual": 6900.0,
+        "type": "NUMERIC",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      },
+      "originalLabel": {
+        "address": "M16",
+        "expected": "就業者",
+        "actual": "就業者",
+        "type": "STRING",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      },
+      "age": {
+        "address": "O12",
+        "expected": "15歳以上人口",
+        "actual": "15歳以上人口",
+        "type": "STRING",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      },
+      "unit": {
+        "address": "O13",
+        "expected": "万人",
+        "actual": "万人",
+        "type": "STRING",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      }
+    },
+    "status": "match"
+  },
+  {
+    "observationId": "O46",
+    "artifact": "L2",
+    "path": "runs/japan-2026-001/09-evidence-validation-i001/sources/L2.bin",
+    "sha256": "88ec5dc83616e101a6b3f4b202d7f6b9890ea766d0137881c6cf9082085a076b",
+    "sheet": "1",
+    "locator": "Sheet 1!T16, label M16, age row 12, unit row 13",
+    "lineageMatch": true,
+    "fields": {
+      "value": {
+        "address": "T16",
+        "expected": 90,
+        "actual": 90.0,
+        "type": "NUMERIC",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      },
+      "originalLabel": {
+        "address": "M16",
+        "expected": "就業者",
+        "actual": "就業者",
+        "type": "STRING",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      },
+      "age": {
+        "address": "T12",
+        "expected": "18・19歳",
+        "actual": "18・19歳",
+        "type": "STRING",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      },
+      "unit": {
+        "address": "T13",
+        "expected": "万人",
+        "actual": "万人",
+        "type": "STRING",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      }
+    },
+    "status": "match"
+  },
+  {
+    "observationId": "O47",
+    "artifact": "L2",
+    "path": "runs/japan-2026-001/09-evidence-validation-i001/sources/L2.bin",
+    "sha256": "88ec5dc83616e101a6b3f4b202d7f6b9890ea766d0137881c6cf9082085a076b",
+    "sheet": "1",
+    "locator": "Sheet 1!U16, label M16, age row 12, unit row 13",
+    "lineageMatch": true,
+    "fields": {
+      "value": {
+        "address": "U16",
+        "expected": 473,
+        "actual": 473.0,
+        "type": "NUMERIC",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      },
+      "originalLabel": {
+        "address": "M16",
+        "expected": "就業者",
+        "actual": "就業者",
+        "type": "STRING",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      },
+      "age": {
+        "address": "U12",
+        "expected": "20～24歳",
+        "actual": "20～24歳",
+        "type": "STRING",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      },
+      "unit": {
+        "address": "U13",
+        "expected": "万人",
+        "actual": "万人",
+        "type": "STRING",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      }
+    },
+    "status": "match"
+  },
+  {
+    "observationId": "O48",
+    "artifact": "L2",
+    "path": "runs/japan-2026-001/09-evidence-validation-i001/sources/L2.bin",
+    "sha256": "88ec5dc83616e101a6b3f4b202d7f6b9890ea766d0137881c6cf9082085a076b",
+    "sheet": "1",
+    "locator": "Sheet 1!Y16, label M16, age row 12, unit row 13",
+    "lineageMatch": true,
+    "fields": {
+      "value": {
+        "address": "Y16",
+        "expected": 591,
+        "actual": 591.0,
+        "type": "NUMERIC",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      },
+      "originalLabel": {
+        "address": "M16",
+        "expected": "就業者",
+        "actual": "就業者",
+        "type": "STRING",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      },
+      "age": {
+        "address": "Y12",
+        "expected": "25～29歳",
+        "actual": "25～29歳",
+        "type": "STRING",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      },
+      "unit": {
+        "address": "Y13",
+        "expected": "万人",
+        "actual": "万人",
+        "type": "STRING",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      }
+    },
+    "status": "match"
+  },
+  {
+    "observationId": "O49",
+    "artifact": "L2",
+    "path": "runs/japan-2026-001/09-evidence-validation-i001/sources/L2.bin",
+    "sha256": "88ec5dc83616e101a6b3f4b202d7f6b9890ea766d0137881c6cf9082085a076b",
+    "sheet": "1",
+    "locator": "Sheet 1!Z16, label M16, age row 12, unit row 13",
+    "lineageMatch": true,
+    "fields": {
+      "value": {
+        "address": "Z16",
+        "expected": 579,
+        "actual": 579.0,
+        "type": "NUMERIC",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      },
+      "originalLabel": {
+        "address": "M16",
+        "expected": "就業者",
+        "actual": "就業者",
+        "type": "STRING",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      },
+      "age": {
+        "address": "Z12",
+        "expected": "30～34歳",
+        "actual": "30～34歳",
+        "type": "STRING",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      },
+      "unit": {
+        "address": "Z13",
+        "expected": "万人",
+        "actual": "万人",
+        "type": "STRING",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      }
+    },
+    "status": "match"
+  },
+  {
+    "observationId": "O50",
+    "artifact": "L2",
+    "path": "runs/japan-2026-001/09-evidence-validation-i001/sources/L2.bin",
+    "sha256": "88ec5dc83616e101a6b3f4b202d7f6b9890ea766d0137881c6cf9082085a076b",
+    "sheet": "1",
+    "locator": "Sheet 1!AB16, label M16, age row 12, unit row 13",
+    "lineageMatch": true,
+    "fields": {
+      "value": {
+        "address": "AB16",
+        "expected": 578,
+        "actual": 578.0,
+        "type": "NUMERIC",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      },
+      "originalLabel": {
+        "address": "M16",
+        "expected": "就業者",
+        "actual": "就業者",
+        "type": "STRING",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      },
+      "age": {
+        "address": "AB12",
+        "expected": "35～39歳",
+        "actual": "35～39歳",
+        "type": "STRING",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      },
+      "unit": {
+        "address": "AB13",
+        "expected": "万人",
+        "actual": "万人",
+        "type": "STRING",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      }
+    },
+    "status": "match"
+  },
+  {
+    "observationId": "O51",
+    "artifact": "L2",
+    "path": "runs/japan-2026-001/09-evidence-validation-i001/sources/L2.bin",
+    "sha256": "88ec5dc83616e101a6b3f4b202d7f6b9890ea766d0137881c6cf9082085a076b",
+    "sheet": "1",
+    "locator": "Sheet 1!AC16, label M16, age row 12, unit row 13",
+    "lineageMatch": true,
+    "fields": {
+      "value": {
+        "address": "AC16",
+        "expected": 655,
+        "actual": 655.0,
+        "type": "NUMERIC",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      },
+      "originalLabel": {
+        "address": "M16",
+        "expected": "就業者",
+        "actual": "就業者",
+        "type": "STRING",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      },
+      "age": {
+        "address": "AC12",
+        "expected": "40～44歳",
+        "actual": "40～44歳",
+        "type": "STRING",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      },
+      "unit": {
+        "address": "AC13",
+        "expected": "万人",
+        "actual": "万人",
+        "type": "STRING",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      }
+    },
+    "status": "match"
+  },
+  {
+    "observationId": "O52",
+    "artifact": "L2",
+    "path": "runs/japan-2026-001/09-evidence-validation-i001/sources/L2.bin",
+    "sha256": "88ec5dc83616e101a6b3f4b202d7f6b9890ea766d0137881c6cf9082085a076b",
+    "sheet": "1",
+    "locator": "Sheet 1!AE16, label M16, age row 12, unit row 13",
+    "lineageMatch": true,
+    "fields": {
+      "value": {
+        "address": "AE16",
+        "expected": 731,
+        "actual": 731.0,
+        "type": "NUMERIC",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      },
+      "originalLabel": {
+        "address": "M16",
+        "expected": "就業者",
+        "actual": "就業者",
+        "type": "STRING",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      },
+      "age": {
+        "address": "AE12",
+        "expected": "45～49歳",
+        "actual": "45～49歳",
+        "type": "STRING",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      },
+      "unit": {
+        "address": "AE13",
+        "expected": "万人",
+        "actual": "万人",
+        "type": "STRING",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      }
+    },
+    "status": "match"
+  },
+  {
+    "observationId": "O53",
+    "artifact": "L2",
+    "path": "runs/japan-2026-001/09-evidence-validation-i001/sources/L2.bin",
+    "sha256": "88ec5dc83616e101a6b3f4b202d7f6b9890ea766d0137881c6cf9082085a076b",
+    "sheet": "1",
+    "locator": "Sheet 1!AF16, label M16, age row 12, unit row 13",
+    "lineageMatch": true,
+    "fields": {
+      "value": {
+        "address": "AF16",
+        "expected": 849,
+        "actual": 849.0,
+        "type": "NUMERIC",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      },
+      "originalLabel": {
+        "address": "M16",
+        "expected": "就業者",
+        "actual": "就業者",
+        "type": "STRING",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      },
+      "age": {
+        "address": "AF12",
+        "expected": "50～54歳",
+        "actual": "50～54歳",
+        "type": "STRING",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      },
+      "unit": {
+        "address": "AF13",
+        "expected": "万人",
+        "actual": "万人",
+        "type": "STRING",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      }
+    },
+    "status": "match"
+  },
+  {
+    "observationId": "O54",
+    "artifact": "L2",
+    "path": "runs/japan-2026-001/09-evidence-validation-i001/sources/L2.bin",
+    "sha256": "88ec5dc83616e101a6b3f4b202d7f6b9890ea766d0137881c6cf9082085a076b",
+    "sheet": "1",
+    "locator": "Sheet 1!AH16, label M16, age row 12, unit row 13",
+    "lineageMatch": true,
+    "fields": {
+      "value": {
+        "address": "AH16",
+        "expected": 778,
+        "actual": 778.0,
+        "type": "NUMERIC",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      },
+      "originalLabel": {
+        "address": "M16",
+        "expected": "就業者",
+        "actual": "就業者",
+        "type": "STRING",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      },
+      "age": {
+        "address": "AH12",
+        "expected": "55～59歳",
+        "actual": "55～59歳",
+        "type": "STRING",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      },
+      "unit": {
+        "address": "AH13",
+        "expected": "万人",
+        "actual": "万人",
+        "type": "STRING",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      }
+    },
+    "status": "match"
+  },
+  {
+    "observationId": "O55",
+    "artifact": "L2",
+    "path": "runs/japan-2026-001/09-evidence-validation-i001/sources/L2.bin",
+    "sha256": "88ec5dc83616e101a6b3f4b202d7f6b9890ea766d0137881c6cf9082085a076b",
+    "sheet": "1",
+    "locator": "Sheet 1!AI16, label M16, age row 12, unit row 13",
+    "lineageMatch": true,
+    "fields": {
+      "value": {
+        "address": "AI16",
+        "expected": 582,
+        "actual": 582.0,
+        "type": "NUMERIC",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      },
+      "originalLabel": {
+        "address": "M16",
+        "expected": "就業者",
+        "actual": "就業者",
+        "type": "STRING",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      },
+      "age": {
+        "address": "AI12",
+        "expected": "60～64歳",
+        "actual": "60～64歳",
+        "type": "STRING",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      },
+      "unit": {
+        "address": "AI13",
+        "expected": "万人",
+        "actual": "万人",
+        "type": "STRING",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      }
+    },
+    "status": "match"
+  },
+  {
+    "observationId": "O56",
+    "artifact": "L2",
+    "path": "runs/japan-2026-001/09-evidence-validation-i001/sources/L2.bin",
+    "sha256": "88ec5dc83616e101a6b3f4b202d7f6b9890ea766d0137881c6cf9082085a076b",
+    "sheet": "1",
+    "locator": "Sheet 1!AK16, label M16, age row 12, unit row 13",
+    "lineageMatch": true,
+    "fields": {
+      "value": {
+        "address": "AK16",
+        "expected": 398,
+        "actual": 398.0,
+        "type": "NUMERIC",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      },
+      "originalLabel": {
+        "address": "M16",
+        "expected": "就業者",
+        "actual": "就業者",
+        "type": "STRING",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      },
+      "age": {
+        "address": "AK12",
+        "expected": "65～69歳",
+        "actual": "65～69歳",
+        "type": "STRING",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      },
+      "unit": {
+        "address": "AK13",
+        "expected": "万人",
+        "actual": "万人",
+        "type": "STRING",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      }
+    },
+    "status": "match"
+  },
+  {
+    "observationId": "O57",
+    "artifact": "L2",
+    "path": "runs/japan-2026-001/09-evidence-validation-i001/sources/L2.bin",
+    "sha256": "88ec5dc83616e101a6b3f4b202d7f6b9890ea766d0137881c6cf9082085a076b",
+    "sheet": "1",
+    "locator": "Sheet 1!AL16, label M16, age row 12, unit row 13",
+    "lineageMatch": true,
+    "fields": {
+      "value": {
+        "address": "AL16",
+        "expected": 569,
+        "actual": 569.0,
+        "type": "NUMERIC",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      },
+      "originalLabel": {
+        "address": "M16",
+        "expected": "就業者",
+        "actual": "就業者",
+        "type": "STRING",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      },
+      "age": {
+        "address": "AL12",
+        "expected": "70歳以上",
+        "actual": "70歳以上",
+        "type": "STRING",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      },
+      "unit": {
+        "address": "AL13",
+        "expected": "万人",
+        "actual": "万人",
+        "type": "STRING",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      }
+    },
+    "status": "match"
+  },
+  {
+    "observationId": "O58",
+    "artifact": "L2",
+    "path": "runs/japan-2026-001/09-evidence-validation-i001/sources/L2.bin",
+    "sha256": "88ec5dc83616e101a6b3f4b202d7f6b9890ea766d0137881c6cf9082085a076b",
+    "sheet": "1",
+    "locator": "Sheet 1!O24, label M24, age row 12, unit row 13",
+    "lineageMatch": true,
+    "fields": {
+      "value": {
+        "address": "O24",
+        "expected": 502,
+        "actual": 502.0,
+        "type": "NUMERIC",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      },
+      "originalLabel": {
+        "address": "M24",
+        "expected": "自営業主",
+        "actual": "自営業主",
+        "type": "STRING",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      },
+      "age": {
+        "address": "O12",
+        "expected": "15歳以上人口",
+        "actual": "15歳以上人口",
+        "type": "STRING",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      },
+      "unit": {
+        "address": "O13",
+        "expected": "万人",
+        "actual": "万人",
+        "type": "STRING",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      }
+    },
+    "status": "match"
+  },
+  {
+    "observationId": "O59",
+    "artifact": "L2",
+    "path": "runs/japan-2026-001/09-evidence-validation-i001/sources/L2.bin",
+    "sha256": "88ec5dc83616e101a6b3f4b202d7f6b9890ea766d0137881c6cf9082085a076b",
+    "sheet": "1",
+    "locator": "Sheet 1!T24, label M24, age row 12, unit row 13",
+    "lineageMatch": true,
+    "fields": {
+      "value": {
+        "address": "T24",
+        "expected": 1,
+        "actual": 1.0,
+        "type": "NUMERIC",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      },
+      "originalLabel": {
+        "address": "M24",
+        "expected": "自営業主",
+        "actual": "自営業主",
+        "type": "STRING",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      },
+      "age": {
+        "address": "T12",
+        "expected": "18・19歳",
+        "actual": "18・19歳",
+        "type": "STRING",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      },
+      "unit": {
+        "address": "T13",
+        "expected": "万人",
+        "actual": "万人",
+        "type": "STRING",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      }
+    },
+    "status": "match"
+  },
+  {
+    "observationId": "O60",
+    "artifact": "L2",
+    "path": "runs/japan-2026-001/09-evidence-validation-i001/sources/L2.bin",
+    "sha256": "88ec5dc83616e101a6b3f4b202d7f6b9890ea766d0137881c6cf9082085a076b",
+    "sheet": "1",
+    "locator": "Sheet 1!U24, label M24, age row 12, unit row 13",
+    "lineageMatch": true,
+    "fields": {
+      "value": {
+        "address": "U24",
+        "expected": 7,
+        "actual": 7.0,
+        "type": "NUMERIC",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      },
+      "originalLabel": {
+        "address": "M24",
+        "expected": "自営業主",
+        "actual": "自営業主",
+        "type": "STRING",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      },
+      "age": {
+        "address": "U12",
+        "expected": "20～24歳",
+        "actual": "20～24歳",
+        "type": "STRING",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      },
+      "unit": {
+        "address": "U13",
+        "expected": "万人",
+        "actual": "万人",
+        "type": "STRING",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      }
+    },
+    "status": "match"
+  },
+  {
+    "observationId": "O61",
+    "artifact": "L2",
+    "path": "runs/japan-2026-001/09-evidence-validation-i001/sources/L2.bin",
+    "sha256": "88ec5dc83616e101a6b3f4b202d7f6b9890ea766d0137881c6cf9082085a076b",
+    "sheet": "1",
+    "locator": "Sheet 1!Y24, label M24, age row 12, unit row 13",
+    "lineageMatch": true,
+    "fields": {
+      "value": {
+        "address": "Y24",
+        "expected": 16,
+        "actual": 16.0,
+        "type": "NUMERIC",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      },
+      "originalLabel": {
+        "address": "M24",
+        "expected": "自営業主",
+        "actual": "自営業主",
+        "type": "STRING",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      },
+      "age": {
+        "address": "Y12",
+        "expected": "25～29歳",
+        "actual": "25～29歳",
+        "type": "STRING",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      },
+      "unit": {
+        "address": "Y13",
+        "expected": "万人",
+        "actual": "万人",
+        "type": "STRING",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      }
+    },
+    "status": "match"
+  },
+  {
+    "observationId": "O62",
+    "artifact": "L2",
+    "path": "runs/japan-2026-001/09-evidence-validation-i001/sources/L2.bin",
+    "sha256": "88ec5dc83616e101a6b3f4b202d7f6b9890ea766d0137881c6cf9082085a076b",
+    "sheet": "1",
+    "locator": "Sheet 1!Z24, label M24, age row 12, unit row 13",
+    "lineageMatch": true,
+    "fields": {
+      "value": {
+        "address": "Z24",
+        "expected": 24,
+        "actual": 24.0,
+        "type": "NUMERIC",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      },
+      "originalLabel": {
+        "address": "M24",
+        "expected": "自営業主",
+        "actual": "自営業主",
+        "type": "STRING",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      },
+      "age": {
+        "address": "Z12",
+        "expected": "30～34歳",
+        "actual": "30～34歳",
+        "type": "STRING",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      },
+      "unit": {
+        "address": "Z13",
+        "expected": "万人",
+        "actual": "万人",
+        "type": "STRING",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      }
+    },
+    "status": "match"
+  },
+  {
+    "observationId": "O63",
+    "artifact": "L2",
+    "path": "runs/japan-2026-001/09-evidence-validation-i001/sources/L2.bin",
+    "sha256": "88ec5dc83616e101a6b3f4b202d7f6b9890ea766d0137881c6cf9082085a076b",
+    "sheet": "1",
+    "locator": "Sheet 1!AB24, label M24, age row 12, unit row 13",
+    "lineageMatch": true,
+    "fields": {
+      "value": {
+        "address": "AB24",
+        "expected": 31,
+        "actual": 31.0,
+        "type": "NUMERIC",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      },
+      "originalLabel": {
+        "address": "M24",
+        "expected": "自営業主",
+        "actual": "自営業主",
+        "type": "STRING",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      },
+      "age": {
+        "address": "AB12",
+        "expected": "35～39歳",
+        "actual": "35～39歳",
+        "type": "STRING",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      },
+      "unit": {
+        "address": "AB13",
+        "expected": "万人",
+        "actual": "万人",
+        "type": "STRING",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      }
+    },
+    "status": "match"
+  },
+  {
+    "observationId": "O64",
+    "artifact": "L2",
+    "path": "runs/japan-2026-001/09-evidence-validation-i001/sources/L2.bin",
+    "sha256": "88ec5dc83616e101a6b3f4b202d7f6b9890ea766d0137881c6cf9082085a076b",
+    "sheet": "1",
+    "locator": "Sheet 1!AC24, label M24, age row 12, unit row 13",
+    "lineageMatch": true,
+    "fields": {
+      "value": {
+        "address": "AC24",
+        "expected": 34,
+        "actual": 34.0,
+        "type": "NUMERIC",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      },
+      "originalLabel": {
+        "address": "M24",
+        "expected": "自営業主",
+        "actual": "自営業主",
+        "type": "STRING",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      },
+      "age": {
+        "address": "AC12",
+        "expected": "40～44歳",
+        "actual": "40～44歳",
+        "type": "STRING",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      },
+      "unit": {
+        "address": "AC13",
+        "expected": "万人",
+        "actual": "万人",
+        "type": "STRING",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      }
+    },
+    "status": "match"
+  },
+  {
+    "observationId": "O65",
+    "artifact": "L2",
+    "path": "runs/japan-2026-001/09-evidence-validation-i001/sources/L2.bin",
+    "sha256": "88ec5dc83616e101a6b3f4b202d7f6b9890ea766d0137881c6cf9082085a076b",
+    "sheet": "1",
+    "locator": "Sheet 1!AE24, label M24, age row 12, unit row 13",
+    "lineageMatch": true,
+    "fields": {
+      "value": {
+        "address": "AE24",
+        "expected": 45,
+        "actual": 45.0,
+        "type": "NUMERIC",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      },
+      "originalLabel": {
+        "address": "M24",
+        "expected": "自営業主",
+        "actual": "自営業主",
+        "type": "STRING",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      },
+      "age": {
+        "address": "AE12",
+        "expected": "45～49歳",
+        "actual": "45～49歳",
+        "type": "STRING",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      },
+      "unit": {
+        "address": "AE13",
+        "expected": "万人",
+        "actual": "万人",
+        "type": "STRING",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      }
+    },
+    "status": "match"
+  },
+  {
+    "observationId": "O66",
+    "artifact": "L2",
+    "path": "runs/japan-2026-001/09-evidence-validation-i001/sources/L2.bin",
+    "sha256": "88ec5dc83616e101a6b3f4b202d7f6b9890ea766d0137881c6cf9082085a076b",
+    "sheet": "1",
+    "locator": "Sheet 1!AF24, label M24, age row 12, unit row 13",
+    "lineageMatch": true,
+    "fields": {
+      "value": {
+        "address": "AF24",
+        "expected": 55,
+        "actual": 55.0,
+        "type": "NUMERIC",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      },
+      "originalLabel": {
+        "address": "M24",
+        "expected": "自営業主",
+        "actual": "自営業主",
+        "type": "STRING",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      },
+      "age": {
+        "address": "AF12",
+        "expected": "50～54歳",
+        "actual": "50～54歳",
+        "type": "STRING",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      },
+      "unit": {
+        "address": "AF13",
+        "expected": "万人",
+        "actual": "万人",
+        "type": "STRING",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      }
+    },
+    "status": "match"
+  },
+  {
+    "observationId": "O67",
+    "artifact": "L2",
+    "path": "runs/japan-2026-001/09-evidence-validation-i001/sources/L2.bin",
+    "sha256": "88ec5dc83616e101a6b3f4b202d7f6b9890ea766d0137881c6cf9082085a076b",
+    "sheet": "1",
+    "locator": "Sheet 1!AH24, label M24, age row 12, unit row 13",
+    "lineageMatch": true,
+    "fields": {
+      "value": {
+        "address": "AH24",
+        "expected": 56,
+        "actual": 56.0,
+        "type": "NUMERIC",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      },
+      "originalLabel": {
+        "address": "M24",
+        "expected": "自営業主",
+        "actual": "自営業主",
+        "type": "STRING",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      },
+      "age": {
+        "address": "AH12",
+        "expected": "55～59歳",
+        "actual": "55～59歳",
+        "type": "STRING",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      },
+      "unit": {
+        "address": "AH13",
+        "expected": "万人",
+        "actual": "万人",
+        "type": "STRING",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      }
+    },
+    "status": "match"
+  },
+  {
+    "observationId": "O68",
+    "artifact": "L2",
+    "path": "runs/japan-2026-001/09-evidence-validation-i001/sources/L2.bin",
+    "sha256": "88ec5dc83616e101a6b3f4b202d7f6b9890ea766d0137881c6cf9082085a076b",
+    "sheet": "1",
+    "locator": "Sheet 1!AI24, label M24, age row 12, unit row 13",
+    "lineageMatch": true,
+    "fields": {
+      "value": {
+        "address": "AI24",
+        "expected": 49,
+        "actual": 49.0,
+        "type": "NUMERIC",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      },
+      "originalLabel": {
+        "address": "M24",
+        "expected": "自営業主",
+        "actual": "自営業主",
+        "type": "STRING",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      },
+      "age": {
+        "address": "AI12",
+        "expected": "60～64歳",
+        "actual": "60～64歳",
+        "type": "STRING",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      },
+      "unit": {
+        "address": "AI13",
+        "expected": "万人",
+        "actual": "万人",
+        "type": "STRING",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      }
+    },
+    "status": "match"
+  },
+  {
+    "observationId": "O69",
+    "artifact": "L2",
+    "path": "runs/japan-2026-001/09-evidence-validation-i001/sources/L2.bin",
+    "sha256": "88ec5dc83616e101a6b3f4b202d7f6b9890ea766d0137881c6cf9082085a076b",
+    "sheet": "1",
+    "locator": "Sheet 1!AK24, label M24, age row 12, unit row 13",
+    "lineageMatch": true,
+    "fields": {
+      "value": {
+        "address": "AK24",
+        "expected": 47,
+        "actual": 47.0,
+        "type": "NUMERIC",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      },
+      "originalLabel": {
+        "address": "M24",
+        "expected": "自営業主",
+        "actual": "自営業主",
+        "type": "STRING",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      },
+      "age": {
+        "address": "AK12",
+        "expected": "65～69歳",
+        "actual": "65～69歳",
+        "type": "STRING",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      },
+      "unit": {
+        "address": "AK13",
+        "expected": "万人",
+        "actual": "万人",
+        "type": "STRING",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      }
+    },
+    "status": "match"
+  },
+  {
+    "observationId": "O70",
+    "artifact": "L2",
+    "path": "runs/japan-2026-001/09-evidence-validation-i001/sources/L2.bin",
+    "sha256": "88ec5dc83616e101a6b3f4b202d7f6b9890ea766d0137881c6cf9082085a076b",
+    "sheet": "1",
+    "locator": "Sheet 1!AL24, label M24, age row 12, unit row 13",
+    "lineageMatch": true,
+    "fields": {
+      "value": {
+        "address": "AL24",
+        "expected": 137,
+        "actual": 137.0,
+        "type": "NUMERIC",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      },
+      "originalLabel": {
+        "address": "M24",
+        "expected": "自営業主",
+        "actual": "自営業主",
+        "type": "STRING",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      },
+      "age": {
+        "address": "AL12",
+        "expected": "70歳以上",
+        "actual": "70歳以上",
+        "type": "STRING",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      },
+      "unit": {
+        "address": "AL13",
+        "expected": "万人",
+        "actual": "万人",
+        "type": "STRING",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      }
+    },
+    "status": "match"
+  },
+  {
+    "observationId": "O71",
+    "artifact": "L2",
+    "path": "runs/japan-2026-001/09-evidence-validation-i001/sources/L2.bin",
+    "sha256": "88ec5dc83616e101a6b3f4b202d7f6b9890ea766d0137881c6cf9082085a076b",
+    "sheet": "1",
+    "locator": "Sheet 1!O29, label M29, age row 12, unit row 13",
+    "lineageMatch": true,
+    "fields": {
+      "value": {
+        "address": "O29",
+        "expected": 103,
+        "actual": 103.0,
+        "type": "NUMERIC",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      },
+      "originalLabel": {
+        "address": "M29",
+        "expected": "家族従業者",
+        "actual": "家族従業者",
+        "type": "STRING",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      },
+      "age": {
+        "address": "O12",
+        "expected": "15歳以上人口",
+        "actual": "15歳以上人口",
+        "type": "STRING",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      },
+      "unit": {
+        "address": "O13",
+        "expected": "万人",
+        "actual": "万人",
+        "type": "STRING",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      }
+    },
+    "status": "match"
+  },
+  {
+    "observationId": "O72",
+    "artifact": "L2",
+    "path": "runs/japan-2026-001/09-evidence-validation-i001/sources/L2.bin",
+    "sha256": "88ec5dc83616e101a6b3f4b202d7f6b9890ea766d0137881c6cf9082085a076b",
+    "sheet": "1",
+    "locator": "Sheet 1!T29, label M29, age row 12, unit row 13",
+    "lineageMatch": true,
+    "fields": {
+      "value": {
+        "address": "T29",
+        "expected": 1,
+        "actual": 1.0,
+        "type": "NUMERIC",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      },
+      "originalLabel": {
+        "address": "M29",
+        "expected": "家族従業者",
+        "actual": "家族従業者",
+        "type": "STRING",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      },
+      "age": {
+        "address": "T12",
+        "expected": "18・19歳",
+        "actual": "18・19歳",
+        "type": "STRING",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      },
+      "unit": {
+        "address": "T13",
+        "expected": "万人",
+        "actual": "万人",
+        "type": "STRING",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      }
+    },
+    "status": "match"
+  },
+  {
+    "observationId": "O73",
+    "artifact": "L2",
+    "path": "runs/japan-2026-001/09-evidence-validation-i001/sources/L2.bin",
+    "sha256": "88ec5dc83616e101a6b3f4b202d7f6b9890ea766d0137881c6cf9082085a076b",
+    "sheet": "1",
+    "locator": "Sheet 1!U29, label M29, age row 12, unit row 13",
+    "lineageMatch": true,
+    "fields": {
+      "value": {
+        "address": "U29",
+        "expected": 1,
+        "actual": 1.0,
+        "type": "NUMERIC",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      },
+      "originalLabel": {
+        "address": "M29",
+        "expected": "家族従業者",
+        "actual": "家族従業者",
+        "type": "STRING",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      },
+      "age": {
+        "address": "U12",
+        "expected": "20～24歳",
+        "actual": "20～24歳",
+        "type": "STRING",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      },
+      "unit": {
+        "address": "U13",
+        "expected": "万人",
+        "actual": "万人",
+        "type": "STRING",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      }
+    },
+    "status": "match"
+  },
+  {
+    "observationId": "O74",
+    "artifact": "L2",
+    "path": "runs/japan-2026-001/09-evidence-validation-i001/sources/L2.bin",
+    "sha256": "88ec5dc83616e101a6b3f4b202d7f6b9890ea766d0137881c6cf9082085a076b",
+    "sheet": "1",
+    "locator": "Sheet 1!Y29, label M29, age row 12, unit row 13",
+    "lineageMatch": true,
+    "fields": {
+      "value": {
+        "address": "Y29",
+        "expected": 3,
+        "actual": 3.0,
+        "type": "NUMERIC",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      },
+      "originalLabel": {
+        "address": "M29",
+        "expected": "家族従業者",
+        "actual": "家族従業者",
+        "type": "STRING",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      },
+      "age": {
+        "address": "Y12",
+        "expected": "25～29歳",
+        "actual": "25～29歳",
+        "type": "STRING",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      },
+      "unit": {
+        "address": "Y13",
+        "expected": "万人",
+        "actual": "万人",
+        "type": "STRING",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      }
+    },
+    "status": "match"
+  },
+  {
+    "observationId": "O75",
+    "artifact": "L2",
+    "path": "runs/japan-2026-001/09-evidence-validation-i001/sources/L2.bin",
+    "sha256": "88ec5dc83616e101a6b3f4b202d7f6b9890ea766d0137881c6cf9082085a076b",
+    "sheet": "1",
+    "locator": "Sheet 1!Z29, label M29, age row 12, unit row 13",
+    "lineageMatch": true,
+    "fields": {
+      "value": {
+        "address": "Z29",
+        "expected": 3,
+        "actual": 3.0,
+        "type": "NUMERIC",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      },
+      "originalLabel": {
+        "address": "M29",
+        "expected": "家族従業者",
+        "actual": "家族従業者",
+        "type": "STRING",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      },
+      "age": {
+        "address": "Z12",
+        "expected": "30～34歳",
+        "actual": "30～34歳",
+        "type": "STRING",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      },
+      "unit": {
+        "address": "Z13",
+        "expected": "万人",
+        "actual": "万人",
+        "type": "STRING",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      }
+    },
+    "status": "match"
+  },
+  {
+    "observationId": "O76",
+    "artifact": "L2",
+    "path": "runs/japan-2026-001/09-evidence-validation-i001/sources/L2.bin",
+    "sha256": "88ec5dc83616e101a6b3f4b202d7f6b9890ea766d0137881c6cf9082085a076b",
+    "sheet": "1",
+    "locator": "Sheet 1!AB29, label M29, age row 12, unit row 13",
+    "lineageMatch": true,
+    "fields": {
+      "value": {
+        "address": "AB29",
+        "expected": 4,
+        "actual": 4.0,
+        "type": "NUMERIC",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      },
+      "originalLabel": {
+        "address": "M29",
+        "expected": "家族従業者",
+        "actual": "家族従業者",
+        "type": "STRING",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      },
+      "age": {
+        "address": "AB12",
+        "expected": "35～39歳",
+        "actual": "35～39歳",
+        "type": "STRING",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      },
+      "unit": {
+        "address": "AB13",
+        "expected": "万人",
+        "actual": "万人",
+        "type": "STRING",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      }
+    },
+    "status": "match"
+  },
+  {
+    "observationId": "O77",
+    "artifact": "L2",
+    "path": "runs/japan-2026-001/09-evidence-validation-i001/sources/L2.bin",
+    "sha256": "88ec5dc83616e101a6b3f4b202d7f6b9890ea766d0137881c6cf9082085a076b",
+    "sheet": "1",
+    "locator": "Sheet 1!AC29, label M29, age row 12, unit row 13",
+    "lineageMatch": true,
+    "fields": {
+      "value": {
+        "address": "AC29",
+        "expected": 5,
+        "actual": 5.0,
+        "type": "NUMERIC",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      },
+      "originalLabel": {
+        "address": "M29",
+        "expected": "家族従業者",
+        "actual": "家族従業者",
+        "type": "STRING",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      },
+      "age": {
+        "address": "AC12",
+        "expected": "40～44歳",
+        "actual": "40～44歳",
+        "type": "STRING",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      },
+      "unit": {
+        "address": "AC13",
+        "expected": "万人",
+        "actual": "万人",
+        "type": "STRING",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      }
+    },
+    "status": "match"
+  },
+  {
+    "observationId": "O78",
+    "artifact": "L2",
+    "path": "runs/japan-2026-001/09-evidence-validation-i001/sources/L2.bin",
+    "sha256": "88ec5dc83616e101a6b3f4b202d7f6b9890ea766d0137881c6cf9082085a076b",
+    "sheet": "1",
+    "locator": "Sheet 1!AE29, label M29, age row 12, unit row 13",
+    "lineageMatch": true,
+    "fields": {
+      "value": {
+        "address": "AE29",
+        "expected": 10,
+        "actual": 10.0,
+        "type": "NUMERIC",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      },
+      "originalLabel": {
+        "address": "M29",
+        "expected": "家族従業者",
+        "actual": "家族従業者",
+        "type": "STRING",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      },
+      "age": {
+        "address": "AE12",
+        "expected": "45～49歳",
+        "actual": "45～49歳",
+        "type": "STRING",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      },
+      "unit": {
+        "address": "AE13",
+        "expected": "万人",
+        "actual": "万人",
+        "type": "STRING",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      }
+    },
+    "status": "match"
+  },
+  {
+    "observationId": "O79",
+    "artifact": "L2",
+    "path": "runs/japan-2026-001/09-evidence-validation-i001/sources/L2.bin",
+    "sha256": "88ec5dc83616e101a6b3f4b202d7f6b9890ea766d0137881c6cf9082085a076b",
+    "sheet": "1",
+    "locator": "Sheet 1!AF29, label M29, age row 12, unit row 13",
+    "lineageMatch": true,
+    "fields": {
+      "value": {
+        "address": "AF29",
+        "expected": 10,
+        "actual": 10.0,
+        "type": "NUMERIC",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      },
+      "originalLabel": {
+        "address": "M29",
+        "expected": "家族従業者",
+        "actual": "家族従業者",
+        "type": "STRING",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      },
+      "age": {
+        "address": "AF12",
+        "expected": "50～54歳",
+        "actual": "50～54歳",
+        "type": "STRING",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      },
+      "unit": {
+        "address": "AF13",
+        "expected": "万人",
+        "actual": "万人",
+        "type": "STRING",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      }
+    },
+    "status": "match"
+  },
+  {
+    "observationId": "O80",
+    "artifact": "L2",
+    "path": "runs/japan-2026-001/09-evidence-validation-i001/sources/L2.bin",
+    "sha256": "88ec5dc83616e101a6b3f4b202d7f6b9890ea766d0137881c6cf9082085a076b",
+    "sheet": "1",
+    "locator": "Sheet 1!AH29, label M29, age row 12, unit row 13",
+    "lineageMatch": true,
+    "fields": {
+      "value": {
+        "address": "AH29",
+        "expected": 7,
+        "actual": 7.0,
+        "type": "NUMERIC",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      },
+      "originalLabel": {
+        "address": "M29",
+        "expected": "家族従業者",
+        "actual": "家族従業者",
+        "type": "STRING",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      },
+      "age": {
+        "address": "AH12",
+        "expected": "55～59歳",
+        "actual": "55～59歳",
+        "type": "STRING",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      },
+      "unit": {
+        "address": "AH13",
+        "expected": "万人",
+        "actual": "万人",
+        "type": "STRING",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      }
+    },
+    "status": "match"
+  },
+  {
+    "observationId": "O81",
+    "artifact": "L2",
+    "path": "runs/japan-2026-001/09-evidence-validation-i001/sources/L2.bin",
+    "sha256": "88ec5dc83616e101a6b3f4b202d7f6b9890ea766d0137881c6cf9082085a076b",
+    "sheet": "1",
+    "locator": "Sheet 1!AI29, label M29, age row 12, unit row 13",
+    "lineageMatch": true,
+    "fields": {
+      "value": {
+        "address": "AI29",
+        "expected": 8,
+        "actual": 8.0,
+        "type": "NUMERIC",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      },
+      "originalLabel": {
+        "address": "M29",
+        "expected": "家族従業者",
+        "actual": "家族従業者",
+        "type": "STRING",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      },
+      "age": {
+        "address": "AI12",
+        "expected": "60～64歳",
+        "actual": "60～64歳",
+        "type": "STRING",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      },
+      "unit": {
+        "address": "AI13",
+        "expected": "万人",
+        "actual": "万人",
+        "type": "STRING",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      }
+    },
+    "status": "match"
+  },
+  {
+    "observationId": "O82",
+    "artifact": "L2",
+    "path": "runs/japan-2026-001/09-evidence-validation-i001/sources/L2.bin",
+    "sha256": "88ec5dc83616e101a6b3f4b202d7f6b9890ea766d0137881c6cf9082085a076b",
+    "sheet": "1",
+    "locator": "Sheet 1!AK29, label M29, age row 12, unit row 13",
+    "lineageMatch": true,
+    "fields": {
+      "value": {
+        "address": "AK29",
+        "expected": 11,
+        "actual": 11.0,
+        "type": "NUMERIC",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      },
+      "originalLabel": {
+        "address": "M29",
+        "expected": "家族従業者",
+        "actual": "家族従業者",
+        "type": "STRING",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      },
+      "age": {
+        "address": "AK12",
+        "expected": "65～69歳",
+        "actual": "65～69歳",
+        "type": "STRING",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      },
+      "unit": {
+        "address": "AK13",
+        "expected": "万人",
+        "actual": "万人",
+        "type": "STRING",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      }
+    },
+    "status": "match"
+  },
+  {
+    "observationId": "O83",
+    "artifact": "L2",
+    "path": "runs/japan-2026-001/09-evidence-validation-i001/sources/L2.bin",
+    "sha256": "88ec5dc83616e101a6b3f4b202d7f6b9890ea766d0137881c6cf9082085a076b",
+    "sheet": "1",
+    "locator": "Sheet 1!AL29, label M29, age row 12, unit row 13",
+    "lineageMatch": true,
+    "fields": {
+      "value": {
+        "address": "AL29",
+        "expected": 40,
+        "actual": 40.0,
+        "type": "NUMERIC",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      },
+      "originalLabel": {
+        "address": "M29",
+        "expected": "家族従業者",
+        "actual": "家族従業者",
+        "type": "STRING",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      },
+      "age": {
+        "address": "AL12",
+        "expected": "70歳以上",
+        "actual": "70歳以上",
+        "type": "STRING",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      },
+      "unit": {
+        "address": "AL13",
+        "expected": "万人",
+        "actual": "万人",
+        "type": "STRING",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      }
+    },
+    "status": "match"
+  },
+  {
+    "observationId": "O84",
+    "artifact": "L2",
+    "path": "runs/japan-2026-001/09-evidence-validation-i001/sources/L2.bin",
+    "sha256": "88ec5dc83616e101a6b3f4b202d7f6b9890ea766d0137881c6cf9082085a076b",
+    "sheet": "1",
+    "locator": "Sheet 1!O31, label M31, age row 12, unit row 13",
+    "lineageMatch": true,
+    "fields": {
+      "value": {
+        "address": "O31",
+        "expected": 6269,
+        "actual": 6269.0,
+        "type": "NUMERIC",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      },
+      "originalLabel": {
+        "address": "M31",
+        "expected": "雇用者",
+        "actual": "雇用者",
+        "type": "STRING",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      },
+      "age": {
+        "address": "O12",
+        "expected": "15歳以上人口",
+        "actual": "15歳以上人口",
+        "type": "STRING",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      },
+      "unit": {
+        "address": "O13",
+        "expected": "万人",
+        "actual": "万人",
+        "type": "STRING",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      }
+    },
+    "status": "match"
+  },
+  {
+    "observationId": "O85",
+    "artifact": "L2",
+    "path": "runs/japan-2026-001/09-evidence-validation-i001/sources/L2.bin",
+    "sha256": "88ec5dc83616e101a6b3f4b202d7f6b9890ea766d0137881c6cf9082085a076b",
+    "sheet": "1",
+    "locator": "Sheet 1!T31, label M31, age row 12, unit row 13",
+    "lineageMatch": true,
+    "fields": {
+      "value": {
+        "address": "T31",
+        "expected": 89,
+        "actual": 89.0,
+        "type": "NUMERIC",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      },
+      "originalLabel": {
+        "address": "M31",
+        "expected": "雇用者",
+        "actual": "雇用者",
+        "type": "STRING",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      },
+      "age": {
+        "address": "T12",
+        "expected": "18・19歳",
+        "actual": "18・19歳",
+        "type": "STRING",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      },
+      "unit": {
+        "address": "T13",
+        "expected": "万人",
+        "actual": "万人",
+        "type": "STRING",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      }
+    },
+    "status": "match"
+  },
+  {
+    "observationId": "O86",
+    "artifact": "L2",
+    "path": "runs/japan-2026-001/09-evidence-validation-i001/sources/L2.bin",
+    "sha256": "88ec5dc83616e101a6b3f4b202d7f6b9890ea766d0137881c6cf9082085a076b",
+    "sheet": "1",
+    "locator": "Sheet 1!U31, label M31, age row 12, unit row 13",
+    "lineageMatch": true,
+    "fields": {
+      "value": {
+        "address": "U31",
+        "expected": 463,
+        "actual": 463.0,
+        "type": "NUMERIC",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      },
+      "originalLabel": {
+        "address": "M31",
+        "expected": "雇用者",
+        "actual": "雇用者",
+        "type": "STRING",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      },
+      "age": {
+        "address": "U12",
+        "expected": "20～24歳",
+        "actual": "20～24歳",
+        "type": "STRING",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      },
+      "unit": {
+        "address": "U13",
+        "expected": "万人",
+        "actual": "万人",
+        "type": "STRING",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      }
+    },
+    "status": "match"
+  },
+  {
+    "observationId": "O87",
+    "artifact": "L2",
+    "path": "runs/japan-2026-001/09-evidence-validation-i001/sources/L2.bin",
+    "sha256": "88ec5dc83616e101a6b3f4b202d7f6b9890ea766d0137881c6cf9082085a076b",
+    "sheet": "1",
+    "locator": "Sheet 1!Y31, label M31, age row 12, unit row 13",
+    "lineageMatch": true,
+    "fields": {
+      "value": {
+        "address": "Y31",
+        "expected": 570,
+        "actual": 570.0,
+        "type": "NUMERIC",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      },
+      "originalLabel": {
+        "address": "M31",
+        "expected": "雇用者",
+        "actual": "雇用者",
+        "type": "STRING",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      },
+      "age": {
+        "address": "Y12",
+        "expected": "25～29歳",
+        "actual": "25～29歳",
+        "type": "STRING",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      },
+      "unit": {
+        "address": "Y13",
+        "expected": "万人",
+        "actual": "万人",
+        "type": "STRING",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      }
+    },
+    "status": "match"
+  },
+  {
+    "observationId": "O88",
+    "artifact": "L2",
+    "path": "runs/japan-2026-001/09-evidence-validation-i001/sources/L2.bin",
+    "sha256": "88ec5dc83616e101a6b3f4b202d7f6b9890ea766d0137881c6cf9082085a076b",
+    "sheet": "1",
+    "locator": "Sheet 1!Z31, label M31, age row 12, unit row 13",
+    "lineageMatch": true,
+    "fields": {
+      "value": {
+        "address": "Z31",
+        "expected": 552,
+        "actual": 552.0,
+        "type": "NUMERIC",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      },
+      "originalLabel": {
+        "address": "M31",
+        "expected": "雇用者",
+        "actual": "雇用者",
+        "type": "STRING",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      },
+      "age": {
+        "address": "Z12",
+        "expected": "30～34歳",
+        "actual": "30～34歳",
+        "type": "STRING",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      },
+      "unit": {
+        "address": "Z13",
+        "expected": "万人",
+        "actual": "万人",
+        "type": "STRING",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      }
+    },
+    "status": "match"
+  },
+  {
+    "observationId": "O89",
+    "artifact": "L2",
+    "path": "runs/japan-2026-001/09-evidence-validation-i001/sources/L2.bin",
+    "sha256": "88ec5dc83616e101a6b3f4b202d7f6b9890ea766d0137881c6cf9082085a076b",
+    "sheet": "1",
+    "locator": "Sheet 1!AB31, label M31, age row 12, unit row 13",
+    "lineageMatch": true,
+    "fields": {
+      "value": {
+        "address": "AB31",
+        "expected": 540,
+        "actual": 540.0,
+        "type": "NUMERIC",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      },
+      "originalLabel": {
+        "address": "M31",
+        "expected": "雇用者",
+        "actual": "雇用者",
+        "type": "STRING",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      },
+      "age": {
+        "address": "AB12",
+        "expected": "35～39歳",
+        "actual": "35～39歳",
+        "type": "STRING",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      },
+      "unit": {
+        "address": "AB13",
+        "expected": "万人",
+        "actual": "万人",
+        "type": "STRING",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      }
+    },
+    "status": "match"
+  },
+  {
+    "observationId": "O90",
+    "artifact": "L2",
+    "path": "runs/japan-2026-001/09-evidence-validation-i001/sources/L2.bin",
+    "sha256": "88ec5dc83616e101a6b3f4b202d7f6b9890ea766d0137881c6cf9082085a076b",
+    "sheet": "1",
+    "locator": "Sheet 1!AC31, label M31, age row 12, unit row 13",
+    "lineageMatch": true,
+    "fields": {
+      "value": {
+        "address": "AC31",
+        "expected": 614,
+        "actual": 614.0,
+        "type": "NUMERIC",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      },
+      "originalLabel": {
+        "address": "M31",
+        "expected": "雇用者",
+        "actual": "雇用者",
+        "type": "STRING",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      },
+      "age": {
+        "address": "AC12",
+        "expected": "40～44歳",
+        "actual": "40～44歳",
+        "type": "STRING",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      },
+      "unit": {
+        "address": "AC13",
+        "expected": "万人",
+        "actual": "万人",
+        "type": "STRING",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      }
+    },
+    "status": "match"
+  },
+  {
+    "observationId": "O91",
+    "artifact": "L2",
+    "path": "runs/japan-2026-001/09-evidence-validation-i001/sources/L2.bin",
+    "sha256": "88ec5dc83616e101a6b3f4b202d7f6b9890ea766d0137881c6cf9082085a076b",
+    "sheet": "1",
+    "locator": "Sheet 1!AE31, label M31, age row 12, unit row 13",
+    "lineageMatch": true,
+    "fields": {
+      "value": {
+        "address": "AE31",
+        "expected": 674,
+        "actual": 674.0,
+        "type": "NUMERIC",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      },
+      "originalLabel": {
+        "address": "M31",
+        "expected": "雇用者",
+        "actual": "雇用者",
+        "type": "STRING",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      },
+      "age": {
+        "address": "AE12",
+        "expected": "45～49歳",
+        "actual": "45～49歳",
+        "type": "STRING",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      },
+      "unit": {
+        "address": "AE13",
+        "expected": "万人",
+        "actual": "万人",
+        "type": "STRING",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      }
+    },
+    "status": "match"
+  },
+  {
+    "observationId": "O92",
+    "artifact": "L2",
+    "path": "runs/japan-2026-001/09-evidence-validation-i001/sources/L2.bin",
+    "sha256": "88ec5dc83616e101a6b3f4b202d7f6b9890ea766d0137881c6cf9082085a076b",
+    "sheet": "1",
+    "locator": "Sheet 1!AF31, label M31, age row 12, unit row 13",
+    "lineageMatch": true,
+    "fields": {
+      "value": {
+        "address": "AF31",
+        "expected": 782,
+        "actual": 782.0,
+        "type": "NUMERIC",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      },
+      "originalLabel": {
+        "address": "M31",
+        "expected": "雇用者",
+        "actual": "雇用者",
+        "type": "STRING",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      },
+      "age": {
+        "address": "AF12",
+        "expected": "50～54歳",
+        "actual": "50～54歳",
+        "type": "STRING",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      },
+      "unit": {
+        "address": "AF13",
+        "expected": "万人",
+        "actual": "万人",
+        "type": "STRING",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      }
+    },
+    "status": "match"
+  },
+  {
+    "observationId": "O93",
+    "artifact": "L2",
+    "path": "runs/japan-2026-001/09-evidence-validation-i001/sources/L2.bin",
+    "sha256": "88ec5dc83616e101a6b3f4b202d7f6b9890ea766d0137881c6cf9082085a076b",
+    "sheet": "1",
+    "locator": "Sheet 1!AH31, label M31, age row 12, unit row 13",
+    "lineageMatch": true,
+    "fields": {
+      "value": {
+        "address": "AH31",
+        "expected": 713,
+        "actual": 713.0,
+        "type": "NUMERIC",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      },
+      "originalLabel": {
+        "address": "M31",
+        "expected": "雇用者",
+        "actual": "雇用者",
+        "type": "STRING",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      },
+      "age": {
+        "address": "AH12",
+        "expected": "55～59歳",
+        "actual": "55～59歳",
+        "type": "STRING",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      },
+      "unit": {
+        "address": "AH13",
+        "expected": "万人",
+        "actual": "万人",
+        "type": "STRING",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      }
+    },
+    "status": "match"
+  },
+  {
+    "observationId": "O94",
+    "artifact": "L2",
+    "path": "runs/japan-2026-001/09-evidence-validation-i001/sources/L2.bin",
+    "sha256": "88ec5dc83616e101a6b3f4b202d7f6b9890ea766d0137881c6cf9082085a076b",
+    "sheet": "1",
+    "locator": "Sheet 1!AI31, label M31, age row 12, unit row 13",
+    "lineageMatch": true,
+    "fields": {
+      "value": {
+        "address": "AI31",
+        "expected": 522,
+        "actual": 522.0,
+        "type": "NUMERIC",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      },
+      "originalLabel": {
+        "address": "M31",
+        "expected": "雇用者",
+        "actual": "雇用者",
+        "type": "STRING",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      },
+      "age": {
+        "address": "AI12",
+        "expected": "60～64歳",
+        "actual": "60～64歳",
+        "type": "STRING",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      },
+      "unit": {
+        "address": "AI13",
+        "expected": "万人",
+        "actual": "万人",
+        "type": "STRING",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      }
+    },
+    "status": "match"
+  },
+  {
+    "observationId": "O95",
+    "artifact": "L2",
+    "path": "runs/japan-2026-001/09-evidence-validation-i001/sources/L2.bin",
+    "sha256": "88ec5dc83616e101a6b3f4b202d7f6b9890ea766d0137881c6cf9082085a076b",
+    "sheet": "1",
+    "locator": "Sheet 1!AK31, label M31, age row 12, unit row 13",
+    "lineageMatch": true,
+    "fields": {
+      "value": {
+        "address": "AK31",
+        "expected": 338,
+        "actual": 338.0,
+        "type": "NUMERIC",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      },
+      "originalLabel": {
+        "address": "M31",
+        "expected": "雇用者",
+        "actual": "雇用者",
+        "type": "STRING",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      },
+      "age": {
+        "address": "AK12",
+        "expected": "65～69歳",
+        "actual": "65～69歳",
+        "type": "STRING",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      },
+      "unit": {
+        "address": "AK13",
+        "expected": "万人",
+        "actual": "万人",
+        "type": "STRING",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      }
+    },
+    "status": "match"
+  },
+  {
+    "observationId": "O96",
+    "artifact": "L2",
+    "path": "runs/japan-2026-001/09-evidence-validation-i001/sources/L2.bin",
+    "sha256": "88ec5dc83616e101a6b3f4b202d7f6b9890ea766d0137881c6cf9082085a076b",
+    "sheet": "1",
+    "locator": "Sheet 1!AL31, label M31, age row 12, unit row 13",
+    "lineageMatch": true,
+    "fields": {
+      "value": {
+        "address": "AL31",
+        "expected": 384,
+        "actual": 384.0,
+        "type": "NUMERIC",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      },
+      "originalLabel": {
+        "address": "M31",
+        "expected": "雇用者",
+        "actual": "雇用者",
+        "type": "STRING",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      },
+      "age": {
+        "address": "AL12",
+        "expected": "70歳以上",
+        "actual": "70歳以上",
+        "type": "STRING",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      },
+      "unit": {
+        "address": "AL13",
+        "expected": "万人",
+        "actual": "万人",
+        "type": "STRING",
+        "status": "match",
+        "reason": "Equal typed raw value"
+      }
+    },
+    "status": "match"
+  }
+]

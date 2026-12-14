@@ -32,3 +32,17 @@ This changelog starts with the current update; no earlier CHANGELOG.md was avail
 - Archive integrity and 53 manifest hashes checked; no external source authenticity or final evidence validation established.
 - ADR-017 accepted for prototype; ADR-018 accepted as design only: validation-first feedback loop with targeted discovery and explicit gates.
 - Evidence Validation and additional search not authorized by this documentation update. Formal schema and hard runtime limits remain pending.
+
+
+## Experiment 006 review / Experiment 007 design
+
+- Record EVR-001–008 and ADR-018 addendum.
+- Propose ADR-020; add architecture snapshot v0.4.
+- Add reusable targeted discovery prompt and draft bounded policy. No execution.
+
+
+- 2026-12-14: Experiment 007 accepted with findings; ADR-020 approved, ADR-018/021 addenda, architecture v0.5, Experiment 008 preparation.
+
+## 2026-12-14
+- Accepted ADR-022; prepared offline Experiment 009 and architecture v0.6.
+- Verified 28 Experiment 008 output hashes and three linked workbook hashes; full independent review pending.

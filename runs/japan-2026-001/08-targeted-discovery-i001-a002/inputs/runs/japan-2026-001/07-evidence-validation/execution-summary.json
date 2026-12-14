@@ -1,0 +1,26 @@
+{
+  "researchId": "japan-ai-adoption-2026",
+  "runId": "japan-2026-001",
+  "experimentId": "006",
+  "approvalId": "japan-2026-001-validation-approval-001",
+  "status": "partial",
+  "stopReason": "Two rounds completed. No aligned D1 or D2 cells in six bands.",
+  "searchQueries": 0,
+  "documentRetrievals": 10,
+  "http200": 8,
+  "http404": 2,
+  "validationRounds": 2,
+  "candidatesAssessed": 24,
+  "observations": 41,
+  "openGaps": 3,
+  "rediscoveryRequests": 3,
+  "limitations": [
+    "Session counters are not a hard runtime controller",
+    "S2 and S15 returned 404. Excerpts support visible facts only. PDF text extraction may omit charts.",
+    "No formal schema validation or complete chat export",
+    "No verified any-model weekly cross-tabs or matched employed totals"
+  ],
+  "escalationRequired": true,
+  "laterStagesAuthorized": false,
+  "rediscoveryAuthorized": false
+}

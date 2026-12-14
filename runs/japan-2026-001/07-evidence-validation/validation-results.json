@@ -1,0 +1,26 @@
+{
+  "status": "passed",
+  "formalSchemaValidation": false,
+  "checks": [
+    "JSON parsing",
+    "18 approval bindings and 65 snapshots against originals",
+    "10 paired candidate GETs and response hashes within 0/60/2",
+    "Builder checks for IDs, references, lineage, gap fields and 18 coverage cells",
+    "Gap arrays and validated evidence digest"
+  ],
+  "hashes": {
+    "build-gap-report.py": "2147ce1bb11b03ae4e8ddf685ee0b82c8f944dd7d6aed696997f614ade51d3e7",
+    "conversation-history.md": "f5c6a755692eda0d4aa17d588ec5e5953d3896e2f82df680c4aa2f2c336e8eb0",
+    "coverage-report.json": "1ef959c95f663fe78fae3379fad6d1493ce14a35c74c95a9fe7d2eb74099f59a",
+    "evidence-gap-report.json": "b1fcac12b95c642a0d2da6dacf58d49a6aa8e5c590d2e24fb11acdc1e827166b",
+    "evidence-lineage.json": "21f5542faaf878ef3910465c19d96a7b5913c2b871208e562e38d9b26f0fca7c",
+    "execution-log.md": "f071c55c4525728f13e51fc3c2b830b093800bbc548f5410888eef9bdda9d884",
+    "execution-prompt.md": "63e146c243553f5b2088c40312a97d6efd7ef0365c55c5df1b27934d140cbec0",
+    "execution-summary.json": "e8ec2dc416a2085bfb51188b60d077519d98fdf19818f1fb2405a001388ebcda",
+    "gap-report-contract.md": "00624c4abdd27d17a882e3df068a2736f51c7a300721dfe8355b9646590cad4e",
+    "rendered-prompt.md": "5cba94887ddb33f3c5a842e24e701cb110f52fcf85c0cf79d9d4ac066d983a59",
+    "retrieve.py": "2fb03dc0cf931aa6b111f6d5167c6625009e019ec26405b2e069c9a5ec9c10b4",
+    "tool-log.jsonl": "f96cb6b18d3674c906c2bbac1b7430798379c7c6ebb10cf6eb613b7872e4382f",
+    "validated-evidence.json": "afbccdc1869eb3aaf5454d338c4382662313cd74393608ec1bab49ba658d9255"
+  }
+}

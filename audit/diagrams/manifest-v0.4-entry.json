@@ -1,0 +1,23 @@
+{
+  "architectureVersion": "0.4",
+  "provenance": "reconstructed",
+  "relatedADRs": [
+    "ADR-018",
+    "ADR-020"
+  ],
+  "relatedExperiments": [
+    "006",
+    "007 (design only)"
+  ],
+  "description": "Post-validation architecture; proposed return edge and linked retrieval",
+  "artifacts": {
+    "architecture.dot": {
+      "path": "v0.4/architecture.dot",
+      "sha256": "a0ec636b4408f93a84b3cafa62b936dee9fb7074a59a672cccdcaec3dcd392de"
+    },
+    "architecture.svg": {
+      "path": "v0.4/architecture.svg",
+      "sha256": "56e2f0f25107a63e992527feb147cf2233ed7380938d8774a657e5f5bdd7300a"
+    }
+  }
+}

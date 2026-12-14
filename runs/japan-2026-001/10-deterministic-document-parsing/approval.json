@@ -1,0 +1,12 @@
+{
+  "approvalId": "japan-2026-001-experiment009-approval-001",
+  "date": "2026-12-14",
+  "humanStatement": "давай зарегим ADR-022, подготовим архитектурную диаграмму v0.6 и Experiment 009.",
+  "scope": "prepare offline prototype; execute only upon explicit launch instruction",
+  "executionPromptSha256": "2b70619f78bd3efe623e6785dcf3df7ee89c228901b375f95621e69e440bb2fd",
+  "inputBindingsSha256": "69d58321a5f6c6b43c6ab1472de7c62dbad8aad9dfe7ecbe26c8b3accfd4a788",
+  "policySha256": "72ca77e5a4a1fb8bb21c6410d506df63a5ebdc07ddd19977dc20a656e44fa5ca",
+  "networkAuthorized": false,
+  "downstreamAuthorized": false,
+  "signature": null
+}

@@ -1,0 +1,73 @@
+{
+  "researchId": "japan-ai-adoption-2026",
+  "runId": "japan-2026-001",
+  "experimentId": "004",
+  "iteration": 1,
+  "originalBase": "project root",
+  "snapshotBase": "experiment directory",
+  "files": [
+    {
+      "role": "reviewer-template",
+      "originalPath": "prompts/reviewers/research-plan-reviewer.md",
+      "snapshotPath": "inputs/reviewer-template.md",
+      "sha256": "43b7ac1ec2659d5f5af96cfc21fa7a2acc48c14aa9892a17a3325e619c7ebce7",
+      "migrationMatch": null
+    },
+    {
+      "role": "research-config",
+      "originalPath": "runs/japan-2026-001/01-research-planner/research.yaml",
+      "snapshotPath": "inputs/research-config.yaml",
+      "sha256": "4c271b9c1e38642f0bf9dadbff716c6b547e03431f153677d6a4568ee4fdbc03",
+      "migrationMatch": true
+    },
+    {
+      "role": "revised-plan",
+      "originalPath": "runs/japan-2026-001/04-revision-i001-a002/research-plan.json",
+      "snapshotPath": "inputs/revised-plan.json",
+      "sha256": "aaed370822334e9379597557e1c7b0a9b0eedad0e8623c894d4a5e993f10b3f2",
+      "migrationMatch": true
+    },
+    {
+      "role": "previous-review",
+      "originalPath": "runs/japan-2026-001/03-review-i000/research-plan-review.json",
+      "snapshotPath": "inputs/previous-review.json",
+      "sha256": "d13167367103c04364baa2deb376d4aaff018abe4827c1d8902e0d9a31dca92a",
+      "migrationMatch": true
+    },
+    {
+      "role": "revision-report",
+      "originalPath": "runs/japan-2026-001/04-revision-i001-a002/revision-report.json",
+      "snapshotPath": "inputs/revision-report.json",
+      "sha256": "b5656683ca3506bac84e86fca154f473c6e4d0dd54762be4867e94461daf07a6",
+      "migrationMatch": true
+    },
+    {
+      "role": "human-decisions",
+      "originalPath": "runs/japan-2026-001/human-decisions.json",
+      "snapshotPath": "inputs/human-decisions.json",
+      "sha256": "4781dfe6b8f7f17423afbe54649c4469a5f8e49a93c42d9e997a95485147a0b1",
+      "migrationMatch": true
+    },
+    {
+      "role": "revision-context",
+      "originalPath": "runs/japan-2026-001/04-revision-i001-a002/revision-context.json",
+      "snapshotPath": "inputs/revision-context.json",
+      "sha256": "a12c43483ac8138b413528ed103dadbdbc90b2d6b50cbc22e913ba5ce002dd76",
+      "migrationMatch": true
+    },
+    {
+      "role": "revision-response",
+      "originalPath": "runs/japan-2026-001/04-revision-i001-a002/revision-response.json",
+      "snapshotPath": "inputs/revision-response.json",
+      "sha256": "ca7d96c49ddf2b2377e425bdf031d1468e5ed04535e2107654f76f66fa9434d7",
+      "migrationMatch": true
+    },
+    {
+      "role": "migration-log",
+      "originalPath": "runs/japan-2026-001/migration-log.json",
+      "snapshotPath": "inputs/migration-log.json",
+      "sha256": "9c464b554e53d936a98d84cbc270188f56adf3694d33c149271e8595b8ea3f31",
+      "migrationMatch": null
+    }
+  ]
+}

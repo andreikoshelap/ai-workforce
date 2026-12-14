@@ -1,0 +1,14 @@
+{
+  "status": "passed",
+  "formalSchemaValidation": false,
+  "scope": "Local discovery contract only",
+  "checks": [
+    "JSON keys and candidate fields",
+    "24 prior IDs and 6 distinct new IDs",
+    "gap and source references",
+    "search provenance and retrieval paths",
+    "source and snapshot digest checks",
+    "15 unique operations and cumulative budget",
+    "no resolution or downstream authorization"
+  ]
+}

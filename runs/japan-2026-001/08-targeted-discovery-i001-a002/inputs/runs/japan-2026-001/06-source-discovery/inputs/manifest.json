@@ -1,0 +1,55 @@
+{
+  "researchId": "japan-ai-adoption-2026",
+  "runId": "japan-2026-001",
+  "experimentId": "005",
+  "files": [
+    {
+      "role": "template",
+      "originalPath": "prompts/02-source-discovery.md",
+      "snapshotPath": "inputs/template.md",
+      "sha256": "b1877f7524fe2536a09fdd065789c46dc815db06dd7f1c875f0d7500872f3b91"
+    },
+    {
+      "role": "research-config",
+      "originalPath": "runs/japan-2026-001/01-research-planner/research.yaml",
+      "snapshotPath": "inputs/research-config.yaml",
+      "sha256": "4c271b9c1e38642f0bf9dadbff716c6b547e03431f153677d6a4568ee4fdbc03"
+    },
+    {
+      "role": "research-plan",
+      "originalPath": "runs/japan-2026-001/04-revision-i001-a002/research-plan.json",
+      "snapshotPath": "inputs/research-plan.json",
+      "sha256": "aaed370822334e9379597557e1c7b0a9b0eedad0e8623c894d4a5e993f10b3f2"
+    },
+    {
+      "role": "approval-record",
+      "originalPath": "runs/japan-2026-001/approval.json",
+      "snapshotPath": "inputs/approval-record.json",
+      "sha256": "27aa92a7807286115598533dfa06522f1514d446c70e7a9c1dd2f840cfd9c81b"
+    },
+    {
+      "role": "discovery-policy",
+      "originalPath": "runs/japan-2026-001/discovery-policy.yaml",
+      "snapshotPath": "inputs/discovery-policy.yaml",
+      "sha256": "a87e5c213b0b35ceb56831489894110e1a502dc69f1814ff75dbce5c38625639"
+    },
+    {
+      "role": "plan-review",
+      "originalPath": "runs/japan-2026-001/05-re-review-i001/research-plan-review.json",
+      "snapshotPath": "inputs/plan-review.json",
+      "sha256": "a93f0f14d3ded9e220f02580a1ae58aa26aec4fd19a025f56c831bfcaf1b3c79"
+    },
+    {
+      "role": "review-manifest",
+      "originalPath": "runs/japan-2026-001/05-re-review-i001/inputs/manifest.json",
+      "snapshotPath": "inputs/review-manifest.json",
+      "sha256": "3a6c88957c27c351f2a3fd851e8ba8d5e2e06a7ef64ff4e8daa8bcda76f28a9f"
+    },
+    {
+      "role": "human-decisions",
+      "originalPath": "runs/japan-2026-001/human-decisions.json",
+      "snapshotPath": "inputs/human-decisions.json",
+      "sha256": "4781dfe6b8f7f17423afbe54649c4469a5f8e49a93c42d9e997a95485147a0b1"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "experiment": "009",
+  "status": "complete",
+  "preflight": "passed",
+  "documents": [
+    "L1",
+    "L2",
+    "L3"
+  ],
+  "sheets": 30,
+  "physicalCells": 127053,
+  "observations": "O42\u2013O96",
+  "matches": 55,
+  "fieldMatches": 220,
+  "discrepancies": 0,
+  "newObservations": 0,
+  "testsPassed": 7,
+  "reproducible": true,
+  "networkRequests": 0,
+  "experiment008Review": "pending",
+  "next": "human review"
+}

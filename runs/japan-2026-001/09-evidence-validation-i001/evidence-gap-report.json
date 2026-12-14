@@ -1,0 +1,265 @@
+{
+  "contractVersion": "1.1",
+  "researchId": "japan-ai-adoption-2026",
+  "runId": "japan-2026-001",
+  "experimentId": "008",
+  "iteration": "001",
+  "validationStatus": "partial",
+  "status": "partial",
+  "validatedEvidenceSha256": "aa8e097c0de615b54bc748bc36862f00431773e3dab7f47b7aa3fb649b551bef",
+  "priorGapReportSha256": "b1fcac12b95c642a0d2da6dacf58d49a6aa8e5c590d2e24fb11acdc1e827166b",
+  "rediscoveryAuthorized": false,
+  "coverageGaps": [
+    {
+      "gapId": "G001",
+      "datasetId": "D1",
+      "affectedAgeGroups": [
+        "18-29",
+        "30-39",
+        "40-49",
+        "50-59",
+        "60-69",
+        "70+"
+      ],
+      "gapType": "missing_data",
+      "priority": "high",
+      "requiredEvidence": {
+        "population": "All employed Japan residents aged 18+ including remote, self-employed and qualifying unpaid family workers",
+        "frequency": null,
+        "usageContext": null,
+        "description": "Official 2026 employed counts with age 18 boundary, employment classes, aligned dates, design precision and revisions"
+      },
+      "reason": "October I-2 supplies separate 18–19 and 70+ and intervening components. No aggregation authorized. Resident and remote scope, qualifying family definition, revision status and 2026 cell precision remain unverified.",
+      "sourceIds": [
+        "S2",
+        "S44",
+        "S24",
+        "S17",
+        "S46",
+        "S47",
+        "S49",
+        "S50"
+      ],
+      "observationIds": [
+        "O1",
+        "O2",
+        "O42",
+        "O43",
+        "O44",
+        "O45",
+        "O46",
+        "O47",
+        "O48",
+        "O49",
+        "O50",
+        "O51",
+        "O52",
+        "O53",
+        "O54",
+        "O55",
+        "O56",
+        "O57",
+        "O58",
+        "O59",
+        "O60",
+        "O61",
+        "O62",
+        "O63",
+        "O64",
+        "O65",
+        "O66",
+        "O67",
+        "O68",
+        "O69",
+        "O70",
+        "O71",
+        "O72",
+        "O73",
+        "O74",
+        "O75",
+        "O76",
+        "O77",
+        "O78",
+        "O79",
+        "O80",
+        "O81",
+        "O82",
+        "O83",
+        "O84",
+        "O85",
+        "O86",
+        "O87",
+        "O88",
+        "O89",
+        "O90",
+        "O91",
+        "O92",
+        "O93",
+        "O94",
+        "O95",
+        "O96"
+      ],
+      "resolutionStatus": "open"
+    },
+    {
+      "gapId": "G002",
+      "datasetId": "D2",
+      "affectedAgeGroups": [
+        "18-29",
+        "30-39",
+        "40-49",
+        "50-59",
+        "60-69",
+        "70+"
+      ],
+      "gapType": "incompatible_metric",
+      "priority": "high",
+      "requiredEvidence": {
+        "population": "All employed Japan residents aged 18+ including remote, self-employed and qualifying unpaid family workers",
+        "frequency": "Recurring at least weekly",
+        "usageContext": "Active professional use",
+        "description": "Weighted person-level any-model work frequency by age including nonusers, recall, separate daily and GenAI, cell sizes, variance and overlap identifiers"
+      },
+      "reason": "Q105 measures December 2025 work GenAI, with nonusers but no target age split or explicit once-weekly category. S32 Q6 is also GenAI. No verified 2026 all-model recurring work item with aligned age bases and precision.",
+      "sourceIds": [
+        "S11",
+        "S32",
+        "S16",
+        "S15",
+        "S18",
+        "S36",
+        "S23",
+        "S12",
+        "S13",
+        "S25",
+        "S26",
+        "S27",
+        "S38",
+        "S39",
+        "S45",
+        "S33",
+        "S43",
+        "S48",
+        "S51"
+      ],
+      "observationIds": [
+        "O21",
+        "O22",
+        "O23",
+        "O24",
+        "O25",
+        "O26",
+        "O27",
+        "O28",
+        "O29",
+        "O30",
+        "O31",
+        "O32",
+        "O33",
+        "O34",
+        "O35",
+        "O36",
+        "O37",
+        "O38",
+        "O39",
+        "O40",
+        "O41",
+        "O97",
+        "O98",
+        "O99",
+        "O100",
+        "O101",
+        "O102"
+      ],
+      "resolutionStatus": "open"
+    },
+    {
+      "gapId": "G003",
+      "datasetId": "D3",
+      "affectedAgeGroups": [
+        "18-29",
+        "30-39",
+        "40-49",
+        "50-59",
+        "60-69",
+        "70+"
+      ],
+      "gapType": "incompatible_age",
+      "priority": "low",
+      "requiredEvidence": {
+        "population": "Japan residents aged 18+",
+        "frequency": null,
+        "usageContext": null,
+        "description": "Optional aligned resident totals by single year with revision basis"
+      },
+      "reason": "November five-year strata only. Ages 15-19 cross the adult boundary. No aggregation performed.",
+      "sourceIds": [
+        "S14",
+        "S34",
+        "S35"
+      ],
+      "observationIds": [
+        "O3",
+        "O4",
+        "O5",
+        "O6",
+        "O7",
+        "O8",
+        "O9",
+        "O10",
+        "O11",
+        "O12",
+        "O13",
+        "O14",
+        "O15",
+        "O16",
+        "O17",
+        "O18",
+        "O19",
+        "O20"
+      ],
+      "resolutionStatus": "open"
+    }
+  ],
+  "rediscoveryRequests": [
+    {
+      "requestId": "Q001",
+      "gapIds": [
+        "G001"
+      ],
+      "suggestedSearchQueries": [
+        {
+          "language": "ja",
+          "query": "労働力調査 2026 就業者 各歳 18歳 従業上の地位"
+        }
+      ],
+      "requestedEvidence": "Official 2026 employed counts with age 18 boundary, employment classes, aligned dates, design precision and revisions"
+    },
+    {
+      "requestId": "Q002",
+      "gapIds": [
+        "G002"
+      ],
+      "suggestedSearchQueries": [
+        {
+          "language": "ja",
+          "query": "2026 就業者 AI 業務利用 週1回以上 年齢別 未利用者 調査票"
+        }
+      ],
+      "requestedEvidence": "Weighted person-level any-model work frequency by age including nonusers, recall, separate daily and GenAI, cell sizes, variance and overlap identifiers"
+    },
+    {
+      "requestId": "Q003",
+      "gapIds": [
+        "G003"
+      ],
+      "suggestedSearchQueries": [
+        {
+          "language": "ja",
+          "query": "人口推計 2026 各歳 18歳 総人口"
+        }
+      ],
+      "requestedEvidence": "Optional aligned resident totals by single year with revision basis"
+    }
+  ]
+}

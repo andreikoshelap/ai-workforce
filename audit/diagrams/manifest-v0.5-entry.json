@@ -1,0 +1,23 @@
+{
+  "architectureVersion": "0.5",
+  "provenance": "reconstructed",
+  "relatedADRs": [
+    "ADR-018",
+    "ADR-020",
+    "ADR-021"
+  ],
+  "relatedExperiments": [
+    "007",
+    "008 (approved, not executed)"
+  ],
+  "artifacts": {
+    "architecture.dot": {
+      "path": "v0.5/architecture.dot",
+      "sha256": "9ecb6929522681945d5d82b54795c16126d74efddf5ae09e975f0aa3bbd0b609"
+    },
+    "architecture.svg": {
+      "path": "v0.5/architecture.svg",
+      "sha256": "d7c9ec1f104ab82946b7ebe199029d5d4d57d5694c0aca783c7635a7797ff56a"
+    }
+  }
+}

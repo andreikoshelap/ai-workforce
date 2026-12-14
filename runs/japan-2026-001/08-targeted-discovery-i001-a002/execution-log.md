@@ -1,0 +1,6 @@
+# Experiment 007 / 001 / 002
+Offline preflight passed. Seven setup files only. Human approval is a transcription. Policy and scope matched. Java 17 checked canonical paths and raw SHA-256 with additional Windows reparse checks. Verified 98 bindings, approval links, 65 reference pairs against repository root and original 07-evidence-validation base, five authorized changes, 13 output hashes, ten sources, gap binding and original blocked audit with zero consumption. Search and curl available locally by interface inspection. Verified 101 snapshots before single-pass rendering.
+
+Reserved Q1-Q4 in round 1 and Q5-Q9 in round 2. Concurrent searches within each batch have logical counters in reservation order. R1-R6 sequential in round 2. Operation Q numbers differ from request IDs Q001 and Q002. Search times are UTC reservation times. Logs serialized after calls. Search excerpts matched tool responses. No automatic redirect or link traversal. PDF fragments identify pages within whole response bodies. Candidate descriptions rely on search extracts and basic file checks. No full PDF review. No prior URL repeated as a new candidate. Shared waves flagged for comparison.
+
+Two rounds complete. Escalate both gaps and keep G003 deferred. No further stage authorized.

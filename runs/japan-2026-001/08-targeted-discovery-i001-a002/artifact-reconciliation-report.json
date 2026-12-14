@@ -1,0 +1,53 @@
+{
+  "status": "reviewed_pending_reauthorization",
+  "experiment": "007",
+  "iteration": "001",
+  "attempt": "001",
+  "archiveHashes": {
+    "experiment006-results.zip": "df63d84f7f9b791812c49f4873b483ca1d2af5d8b0b4473379d7a72d60e37f0e",
+    "experiment006-reconciliation.zip": "df28a96a7081e033335cd07d82bd283a660b191040420ce02c52f12494695cec",
+    "preflight-blocked.json": "5ca5015171fea5d94806e6dfaed8d83f64d8d271d4c1b99b36a9909db61baade"
+  },
+  "changes": [
+    {
+      "path": "validation-results.json",
+      "oldSha256": "27dd18269fd3e00497d67a7fdbae7acbc05e5609f2f21e6996068c87d657c286",
+      "newSha256": "19adf06757333ea707b6a7e68eb11b7b920db41e9757f5903b6c5809ef1e4001",
+      "changeType": "3 dependent hash updates"
+    },
+    {
+      "path": "inputs/manifest.json",
+      "oldSha256": "a8db541798aaf57d5107a8cf3499f3766fd5c5890ee24818e178a66b2c673c58",
+      "newSha256": "ef4204bfcebe194d7bd2693d67ce8f0e4dc899966baeca1bb0a3b60f8588c2f8",
+      "changeType": "65 location changes"
+    },
+    {
+      "path": "build-gap-report.py",
+      "oldSha256": "2feef42782916c5a652acc7e23a14be8edc954edccb6fbd569096b4fd8d4bdde",
+      "newSha256": "2147ce1bb11b03ae4e8ddf685ee0b82c8f944dd7d6aed696997f614ade51d3e7",
+      "changeType": "single base path change"
+    },
+    {
+      "path": "evidence-lineage.json",
+      "oldSha256": "e76e462ef50680811b11ce2e4c6aa0425d0f44d0c7178dc5e8e26c9e3014ede2",
+      "newSha256": "21f5542faaf878ef3910465c19d96a7b5913c2b871208e562e38d9b26f0fca7c",
+      "changeType": "32 location changes"
+    },
+    {
+      "path": "retrieve.py",
+      "oldSha256": "f0923d88bebfe561f00997ca91b94e8e367952b8bd402dc69a6c67593d79d47d",
+      "newSha256": "2fb03dc0cf931aa6b111f6d5167c6625009e019ec26405b2e069c9a5ec9c10b4",
+      "changeType": "single base path change"
+    }
+  ],
+  "originalInputs": 65,
+  "lineageRecords": 41,
+  "lineagePathsChanged": 32,
+  "limitations": [
+    "Local repository not independently accessed",
+    "Migration actor and time unknown",
+    "Scripts not executed",
+    "No retry authorization"
+  ],
+  "budgetConsumed": 0
+}

@@ -1,0 +1,173 @@
+{
+  "cells": [
+    {
+      "datasetId": "D1",
+      "ageGroup": "18-29",
+      "required": true,
+      "status": "unresolved",
+      "observationIds": [],
+      "reason": "October total lacks target ages. Q3 employee subsets and catalogue cannot establish full employed cells."
+    },
+    {
+      "datasetId": "D1",
+      "ageGroup": "30-39",
+      "required": true,
+      "status": "unresolved",
+      "observationIds": [],
+      "reason": "October total lacks target ages. Q3 employee subsets and catalogue cannot establish full employed cells."
+    },
+    {
+      "datasetId": "D1",
+      "ageGroup": "40-49",
+      "required": true,
+      "status": "unresolved",
+      "observationIds": [],
+      "reason": "October total lacks target ages. Q3 employee subsets and catalogue cannot establish full employed cells."
+    },
+    {
+      "datasetId": "D1",
+      "ageGroup": "50-59",
+      "required": true,
+      "status": "unresolved",
+      "observationIds": [],
+      "reason": "October total lacks target ages. Q3 employee subsets and catalogue cannot establish full employed cells."
+    },
+    {
+      "datasetId": "D1",
+      "ageGroup": "60-69",
+      "required": true,
+      "status": "unresolved",
+      "observationIds": [],
+      "reason": "October total lacks target ages. Q3 employee subsets and catalogue cannot establish full employed cells."
+    },
+    {
+      "datasetId": "D1",
+      "ageGroup": "70+",
+      "required": true,
+      "status": "unresolved",
+      "observationIds": [],
+      "reason": "October total lacks target ages. Q3 employee subsets and catalogue cannot establish full employed cells."
+    },
+    {
+      "datasetId": "D2",
+      "ageGroup": "18-29",
+      "required": true,
+      "status": "unresolved",
+      "observationIds": [],
+      "reason": "No verified age-specific recurring any-model work item including nonusers. Wave overlap, weighting and precision remain unresolved."
+    },
+    {
+      "datasetId": "D2",
+      "ageGroup": "30-39",
+      "required": true,
+      "status": "unresolved",
+      "observationIds": [],
+      "reason": "No verified age-specific recurring any-model work item including nonusers. Wave overlap, weighting and precision remain unresolved."
+    },
+    {
+      "datasetId": "D2",
+      "ageGroup": "40-49",
+      "required": true,
+      "status": "unresolved",
+      "observationIds": [],
+      "reason": "No verified age-specific recurring any-model work item including nonusers. Wave overlap, weighting and precision remain unresolved."
+    },
+    {
+      "datasetId": "D2",
+      "ageGroup": "50-59",
+      "required": true,
+      "status": "unresolved",
+      "observationIds": [],
+      "reason": "No verified age-specific recurring any-model work item including nonusers. Wave overlap, weighting and precision remain unresolved."
+    },
+    {
+      "datasetId": "D2",
+      "ageGroup": "60-69",
+      "required": true,
+      "status": "unresolved",
+      "observationIds": [],
+      "reason": "No verified age-specific recurring any-model work item including nonusers. Wave overlap, weighting and precision remain unresolved."
+    },
+    {
+      "datasetId": "D2",
+      "ageGroup": "70+",
+      "required": true,
+      "status": "unresolved",
+      "observationIds": [],
+      "reason": "No verified age-specific recurring any-model work item including nonusers. Wave overlap, weighting and precision remain unresolved."
+    },
+    {
+      "datasetId": "D3",
+      "ageGroup": "18-29",
+      "required": false,
+      "status": "restricted",
+      "observationIds": [
+        "O3",
+        "O4",
+        "O5"
+      ],
+      "reason": "November five-year strata only. Ages 15-19 cross the adult boundary. No aggregation performed."
+    },
+    {
+      "datasetId": "D3",
+      "ageGroup": "30-39",
+      "required": false,
+      "status": "restricted",
+      "observationIds": [
+        "O6",
+        "O7"
+      ],
+      "reason": "November five-year strata only. Ages 15-19 cross the adult boundary. No aggregation performed."
+    },
+    {
+      "datasetId": "D3",
+      "ageGroup": "40-49",
+      "required": false,
+      "status": "restricted",
+      "observationIds": [
+        "O8",
+        "O9"
+      ],
+      "reason": "November five-year strata only. Ages 15-19 cross the adult boundary. No aggregation performed."
+    },
+    {
+      "datasetId": "D3",
+      "ageGroup": "50-59",
+      "required": false,
+      "status": "restricted",
+      "observationIds": [
+        "O10",
+        "O11"
+      ],
+      "reason": "November five-year strata only. Ages 15-19 cross the adult boundary. No aggregation performed."
+    },
+    {
+      "datasetId": "D3",
+      "ageGroup": "60-69",
+      "required": false,
+      "status": "restricted",
+      "observationIds": [
+        "O12",
+        "O13"
+      ],
+      "reason": "November five-year strata only. Ages 15-19 cross the adult boundary. No aggregation performed."
+    },
+    {
+      "datasetId": "D3",
+      "ageGroup": "70+",
+      "required": false,
+      "status": "restricted",
+      "observationIds": [
+        "O14",
+        "O15",
+        "O16",
+        "O17",
+        "O18",
+        "O19",
+        "O20"
+      ],
+      "reason": "November five-year strata only. Ages 15-19 cross the adult boundary. No aggregation performed."
+    }
+  ],
+  "scope": "Cell IDs reference overlapping source strata only. Unallocated proxies in gap arrays. No searches. Two rounds ended without aligned required cells."
+}

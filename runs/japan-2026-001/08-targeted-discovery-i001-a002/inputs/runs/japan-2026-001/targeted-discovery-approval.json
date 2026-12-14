@@ -1,0 +1,54 @@
+{
+  "approvalId": "japan-2026-001-targeted-discovery-approval-001",
+  "researchId": "japan-ai-adoption-2026",
+  "runId": "japan-2026-001",
+  "experimentId": "007",
+  "iteration": "001",
+  "status": "approved",
+  "approvedBy": "Andrei Koshelap",
+  "approvalDate": "2026-12-14",
+  "humanStatement": "Утверждаю Experiment 007 — Targeted Source Discovery, Iteration 001. Бюджет: 24 search queries, 40 document retrievals, 2 rounds. G001 и G002 включены, G003 отложен. Linked Artifact Retrieval пока отключён. Подготовь окончательные policy, approval и execution prompt.",
+  "authorization": {
+    "version": "1.0",
+    "status": "approved",
+    "experiment": "007",
+    "iteration": "001",
+    "selected_gap_ids": [
+      "G001",
+      "G002"
+    ],
+    "deferred_gap_ids": [
+      "G003"
+    ],
+    "budget": {
+      "max_search_queries": 24,
+      "max_document_retrievals": 40,
+      "max_rounds": 2,
+      "max_feedback_iterations_authorized": 0
+    },
+    "linked_artifact_retrieval": false,
+    "on_exhaustion": "escalate_to_human",
+    "automatic_extension": false,
+    "subsequent_validation_authorized": false,
+    "research_id": "japan-ai-adoption-2026",
+    "run_id": "japan-2026-001",
+    "selected_request_ids": [
+      "Q001",
+      "Q002"
+    ],
+    "deferred_request_ids": [
+      "Q003"
+    ],
+    "allow_normalization": false,
+    "allow_estimation": false,
+    "allow_gap_resolution": false,
+    "count_failed_attempts": true,
+    "allow_direct_retrieval_of_search_results": true
+  },
+  "bindingsPath": "runs/japan-2026-001/08-targeted-discovery-i001/input-bindings.json",
+  "bindingsSha256": "a05c1e1dd4324e2e4aa6a22fe165b9bf2431dd3041001c6ff024ec7f62243ede",
+  "scope": "targeted discovery only; no subsequent stages",
+  "attestation": "Human chat authorization transcribed; not a digital signature.",
+  "executionPromptSha256": "26dd0fc0a669f5a1cad3eb23cdf1149e0f56914d19edb143a27089021854dc3a",
+  "executionPromptPath": "runs/japan-2026-001/08-targeted-discovery-i001/execution-prompt.md"
+}

@@ -1,0 +1,20 @@
+{
+  "status": "passed",
+  "verifiedBindings": 143,
+  "outputs": 139,
+  "snapshots": 101,
+  "priorBindings": 98,
+  "mappings": 65,
+  "changes": 5,
+  "lineage": 41,
+  "approvalScopeReviewed": true,
+  "tools": [
+    "PowerShell",
+    "Python 3.9.13 (tags/v3.9.13:6de2ca5, May 17 2022, 16:36:42) [MSC v.1929 64 bit (AMD64)]",
+    "Windows.Data.Pdf",
+    "BeautifulSoup",
+    "openpyxl",
+    "socket/ssl/http.client"
+  ],
+  "networkCalls": 0
+}

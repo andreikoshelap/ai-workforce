@@ -1,0 +1,29 @@
+{
+  "runId": "japan-2026-001",
+  "experimentId": "007",
+  "iteration": "001",
+  "attempt": "002",
+  "status": "partial",
+  "approvalId": "japan-2026-001-targeted-discovery-approval-002",
+  "stopReason": "Stopped after two rounds with candidate leads for both gaps. Coverage remains partial. Return to human.",
+  "searchQueries": 9,
+  "documentRetrievals": 6,
+  "rounds": 2,
+  "budget": {
+    "max_search_queries": 24,
+    "max_document_retrievals": 40,
+    "max_rounds": 2,
+    "max_feedback_iterations_authorized": 0
+  },
+  "newCandidates": 6,
+  "changedArtifacts": [],
+  "resolvedGaps": [],
+  "escalationRequired": true,
+  "downstreamAuthorized": false,
+  "limitations": [
+    "Listings are not extracted tables. No linked downloads followed.",
+    "Panel item is GenAI-specific and refers to the previous December. No confirmed aligned any-model instrument.",
+    "Search excerpts include out-of-window hits excluded from candidate selection. Exact publication dates often unknown.",
+    "Session reservations and counters only. No independent enforcement or search backend telemetry."
+  ]
+}

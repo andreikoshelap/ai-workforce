@@ -154,3 +154,24 @@ AI pakkus varianti A — kohe otsingut laiendada; B — esmalt hinnata olemasole
 ADR-017 on prototüübi jaoks vastu võetud. ADR-018 on vastu võetud arhitektuurilise kavandina, mitte teostusena. Evidence Validator tuvastab puudujäägid, Targeted Discovery otsib puuduvaid tõendeid, Orchestrator juhib üleminekuid ja eelarveid ning inimene lubab jätkamist. Pakutud evidence-gap-report.json leping ja tsüklite piirang vajavad veel täpsustamist. Eelarvet ei laiendata automaatselt ja puudujääki ei loeta kontrollimata lahendatuks. Experiment 006 ja uus otsing vajavad eraldi luba. Lahendamatute puudujääkide korral esitatakse piirangud, hinnangu piirid või mitteidentifitseeritavus, mitte väljamõeldud arvud.
 
 ![Architecture v0.3 — ADR-017/018](../diagrams/v0.3/architecture.svg)
+
+
+
+## Experiment 006 — ADR-018 / ADR-020
+
+Experiment 006 lõppes olekuga partial: 24 allikat, 41 vaatlust ja kolm tõenduslünka. D1/D2 on lahendamata. Kokku lepiti tulemuste dokumenteerimises, ADR-020 ja sihitud otsingu kavandamises; käivitamist ei lubatud. Eristame otsingut, otsest hankimist ja seotud artefaktide hankimist. Deterministlikku lüngaaruande koostajat kontrolliti eelmises analüüsis; tagasisideahela tagasisuunda pole veel katsetatud.
+
+![Architecture v0.4](../diagrams/v0.4/architecture.svg)
+
+[Independent review](../reviews/experiment006-independent-review.md)
+
+## 2026-12-14 — ADR-021 (taastatud kokkuvõte)
+Eksperiment 007 peatati enne võrguoperatsioone: 65 puuduvat failiteed ja viis erinevat räsi. Arhiivide võrdlus kinnitas koopiate asendamist viidetega originaalidele, 65 räsi säilimist ning 32 tõendiviite tee muutmist. Kasutaja nõustus ADR-021 registreerimisega. Otsus eristab loogilist identiteeti, sisu räsi ja salvestuskohta ning nõuab versioonimist, võrdlust ja uut autoriseerimist. Korduskäivitus ei ole veel lubatud.
+
+
+## Eksperiment 007 → 008 (2026-12-14)
+Taastatud kokkuvõte, mitte sõnasõnaline protokoll. Kasutaja kinnitas Accept with Findings, ADR-020 (lingisügavus 1) ja eelarve 0/40/2. Katse 001 blokeeriti; katse 002 läbis artefaktide kooskõlastamise ning lõppes osalise tulemusega: kuus kandidaati, G001 ja G002 avatud. ADR-018 on osaliselt katsetatud, ADR-021 prototüübis katsetatud. Lubatud on ainult kontrollitud väljaandja algdokumendis olevad asjakohased lingid, ilma otsingu või automaatsete ümbersuunamisteta. Kõik HTTP-katsed arvestatakse eelarvesse. Järgmine etapp valideerib tõendeid, mitte ei hinda sihtrühma suurust.
+
+![Architecture v0.5](../diagrams/v0.5/architecture.svg)
+## ADR-022 — 14.12.2026 (taastatud kokkuvõte)
+Kinnitati dokumentide deterministliku lugemise ja metoodilise hindamise eraldamine. L3 on OLE/XLS-vormingus, mida openpyxl ei toeta. Java 21 ja Apache POI HSSF/XSSF kontrollivad L1–L3 lokaalselt, ilma võrgu ja LLM-ita käitusajal. O42–O96 võrdlus ei muuda algseid vaatlusi. Katse 008 lõplik sõltumatu ülevaatus jääb avatuks.

@@ -1,0 +1,98 @@
+{
+  "approvalId": "japan-2026-001-validation-approval-001",
+  "researchId": "japan-ai-adoption-2026",
+  "runId": "japan-2026-001",
+  "experimentId": "006",
+  "approvalDate": "2026-12-14",
+  "approvedBy": {
+    "type": "human",
+    "channel": "ChatGPT"
+  },
+  "approvalStatement": "Утверждаю Validation Policy: max_search_queries=0, max_document_retrievals=60, max_validation_rounds=2. Разрешаю Experiment 006 — Evidence Validation. Подготовь validation-policy.yaml, validation-approval.json, Gap Report Contract и Execution Prompt.",
+  "status": "approved",
+  "authorizedStage": "evidence-validation",
+  "budgetLimits": {
+    "max_search_queries": 0,
+    "max_document_retrievals": 60,
+    "max_validation_rounds": 2
+  },
+  "bindings": [
+    {
+      "path": "runs/japan-2026-001/06-source-discovery/discovered-sources.json",
+      "sha256": "e8f7bcdee8a118c2bb6e9096056225a535b2a70beb9a46206161bf32c77d31c0"
+    },
+    {
+      "path": "runs/japan-2026-001/06-source-discovery/coverage-report.json",
+      "sha256": "5f24b39175622399d2dafbafa7e12a9c1e1cba3d48f5000f63a3b0725f2816aa"
+    },
+    {
+      "path": "runs/japan-2026-001/06-source-discovery/execution-summary.json",
+      "sha256": "d37f86c336e2ec8b210b2ff3a02afbf6c2e4798a4afb8290398e5c02d8c39ead"
+    },
+    {
+      "path": "runs/japan-2026-001/06-source-discovery/inputs/manifest.json",
+      "sha256": "0cd93a005125d4086fded55d09b17c8dedef76faeaf230c7f62efd206b8eee37"
+    },
+    {
+      "path": "runs/japan-2026-001/06-source-discovery/sources/manifest.json",
+      "sha256": "8f63574abdcab67b65c94abce1ee6e228d510cc11e673c5ef934f1278552cce1"
+    },
+    {
+      "path": "runs/japan-2026-001/06-source-discovery/sources/requests.json",
+      "sha256": "ba5abaa895d806d3b817381393dca960cfc046e65fdbb19a7260dcc3b2222859"
+    },
+    {
+      "path": "runs/japan-2026-001/06-source-discovery/tool-log.jsonl",
+      "sha256": "b25d73fc79576ef935be7e36554c97d96c64f087d7790aed477e694459106bbb"
+    },
+    {
+      "path": "runs/japan-2026-001/06-source-discovery/inputs/template.md",
+      "sha256": "b1877f7524fe2536a09fdd065789c46dc815db06dd7f1c875f0d7500872f3b91"
+    },
+    {
+      "path": "runs/japan-2026-001/06-source-discovery/inputs/research-config.yaml",
+      "sha256": "4c271b9c1e38642f0bf9dadbff716c6b547e03431f153677d6a4568ee4fdbc03"
+    },
+    {
+      "path": "runs/japan-2026-001/06-source-discovery/inputs/research-plan.json",
+      "sha256": "aaed370822334e9379597557e1c7b0a9b0eedad0e8623c894d4a5e993f10b3f2"
+    },
+    {
+      "path": "runs/japan-2026-001/06-source-discovery/inputs/approval-record.json",
+      "sha256": "27aa92a7807286115598533dfa06522f1514d446c70e7a9c1dd2f840cfd9c81b"
+    },
+    {
+      "path": "runs/japan-2026-001/06-source-discovery/inputs/discovery-policy.yaml",
+      "sha256": "a87e5c213b0b35ceb56831489894110e1a502dc69f1814ff75dbce5c38625639"
+    },
+    {
+      "path": "runs/japan-2026-001/06-source-discovery/inputs/plan-review.json",
+      "sha256": "a93f0f14d3ded9e220f02580a1ae58aa26aec4fd19a025f56c831bfcaf1b3c79"
+    },
+    {
+      "path": "runs/japan-2026-001/06-source-discovery/inputs/review-manifest.json",
+      "sha256": "3a6c88957c27c351f2a3fd851e8ba8d5e2e06a7ef64ff4e8daa8bcda76f28a9f"
+    },
+    {
+      "path": "runs/japan-2026-001/06-source-discovery/inputs/human-decisions.json",
+      "sha256": "4781dfe6b8f7f17423afbe54649c4469a5f8e49a93c42d9e997a95485147a0b1"
+    },
+    {
+      "path": "prompts/03-evidence-validation.md",
+      "sha256": "ca9fa561568de8d89d914e9010ec6abe341877123f920f92c347a2352c91e16f"
+    },
+    {
+      "path": "runs/japan-2026-001/validation-policy.yaml",
+      "sha256": "94e0cdaf896b225ad40ecfb2dd3b422cde9c25a21aedd452a1b976e3daec6318"
+    },
+    {
+      "path": "runs/japan-2026-001/07-evidence-validation/gap-report-contract.md",
+      "sha256": "00624c4abdd27d17a882e3df068a2736f51c7a300721dfe8355b9646590cad4e"
+    }
+  ],
+  "laterStagesAuthorized": false,
+  "rediscoveryAuthorized": false,
+  "limitations": [
+    "Human approval recorded from chat; not a digital signature. Artifact bindings prepared from supplied files, subject to local preflight. No exact approval timestamp recorded."
+  ]
+}

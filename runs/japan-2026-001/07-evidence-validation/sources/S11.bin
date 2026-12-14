@@ -1,0 +1,1484 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <!-- Google Tag Manager -->
+  <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+      new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+    j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+    'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+  })(window,document,'script','dataLayer','GTM-W2LSBFM');</script>
+  <!-- End Google Tag Manager -->
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="format-detection" content="telephone=no">
+  <title>第5回デジタル経済・社会に関する就業者実態調査（速報）｜NIRA総合研究開発機構</title>
+  <meta content="仕事で生成AIを月1回以上利用する人の割合は上昇を続け、36％となった。学歴別では大学卒・大学院修了者、また、職業別では管理的・専門的職業で利用率が高かった。月1回以上の利用者のうち75％が仕事の効率が向上したと答えた。人手不足が想定される具体的な仕事を提示したところ、外国人労働者が担うことを受け入れられると答えた人の割合がAI・ロボットの場合を上回る幅は、建設・住宅リフォーム・内装工事で最も大きかった。" name="description">
+  <meta content="第5回デジタル経済・社会に関する就業者実態調査（速報）｜NIRA総合研究開発機構" property="og:title">
+  <meta content="https://www.nira.or.jp/paper/img/technology_socialchange.webp" property="og:image">
+  <meta content="https://www.nira.or.jp/paper/research-report/2026/162611.html" property="og:url">
+  <meta content="summary" name="twitter:card">
+  <meta content="@nira_japan" name="twitter:site">
+  <meta content="article" property="og:type">
+  <meta content="仕事で生成AIを月1回以上利用する人の割合は上昇を続け、36％となった。学歴別では大学卒・大学院修了者、また、職業別では管理的・専門的職業で利用率が高かった。月1回以上の利用者のうち75％が仕事の効率が向上したと答えた。人手不足が想定される具体的な仕事を提示したところ、外国人労働者が担うことを受け入れられると答えた人の割合がAI・ロボットの場合を上回る幅は、建設・住宅リフォーム・内装工事で最も大きかった。" property="og:description" />
+  <meta content="ja_JP" property="og:locale">
+  <link rel="canonical" href="https://www.nira.or.jp/paper/research-report/2026/162611.html">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Report",
+    "headline": "第5回デジタル経済・社会に関する就業者実態調査（速報）",
+    "name": "第5回デジタル経済・社会に関する就業者実態調査（速報）",
+    "description": "仕事で生成AIを月1回以上利用する人の割合は上昇を続け、36％となった。学歴別では大学卒・大学院修了者、また、職業別では管理的・専門的職業で利用率が高かった。月1回以上の利用者のうち75％が仕事の効率が向上したと答えた。人手不足が想定される具体的な仕事を提示したところ、外国人労働者が担うことを受け入れられると答えた人の割合がAI・ロボットの場合を上回る幅は、建設・住宅リフォーム・内装工事で最も大きかった。",
+    "datePublished": "2026-11-26",
+    "dateModified": "2026-11-26",
+    "inLanguage": "ja",
+    "url": "https://www.nira.or.jp/paper/research-report/2026/162611.html",
+    "mainEntityOfPage": "https://www.nira.or.jp/paper/research-report/2026/162611.html",
+    "image": "https://www.nira.or.jp/paper/img/technology_socialchange.webp",
+    "author": [ { "@type": "Person", "name": "大久保敏弘", "jobTitle": "慶應義塾大学経済学部教授／NIRA総合研究開発機構上席研究員" }, { "@type": "Organization", "name": "NIRA総合研究開発機構" } ],
+    "publisher": {
+      "@type": "Organization",
+      "name": "NIRA総合研究開発機構",
+      "url": "https://www.nira.or.jp/",
+      "logo": { "@type": "ImageObject", "url": "https://www.nira.or.jp/images/logo.png" }
+    }
+  }
+  </script>
+  <link rel="stylesheet" href="/css/style.css">
+  <link rel="stylesheet" href="/css/article.css">
+  <link rel="stylesheet" href="/css/papers.css">
+  <link rel="stylesheet" type="text/css" href="https://cdnjs.cloudflare.com/ajax/libs/magnific-popup.js/1.1.0/magnific-popup.min.css">    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="shortcut icon" href="/favicon.ico">
+</head>
+<body class="">
+  <!-- Google Tag Manager (noscript) -->
+  <noscript>
+    <iframe src="https://www.googletagmanager.com/ns.html?id=GTM-W2LSBFM"
+            height="0" width="0" style="display:none;visibility:hidden"></iframe>
+  </noscript>
+  <!-- End Google Tag Manager (noscript) --><div id="fb-root"></div>
+  <script async defer crossorigin="anonymous" src="https://connect.facebook.net/ja_JP/sdk.js#xfbml=1&version=v10.0&appId=2764742113808856&autoLogAppEvents=1" nonce="DzehR7Je"></script>
+  <div class="st-wrapper">
+    <header class="st-header">
+  <div class="st-header__pnl">
+    <div class="st-header__logo"><a href="/" title="NIRA総合研究開発機構"></a></div><a class="st-header__sp-search js-search" href=""><i class="c-ico-search"></i></a>
+    <div class="st-header__search up">
+      <div class="st-header__search__inner">
+        <form id="cse-search-box" action="/search/result.html">
+          <input type="hidden" name="cx" value="755a9c8e072d6db7a" />
+          <input type="text" name="q" class="search-txt" />
+          <button class="search-btn"></button>
+        </form>
+        <script type="text/javascript" src="//www.google.com/coop/cse/brand?form=cse-search-box&amp;lang=ja"></script>
+      </div>
+    </div>
+    <div class="st-header__burger js-sp-menu"><span></span><span></span><span></span></div>
+  </div>
+  <nav class="st-gnav">
+    <div class="st-gnav__close js-sp-close"></div>
+    <div class="st-gnav__inner">
+      <ul class="st-gnav__list">
+        <li class="st-gnav__item -home for-sp"><a class="st-gnav__item__link" href="/"><span class="-en">HOME</span></a></li>
+        <li class="st-gnav__item -research js-trigger"><a class="st-gnav__item__link" href="#"><span class="-en">RESEARCH </span><span class="-jp">研究テーマ</span></a>
+          <div class="st-gnav__megamenu">
+  <div class="st-gnav__megamenu__inner">
+    <p class="c-headline"><span class="-en">RESEARCH</span><span class="-jp">研究テーマ</span></p>
+    <ul class="st-gnav__megamenu__list">
+              <li><a href="/paper/../theme/democracy/" data-id="research01">デモクラシー</a></li>
+              <li><a href="/paper/../theme/regional-economies/" data-id="research02">地域経済と市民社会</a></li>
+              <li><a href="/paper/../theme/technology/" data-id="research03">科学技術</a></li>
+              <li><a href="/paper/../theme/japanese-economy/" data-id="research04">日本経済と持続可能な成長</a></li>
+              <li><a href="/paper/../theme/asia/" data-id="research05">アジア地域</a></li>
+              <li><a href="/paper/../theme/visions-for-2050/" data-id="research06">2050年の夢</a></li>
+              <li><a href="/paper/../theme/issues-in-japan-and-the-world/" data-id="research07">日本と世界の課題</a></li>
+    </ul>
+    <div class="st-gnav__megamenu__conts">
+        <div class="st-gnav__megamenu__item" id="research01">
+        <div class="st-gnav__megamenu__desc">
+          <p>現代の政治は、人口減少や所得格差、社会の分断などの課題解決と、グローバル化やIT化への対応が求められている。グローバルな視点で民主政治、政党、市民社会を取り巻く動向を分析し、今後の日本政治のあり方を研究する。
+</p>
+          <p class="st-gnav__megamenu__desc-link"><a class="c-link" href="/paper/../theme/democracy/">一覧を見る</a></p>
+        </div>
+          <div class="st-gnav__article"><a href="/paper/research-report/2026/152611.html">
+            <div class="st-gnav__article__media c-obj-fit">
+              <img src="/paper/img/democracy_world_USA.webp" alt="経済・社会文化・グローバリゼーションII―2026年の各国政党政治―<br>第8章 アメリカ"
+                  width="200"
+                  height="200"
+              >
+            </div>
+    <div class="st-gnav__article__text">
+    <div class="st-gnav__article__info c-article-info">
+      <time class="c-article-date">2026.11.19</time>
+      <p class="c-article-subttl"></p>
+    </div>
+    <p class="st-gnav__article__ttl c-article-ttl"><span>経済・社会文化・グローバリゼーションII―2026年の各国政党政治―<br>第8章 アメリカ</span></p>
+    <p class="st-gnav__article__author">梅川健</p>
+  </div></a></div>
+</div>
+        <div class="st-gnav__megamenu__item" id="research02">
+        <div class="st-gnav__megamenu__desc">
+          <p>地域では人口が減少し、労働力不足が深刻化している。人々が誇りや安心を感じられる社会を再設計するにはどうすればよいのか。地域経済を活性化させ、豊かな生活を実現するための方策について研究する。</p>
+          <p class="st-gnav__megamenu__desc-link"><a class="c-link" href="/paper/../theme/regional-economies/">一覧を見る</a></p>
+        </div>
+          <div class="st-gnav__article"><a href="/paper/my-vision/2025/81.html">
+            <div class="st-gnav__article__media c-obj-fit">
+              <img src="/paper/img/regionaleconomies_citizen.webp" alt="地域に広がる哲学カフェ"
+                  width="332"
+                  height="333"
+              >
+            </div>
+    <div class="st-gnav__article__text">
+    <div class="st-gnav__article__info c-article-info">
+      <time class="c-article-date">2025.12.10</time>
+      <p class="c-article-subttl">No.81</p>
+    </div>
+    <p class="st-gnav__article__ttl c-article-ttl"><span>地域に広がる哲学カフェ</span></p>
+    <p class="st-gnav__article__author">宇野重規　鷲田清一　永井玲衣　堀越耀介　八木絵香　横井史恵（きゃさりん）</p>
+  </div></a></div>
+</div>
+        <div class="st-gnav__megamenu__item" id="research03">
+        <div class="st-gnav__megamenu__desc">
+          <p>科学技術の急速な進化は、複雑な政策課題の解決やサービスの利便性の向上など、社会を豊かにするカギになる。しかし、それは既存の枠組に疑問を投げかけ、新たなリスクも生む。技術革新がもたらす便益を安心して享受できる仕組みについて研究する。</p>
+          <p class="st-gnav__megamenu__desc-link"><a class="c-link" href="/paper/../theme/technology/">一覧を見る</a></p>
+        </div>
+          <div class="st-gnav__article"><a href="/paper/research-report/2026/162611.html">
+            <div class="st-gnav__article__media c-obj-fit">
+              <img src="/paper/img/technology_socialchange.webp" alt="第5回デジタル経済・社会に関する就業者実態調査（速報）"
+                  width="300"
+                  height="302"
+              >
+            </div>
+    <div class="st-gnav__article__text">
+    <div class="st-gnav__article__info c-article-info">
+      <time class="c-article-date">2026.11.26</time>
+      <p class="c-article-subttl"></p>
+    </div>
+    <p class="st-gnav__article__ttl c-article-ttl"><span>第5回デジタル経済・社会に関する就業者実態調査（速報）</span></p>
+    <p class="st-gnav__article__author">大久保敏弘　NIRA総研</p>
+  </div></a></div>
+</div>
+        <div class="st-gnav__megamenu__item" id="research04">
+        <div class="st-gnav__megamenu__desc">
+          <p>少子高齢化の水準や政府債務の規模において、日本は「課題先進国」だ。課題「解決」先進国へ転じ、持続可能な経済社会を実現すべく、課題解決の必要性やスピード感の認識を共有し、リスクを顕在化させないための政策運営を研究する。</p>
+          <p class="st-gnav__megamenu__desc-link"><a class="c-link" href="/paper/../theme/japanese-economy/">一覧を見る</a></p>
+        </div>
+          <div class="st-gnav__article"><a href="/paper/my-vision/2026/85.html">
+            <div class="st-gnav__article__media c-obj-fit">
+              <img src="/paper/img/technology_ai02.webp" alt="AIが変える市場の競争"
+                  width="300"
+                  height="302"
+              >
+            </div>
+    <div class="st-gnav__article__text">
+    <div class="st-gnav__article__info c-article-info">
+      <time class="c-article-date">2026.10.13</time>
+      <p class="c-article-subttl">No.85</p>
+    </div>
+    <p class="st-gnav__article__ttl c-article-ttl"><span>AIが変える市場の競争</span></p>
+    <p class="st-gnav__article__author">柳川範之　茶谷栄治　松島法明　渡辺安虎　板倉陽一郎　稲谷龍彦</p>
+  </div></a></div>
+</div>
+        <div class="st-gnav__megamenu__item" id="research05">
+        <div class="st-gnav__megamenu__desc">
+          <p>国際秩序が変化しつつあるなか、日本は、民主主義、自由主義の担い手として、アジア地域ひいては世界で、どのような役割を果たしていくべきか。各国地域との連携における、経済をはじめ様々な分野の政策課題と可能性について研究する。</p>
+          <p class="st-gnav__megamenu__desc-link"><a class="c-link" href="/paper/../theme/asia/">一覧を見る</a></p>
+        </div>
+          <div class="st-gnav__article"><a href="/paper/opinion-paper/2025/78.html">
+            <div class="st-gnav__article__media c-obj-fit">
+              <img src="/paper/asia_globalissues.jpg" alt="揺れ動くアジアの「民主主義」の行方"
+                  width="334"
+                  height="334"
+              >
+            </div>
+    <div class="st-gnav__article__text">
+    <div class="st-gnav__article__info c-article-info">
+      <time class="c-article-date">2025.02.13</time>
+      <p class="c-article-subttl">No.78</p>
+    </div>
+    <p class="st-gnav__article__ttl c-article-ttl"><span>揺れ動くアジアの「民主主義」の行方</span></p>
+    <p class="st-gnav__article__author">水島治郎</p>
+  </div></a></div>
+</div>
+        <div class="st-gnav__megamenu__item" id="research06">
+        <div class="st-gnav__megamenu__desc">
+          <p>未来の日本はこうあってほしい、世界はこう変わってほしいという願いが、未来を形成する営みを後押しします。NIRAは、昨年50周年を迎えたことを機に、今から25年後の2050年に、日本あるいは世界はどうなっていてほしいか、をテーマとするプロジェクトを立ち上げました。134名の識者からさまざまな未来像を寄せていただきました。未来をどう形作っていくべきか、ともに考える基盤として、ぜひお読みください。</p>
+          <p class="st-gnav__megamenu__desc-link"><a class="c-link" href="/paper/../theme/visions-for-2050/">一覧を見る</a></p>
+        </div>
+          <div class="st-gnav__article"><a href="/paper/research-report/2026/052606.html">
+            <div class="st-gnav__article__media c-obj-fit">
+              <img src="/paper/book_052606.webp" alt="2050年の夢―一人ひとりのビジョンが私たちの時代の扉を開く"
+                  width="1247"
+                  height="1247"
+              >
+            </div>
+    <div class="st-gnav__article__text">
+    <div class="st-gnav__article__info c-article-info">
+      <time class="c-article-date">2026.06.01</time>
+      <p class="c-article-subttl"></p>
+    </div>
+    <p class="st-gnav__article__ttl c-article-ttl"><span>2050年の夢―一人ひとりのビジョンが私たちの時代の扉を開く</span></p>
+    <p class="st-gnav__article__author">NIRA総研</p>
+  </div></a></div>
+</div>
+        <div class="st-gnav__megamenu__item" id="research07">
+        <div class="st-gnav__megamenu__desc">
+          <p>人工知能（AI）が急速に進展し、人類を取り巻く環境は大きく変容している。 国際社会では、大国が自国の利益を優先し、国際秩序を不安定化させている。少子高齢社会で課題が山積する日本は、その解決に向けた国民的な合意形成に至っていない。日本、そして世界はどこに向かうのか、多様な論点を提供する。</p>
+          <p class="st-gnav__megamenu__desc-link"><a class="c-link" href="/paper/../theme/issues-in-japan-and-the-world/">一覧を見る</a></p>
+        </div>
+          <div class="st-gnav__article"><a href="/paper/my-vision/2026/issues27.html">
+            <div class="st-gnav__article__media c-obj-fit">
+              <img src="/paper/img/kv_issues2027_thumbnail.webp" alt="日本と世界の課題2027【氏名順】"
+                  width="300"
+                  height="300"
+              >
+            </div>
+    <div class="st-gnav__article__text">
+    <div class="st-gnav__article__info c-article-info">
+      <time class="c-article-date">2026.12.08</time>
+      <p class="c-article-subttl"></p>
+    </div>
+    <p class="st-gnav__article__ttl c-article-ttl"><span>日本と世界の課題2027【氏名順】</span></p>
+    <p class="st-gnav__article__author">NIRA総研</p>
+  </div></a></div>
+</div>
+  </div>
+  </div>
+  
+
+        </li>
+        <li class="st-gnav__item -papers js-trigger"><a class="st-gnav__item__link" href="#"><span class="-en">PAPERS</span><small class="-jp">研究の成果</small></a>
+          <div class="st-gnav__megamenu">
+            <div class="st-gnav__megamenu__inner">
+              <p class="c-headline"><span class="-en">PAPERS</span><span class="-jp">研究の成果</span></p>
+              <ul class="st-gnav__megamenu__list">
+                <li class="is-active"><a href="/paper/opinion-paper/" data-id="opinionpaper"><i><img src="/images/icn_opinion_paper.svg" width="36" height="36" alt="オピニオンペーパー"></i>オピニオンペーパー</a></li>
+                <li><a href="/paper/research-report/" data-id="reports"><i><img src="/images/icn_reports.svg" width="36" height="36" alt="研究報告書"></i>研究報告書</a></li>
+                <li><a href="/paper/my-vision/" data-id="vision"><i><img src="/images/icn_vision.svg" width="36" height="36" alt="わたしの構想"></i>わたしの構想</a></li>
+                <li><a href="/paper/article/" data-id="paper"><i><img src="/images/icn_paper.svg" width="36" height="36" alt="論文"></i>論文</a></li>
+                <li><a href="/paper/research-policy-note/" data-id="note"><i><img src="/images/icn_note.svg" width="36" height="36" alt="政策研究ノート"></i>政策研究ノート</a></li>
+                <li><a href="/paper/data/" data-id="data"><i><img src="/images/icn_data.svg" width="36" height="36" alt="データ"></i>データ</a></li>
+                <li><a href="/paper/policy-co-creation/" data-id="others"><i><img src="/images/icn_others.svg" width="36" height="36" alt="政策共創の場"></i>政策共創の場</a></li>
+              </ul>
+              <div class="st-gnav__megamenu__conts">
+  <div class="st-gnav__megamenu__item" id="opinionpaper">
+    <div class="st-gnav__megamenu__desc">
+      <p>日本が抱える重要課題について、変化の激しい今だからこそ求められる未来志向の政策提案を、研究プロジェクトを率いる研究者が発信します。</p>
+      <p class="st-gnav__megamenu__desc-link"><a class="c-link" href="/paper/opinion-paper/">一覧を見る</a></p>
+    </div>
+      <div class="st-gnav__article"><a href="/paper/opinion-paper/2026/89.html">
+        <div class="st-gnav__article__media c-obj-fit">
+          <img src="/paper/JPeconomy_welfare_system.webp" alt="低所得の勤労層への支援の検討"
+              width="350"
+              height="350"
+          >
+        </div>
+        <div class="st-gnav__article__text">
+          <div class="st-gnav__article__info c-article-info">
+            <time class="c-article-date">2026.03.17</time>
+            <p class="c-article-subttl">NIRAオピニオンペーパーNo.89</p>
+          </div>
+          <p class="st-gnav__article__ttl c-article-ttl"><span>低所得の勤労層への支援の検討</span></p>
+          <p class="st-gnav__article__author">翁百合</p>
+        </div></a></div>
+  </div>
+  <div class="st-gnav__megamenu__item" id="reports">
+    <div class="st-gnav__megamenu__desc">
+      <p>NIRA総研は複数の有識者からなる研究会を設置し､多角的な視点から検討を行っています。それらの研究成果を提供します。</p>
+      <p class="st-gnav__megamenu__desc-link"><a class="c-link" href="/paper/research-report/">一覧を見る</a></p>
+    </div>
+      <div class="st-gnav__article"><a href="/paper/research-report/2026/162611.html">
+        <div class="st-gnav__article__media c-obj-fit">
+          <img src="/paper/img/technology_socialchange.webp" alt=""
+              width="300"
+              height="302"
+          >
+        </div>
+        <div class="st-gnav__article__text">
+          <div class="st-gnav__article__info c-article-info">
+            <time class="c-article-date">2026.11.26</time>
+            <p class="c-article-subttl">研究報告書</p>
+          </div>
+          <p class="st-gnav__article__ttl c-article-ttl"><span>第5回デジタル経済・社会に関する就業者実態調査（速報）</span></p>
+          <p class="st-gnav__article__author">大久保敏弘　NIRA総研</p>
+        </div></a></div>
+  </div>
+  <div class="st-gnav__megamenu__item" id="vision">
+    <div class="st-gnav__megamenu__desc">
+      <p>複数の有識者へのインタビューを通じ､日本が直面する課題について､多様な論点を簡潔に提示します。各識者の推薦図書も紹介します。</p>
+      <p class="st-gnav__megamenu__desc-link"><a class="c-link" href="/paper/my-vision/">一覧を見る</a></p>
+    </div>
+      <div class="st-gnav__article"><a href="/paper/my-vision/2026/issues27.html">
+        <div class="st-gnav__article__media c-obj-fit">
+          <img src="/paper/img/kv_issues2027_thumbnail.webp" alt=""
+              width="300"
+              height="300"
+          >
+        </div>
+        <div class="st-gnav__article__text">
+          <div class="st-gnav__article__info c-article-info">
+            <time class="c-article-date">2026.12.08</time>
+            <p class="c-article-subttl">わたしの構想</p>
+          </div>
+          <p class="st-gnav__article__ttl c-article-ttl"><span>日本と世界の課題2027【氏名順】</span></p>
+          <p class="st-gnav__article__author">NIRA総研</p>
+        </div></a></div>
+  </div>
+  <div class="st-gnav__megamenu__item" id="paper">
+    <div class="st-gnav__megamenu__desc">
+      <p>日本が直面する課題について､多角的に調査・分析を行い､今後の議論に役立つ知見を提供します。</p>
+      <p class="st-gnav__megamenu__desc-link"><a class="c-link" href="/paper/article/">一覧を見る</a></p>
+    </div>
+      <div class="st-gnav__article"><a href="/paper/article/2024/wp10.html">
+        <div class="st-gnav__article__media c-obj-fit">
+          <img src="/paper/img/democracy_political_system.jpg" alt=""
+              width="333"
+              height="334"
+          >
+        </div>
+        <div class="st-gnav__article__text">
+          <div class="st-gnav__article__info c-article-info">
+            <time class="c-article-date">2024.05.30</time>
+            <p class="c-article-subttl">論文ワーキングペーパーNo.10</p>
+          </div>
+          <p class="st-gnav__article__ttl c-article-ttl"><span>ポピュリスト態度に関する基礎的分析</span></p>
+          <p class="st-gnav__article__author">谷口将紀</p>
+        </div></a></div>
+  </div>
+  <div class="st-gnav__megamenu__item" id="note">
+    <div class="st-gnav__megamenu__desc">
+      <p>現在の政策課題について理解を深め、議論を行う上で有用な最新の研究成果を、専門分野の研究者が発信します。</p>
+      <p class="st-gnav__megamenu__desc-link"><a class="c-link" href="/paper/research-policy-note/">一覧を見る</a></p>
+    </div>
+      <div class="st-gnav__article"><a href="/paper/research-policy-note/2024/5.html">
+        <div class="st-gnav__article__media c-obj-fit">
+          <img src="/paper/img/democracy_political_system.jpg" alt=""
+              width="333"
+              height="334"
+          >
+        </div>
+        <div class="st-gnav__article__text">
+          <div class="st-gnav__article__info c-article-info">
+            <time class="c-article-date">2024.06.18</time>
+            <p class="c-article-subttl">政策研究ノートvol.5</p>
+          </div>
+          <p class="st-gnav__article__ttl c-article-ttl"><span>あれから75年―宇田川潤四郎の家庭裁判所への想い―</span></p>
+          <p class="st-gnav__article__author">宇田川淑恵</p>
+        </div></a></div>
+  </div>
+  <div class="st-gnav__megamenu__item" id="data">
+    <div class="st-gnav__megamenu__desc">
+      <p>研究活動を通じて得られた注目すべき、有用なデータを提示します。</p>
+      <p class="st-gnav__megamenu__desc-link"><a class="c-link" href="/paper/data/">一覧を見る</a></p>
+    </div>
+      <div class="st-gnav__article"><a href="/paper/data/nira-1.html">
+        <div class="st-gnav__article__media c-obj-fit">
+          <img src="/paper/img/Data%20_thumbsnail.jpg" alt=""
+              width="2729"
+              height="2725"
+          >
+        </div>
+        <div class="st-gnav__article__text">
+          <div class="st-gnav__article__info c-article-info">
+            <time class="c-article-date">2026.03.05</time>
+            <p class="c-article-subttl">データ</p>
+          </div>
+          <p class="st-gnav__article__ttl c-article-ttl"><span>NIRA総研の個票データのダウンロード</span></p>
+          <p class="st-gnav__article__author">NIRA総研</p>
+        </div></a></div>
+  </div>
+  <div class="st-gnav__megamenu__item" id="others">
+    <div class="st-gnav__megamenu__desc">
+      <p>共通の知見をもとにした政策共創の場を形成することを目指し、⼈々の関⼼の⾼い政策について取り上げ、専⾨家が解説します。</p>
+      <p class="st-gnav__megamenu__desc-link"><a class="c-link" href="/paper/policy-co-creation/">一覧を見る</a></p>
+    </div>
+      <div class="st-gnav__article"><a href="/paper/policy-co-creation/2026/07.html">
+        <div class="st-gnav__article__media c-obj-fit">
+          <img src="/paper/img/JPeconomy_social_security02.webp" alt="外国人労働者とどう向き合うか"
+              width="300"
+              height="300"
+          >
+        </div>
+        <div class="st-gnav__article__text">
+          <div class="st-gnav__article__info c-article-info">
+            <time class="c-article-date">2026.06.04</time>
+            <p class="c-article-subttl">政策共創の場No.7</p>
+          </div>
+          <p class="st-gnav__article__ttl c-article-ttl"><span>外国人労働者とどう向き合うか</span></p>
+          <p class="st-gnav__article__author">鈴木日菜子　前田裕之</p>
+        </div></a></div>
+  </div>
+</div>
+
+
+            </div>
+          </div>
+        </li>
+        <li class="st-gnav__item -fellows js-trigger"><a class="st-gnav__item__link sp-link" href="/researchfellow/"><span class="-en">RESEARCH FELLOWS</span><small class="-jp">研究者紹介</small></a>
+          <div class="st-gnav__megamenu">
+            <div class="st-gnav__megamenu__inner -l-small">
+              <p class="c-headline"><span class="-en">RESEARCH<br />FELLOWS</span><span class="-jp">研究者紹介</span></p>
+              <ul class="st-gnav__megamenu__list02 -flex">
+                <li><a href="/researchfellow/#sec01">研究者一覧</a></li>
+                <li><a href="/researchfellow/#sec02">研究者</a></li>
+                <li><a href="/researchfellow/#sec03">研究コーディネーター・研究員</a></li>
+              </ul>
+            </div>
+          </div>
+        </li>
+        <li class="st-gnav__item -news js-trigger"><a class="st-gnav__item__link sp-link" href="/news/"><span class="-en">NEWS</span><span class="-jp">ニュース</span></a>
+          <div class="st-gnav__megamenu">
+            <div class="st-gnav__megamenu__inner -l-small">
+              <p class="c-headline"><span class="-en">NEWS</span><span class="-jp">ニュース</span></p>
+              <ul class="st-gnav__megamenu__list02 -flex">
+                <li><a href="/news/">お知らせ</a></li>
+                <li><a href="/media/">メディア掲載</a></li>
+              </ul>
+            </div>
+          </div>
+        </li>
+        <li class="st-gnav__item -about js-trigger"><a class="st-gnav__item__link" href="/about/"><span class="-en">ABOUT</span><span class="-jp">NIRA総研について</span></a>
+          <div class="st-gnav__megamenu">
+            <div class="st-gnav__megamenu__inner -l-small">
+              <p class="c-headline"><span class="-en">ABOUT</span><span class="-jp">NIRA総研について</span></p>
+              <ul class="st-gnav__megamenu__list02">
+                <li><a href="/about/message/">ご挨拶</a></li>
+                <li><a href="/about/overview/">財団概要</a>
+                  <ul class="st-gnav__megamenu__sub-list">
+                    <li><a href="/about/overview/#sec01">基本情報</a></li>
+                    <li><a href="/about/overview/#sec02">組織</a></li>
+                    <li><a href="/about/overview/#sec03">沿革</a></li>
+                    <li><a href="/about/overview/#sec04">採用情報</a></li>
+                  </ul>
+                </li>
+              </ul>
+              <ul class="st-gnav__megamenu__list02">
+                <li><a href="/about/staff/">研究スタッフ</a></li>
+                <li><a href="/about/what-we-do/">事業活動</a></li>
+                <li><a href="/about/project/">研究プロジェクト</a></li>
+              </ul>
+              <ul class="st-gnav__megamenu__list02">
+                <li><a href="/about/information/">情報公開</a>
+                  <ul class="st-gnav__megamenu__sub-list">
+                    <li><a href="/about/information/#sec01">財務資料等</a></li>
+                    <li><a href="/about/information/#sec03">研究評価委員会議事概要</a></li>
+                    <li><a href="/about/information/#sec04">規程等</a></li>
+                    <li><a href="/about/information/fuseiboshi/">研究不正防止</a></li>
+                  </ul>
+                </li>
+                <li><a href="/about/overview/#sec05">アクセス</a></li>
+              </ul>
+            </div>
+          </div>
+        </li>
+        <li class="st-gnav__item for-sp -media"><a class="st-gnav__item__link" href="/media/"><span class="-jp">メディア掲載</span></a></li>
+        <li class="st-gnav__item for-sp -other js-trigger"><a class="st-gnav__item__link" href="#"><span class="-jp">その他</span></a>
+          <div class="st-gnav__megamenu">
+            <div class="st-gnav__megamenu__inner -l-small">
+              <ul class="st-gnav__megamenu__list02">
+                <li><a href="https://research.nira.or.jp/navi/" target="_blank" rel="noopener noreferrer">NIRAナビ <font size="-1">研究を読み解く</font></a></li>
+                <li><a href="/sitepolicy/">サイトポリシー</a></li>
+                <li><a href="/privacypolicy/">個人情報保護方針</a></li>
+                <li><a href="/news-letter/subscribe/">メールマガジン</a></li>
+                <li><a href="/network/">政策研究のネットワーク</a></li>
+                <li><a href="https://www.spacenira.com" target="_blank" rel="noopener noreferrer">SPACE NIRA</a></li>
+                <li><a href="http://www.think-t.gr.jp" target="_blank" rel="noopener noreferrer">地方シンクタンク協議会</a></li>
+                <li>　　過去の公表物</li>
+                <li><a href="/omnibus/archive/review/" target="_blank" rel="noopener noreferrer">　　政策レビュー</a></li>
+                <li><a href="/omnibus/archive/interview/" target="_blank" rel="noopener noreferrer">　　対談シリーズ</a></li>
+              </ul>
+            </div>
+          </div>
+        </li>
+        <li class="st-gnav__item -search"> <a class="js-search" href=""><i class="c-ico-search"></i></a></li>
+      </ul>
+      <div class="st-snav">
+        <ul class="st-snav__list">
+          <li class="st-snav__item -contact">
+            <script>
+              function converter(M) {
+                var str = "", str_as = "";
+                for (var i = 0; i < M.length; i++) {
+                  str_as = M.charCodeAt(i);
+                  str += String.fromCharCode(str_as + 1);
+                }
+                return str;
+              }
+              function mail_to(k_1, k_2) {
+                eval(String.fromCharCode(108, 111, 99, 97, 116, 105, 111, 110, 46, 104, 114, 101, 102, 32,
+                    61, 32, 39, 109, 97, 105, 108, 116, 111, 58)
+                  + escape(k_1) +
+                  converter(String.fromCharCode(104, 109, 101, 110, 63, 109, 104, 113, 96, 45, 110, 113, 45, 105, 111,
+                    62, 114, 116, 97, 105, 100, 98, 115, 60))
+                  + escape(k_2) + "'");
+              }
+              document.write('<a href=JavaScript:mail_to("","")>お問い合わせ<\/a>');
+            </script>
+            <noscript>お問い合わせ</noscript>
+          </li>
+          <li class="st-snav__item -sitemap"><a class="js-scroll" href="#sitemap">サイトマップ</a></li>
+          <li class="st-snav__item -mailmagazine"><a href="/news-letter/subscribe/"><span>メールマガジン登録</span></a></li>
+          <li class="st-snav__item -lang"><a href="https://english.nira.or.jp/" target="_blank" rel="noopener noreferrer">EN</a></li>
+        </ul>
+        <ul class="st-snav__sns">
+          <li><a href="https://www.facebook.com/nira.japan" target="_blank" rel="noopener noreferrer">
+            <svg class="-fb" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 9.78 18.84">
+              <path d="M6.35,18.84V10.25H9.23L9.67,6.9H6.35V4.76c0-1,.27-1.63,1.66-1.63H9.78v-3A24.76,24.76,0,0,0,7.2,0,4,4,0,0,0,2.89,4.42V6.89H0v3.35H2.89v8.59Z"></path>
+            </svg></a></li>
+          <li><a href="https://www.youtube.com/channel/UCc0YeA8wW396gQXTTC7buBg/videos" target="_blank" rel="noopener noreferrer">
+            <svg class="-yt" xmlns="http://www.w3.org/2000/svg" viewBox="14.933 64 546.134 384">
+              <!--! Font Awesome Free 6.7.2 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2024 Fonticons, Inc. -->
+              <path d="M549.655 124.083c-6.281-23.65-24.787-42.276-48.284-48.597C458.781 64 288 64 288 64S117.22 64 74.629 75.486c-23.497 6.322-42.003 24.947-48.284 48.597-11.412 42.867-11.412 132.305-11.412 132.305s0 89.438 11.412 132.305c6.281 23.65 24.787 41.5 48.284 47.821C117.22 448 288 448 288 448s170.78 0 213.371-11.486c23.497-6.321 42.003-24.171 48.284-47.821 11.412-42.867 11.412-132.305 11.412-132.305s0-89.438-11.412-132.305zm-317.51 213.508V175.185l142.739 81.205-142.739 81.201z"></path>
+            </svg></a></li>
+          <li><a href="https://x.com/nira_japan/" target="_blank" rel="noopener noreferrer">
+            <svg class="-tw" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 56.25 45.78">
+              <path d="M32.03,20.36L47.68,2.16h-3.71l-13.59,15.8L19.52,2.16H7l16.42,23.89L7,45.13h3.71l14.35-16.69,11.46,16.69h12.52l-17.03-24.78h0ZM26.94,26.26l-1.66-2.38L12.05,4.95h5.7l10.68,15.28,1.66,2.38,13.88,19.86h-5.7l-11.33-16.2h0Z"></path>
+            </svg></a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+</header>
+
+    <div id="fb-root"></div>
+    <script async defer crossorigin="anonymous" src="https://connect.facebook.net/ja_JP/sdk.js#xfbml=1&amp;version=v10.0&amp;appId=2764742113808856&amp;autoLogAppEvents=1" nonce="gGPbabKc"></script>
+    <main class="st-main article-detail">
+      <nav class="article-detail__head">
+        <div class="c-breadcrumbs">
+          <ul>
+            <li><a href="/">TOP</a></li>
+            <li><a href="/paper/research-report/">研究の成果</a></li>
+            <li>第5回デジタル経済・社会に関する就業者実態調査（速報）</li>
+          </ul>
+        </div>
+        <div class="c-page-header c-obj-fit"><img class="js-img-switch" src="/images/papers/bg_header_pc.jpg" alt="">
+          <p class="c-headline"><span class="-en">PAPERS</span><span class="-jp">研究の成果</span></p>
+        </div>
+        <div class="papers-head">
+          <div class="c-column">
+            <div class="papers-tab">
+              <ul class="papers-tab__list">
+                <li class="-all"><a href="/paper/all/">ALL</a></li>
+                <li class="-opinion"><a href="/paper/opinion-paper/">NIRA<br>オピニオン</a></li>
+                <li class="-reports is-current"><a href="/paper/research-report/">研究報告書</a></li>
+                <li class="-vision"><a href="/paper/my-vision/">わたしの<br>構想</a></li>
+                <li class="-paper"><a href="/paper/article/">論文</a></li>
+                <li class="-note"><a href="/paper/research-policy-note/">政策研究<br>ノート</a></li>
+                <li class="-data"><a href="/paper/data/">データ</a></li>
+                <li class="-others"><a href="/paper/policy-co-creation/">政策共創の場</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="article-font-size">
+          <div class="c-column">
+            <p>文字サイズ</p>
+            <ul>
+              <li class="js-fontsize-small">小</li>
+              <li class="js-fontsize-mid is-active">中</li>
+              <li class="js-fontsize-large">大</li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+      <article class="article-b -reports" id="article">
+      <div class="article-head">
+        <div class="c-column">
+          <p class="article-head__categ"><i class="article-head__categ-ico"></i><span class="article-head__categ-ttl">研究報告書</span>
+            <time class="article-head__categ-date">2026.11.26</time>
+          </p>
+          <div class="article-head__sp-col">
+            <div class="article-head__image">
+              <img src="/paper/img/technology_socialchange.webp"
+                   alt="technology_socialchange.webp"
+                width="300"
+                height="302"
+              >
+            </div>
+            <div class="article-head__right">
+              <h1 class="a-headline">第5回デジタル経済・社会に関する就業者実態調査（速報）</h1>
+              <div class="article-head__info">
+                <p class="article-head__read">この記事は<span id="read-time"></span>分で読めます</p>
+                <div class="article-print" onclick="location.href='/paper/print/research-report/2026/162611.html'"><img src="/images/icn_print.svg" alt="印刷する"></div>
+              <ul class="article-share">
+                <li>
+                  <div class="fb-share-button" data-href="https://www.nira.or.jp/paper/research-report/2026/162611.html" data-layout="button" data-size="small"><a class="fb-xfbml-parse-ignore" target="_blank" href="https://www.facebook.com/sharer/sharer.php?u=https://www.nira.or.jp/paper/research-report/2026/162611.html">シェア</a></div>
+            </li>
+            <li><a class="twitter-share-button" href="https://x.com/share?ref_src=https://www.nira.or.jp/paper/research-report/2026/162611.html" data-show-count="false">Tweet</a>
+              <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
+            </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+  </div>
+  </div>
+  <div class="article-body">
+    <div class="article-body__top">
+      <div class="a-column article-body__wrap">
+                <div class="article-side article-side--fellows">
+                <dl>
+                  <dt>大久保敏弘</dt>
+                  <dd>慶應義塾大学経済学部教授／NIRA総合研究開発機構上席研究員</dd>
+                </dl>
+                <dl>
+                  <dt>NIRA総合研究開発機構</dt>
+                  <dd></dd>
+                </dl>
+      </div>
+      <div class="article-main">
+            <p class="a-txt"><strong>概要</strong><br /><br />　慶應義塾大学経済学部大久保敏弘研究室および（公財）<span>NIRA</span>総合研究開発機構は、「第5回デジタル経済・社会に関する就業者実態調査<a href="#note01">（注1）</a>」を実施した。本調査は、ポストコロナ期におけるデジタル技術の社会実装の進展状況、ならびにデジタル技術が就業者の働き方、生活、意識にもたらす変化を把握することを目的としている。調査は<span>2026</span>年<span>8</span>月<span>29</span>日（土）から同年<span>10</span>月<span>5</span>日（月）にかけて実施した。回収数は<span>11,846</span>件であり、うち<span>7,582</span>件は過去の調査参加者からの回答であった。<br />　速報結果は以下のとおりである。なお、本速報のグラフ中の数値は小数第<span>1</span>位を四捨五入しているため、構成比の合計が<span>100％</span>にならない場合や、本文中の数値と一致しない場合がある。</p>
+                <ul class="a-link-list">
+              <li class="c-link-ico -pdf -bl"><a href="/paper/8f732c90eee5dc9a3b48239eefaa33c35119e648.pdf" target="_blank"><span>速報を読む（2026年11月26日公表）
+                    (2.1MB)
+                </span></a></li>
+                </ul>
+      </div>
+    </div>
+  </div>
+  <div class="a-column article-body__wrap">
+    <div class="article-side article-side--nav">
+      <div class="article-side--fix-nav">
+        <h2 class="article-side__ttl">INDEX</h2>
+        <ul class="article-side__index">
+              <!-- </dl>
+            </li> -->
+              </dl>
+              </li>
+              <li>
+                <dl>
+                  <dt><a class="js-scroll" href="#sec01">Ⅰ調査結果</a></dt>
+              </dl>
+              </li>
+              <li>
+                <dl>
+                  <dt><a class="js-scroll" href="#sec02">1．テレワーク利用率の推移</a></dt>
+                    <dd>
+                      <ul class="article-side__sub-index">
+                  <li><a class="js-scroll" href="#sec03">1.1．居住地域別にみたテレワーク利用率の推移</a></li>
+                  <li><a class="js-scroll" href="#sec04">1.2．産業別にみたテレワーク利用率の推移</a></li>
+                  <li><a class="js-scroll" href="#sec05">1.3．職業別にみたテレワーク利用率の推移 </a></li>
+                  <li><a class="js-scroll" href="#sec06">1.4．悪天候・災害、交通障害、家庭の事情などによるテレワーク利用率</a></li>
+        </ul>
+        </dd>
+              <!-- </dl>
+            </li> -->
+              </dl>
+              </li>
+              <li>
+                <dl>
+                  <dt><a class="js-scroll" href="#sec07">2．通常の職場での勤務とテレワーク勤務の頻度の推移</a></dt>
+              </dl>
+              </li>
+              <li>
+                <dl>
+                  <dt><a class="js-scroll" href="#sec08">3．ICTツールの活用状況</a></dt>
+              </dl>
+              </li>
+              <li>
+                <dl>
+                  <dt><a class="js-scroll" href="#sec09">4．生成AIの活用状況</a></dt>
+                    <dd>
+                      <ul class="article-side__sub-index">
+                  <li><a class="js-scroll" href="#sec010">4.1．利用状況・利用目的・仕事効率</a></li>
+                  <li><a class="js-scroll" href="#sec011">4.2．学歴・職業・仕事上の要求別にみた生成AIの利用と仕事効率の変化</a></li>
+        </ul>
+        </dd>
+              <!-- </dl>
+            </li> -->
+              </dl>
+              </li>
+              <li>
+                <dl>
+                  <dt><a class="js-scroll" href="#sec012">5．AI・ロボットと外国人労働者に対する認識と受容</a></dt>
+                    <dd>
+                      <ul class="article-side__sub-index">
+                  <li><a class="js-scroll" href="#sec013">5.1．AIの影響を受ける可能性が高い職業に就く人数に関する認識</a></li>
+                  <li><a class="js-scroll" href="#sec014">5.2．外国人労働者の人数に関する認識</a></li>
+                  <li><a class="js-scroll" href="#sec015">5.3．人手不足を想定した仕事別の受容</a></li>
+        </ul>
+        </dd>
+              <!-- </dl>
+            </li> -->
+              </dl>
+              </li>
+              <li>
+                <dl>
+                  <dt><a class="js-scroll" href="#sec016">6．海外取引・国際事業に関わる業務の担当状況</a></dt>
+              </dl>
+              </li>
+              <li>
+                <dl>
+                  <dt><a class="js-scroll" href="#sec017">7．外国人との共生に関する意識と接触状況</a></dt>
+                    <dd>
+                      <ul class="article-side__sub-index">
+                  <li><a class="js-scroll" href="#sec018">7.1．外国人との共生と人口減少への対応に関する意識</a></li>
+                  <li><a class="js-scroll" href="#sec019">7.2．外国人との接触状況</a></li>
+        </ul>
+        </dd>
+              <!-- </dl>
+            </li> -->
+              </dl>
+              </li>
+              <li>
+                <dl>
+                  <dt><a class="js-scroll" href="#sec020">8．物価見通しと経済的負担の認識</a></dt>
+                    <dd>
+                      <ul class="article-side__sub-index">
+                  <li><a class="js-scroll" href="#sec021">8.1．今後の物価見通し</a></li>
+                  <li><a class="js-scroll" href="#sec022">8.2．物価高による生活負担の認識と対策への評価</a></li>
+                  <li><a class="js-scroll" href="#sec023">8.3．経済的に困窮することへの不安</a></li>
+        </ul>
+        </dd>
+              <!-- </dl>
+            </li> -->
+              </dl>
+              </li>
+              <li>
+                <dl>
+                  <dt><a class="js-scroll" href="#sec024">9．資産形成と老後保障</a></dt>
+                    <dd>
+                      <ul class="article-side__sub-index">
+                  <li><a class="js-scroll" href="#sec025">9.1．資産の保有と資産形成制度の利用</a></li>
+                  <li><a class="js-scroll" href="#sec026">9.2．老後の基本的な生活費に対する公的年金の十分性</a></li>
+        </ul>
+        </dd>
+              <!-- </dl>
+            </li> -->
+              </dl>
+              </li>
+              <li>
+                <dl>
+                  <dt><a class="js-scroll" href="#sec027">10．政策への賛否</a></dt>
+              </dl>
+              </li>
+              <li>
+                <dl>
+                  <dt><a class="js-scroll" href="#sec028">Ⅱ調査概要</a></dt>
+                    <dd>
+                      <ul class="article-side__sub-index">
+                  <li><a class="js-scroll" href="#sec029">1．調査の趣旨・目的</a></li>
+                  <li><a class="js-scroll" href="#sec030">2．調査名</a></li>
+                  <li><a class="js-scroll" href="#sec031">3．主な調査項目</a></li>
+                  <li><a class="js-scroll" href="#sec032">4．調査期間</a></li>
+                  <li><a class="js-scroll" href="#sec033">5．調査方法</a></li>
+                  <li><a class="js-scroll" href="#sec034">6．回収数</a></li>
+                  <li><a class="js-scroll" href="#sec035">7．回答者の属性</a></li>
+                  <li><a class="js-scroll" href="#sec036">8．集計方法</a></li>
+                  <li><a class="js-scroll" href="#sec037">9．研究体制</a></li>
+                  <li><a class="js-scroll" href="#sec038">10．外部資金</a></li>
+                </ul>
+      </div>
+    </div>
+    <div class="article-main">
+      <section>
+              <p class="a-txt"><p><strong>ポイント<br /></strong><br />● テレワーク利用率は全国で12<span>％</span>、東京圏で20<span>％</span>。週1日以下の利用は緩やかに増加<br /><br />　2026年8月第4週のテレワーク利用率は、全国で12<span>％</span>と前回並みだった。東京圏では前回の18<span>％</span>から20<span>％</span>に上昇した。ただし、テレワーク利用者のうち、利用頻度が週1日以下の人の割合は、2024年5月の31<span>％</span>から緩やかに上昇し、今回は36<span>％</span>となった。<br /> <br />● 仕事で生成AIを月1回以上利用する人は36<span>％</span>、その半数が仕事の効率が10<span>％</span>以上向上したと回答<br /><br />　有業者のうち、仕事で生成AIを月1回以上利用する人の割合は、前回の27<span>％</span>から36<span>％</span>に上昇した。月1回以上利用する人のうち75<span>％</span>が、仕事の効率が向上したと回答し、特に、仕事の効率が10％以上向上したと回答した人の割合は50<span>％</span>で、前回から5ポイント上昇した。<br /> <br />● 生成AIの利用率は、学歴・職業・仕事上の要求によって異なる<br /><br />　生成AIを月1回以上利用する人の割合は、<span>学歴別にみると、</span>高校以下で23<span>％</span>、大学学部で45<span>％</span>、大学院修士課程等で63<span>％</span>だった。職業別では、管理的職業従事者で59<span>％</span>、専門的・技術的職業従事者で48<span>％</span>だった。高い集中力・思考力やかなりの作業速度を「いつも」求められる人では、それぞれ47<span>％</span>、48<span>％</span>と、「まったくない」と答えた人の約2倍だった。<br /> <br />● AIの影響を受ける職業や外国人労働者の人数に関する認識にはばらつき<br /><br />　日本で働く人100人のうち、AIの影響を受ける可能性が高い職業に就いている人が何人いると思うかを尋ねたところ、回答の中央値は30人となり、また、50人を超えると答えた人は全体の20<span>％</span>となった。また、外国人労働者が何人いると思うか尋ねたところ、10人を超えると回答した人の割合は約半数に上った。事業主の届出に基づく参考値が100人当たり4人であることを踏まえると、外国人労働者の割合を実際より高く認識している人が多いことが示唆される。<br /> <br />● 外国人労働者やAI・ロボットが仕事を担うことへの意識は、仕事内容によって異なる<br /><br />　外国人労働者やAI・ロボットが仕事を担うことを受け入れられると答えた人の割合は、外国語の指導・通訳では、外国人労働者が57<span>％</span>、AI・ロボットが56<span>％</span>と、いずれも最も高かった。医療ではそれぞれ33<span>％</span>、29<span>％</span>と最も低かった。多くの仕事では差は数ポイントにとどまったが、建設・住宅リフォーム・内装工事では外国人労働者が43<span>％</span>、AI・ロボットが34<span>％</span>と、9ポイントの差があった。<br /> <br />● 外国人との共生に困難が伴うと考える人は43<span>％</span><br /><br />　文化や慣習の違いから外国人との共生に困難が伴うと考える人は43<span>％</span>だった。人口減少への対応では、デジタル化を加速して生産性を高めることが対策になると考える人は26％で、外国人労働者を増やすことが対策になると考える人の19<span>％</span>を上回った。<br /> <br />● 物価高で生活が苦しくなった人は半数、経済的困窮への不安もやや上昇<br /><br />　最近の物価高騰で生活が苦しくなったと答えた人は50<span>％</span>だった。経済的に困窮することへの不安を過去30日間に「ときどき」以上感じた人は、2024年12月の29<span>％</span>から、2026年2月に30<span>％</span>、8月に32<span>％</span>とやや上昇した。食料品の消費税を2年間引き下げることが物価高対策に有効だと考える人は25<span>％</span>、有効だと考えない人は23％で、「どちらでもない」が44<span>％</span>と最も多かった。<br /> <br />● 公的年金が不十分と考える人は55<span>％</span><br /><br />　本人が受け取る公的年金で老後の基本的な生活費をまかなうには不十分と答えた人は55<span>％</span>で、50～64歳と65歳以上ではいずれも63<span>％</span>だった。<br /> <br />● 資源・エネルギー・食料の確保や備蓄強化への賛成は47<span>％</span>、移民受け入れ促進への反対は34<span>％</span><br /><br />　政府による資源・エネルギー・食料の確保や国家備蓄の強化への賛成は47％だった。移民の受け入れ促進への賛成は、2024年12月の15<span>％</span>から今回の18<span>％</span>への微増であったが、一方で、反対は同期間に27<span>％</span>から34<span>％</span>となった。<br /><br /><strong>図表<br /><br /></strong><a href="#date01">図1　全国および東京圏のテレワーク利用率の推移</a><br /><a href="#date01-1">図1-1　居住地域別にみたテレワーク利用率の推移</a><br /><a href="#date01-2">図1-2　産業別にみたテレワーク利用率の推移</a><br /><a href="#date01-3">図1-3　職業別にみたテレワーク利用率の推移</a><br /><a href="#date01-4">図1-4　悪天候・災害、交通障害、家庭の事情などによるテレワーク利用率</a><br /><a href="#date02-1">図2-1　通常の職場で勤務している人の出社頻度の推移</a><br /><a href="#date02-2">図2-2　テレワーク利用者のテレワーク利用頻度の推移</a><br /><a href="#date03-1">図3-1　ICTツールの活用状況の推移（テレワーク利用の有無別）</a><br /><a href="#date03-2">図3-2　目的別にみたICTツールの活用状況の推移（テレワーク利用者）</a><br /><a href="#date04-1">図4-1　生成AIの利用頻度</a><br /><a href="#date04-2">図4-2　生成AIを定期的に仕事で利用している人の用途</a><br /><a href="#date04-3">図4-3　生成AI定期利用者の仕事効率の変化（自己評価）</a><br /><a href="#date04-4">表4-4　学歴・職業・仕事上の要求別にみた生成AIの利用率と仕事効率の平均変化</a><br /><a href="#date05-1">図5-1　AIの影響を受ける可能性が高い職業に就く人数に関する認識（日本で働く人100人中）</a><br /><a href="#date05-2">図5-2　外国人労働者の人数に関する認識（日本で働く人100人中）</a><br /><a href="#date05-3-1">図5-3-1　AI・ロボットが各仕事を担うことをどの程度受け入れられるか</a><br /><a href="#date05-3-2">図5-3-2　外国人労働者が各仕事を担うことをどの程度受け入れられるか</a><br /><a href="#date06">図6　有業者における海外取引・国際事業に関わる業務の担当割合</a><br /><a href="#date07-1">図7-1　外国人との共生と人口減少への対応に関する意識</a><br /><a href="#date07-2">図7-2　外国人との接触状況（場所・場面別）</a><br /><a href="#date08-1">図8-1　物価変化の見通し（今後1年間と今後5年間の年平均）</a><br /><a href="#date08-2">図8-2　物価高による生活負担と食料品の消費税引き下げへの評価</a><br /><a href="#date08-3">図8-3　経済的困窮への不安を感じた頻度の推移（過去30日間）</a><br /><a href="#date09-1">図9-1　個人の資産保有と資産形成制度の利用状況（2024年5月・2026年8月）</a><br /><a href="#date09-2">図9-2　老後の基本的な生活費に対する公的年金の十分性（全体・年齢層別）</a><br /><a href="#date10">図10　政策への賛否</a></p></p>
+            <h2 class="a-ttl" id="sec01">Ⅰ調査結果</h2>
+            <h2 class="a-ttl" id="sec02">1．テレワーク利用率の推移</h2>
+              <p class="a-txt"><p><strong><u>Q2．</u></strong><strong><u>あなたは以下の時期に通常業務でテレワークを利用していましたか。（それぞれひとつずつ）<span><br /><br /></span></u>（1）2026年8月4週目（8月23日～29日）<br /><br /></strong>　全国のテレワーク利用率の推移<a href="#note02">（注2）</a>をみると、最初の緊急事態宣言下の<span>2020</span>年<span>4</span>～<span>5</span>月に<span>25</span>％まで大幅に上昇した後、宣言解除後の同年<span>6</span>月には<span>17</span>％へと急速に低下した。その後、<span>2021</span>年から<span>2022</span>年にかけては<span>15</span>～<span>17</span>％程度で推移したが、<span>2023</span>年<span>2</span>～<span>3</span>月には<span>13</span>％まで低下した。以降はおおむね<span>13</span>％前後で推移し、<span>2026</span>年<span>8</span>月<span>4</span>週目には<span>12</span>％となった（図<span>1</span>）<a href="#note03">（注3）</a>。東京圏（東京都、神奈川県、千葉県、埼玉県）のテレワーク利用率（居住地に基づく集計）も、おおむね同様の推移を示した。その水準は一貫して全国を上回っており、<span>2026</span>年<span>8</span>月<span>4</span>週目には<span>20</span>％となった。</p></p>
+              <div class="a-image">
+                <p class="a-image__ttl"><a id="date01">図1　全国および東京圏のテレワーク利用率の推移</a></p>
+                <img class="lazyload" data-src="/paper/img/rp162611_date01.webp"
+                     alt="図1　全国および東京圏のテレワーク利用率の推移"
+                  width="1000"
+                  height="495"
+                >
+                <p class="c-txt-cap">（注1）全国の各時点のサンプルサイズは、2020年1～3月 n=10,516、4～6月 n=12,138、9～12月 n=10,523、2021年1～4月 n=9,796、7～9月 n=10,644、2021年12月～2022年1月 n=10,113、2022年3～5月 n=10,595、8～12月 n=9,804、2023年3月 n=9,779、4～10月 n=10,726、2024年5月 n=10,670、12月 n=9,193、2025年7月 n=10,502、2026年2月 n=8,215、8月 n=11,846である。東京圏の各時点のサンプルサイズは、2020年1～3月 n=3,467、4～6月 n=4,051、9～12月 n=3,511、2021年1～4月 n=3,260、7～9月 n=3,537、2021年12月～2022年1月 n=3,333、2022年3～5月 n=3,477、8～12月 n=3,277、2023年3月 n=3,203、4～10月 n=3,560、2024年5月 n=3,593、12月 n=3,104、2025年7月 n=3,457、2026年2月 n=2,656、8月 n=3,967である。<br>（注2）緊急事態宣言の期間は、東京都を対象とした発令期間を示す。 </p>
+              </div>
+            <h3 class="a-sub-ttl" id="sec03">1.1．居住地域別にみたテレワーク利用率の推移</h3>
+              <p class="a-txt"><p>　居住地域別にみると、東京圏（東京都、神奈川県、千葉県、埼玉県）、京阪神（京都府、大阪府、兵庫県）、その他の地域のいずれでも、<span>2022</span>年以降はおおむね低下してきた。<span>2026</span>年<span>8</span>月<span>4</span>週目の利用率は、東京圏で<span>20</span>％、京阪神で<span>9</span>％、その他の地域で<span>8</span>％となった。前回の<span>2026</span>年<span>2</span>月と比べると、東京圏はやや上昇した一方、京阪神とその他の地域はおおむね横ばいであった（図<span>1-1</span>）。</p>
+<p></p></p>
+              <div class="a-image">
+                <p class="a-image__ttl"><a id="date01-1">図1-1　居住地域別にみたテレワーク利用率の推移</a></p>
+                <img class="lazyload" data-src="/paper/img/rp162611_date01-1.webp"
+                     alt="図1-1　居住地域別にみたテレワーク利用率の推移"
+                  width="1000"
+                  height="546"
+                >
+                <p class="c-txt-cap">（注）緊急事態宣言の期間は、東京都を対象とした発令期間を示す。  </p>
+              </div>
+            <h3 class="a-sub-ttl" id="sec04">1.2．産業別にみたテレワーク利用率の推移</h3>
+              <p class="a-txt"><p>　産業別にみると、<span>2026</span>年<span>8</span>月<span>4</span>週目のテレワーク利用率が相対的に高いのは、「情報通信業」（<span>38</span>％）、「金融・保険業・不動産業」（<span>18</span>％）、「電気・ガス・水道・熱供給業」（<span>16</span>％）である。一方、低いのは、「運輸」（<span>7</span>％）、「公務」（<span>6</span>％）、「医療・福祉」（<span>5</span>％）である（図<span>1-2</span>）。</p></p>
+              <div class="a-image">
+                <p class="a-image__ttl"><a id="date01-2">図1-2　産業別にみたテレワーク利用率の推移</a></p>
+                <img class="lazyload" data-src="/paper/img/rp162611_date01-2.webp"
+                     alt="図1-2　産業別にみたテレワーク利用率の推移"
+                  width="1000"
+                  height="615"
+                >
+                <p class="c-txt-cap">（注）緊急事態宣言の期間は、東京都を対象とした発令期間を示す。  </p>
+              </div>
+              <p class="a-txt"><p>　前回の<span>2026</span>年<span>2</span>月と比べると、<span>13</span>産業のうち<span>8</span>産業で利用率が上昇した。上昇幅は「飲食業・宿泊業」が<span>4</span>ポイントと最も大きく、「電気・ガス・水道・熱供給業」が<span>3</span>ポイント、「運輸」が<span>2</span>ポイントであった。一方、「農業・漁業・林業・水産業」では<span>2</span>ポイント低下した。</p></p>
+            <h3 class="a-sub-ttl" id="sec05">1.3．職業別にみたテレワーク利用率の推移 </h3>
+              <p class="a-txt"><p>　職業別<a href="#note04">（注4）</a>にみると、<span>2026</span>年<span>8</span>月<span>4</span>週目のテレワーク利用率が相対的に高いのは、「管理的職業従事者」（<span>25</span>％）、「専門的・技術的職業従事者」（<span>18</span>％）、「事務従事者」（<span>14</span>％）である。一方、低いのは、「その他の職業」（<span>6</span>％）、「販売従事者」（<span>6</span>％）、「サービス職業従事者」（<span>5</span>％）である（図<span>1-3</span>）。</p>
+<p></p></p>
+              <div class="a-image">
+                <p class="a-image__ttl"><a id="date01-3">図1-3　職業別にみたテレワーク利用率の推移</a></p>
+                <img class="lazyload" data-src="/paper/img/rp162611_date01-3.webp"
+                     alt="図1-3　職業別にみたテレワーク利用率の推移"
+                  width="1000"
+                  height="543"
+                >
+                <p class="c-txt-cap">（注）緊急事態宣言の期間は、東京都を対象とした発令期間を示す。</p>
+              </div>
+              <p class="a-txt"><p>　前回の<span>2026</span>年<span>2</span>月と比べると、<span>6</span>つの職業区分すべてで利用率が上昇した。上昇幅は「管理的職業従事者」が<span>3</span>ポイントと最も大きく、「販売従事者」が<span>1</span>ポイントで続いた。ほかの<span>4</span>区分の上昇幅はいずれも<span>1</span>ポイント未満であった。</p></p>
+            <h3 class="a-sub-ttl" id="sec06">1.4．悪天候・災害、交通障害、家庭の事情などによるテレワーク利用率</h3>
+              <p class="a-txt"><p>　今回の調査では、過去<span>3</span>か月間の「悪天候・気象災害時」「交通障害時」「病気・家庭の事情で在宅が必要な時」のテレワーク利用率は、それぞれ<span>11</span>％、<span>8</span>％、<span>9</span>％であった（図<span>1-4</span>）。前回の<span>2026</span>年<span>2</span>月と比べると、「悪天候・気象災害時」は<span>1</span>ポイント上昇し、「交通障害時」はおおむね横ばい、「病気・家庭の事情で在宅が必要な時」は<span>1</span>ポイント低下した。</p></p>
+              <div class="a-image">
+                <p class="a-image__ttl"><a id="date01-4">図1-4　悪天候・災害、交通障害、家庭の事情などによるテレワーク利用率</a></p>
+                <img class="lazyload" data-src="/paper/img/rp162611_date01-4.webp"
+                     alt="図1-4　悪天候・災害、交通障害、家庭の事情などによるテレワーク利用率"
+                  width="1000"
+                  height="610"
+                >
+                <p class="c-txt-cap"></p>
+              </div>
+              <p class="a-txt"><p>　今回追加された項目では、過去<span>3</span>か月間の「高温・猛暑時」の利用率は<span>9</span>％であった。中東情勢（原油・エネルギー高騰）を理由としたテレワークの利用率は、対象期間を指定せずに尋ねたところ、<span>6</span>％であった。なお、これらのテレワーク利用率は天候や自然災害の発生頻度、季節性などにも左右されるため、時点間の単純比較には留意が必要である。</p></p>
+            <h2 class="a-ttl" id="sec07">2．通常の職場での勤務とテレワーク勤務の頻度の推移</h2>
+              <p class="a-txt"><p><span style="text-decoration: underline;"><strong>Q3．あなたは以下の時期に、通常の職場に出勤しての勤務とテレワーク勤務を、どのぐらいの頻度で行いましたか。なお「通常の職場に出勤しての業務」には「自営業など通常の職場と自宅が同じ場合」も含みます。（それぞれひとつずつ）<br /><br /></strong></span><strong>（1）2026年8月4週目（8月23日～29日）</strong><br /><br />　通常の職場で勤務している人（テレワーク利用者を含む）の出社頻度の推移をみると、「週5日以上」の割合は2020年1月の75％から低下し、2021年7月上旬から9月にかけて60％と最も低い水準となった。その後はおおむね60％台半ばで推移しており、2026年8月4週目は65％となった（図2-1）。</p>
+<p></p></p>
+              <div class="a-image">
+                <p class="a-image__ttl"><a id="date02-1">図2-1　通常の職場で勤務している人の出社頻度の推移</a></p>
+                <img class="lazyload" data-src="/paper/img/rp162611_date02-1.webp"
+                     alt="図2-1　通常の職場で勤務している人の出社頻度の推移"
+                  width="1000"
+                  height="1370"
+                >
+                <p class="c-txt-cap"></p>
+              </div>
+              <p class="a-txt"><p>　テレワーク利用者の利用頻度の推移をみると、「週<span>1</span>日以下」の割合は<span>2020</span>年<span>1</span>月の<span>38</span>％から同年<span>6</span>月には<span>19</span>％まで低下した。その後はおおむね<span>20</span>％台で推移したが、<span>2024</span>年<span>5</span>月には<span>31</span>％となり、以降は緩やかに上昇し、<span>2026</span>年<span>8</span>月<span>4</span>週目には36％となった。一方、「週<span>5</span>日以上」の割合は<span>2020</span>年<span>3</span>月以降おおむね<span>20</span>％台で推移しており、今回は<span>22</span>％となった（図<span>2-2</span>）。</p></p>
+              <div class="a-image">
+                <p class="a-image__ttl"><a id="date02-2">図2-2　テレワーク利用者のテレワーク利用頻度の推移</a></p>
+                <img class="lazyload" data-src="/paper/img/rp162611_date02-2.webp"
+                     alt="図2-2　テレワーク利用者のテレワーク利用頻度の推移"
+                  width="1000"
+                  height="1359"
+                >
+                <p class="c-txt-cap"></p>
+              </div>
+            <h2 class="a-ttl" id="sec08">3．ICTツールの活用状況</h2>
+              <p class="a-txt"><p><span style="text-decoration: underline;"><strong>Q5．2026年8月4週目（8月23日～29日）で、あなたは、通常の職場に出勤しての勤務やテレワークで、以下のどのICTツールを利用していましたか。なお「通常の職場に出勤しての業務」には「自営業など通常の職場と自宅が同じ場合」も含みます。（いくつでも）<br /><br /></strong></span><strong>＜コミュニケーションの円滑化＞</strong><br /><strong>1．テレビ会議・Web会議（Zoom、Skype、Teamsなど）</strong><br /><strong>2．チャットやSNSによる社内情報共有（Slack、LINEなど）<br /><br /></strong><strong>＜共同作業の円滑化＞</strong><br /><strong>3．ファイル共有・共同作業（Dropbox、Google Drive、OneDriveなど）</strong><br /><strong>4．リモートアクセス（SWANStor、Platform V Systemなど）</strong><br /><strong>5．タスク・プロジェクト管理（Trello、Backlogなど）<br /><br /></strong><strong>＜業務管理＞</strong><br /><strong>6．電子決裁（ジョブカンワークフロー、Create!Webフローなど）</strong><br /><strong>7．勤怠管理、グループウェア（Office 365、サイボウズなど）</strong><br /><strong>8．従業員のメンタルヘルスチェック（jinjerワーク・バイタル、音声こころ分析サービスなど）</strong><br /><strong>9．営業管理（Sales Cloud、kintoneなど）</strong><br /><strong>10．生産管理・販売管理・在庫管理（楽商、アラジンオフィスなど）</strong><br /><strong>11．採用管理（HRMOS採用、ジョブカン採用管理など）</strong><br /><strong>12．人事管理（SmartHR、OBIC7など）</strong><br /><strong>13．会計管理（弥生会計、SuperStream-NXなど）<br /><br /></strong><strong>＜オフィス・現場の自動化＞</strong><br /><strong>14．RPA（ロボティック・プロセス・オートメーション）（WinActor、Robotic Crowdなど）</strong><br /><strong>15．バーチャルオフィス（Sococo、Remoなど）</strong><br /><strong>16．非接触型テクノロジー（自動運転ロボット、無人レジなど）</strong><br /><strong>17．自動翻訳（Google翻訳、DeepL翻訳など）</strong><br /><strong>18．BIツール（Tableau、Googleデータポータルなど）</strong><br /><strong>19．画像認識・画像解析ツール（Amazon Rekognition、Face APIなど）<br /><br /></strong><strong>＜その他＞</strong><br /><strong>20．上記のうち利用しているものはない・わからない</strong><br /><br />　有業者について、本調査で提示したICTツールのうち少なくとも1つを利用している人の割合（以下「ICT利用率」）を、テレワーク利用の有無別にみると、2026年8月4週目は、テレワーク利用者が82％、テレワーク非利用者が31％であり、引き続き大きな差がみられた（図3-1）<a href="#note05">（注5）</a><a href="#note06">（注6）</a>。</p></p>
+              <div class="a-image">
+                <p class="a-image__ttl"><a id="date03-1">図3-1　ICTツールの活用状況の推移（テレワーク利用の有無別）</a></p>
+                <img class="lazyload" data-src="/paper/img/rp162611_date03-1.webp"
+                     alt="図3-1　ICTツールの活用状況の推移（テレワーク利用の有無別）"
+                  width="1000"
+                  height="635"
+                >
+                <p class="c-txt-cap"></p>
+              </div>
+              <p class="a-txt"><p>　テレワーク利用者のICT利用率は、2020年6月以降おおむね80％台で推移しており、2026年8月4週目は82％であった。一方、テレワーク非利用者のICT利用率は長期的には上昇傾向にあるが、前回の2026年2月と比べるとおおむね横ばいの31％であった。<br /><br />　テレワーク利用者について目的別のICT利用率をみると、2026年8月4週目では、コミュニケーションツールが76％と最も高く、共同作業ツール（53％）、業務管理ツール（45％）、オフィス・現場の自動化ツール（23％）が続いた（図3-2）。前回の2026年2月と比べると、オフィス・現場の自動化ツールの上昇幅が4ポイントと最も大きく、コミュニケーションツールと共同作業ツールもそれぞれ2ポイント上昇した。業務管理ツールはおおむね横ばいであった。</p></p>
+              <div class="a-image">
+                <p class="a-image__ttl"><a id="date03-2">図3-2　目的別にみたICTツールの活用状況の推移（テレワーク利用者）</a></p>
+                <img class="lazyload" data-src="/paper/img/rp162611_date03-2.webp"
+                     alt="図3-2　目的別にみたICTツールの活用状況の推移（テレワーク利用者）"
+                  width="1000"
+                  height="715"
+                >
+                <p class="c-txt-cap"></p>
+              </div>
+            <h2 class="a-ttl" id="sec09">4．生成AIの活用状況</h2>
+            <h3 class="a-sub-ttl" id="sec010">4.1．利用状況・利用目的・仕事効率</h3>
+              <p class="a-txt"><p><span style="text-decoration: underline;"><strong>Q6．仕事で生成AI（例：ChatGPT、Gemini、Claudeなど）を利用したことがありますか。利用したことがある場合は、およその利用頻度をお答えください。（ひとつだけ）<br /><br /></strong></span><span style="text-decoration: underline;"><strong>Q7．仕事で生成AI（例：ChatGPT、Gemini、Claudeなど）をどのようなことに利用しましたか。生成AIを利用したことがない人は、仕事で利用するとなった場合に、実際に使いそうなことをお選びください。（あてはまるものすべて）<br /><br /></strong></span><span style="text-decoration: underline;"><strong>Q8．生成AIを利用すると、利用しない場合と比べて、時間あたりの仕事のパフォーマンス（仕事の効率）はどのように変化したと思いますか。生成AIを利用したことがない人は、仕事で利用するとなった場合のことを想定してお答えください。<br /><br /></strong></span>　2026年8月時点で、仕事における生成AIの利用状況をみると、定期的に利用している人（「ほぼ毎日利用している」「週に1回程度利用している」「2週間に1回程度利用している」「月に1回程度利用している」の合計。以下「定期利用者」という）は、有業者全体の36％を占める。1回でも利用したことがある人まで含めると48％となる（図4-1）。利用頻度別では、「ほぼ毎日利用している」が14％、「週に1回程度利用している」が13％である。</p></p>
+              <div class="a-image">
+                <p class="a-image__ttl"><a id="date04-1">図4-1　生成AIの利用頻度</a></p>
+                <img class="lazyload" data-src="/paper/img/rp162611_date04-1.webp"
+                     alt="図4-1　生成AIの利用頻度"
+                  width="1000"
+                  height="628"
+                >
+                <p class="c-txt-cap"></p>
+              </div>
+              <p class="a-txt"><p>　時系列でみると、仕事での生成AI利用は2023年10月以降、継続して増加している。定期利用者の割合は、2023年10月の12％から、2024年12月には14％、2025年7～8月には22％、2026年2月には27％へ上昇し、今回は36％となった。1回でも利用したことがある人の割合も、2023年10月の20％から今回は48％へ拡大した。一方、「まったく利用したことがない」と回答した人の割合は一貫して低下しており、2026年2月の61％から2026年8月には52％となった。仕事での生成AI利用が急速に広がっていることがうかがえる。<br /><br />　定期利用者に限定して用途をみると、「情報収集・検索」（67％）、「文章生成」（48％）、「文章要約」（31％）、「文章校正・編集」（29％）での利用が多い（図4-2）。一方、「行動や計画に関する提案」「営業・カスタマーサポート」「クリエイティブなコンテンツ制作」「人的管理」「セキュリティ対策」「プロジェクト管理補助」での利用はいずれも10％未満である。時系列でみると、特に「情報収集・検索」の利用率が、2023年10月の27％から今回は67％へ上昇している。2026年2月調査から追加した「AIエージェントによる業務の代理実行・自動化」は7％で、前回とおおむね同水準であった。</p></p>
+              <div class="a-image">
+                <p class="a-image__ttl"><a id="date04-2">図4-2　生成AIを定期的に仕事で利用している人の用途</a></p>
+                <img class="lazyload" data-src="/paper/img/rp162611_date04-2.webp"
+                     alt="図4-2　生成AIを定期的に仕事で利用している人の用途"
+                  width="1000"
+                  height="1754"
+                >
+                <p class="c-txt-cap"></p>
+              </div>
+              <p class="a-txt"><p>　さらに、定期利用者の自己評価に基づく仕事効率の変化をみると、仕事効率が向上したと回答した割合は75％、変わらないと回答した割合は23％、悪化したと回答した割合は2％であった（図4-3）。「10％以上の効率向上」と回答した人の割合は定期利用者の50％となり、前回から5ポイント上昇した。</p></p>
+              <div class="a-image">
+                <p class="a-image__ttl"><a id="date04-3">図4-3　生成AI定期利用者の仕事効率の変化（自己評価）</a></p>
+                <img class="lazyload" data-src="/paper/img/rp162611_date04-3.webp"
+                     alt="図4-3　生成AI定期利用者の仕事効率の変化（自己評価）"
+                  width="1000"
+                  height="567"
+                >
+                <p class="c-txt-cap"></p>
+              </div>
+            <h3 class="a-sub-ttl" id="sec011">4.2．学歴・職業・仕事上の要求別にみた生成AIの利用と仕事効率の変化</h3>
+              <p class="a-txt"><p>　2026年8月の有業者について、仕事での生成AIの定期利用率を学歴別にみると、「高校以下」から「大学院修士課程等」までは、学歴が高い区分ほど高い傾向がみられた（表4-4）。「高校以下」では23％、「短大・高専・専門学校」では28％、「大学学部」では45％、「大学院修士課程等」では63％であった。「大学院博士後期課程」では50％で、修士課程等を下回った。</p></p>
+              <div class="a-image">
+                <p class="a-image__ttl"><a id="date04-4">表4-4　学歴・職業・仕事上の要求別にみた生成AIの利用率と仕事効率の平均変化</a></p>
+                <img class="lazyload" data-src="/paper/img/rp162611_date04-4.webp"
+                     alt="表4-4　学歴・職業・仕事上の要求別にみた生成AIの利用率と仕事効率の平均変化"
+                  width="1000"
+                  height="1109"
+                >
+                <p class="c-txt-cap"></p>
+              </div>
+              <p class="a-txt"><p>　職業別では、「管理的職業従事者」（59％）、「専門的・技術的職業従事者」（48％）、「事務従事者」（39％）など、主としてホワイトカラー職で定期利用率が高かった。1回でも利用したことがある人の割合（以下「利用経験率」という）もこれらの職業で高く、「管理的職業従事者」では70％であった。<br /><br />　過去30日間の仕事上の要求別にみると、高い集中力・思考力を必要とする頻度や、かなりのスピードを求められる頻度が高い人ほど、生成AIの定期利用率はおおむね高かった。「いつも」と答えた人の定期利用率は、集中力・思考力を必要とする仕事で47％、かなりのスピードを求められる仕事で48％であり、「まったくない」と答えた人（それぞれ23％、24％）の約2倍であった。利用経験率も、「いつも」と答えた人では両項目とも61％であったのに対し、「まったくない」と答えた人ではそれぞれ33％、34％であった（表4-4）。<br /><br />　次に、定期利用者のQ8（仕事効率の変化）への回答に基づき、自己評価による仕事効率の変化を学歴・職業・仕事上の要求別にみる。Q8では変化の大きさを幅のある選択肢で尋ねたため、平均変化の算出には、原則として各区分の中間値を用いた。例えば、「10～19％の効率向上」には＋14.5％を割り当てた。「30％以上の効率向上」と「30％以上の効率悪化」は、隣接する区分と同じ10ポイント幅を仮定し、それぞれ＋35％、－35％を割り当てた。<br /><br />　定期利用者全体では、この方法で算出した仕事効率の平均変化は＋13％であった。学歴別では、「大学院博士後期課程」が＋16％、「大学院修士課程等」が＋14％、「大学学部」が＋13％、「高校以下」が＋12％、「短大・高専・専門学校」が＋11％であった。<br /><br />　職業別では、「管理的職業従事者」と「専門的・技術的職業従事者」がいずれも＋14％、「事務従事者」が＋13％と比較的高かった。一方、「運搬・清掃・包装等従事者」と「建設・採掘従事者」はいずれも＋8％、「輸送・機械運転従事者」は＋9％と比較的低かった。ただし、これら3職業の集計対象はそれぞれ49人、20人、30人と少なく、解釈には留意が必要である。<br /><br />　仕事上の要求別では、集中力・思考力と作業速度のいずれについても、「いつも」と答えた人の平均変化は＋15％、「まったくない」と答えた人では＋12％であった。</p></p>
+            <h2 class="a-ttl" id="sec012">5．AI・ロボットと外国人労働者に対する認識と受容</h2>
+            <h3 class="a-sub-ttl" id="sec013">5.1．AIの影響を受ける可能性が高い職業に就く人数に関する認識</h3>
+              <p class="a-txt"><p><span style="text-decoration: underline;"><strong>Q9．現在、日本で働いている人100人のうち、次に該当するのは何人くらいだと思いますか。0人から100人までの数字でお答えください。<br /><br /></strong></span><strong>①現在、AI（人工知能）の影響を受ける可能性が高い職業に就いている人は100人のうち</strong><br /><strong>　＿＿＿人<br /><br /></strong><strong>注：ここでいう「AIの影響を受ける」とは、現在、人が行っている仕事や作業の一部をAIが代わりに行ったり、AIが人の仕事を手助けしたりする可能性があることを指します。<br /><br /></strong>　日本で働く人100人のうち、AIの影響を受ける可能性が高い職業に就いている人が何人いると思うかを尋ねたところ、回答の平均は33人、中央値は30人であった。回答の分布をみると、30人以下と答えた人は56％、50人以下では80％を占めた（図5-1）。一方、0人と答えた人が16％いるのに対し、50人を超えると答えた人も20％おり、回答者の認識には大きなばらつきがみられた。</p>
+<p></p></p>
+              <div class="a-image">
+                <p class="a-image__ttl"><a id="date05-1">図5-1　AIの影響を受ける可能性が高い職業に就く人数に関する認識（日本で働く人100人中）</a></p>
+                <img class="lazyload" data-src="/paper/img/rp162611_date05-1.webp"
+                     alt="図5-1　AIの影響を受ける可能性が高い職業に就く人数に関する認識（日本で働く人100人中）"
+                  width="1000"
+                  height="596"
+                >
+                <p class="c-txt-cap">（注）0～10人は1人刻み、11人以上は10人区間。各棒は1つの回答区分を表す。破線より右は区間内の回答割合を合算。</p>
+              </div>
+            <h3 class="a-sub-ttl" id="sec014">5.2．外国人労働者の人数に関する認識</h3>
+              <p class="a-txt"><p><span style="text-decoration: underline;"><strong>Q9．現在、日本で働いている人100人のうち、次に該当するのは何人くらいだと思いますか。0人から100人までの数字でお答えください。</strong></span><br /><br /><strong>②現在、日本で働いている外国人労働者は100人のうち</strong><br /><strong>　＿＿＿人</strong><br /><br />　日本で働く人100人のうち、外国人労働者が何人いると思うかを尋ねたところ、回答の平均は22人、中央値は10人であった。回答の分布をみると、10人以下と答えた人は52％、30人以下では76％を占めた（図5-2）。一方、0人と答えた人が17％いるのに対し、50人を超えると答えた人も10％おり、回答者の認識には大きなばらつきがみられた。</p>
+<p></p></p>
+              <div class="a-image">
+                <p class="a-image__ttl"><a id="date05-2">図5-2　外国人労働者の人数に関する認識（日本で働く人100人中）</a></p>
+                <img class="lazyload" data-src="/paper/img/rp162611_date05-2.webp"
+                     alt="図5-2　外国人労働者の人数に関する認識（日本で働く人100人中）"
+                  width="1000"
+                  height="596"
+                >
+                <p class="c-txt-cap">（注）0～10人は1人刻み、11人以上は10人区間。各棒は1つの回答区分を表す。破線より右は区間内の回答割合を合算。  </p>
+              </div>
+              <p class="a-txt"><p>　なお、厚生労働省「外国人雇用状況」の届出状況と総務省「労働力調査」から算出すると、2025年10月の就業者総数に対する、事業主から届け出のあった外国人労働者数の比率は4％である（参考値）<a href="#note07">（注7）</a>。これに対し、回答者の約半数が10人を超えると回答しており、公的統計に基づく参考値を大きく上回る人数を想定する人が相当数いることがうかがえる。</p></p>
+            <h3 class="a-sub-ttl" id="sec015">5.3．人手不足を想定した仕事別の受容</h3>
+              <p class="a-txt"><p><span style="text-decoration: underline;"><strong>Q10．日本では将来、人手不足により、AI・ロボットや外国人労働者がさまざまな仕事を担うことが多くなると予想されます。このような人手不足を想定して、以下の質問にお答えください。</strong></span><br /><br /><span style="text-decoration: underline;"><strong>（1）以下の仕事について、AI・ロボットが担うことについて、あなたはどの程度受け入れられますか。それぞれについて、最もあてはまるものを一つずつお答えください。</strong></span><br /><br /><span style="text-decoration: underline;"><strong>（2）以下の仕事について、外国人労働者が担うことについて、あなたはどの程度受け入れられますか。それぞれについて、最もあてはまるものを一つずつお答えください。</strong></span><br /><br /><strong>1．コンビニ・スーパーや飲食店・店舗での接客</strong><br /><strong>2．配送・宅配業務</strong><br /><strong>3．タクシー・バスなどの輸送運転業務</strong><br /><strong>4．介護・介助</strong><br /><strong>5．医療</strong><br /><strong>6．ホテル・旅館のフロント・客室清掃</strong><br /><strong>7．外国語（英語など）の指導や通訳</strong><br /><strong>8．建設・住宅リフォーム・内装工事</strong><br /><strong>9．製造業（組み立て・加工など）</strong><br /><strong>10．農業（収穫・栽培など）</strong><br /><br />　将来の人手不足を想定し、10の仕事について、AI・ロボットや外国人労働者が担うことをどの程度受け入れられるかを尋ねた。「受け入れられる」と「やや受け入れられる」の合計をみると、AI・ロボットでは、「外国語の指導や通訳」が56％と最も高く、「コンビニ・スーパーや飲食店・店舗での接客」と「ホテル・旅館のフロント・客室清掃」がいずれも51％で続いた。一方、「医療」は29％と最も低かった（図5-3-1）。</p></p>
+              <div class="a-image">
+                <p class="a-image__ttl"><a id="date05-3-1">図5-3-1　AI・ロボットが各仕事を担うことをどの程度受け入れられるか</a></p>
+                <img class="lazyload" data-src="/paper/img/rp162611_date05-3-1.webp"
+                     alt="図5-3-1　AI・ロボットが各仕事を担うことをどの程度受け入れられるか"
+                  width="1000"
+                  height="764"
+                >
+                <p class="c-txt-cap"></p>
+              </div>
+              <p class="a-txt"><p>　外国人労働者が仕事を担うことを受け入れられるとする人の割合は、「外国語の指導や通訳」が57％と最も高く、「コンビニ・スーパーや飲食店・店舗での接客」が53％で続いた。一方、「医療」は33％と最も低く、「タクシー・バスなどの輸送運転業務」も39％にとどまった（図5-3-2）。</p></p>
+              <div class="a-image">
+                <p class="a-image__ttl"><a id="date05-3-2">図5-3-2　外国人労働者が各仕事を担うことをどの程度受け入れられるか</a></p>
+                <img class="lazyload" data-src="/paper/img/rp162611_date05-3-2.webp"
+                     alt="図5-3-2　外国人労働者が各仕事を担うことをどの程度受け入れられるか"
+                  width="1000"
+                  height="764"
+                >
+                <p class="c-txt-cap"></p>
+              </div>
+              <p class="a-txt"><p>　AI・ロボットと外国人労働者の受容率を仕事別に比べると、10の仕事のうち8つで外国人労働者の受容率が高かったが、多くの仕事では差は数ポイントにとどまった。差が最も大きかったのは「建設・住宅リフォーム・内装工事」で、外国人労働者が43％、AI・ロボットが34％と、9ポイントの差があった。一方、「配送・宅配業務」と「ホテル・旅館のフロント・客室清掃」では、AI・ロボットの受容率が外国人労働者を上回った。</p></p>
+            <h2 class="a-ttl" id="sec016">6．海外取引・国際事業に関わる業務の担当状況</h2>
+              <p class="a-txt"><p><span style="text-decoration: underline;"><strong>Q32．あなたの現在の仕事には、海外との取引や国際的な事業活動に関する、以下の業務が含まれますか。あなた自身が担当しているものをすべてお選びください。（いくつでも）</strong></span></p>
+<p><strong>＜海外との販売・調達＞</strong><br /><strong>1．海外顧客・海外取引先への営業、受注、販売、連絡調整</strong><br /><strong>2．海外からの調達・購買、海外サプライヤーとの交渉・連絡</strong><br /><strong><br />＜貿易・物流・決済＞</strong><br /><strong>3．通関・輸出入申告</strong><br /><strong>4．インボイスなど、貿易関係書類の作成・管理</strong><br /><strong>5．原産地証明書の作成、EPA・FTAの利用</strong><br /><strong>6．国際物流・輸送・倉庫管理</strong><br /><strong>7．為替リスク・外貨決済・貿易金融への対応</strong><br /><strong><br />＜税務・法務・規制対応＞</strong><br /><strong>8．国際税務・国際会計に関する業務</strong><br /><strong>9．国際法務、海外取引契約、紛争への対応</strong><br /><strong>10．国際規格・認証、海外の法令・規制・安全基準への対応</strong><br /><strong>11．輸出管理（外為法等）、経済安全保障への対応</strong><br /><strong>12．海外取引先などから求められる環境・脱炭素・人権・サプライチェーン基準への対応</strong><br /><strong><br />＜知的財産・情報管理＞</strong><br /><strong>13．海外の知的財産権（特許・商標など）への対応</strong><br /><strong>14．国境を越えるデータ移転、個人情報保護への対応</strong><br /><strong>15．海外取引・海外拠点に関するサイバーセキュリティへの対応</strong><br /><strong><br />＜市場開拓・外国人材＞</strong><br /><strong>16．海外市場・海外顧客に関する調査・分析</strong><br /><strong>17．海外展示会・商談会への参加、海外企業との商談・交渉</strong><br /><strong>18．外国人材の採用・雇用管理、在留資格・ビザへの対応</strong><br /><strong><br />＜その他＞</strong><br /><strong>19．その他（具体的に：　　　　　）</strong><br /><strong>20．あてはまるものはない<br /><br /></strong>　2026年8月時点で、有業者のうち、海外取引・国際事業に関わる業務を1つでも担当している人の割合は11％であった（図6）。有業者全体に占める担当者の割合を業務別にみると、「海外顧客・海外取引先への営業、受注、販売、連絡調整」が3％と最も高かった。「海外からの調達・購買、海外サプライヤーとの交渉・連絡」と「インボイスなど、貿易関係書類の作成・管理」がいずれも2％で続いた。このほか、「国際物流・輸送・倉庫管理」、「海外市場・海外顧客に関する調査・分析」、「通関・輸出入申告」、「外国人材の採用・雇用管理」などの担当割合はいずれも1％前後であった。</p>
+<p></p></p>
+              <div class="a-image">
+                <p class="a-image__ttl"><a id="date06">図6　有業者における海外取引・国際事業に関わる業務の担当割合</a></p>
+                <img class="lazyload" data-src="/paper/img/rp162611_date06.webp"
+                     alt="図6　有業者における海外取引・国際事業に関わる業務の担当割合"
+                  width="1000"
+                  height="1570"
+                >
+                <p class="c-txt-cap"></p>
+              </div>
+            <h2 class="a-ttl" id="sec017">7．外国人との共生に関する意識と接触状況</h2>
+            <h3 class="a-sub-ttl" id="sec018">7.1．外国人との共生と人口減少への対応に関する意識</h3>
+              <p class="a-txt"><p><span style="text-decoration: underline;"><strong>Q21．次の各項目について、あなたのお考えに最も近いものをお選びください。</strong></span></p>
+<p><strong>1．自分にとって、外国人の友達をつくることは望ましい</strong><br /><strong>2．外国人とは文化や慣習の違いがあるため、共生には困難が伴う</strong><br /><strong>3．外国人ビザ取得の費用や要件の大幅引き上げは評価できる</strong><br /><strong>4．外国人労働者への「同一労働・同一賃金」の適用は評価できる</strong><br /><strong>5．外国人労働者の受け入れ人数は、制限して減らすべきである</strong><br /><strong>6．オーバーツーリズムは日本の社会・経済にとって悪い</strong><br /><strong>7．外国人労働者を増加させれば、日本の人口減対策になる</strong><br /><strong>8．経済のデジタル化を加速させて生産性を上げれば、日本の人口減対策になる</strong><br /><br />　2026年8月のQ21の回答結果をみると、8項目のいずれについても、6つの回答区分のうち「どちらでもない」の割合が最も高く、39～49％であった（図7-1）。</p></p>
+              <div class="a-image">
+                <p class="a-image__ttl"><a id="date07-1">図7-1　外国人との共生と人口減少への対応に関する意識</a></p>
+                <img class="lazyload" data-src="/paper/img/rp162611_date07-1.webp"
+                     alt="図7-1　外国人との共生と人口減少への対応に関する意識"
+                  width="1000"
+                  height="1485"
+                >
+                <p class="c-txt-cap"></p>
+              </div>
+              <p class="a-txt"><p>　外国人との関係に関する項目では、「（1）自分にとって、外国人の友達をつくることは望ましい」について、「賛成・あてはまる」（「賛成・あてはまる」と「やや賛成・ややあてはまる」の合計。以下同）は28％で、「反対・あてはまらない」（「反対・あてはまらない」と「やや反対・ややあてはまらない」の合計。以下同）の18％を上回った。また、「（2）外国人とは文化や慣習の違いがあるため、共生には困難が伴う」については、「賛成・あてはまる」が43％で、「反対・あてはまらない」の12％を大きく上回った。<br /><br />　外国人の受け入れや処遇に関する項目では、「（3）外国人ビザ取得の費用や要件の大幅引き上げは評価できる」への「賛成・あてはまる」は38％であった。また、「（4）外国人労働者への『同一労働・同一賃金』の適用は評価できる」と「（5）外国人労働者の受け入れ人数は、制限して減らすべきである」への「賛成・あてはまる」は、いずれも32％であった。これら3項目では、いずれも「賛成・あてはまる」が「反対・あてはまらない」を上回った。「（6）オーバーツーリズムは日本の社会・経済にとって悪い」への「賛成・あてはまる」は35％で、「反対・あてはまらない」の13％を上回った。<br /><br />　人口減少への対応に関する項目では、「（7）外国人労働者を増加させれば、日本の人口減対策になる」への「賛成・あてはまる」は19％にとどまり、「反対・あてはまらない」の29％を下回った。一方、「（8）経済のデジタル化を加速させて生産性を上げれば、日本の人口減対策になる」への「賛成・あてはまる」は26％で、「反対・あてはまらない」の17％を上回った。したがって、日本の人口減対策として、外国人労働者の増加に賛成する人よりも、デジタル化の加速に賛成する人のほうが相対的に多い。<br /><br />　前回の2026年2月調査でも尋ねた5項目では、「賛成・あてはまる」と「反対・あてはまらない」の大小関係に変化はなく、おおむね同様の傾向がみられた。</p></p>
+            <h3 class="a-sub-ttl" id="sec019">7.2．外国人との接触状況</h3>
+              <p class="a-txt"><p><span style="text-decoration: underline;"><strong>Q22．あなたが次の場所・場面に行った際、外国人を見かけたり、会話ややり取りをしたりしたことは、どのくらいありましたか。それぞれについて、最もあてはまるものを一つずつお答えください。</strong></span><br /><strong><br />1．コンビニ・スーパー店員、その他の商業施設・サービス店舗の外国人店員</strong><br /><strong>2．飲食店・カフェの外国人店員</strong><br /><strong>3．公共サービス施設（図書館・ホール・博物館・学校など）・カルチャースクール、語学教育などの外国人スタッフ・職員</strong><br /><strong>4．病院・介護・福祉施設の外国人スタッフ</strong><br /><strong>5．ホテル・宿泊施設の外国人スタッフ</strong><br /><strong>6．宅配・物流・輸送、建設、清掃・警備、農林水産業などでの外国人労働者</strong><br /><strong>7．近所、町内会、地域行事などでの外国人</strong><br /><strong>8．公共交通機関・観光地・公園・路上・街角などの公共の場所での外国人</strong><br /><strong>9．職場や仕事の現場で一緒に働く外国人社員</strong><br /><strong>10．顧客や取引先など、仕事上で接する外国人</strong><br /><br />　回答区分は、「その場所に行くことがない」「行くことはあるが、外国人を見かけない」「たまに見かける・会話ややり取りはない」「たまに見かける・会話ややり取りがある」「頻繁に見かける・会話ややり取りはない」「頻繁に見かける・会話ややり取りがある」の6区分である。<br /><br />　日常生活での外国人との接触状況をみると、回答者全体に占める外国人を見かける人の割合（「たまに見かける」または「頻繁に見かける」と回答した人の合計。会話・やり取りの有無は問わない。以下同）は、コンビニ・スーパー等の商業・サービス店舗で72％と最も高く、公共交通機関・観光地等の公共の場所（65％）、飲食店・カフェ（60％）が続いた（図7-2）。</p></p>
+              <div class="a-image">
+                <p class="a-image__ttl"><a id="date07-2">図7-2　外国人との接触状況（場所・場面別）</a></p>
+                <img class="lazyload" data-src="/paper/img/rp162611_date07-2.webp"
+                     alt="図7-2　外国人との接触状況（場所・場面別）"
+                  width="1000"
+                  height="1627"
+                >
+                <p class="c-txt-cap"></p>
+              </div>
+              <p class="a-txt"><p>　回答者全体に占める会話・やり取りがある人の割合（「たまに見かける・会話ややり取りがある」と「頻繁に見かける・会話ややり取りがある」の合計。以下同）は、コンビニ・スーパー等の商業・サービス店舗で35％、飲食店・カフェで26％、ホテル・宿泊施設で24％と相対的に高かった。一方、公共交通機関・観光地等の公共の場所では、外国人を見かける人の割合は65％であるものの、会話・やり取りがある人の割合は14％であった。各場所に行くことがある人に限定しても、外国人を見かける割合は商業・サービス店舗で83％、公共の場所で78％と比較的近かった。一方、会話・やり取りがある割合は、それぞれ40％、17％と大きな差がみられた。<br /><br />　有業者に限定して仕事上の接触状況をみると、「職場や仕事の現場で一緒に働く外国人社員」について、見かける人の割合は47％、会話・やり取りがある人の割合は20％であった。また、「顧客や取引先など、仕事上で接する外国人」では、それぞれ44％、18％であった。</p></p>
+            <h2 class="a-ttl" id="sec020">8．物価見通しと経済的負担の認識</h2>
+            <h3 class="a-sub-ttl" id="sec021">8.1．今後の物価見通し</h3>
+              <p class="a-txt"><p><span style="text-decoration: underline;"><strong>Q16．日本の一般的な物価が、今後1年間、および5年間のうちにどのように変化するかについてお尋ねします。以下に、物価が変化する11通りの可能性が示されています。それぞれの可能性について、合計が100ポイントになるように、実際に起きると思われる確率を割り振ってください。ポイントの割り振りは、それぞれのパーセンテージを入力することで行ってください。なお、今後5年間については、1年あたりの平均的な変化としてお答えください。<br /><br /></strong></span>　物価が上昇するシナリオに回答者が割り振った確率を平均すると、今後1年間と今後5年間の年平均のいずれも70％であった。物価が変化しないシナリオに割り振られた平均確率はいずれも20％強であり、物価が下落するシナリオではともに9％であった（図8-1）。</p>
+<p></p></p>
+              <div class="a-image">
+                <p class="a-image__ttl"><a id="date08-1">図8-1　物価変化の見通し（今後1年間と今後5年間の年平均）</a></p>
+                <img class="lazyload" data-src="/paper/img/rp162611_date08-1.webp"
+                     alt="図8-1　物価変化の見通し（今後1年間と今後5年間の年平均）"
+                  width="1000"
+                  height="576"
+                >
+                <p class="c-txt-cap"></p>
+              </div>
+              <p class="a-txt"><p>　今後5年間については、今後1年間と比べて、より大きな物価上昇を見込む傾向がみられた。物価が5％以上上昇するシナリオに割り振られた平均確率は、今後1年間の35％に対し、今後5年間の年平均では42％と、7ポイント高かった。このうち、10％以上上昇するシナリオの平均確率は、それぞれ20％と26％で、6ポイントの差があった。一方、1％以上3％未満上昇するシナリオに割り振られた平均確率は、それぞれ13％と10％であった。</p></p>
+            <h3 class="a-sub-ttl" id="sec022">8.2．物価高による生活負担の認識と対策への評価</h3>
+              <p class="a-txt"><p><span style="text-decoration: underline;"><strong>Q21．次の各項目について、あなたのお考えに最も近いものをお選びください。<br /><br /></strong></span><strong>9．最近の物価高騰で生活が苦しくなった</strong><br /><strong>10．食料品に対する消費税の引き下げ（2年間の時限措置）は物価高対策に有効だ<br /><br /></strong>　「最近の物価高騰で生活が苦しくなった」については、「賛成・あてはまる」が24％、「やや賛成・ややあてはまる」が26％で、合わせて50％であった。「どちらでもない」は36％、「反対・あてはまらない」は9％であった（図8-2）。<br /><br />　「食料品に対する消費税の引き下げ（2年間の時限措置）は物価高対策に有効だ」については、「賛成・あてはまる」が25％、「反対・あてはまらない」が23％で、両者の差は小さかった。「どちらでもない」が44％で最も高く、「わからない」は8％であった。</p></p>
+              <div class="a-image">
+                <p class="a-image__ttl"><a id="date08-2">図8-2　物価高による生活負担と食料品の消費税引き下げへの評価</a></p>
+                <img class="lazyload" data-src="/paper/img/rp162611_date08-2.webp"
+                     alt="図8-2　物価高による生活負担と食料品の消費税引き下げへの評価"
+                  width="1000"
+                  height="573"
+                >
+                <p class="c-txt-cap"></p>
+              </div>
+            <h3 class="a-sub-ttl" id="sec023">8.3．経済的に困窮することへの不安</h3>
+              <p class="a-txt"><p><span style="text-decoration: underline;"><strong>Q1．過去30日の間、あなたがどのように感じていたかについておたずねします。それぞれの質問に対して、そういう気持ちをどれくらいの頻度で感じていたか、一番あてはまるものをお答えください。（それぞれひとつずつ）<br /><br /></strong></span><strong>（9）生活が経済的に困窮するという不安を感じましたか。</strong><br /><br />　生活が経済的に困窮することへの不安を「ときどき」以上感じた人（「ときどき」「たいてい」「いつも」の合計）の割合は、2020年12月の39％から2024年12月の29％までおおむね低下した（図8-3）。その後、2026年2月には30％、2026年8月には32％と、やや上昇した。</p>
+<p></p></p>
+              <div class="a-image">
+                <p class="a-image__ttl"><a id="date08-3">図8-3　経済的困窮への不安を感じた頻度の推移（過去30日間）</a></p>
+                <img class="lazyload" data-src="/paper/img/rp162611_date08-3.webp"
+                     alt="図8-3　経済的困窮への不安を感じた頻度の推移（過去30日間）"
+                  width="1000"
+                  height="802"
+                >
+                <p class="c-txt-cap"></p>
+              </div>
+            <h2 class="a-ttl" id="sec024">9．資産形成と老後保障</h2>
+            <h3 class="a-sub-ttl" id="sec025">9.1．資産の保有と資産形成制度の利用</h3>
+              <p class="a-txt"><p><strong><span style="text-decoration: underline;">Q18．あなたは以下の資産を保有していますか。（いくつでも）</span></strong><br /><br /><strong>1．外貨預金</strong><br /><strong>2．株式</strong><br /><strong>3．債券</strong><br /><strong>4．投資信託</strong><br /><strong>5．REIT（不動産投資信託）</strong><br /><strong>6．先物、オプション、コモディティ商品（金など）</strong><br /><strong>7．FX（外国為替証拠金取引）</strong><br /><strong>8．デジタル通貨・暗号資産、仮想通貨（ビットコイン等）</strong><br /><strong>9．資産運用目的の不動産</strong><br /><strong>10．貯蓄型の生命保険</strong><br /><strong>11．確定拠出年金（iDeCo、企業型）</strong><br /><strong>12．新NISA（2024年1月から）</strong><br /><strong>13．旧NISA（2023年12月まで）</strong><br /><strong>14．保有していない</strong><br /><strong>15．わからない・答えたくない</strong><br /><br />　2026年8月の回答をみると、提示した資産・制度のうち、「株式」と「新NISA」の回答割合がいずれも24％と最も高く、「投資信託」（19％）、「貯蓄型の生命保険」（13％）、「確定拠出年金」（12％）、「旧NISA」（11％）が続いた（図9-1）。</p></p>
+              <div class="a-image">
+                <p class="a-image__ttl"><a id="date09-1">図9-1　個人の資産保有と資産形成制度の利用状況（2024年5月・2026年8月）</a></p>
+                <img class="lazyload" data-src="/paper/img/rp162611_date09-1.webp"
+                     alt="図9-1　個人の資産保有と資産形成制度の利用状況（2024年5月・2026年8月）"
+                  width="1000"
+                  height="748"
+                >
+                <p class="c-txt-cap"></p>
+              </div>
+              <p class="a-txt"><p>　2024年5月と2026年8月を比較すると、回答割合の上昇幅が最も大きかったのは「新NISA」で、19％から24％に上昇した。一方、「旧NISA」は15％から11％に低下した。「株式」は両時点とも24％で、「投資信託」は18％から19％となった。「保有していない」を選んだ割合は35％から31％に低下した。</p></p>
+            <h3 class="a-sub-ttl" id="sec026">9.2．老後の基本的な生活費に対する公的年金の十分性</h3>
+              <p class="a-txt"><p><span style="text-decoration: underline;"><strong>Q19．老後の生活を送るうえで、あなたが現在受け取っている、または将来受け取ると見込んでいる公的年金（国民年金・厚生年金など）は、基本的な生活費をまかなうのに、どの程度十分だと思いますか。（ひとつだけ）</strong></span><br /><span style="text-decoration: underline;"><strong>※ここでいう公的年金とは、国民年金・厚生年金など、あなたご自身に支給される老齢年金を指します。企業年金、iDeCo、個人年金保険、退職金、預貯金、配偶者など他の方が受け取る年金は含めません。</strong></span><br /><br />　本人が受け取る公的年金について、老後の基本的な生活費をまかなうのに「不十分である」と答えた人は38％、「どちらかといえば不十分である」と答えた人は17％で、合わせて55％であった。「十分である」と「どちらかといえば十分である」の合計は10％、「どちらともいえない」は25％、「わからない」は10％であった（図9-2）。</p>
+<p></p></p>
+              <div class="a-image">
+                <p class="a-image__ttl"><a id="date09-2">図9-2　老後の基本的な生活費に対する公的年金の十分性（全体・年齢層別）</a></p>
+                <img class="lazyload" data-src="/paper/img/rp162611_date09-2.webp"
+                     alt="図9-2　老後の基本的な生活費に対する公的年金の十分性（全体・年齢層別）"
+                  width="1000"
+                  height="824"
+                >
+                <p class="c-txt-cap"></p>
+              </div>
+              <p class="a-txt"><p>　年齢層別にみると、「不十分である」と「どちらかといえば不十分である」の合計は、30歳未満で38％、30代で47％、40代で56％、50～64歳と65歳以上ではいずれも63％であり、年齢層が高いほどおおむね高かった。一方、「わからない」の割合は年齢層が高いほど低く、30歳未満では17％、65歳以上では4％であった。<br /><br />　就業形態別にみると、「不十分である」と「どちらかといえば不十分である」の合計は、正規職員で51％、非正規職員で60％であり、非正規職員のほうが9ポイント高かった。自営業主では、従業員がいる場合は55％、従業員がいない場合は66％であった。</p></p>
+            <h2 class="a-ttl" id="sec027">10．政策への賛否</h2>
+              <p class="a-txt"><p><span style="text-decoration: underline;"><strong>Q14．国民全体にとって、政府が以下の取組を進めることに賛成ですか、反対ですか。（それぞれひとつずつ）</strong></span><br /><br /><strong>1．人工知能（AI）、ビッグデータ活用の推進</strong><br /><strong>2．生成AI（例：ChatGPT）の開発・利用規制（例：開発における透明性確保の義務、利用における個人情報へのアクセス制限、著作権を侵害するコンテンツの除去など）</strong><br /><strong>3．原子力発電の維持・拡大の推進</strong><br /><strong>4．将来の増税による財源での国民全体への一律給付や消費税減税</strong><br /><strong>5．富裕層と貧困層との所得格差の縮小</strong><br /><strong>6．所得の高い層への課税の強化</strong><br /><strong>7．自由貿易の推進</strong><br /><strong>8．移民の受け入れ促進</strong><br /><strong>9．防衛力・軍事力の増強</strong><br /><strong>10．政府による資源・エネルギー・食料の確保や国家備蓄の強化</strong><br /><br />　2026年8月の政策への賛否をみると、いずれの項目でも、6つの回答区分のうち「どちらでもない」の割合が最も高く、38～47％であった。「賛成」と「やや賛成」の合計（以下「賛成割合」）は、10項目のうち9項目で、「反対」と「やや反対」の合計（以下「反対割合」）を上回った（図10）<a href="#note08">（注8）</a>。</p></p>
+              <div class="a-image">
+                <p class="a-image__ttl"><a id="date10">図10　政策への賛否</a></p>
+                <img class="lazyload" data-src="/paper/img/rp162611_date10-1.webp"
+                     alt="図10　政策への賛否"
+                  width="1000"
+                  height="1704"
+                >
+                <p class="c-txt-cap"></p>
+              </div>
+              <div class="a-image">
+                <p class="a-image__ttl"></p>
+                <img class="lazyload" data-src="/paper/img/rp162611_date10-2.webp"
+                     alt=""
+                  width="1000"
+                  height="1787"
+                >
+                <p class="c-txt-cap"></p>
+              </div>
+              <div class="a-image">
+                <p class="a-image__ttl"></p>
+                <img class="lazyload" data-src="/paper/img/rp162611_date10-3.webp"
+                     alt=""
+                  width="1000"
+                  height="1716"
+                >
+                <p class="c-txt-cap"></p>
+              </div>
+              <p class="a-txt"><p><br />　「人工知能（AI）、ビッグデータ活用の推進」への賛成割合は、2021年9月の42％から2024年12月には28％まで低下した。その後は上昇し、2026年2月と8月はいずれも36％であった。「生成AIの開発・利用規制」への賛成割合も、2023年10月の33％から2024年12月には29％に低下した後、2026年2月と8月にはいずれも38％となった。<br /><br />　「原子力発電の維持・拡大の推進」への賛成割合は、2024年12月と2025年8月はいずれも25％であったが、今回は30％に上昇した。「将来の増税による財源での国民全体への一律給付や消費税減税」への賛成割合は、2020年12月から2022年12月にかけて30～34％で推移したが、2026年2月には26％、今回は25％となった。2020年から2022年にかけては賛成割合が反対割合をおおむね15ポイント上回っていたが、今回は賛成25％、反対23％と、その差は2ポイントに縮小した。「所得の高い層への課税の強化」への賛成割合は前回の45％から43％に、「富裕層と貧困層との所得格差の縮小」への賛成割合は前回の43％から41％に低下したが、いずれも40％を超えた。<br /><br />　「自由貿易の推進」への賛成割合は、2024年12月の27％から2026年2月には36％に上昇し、今回は34％であった。「防衛力・軍事力の増強」への賛成割合は、2024年12月の26％から2026年2月には34％となり、今回も34％であった。「移民の受け入れ促進」は、今回の賛成割合が18％と10項目の中で最も低く、反対割合は2024年12月の27％から34％に上昇して最も高かった。一方、今回の賛成割合が最も高かったのは、「政府による資源・エネルギー・食料の確保や国家備蓄の強化」の47％であった。</p></p>
+              <div class="a-box ">
+                <div class="a-box__text">
+                  <p><b>参考文献</b><br><br><div style="text-indent: -2em; padding-left: 2em;">Okubo, T. (2022). Telework in the spread of COVID-19.<em> Information Economics and Policy</em>, 60, 100987.</div></p>
+                </div>
+    </div>
+            <h2 class="a-ttl" id="sec028">Ⅱ調査概要</h2>
+            <h3 class="a-sub-ttl" id="sec029">1．調査の趣旨・目的</h3>
+              <p class="a-txt"><p>　「デジタル経済・社会に関する就業者実態調査」は、ポストコロナ期におけるデジタル技術の社会実装の進展状況、ならびにデジタル技術が就業者の働き方・生活・意識にもたらす変化を把握することを目的としている。新型コロナ感染拡大の初期から同一就業者を追跡するパネル調査を継続しており、新型コロナ禍からポストコロナ期にかけての変化をより正確に捉えられる。<br /><br />　本調査は、<span>2020</span>年<span>4</span>月・<span>6</span>月・<span>12</span>月、<span>2021</span>年<span>4</span>月・<span>9</span>月、<span>2022</span>年<span>2</span>月・<span>6</span>月・<span>12</span>月、<span>2023</span>年<span>3</span>月・<span>10</span>月の計<span>10</span>回実施した「テレワークに関する就業者実態調査」および<span>2024</span>年<span>5</span>月・<span>12</span>月、<span>2025</span>年<span>8</span>月、<span>2026</span>年<span>2</span>月に実施した「デジタル経済・社会に関する就業者実態調査」の追跡調査である。就業者の働き方や生活の変化を的確に捉え、災害や感染症の影響下でも1人ひとりが能力を十分に発揮して働ける社会の実現に向けた課題の抽出と検証を可能とするよう設計している。</p></p>
+            <h3 class="a-sub-ttl" id="sec030">2．調査名</h3>
+              <p class="a-txt"><p>　第<span>5</span>回デジタル経済・社会に関する就業者実態調査</p></p>
+            <h3 class="a-sub-ttl" id="sec031">3．主な調査項目</h3>
+              <p class="a-txt"><p>・メンタルヘルス、仕事上の負荷、生活不安<br />・テレワークの利用状況・利用頻度、勤務時間、通勤状況<br />・ICTツールの利用状況<br />・生成AIの業務利用、利用用途、仕事の効率の変化に関する自己評価<br />・AI・ロボットおよび外国人労働者に対する認識・受容<br />・自動車・移動手段、住宅・エネルギー設備の保有・利用状況<br />・政策への賛否、物価見通し、国際情勢等に関する認識<br />・資産の保有、資産形成制度の利用、公的年金に対する認識、投資行動<br />・外国人・外国人労働者に関する意識および外国人との接触状況<br />・居住地、職業・産業、仕事内容・仕事上の裁量、海外取引・国際事業に関わる業務<br />・所得・生活費、世帯構成、学歴、性格、リスク選好等の個人属性</p></p>
+            <h3 class="a-sub-ttl" id="sec032">4．調査期間</h3>
+              <p class="a-txt"><p>　2026年<span>8</span>月<span>29</span>日（土）～<span>2026</span>年<span>10</span>月<span>5</span>日（月）</p></p>
+            <h3 class="a-sub-ttl" id="sec033">5．調査方法</h3>
+              <p class="a-txt"><p>1）実施方法：インターネット調査（スクリーニング調査・本調査）。回収目標を10,000サンプルとし、過去の調査回答者には本調査を配信した。新規回答者には、スクリーニング調査を実施したうえで、本調査を配信・回収した<a href="#note09">（注9）</a>。<br />2）調査機関：株式会社クロス・マーケティング<br />3）調査対象者：調査会社に登録しているインターネット調査登録モニター<br />4）調査対象：<br />　（ア）「テレワークに関する就業者実態調査」の第1回から第10回までの回答者<br />　（イ）「デジタル経済・社会に関する就業者実態調査」の第1回から第4回までの回答者<br />　（ウ）今回新たに参加した15歳以上の就業者</p></p>
+            <h3 class="a-sub-ttl" id="sec034">6．回収数</h3>
+              <p class="a-txt"><p>　総数：11,846件（継続回答7,582件、新規回答4,264件）</p></p>
+            <h3 class="a-sub-ttl" id="sec035">7．回答者の属性</h3>
+              <div class="a-image">
+                <p class="a-image__ttl"></p>
+                <img class="lazyload" data-src="/paper/img/rp162611_image01.webp"
+                     alt=""
+                  width="1000"
+                  height="573"
+                >
+                <p class="c-txt-cap">（注）本表の人数および構成比は、ウエイト調整前の回答サンプルに基づく。</p>
+              </div>
+            <h3 class="a-sub-ttl" id="sec036">8．集計方法</h3>
+              <p class="a-txt"><p>　本調査の集計に当たっては、<span>2025</span>年の総務省『労働力調査』の結果に基づき、性別、年齢（<span>6</span>区分）、地域（<span>5</span>区分）を用いてウエイトバック集計を行った。</p></p>
+            <h3 class="a-sub-ttl" id="sec037">9．研究体制</h3>
+              <p class="a-txt"><p>大久保敏弘　 慶應義塾大学経済学部教授／NIRA総研上席研究員<br />神田玲子　　 NIRA総研理事・研究調査部長<br />井上敦　　　 NIRA総研主任研究員<br />関島梢恵　　 NIRA総研主任研究員<br />鈴木日菜子　 NIRA総研研究コーディネーター・研究員</p></p>
+            <h3 class="a-sub-ttl" id="sec038">10．外部資金</h3>
+              <p class="a-txt"><p>　この調査研究は科研費（基盤研究<span>B</span>「ポストコロナの世界経済とデジタル経済：国際貿易・空間経済学・災害の経済による分析」研究代表者：大久保敏弘<span>23H00821</span>、挑戦的萌芽研究「<span>AI</span>がもたらす不平等と平等：社会関係資本（ソーシャルキャピタル）による解決」研究代表者：大久保敏弘<span>24K21419</span>）の補助を受けている。</p></p>
+              <p class="a-txt"><p><small><span style="color: #808080;">引用を行う際には、以下を参考に出典の明記をお願いいたします。</span><br /><span style="color: #808080;">（出典）大久保敏弘・NIRA総合研究開発機構（2026）「第5回デジタル経済・社会に関する就業者実態調査（速報）」<br /><br /></span></small></p></p>
+        <p class="c-txt-cap">脚注
+            <br><span id="note01">1 この調査研究は科研費（基盤研究<span>B</span>「ポストコロナの世界経済とデジタル経済：国際貿易・空間経済学・災害の経済による分析」研究代表者：大久保敏弘<span>23H00821</span>、挑戦的萌芽研究「<span>AI</span>がもたらす不平等と平等：社会関係資本（ソーシャルキャピタル）による解決」研究代表者：大久保敏弘<span>24K21419</span>）の補助を受けている。</span>
+            <span class="mfp-hide mnote" id="m_note01">1 この調査研究は科研費（基盤研究<span>B</span>「ポストコロナの世界経済とデジタル経済：国際貿易・空間経済学・災害の経済による分析」研究代表者：大久保敏弘<span>23H00821</span>、挑戦的萌芽研究「<span>AI</span>がもたらす不平等と平等：社会関係資本（ソーシャルキャピタル）による解決」研究代表者：大久保敏弘<span>24K21419</span>）の補助を受けている。</span>
+            <br><span id="note02">2 本調査では、「テレワーク」を、インターネットやメールなどの<span>ICT</span>（情報通信技術）を利用した、場所などにとらわれない柔軟な働き方としている。通常の勤務地（自社および顧客先、出先など）に行かずに、自宅やサテライトオフィス、カフェ、一般公共施設など、職場以外の場所で一定時間働くことを指す。具体的には、在宅勤務、モバイル勤務、施設利用型勤務などが該当する。ただし、移動交通機関内や外回り、顧客先などでの<span>ICT</span>利用は含まない。また、回答者が個人事業者・小規模事業者等の場合には、<span>SOHO</span>や内職副業型（独立自営の度合いが薄いもの）の勤務もテレワークに含まれる。第<span>1</span>回調査の<span>2020</span>年<span>3</span>月時点では就業している人のみを対象としたが、第<span>2</span>回以降の調査では、継続回答者のうち無業の人も含まれる。なお、国土交通省の「テレワーク人口実態調査」や総務省の「通信利用動向調査」におけるテレワークの定義では、<span>ICT</span>を利用して普段の勤務地とは別の場所で仕事をすることとしている。同調査では自社の他事業所や顧客先、外回りでの利用、移動中の交通機関、駅構内、空港内での<span>PC</span>やモバイル端末利用も含まれている。</span>
+            <span class="mfp-hide mnote" id="m_note02">2 本調査では、「テレワーク」を、インターネットやメールなどの<span>ICT</span>（情報通信技術）を利用した、場所などにとらわれない柔軟な働き方としている。通常の勤務地（自社および顧客先、出先など）に行かずに、自宅やサテライトオフィス、カフェ、一般公共施設など、職場以外の場所で一定時間働くことを指す。具体的には、在宅勤務、モバイル勤務、施設利用型勤務などが該当する。ただし、移動交通機関内や外回り、顧客先などでの<span>ICT</span>利用は含まない。また、回答者が個人事業者・小規模事業者等の場合には、<span>SOHO</span>や内職副業型（独立自営の度合いが薄いもの）の勤務もテレワークに含まれる。第<span>1</span>回調査の<span>2020</span>年<span>3</span>月時点では就業している人のみを対象としたが、第<span>2</span>回以降の調査では、継続回答者のうち無業の人も含まれる。なお、国土交通省の「テレワーク人口実態調査」や総務省の「通信利用動向調査」におけるテレワークの定義では、<span>ICT</span>を利用して普段の勤務地とは別の場所で仕事をすることとしている。同調査では自社の他事業所や顧客先、外回りでの利用、移動中の交通機関、駅構内、空港内での<span>PC</span>やモバイル端末利用も含まれている。</span>
+            <br><span id="note03">3 各時期の詳細な結果については、以下の調査報告書を参照されたい。<br />2020年<span>1</span>～<span>3</span>月：大久保敏弘・<span>NIRA</span>総合研究開発機構（<span>2020）</span>「<a href="/paper/research-report/2020/post-17.html" target="_blank" rel="noopener">新型コロナウイルスの感染拡大がテレワークを活用した働き方、生活・意識などに及ぼす影響に関するアンケート調査結果に関する報告書</a>」<br />2020年<span>4</span>～<span>6</span>月：大久保敏弘・<span>NIRA</span>総合研究開発機構（<span>2020）</span>「<a href="/paper/research-report/2020/nira2.html" target="_blank" rel="noopener">第<span>2</span>回テレワークに関する就業者実態調査報告書</a>」<br />2020年<span>9</span>～<span>12</span>月：大久保敏弘・<span>NIRA</span>総合研究開発機構（<span>2021）</span>「<a href="/paper/research-report/2021/3.html" target="_blank" rel="noopener">第<span>3</span>回テレワークに関する就業者実態調査報告書</a>」<br />2021年<span>1</span>～<span>4</span>月：大久保敏弘・<span>NIRA</span>総合研究開発機構（<span>2021）</span>「<a href="/paper/research-report/2021/4.html" target="_blank" rel="noopener">第<span>4</span>回テレワークに関する就業者実態調査報告書</a>」<br />2021年<span>7</span>～<span>9</span>月：大久保敏弘・<span>NIRA</span>総合研究開発機構（<span>2021）</span>「<a href="/paper/research-report/2021/01.html" target="_blank" rel="noopener">第<span>5</span>回テレワークに関する就業者実態調査（速報）</a>」<br />2021年<span>12</span>月～<span>2022</span>年<span>1</span>月：大久保敏弘・<span>NIRA</span>総合研究開発機構（<span>2022）</span>「<a href="/paper/research-report/2022/19.html" target="_blank" rel="noopener">第<span>6</span>回テレワークに関する就業者実態調査（速報）</a>」<br /><span>2022</span><span>年3～5月：</span>大久保敏弘・<span>NIRA</span>総合研究開発機構（<span>2022）</span>「<a href="/paper/research-report/2022/092207.html" target="_blank" rel="noopener">第<span>7</span>回テレワークに関する就業者実態調査（速報）―『ウクライナ危機をめぐる安全保障に関する意識調査』を含む―</a>」<br />2022年<span>8</span>～<span>12</span>月：大久保敏弘・<span>NIRA</span>総合研究開発機構（<span>2023）</span>「<a href="/paper/research-report/2023/282301.html" target="_blank" rel="noopener">第<span>8</span>回テレワークに関する就業者実態調査（速報）<span>―</span>『ウクライナ危機をめぐる安全保障に関する意識調査』を含む―</a>」<br />2023年<span>3</span>月：大久保敏弘・<span>NIRA</span>総合研究開発機構（<span>2023）</span>「<a href="/paper/research-report/2023/032304.html" target="_blank" rel="noopener">第<span>9</span>回テレワークに関する就業者実態調査（速報）</a>」<br />2023年<span>4</span>～<span>10</span>月：大久保敏弘・<span>NIRA</span>総合研究開発機構（<span>2024）</span>「<a href="/paper/research-report/2024/322401.html" target="_blank" rel="noopener">第<span>10</span>回テレワークに関する就業者実態調査（速報）</a>」<br />2024年<span>5</span>月：大久保敏弘・<span>NIRA</span>総合研究開発機構（<span>2024）</span>「<a href="/paper/research-report/2024/132407.html" target="_blank" rel="noopener">第<span>1</span>回デジタル経済・社会に関する就業者実態調査（速報）</a>」<br />2024年<span>12</span>月：大久保敏弘・<span>NIRA</span>総合研究開発機構（<span>2025）</span>「<a href="/paper/research-report/2025/272504.html" target="_blank" rel="noopener">第<span>2</span>回デジタル経済・社会に関する就業者実態調査（速報）</a>」<br />2025年<span>7</span>月：大久保敏弘・<span>NIRA</span>総合研究開発機構（<span>2025）</span>「<a href="/paper/research-report/2025/212510.html" target="_blank" rel="noopener">第<span>3</span>回デジタル経済・社会に関する就業者実態調査（速報）</a>」<br />2026年<span>2</span>月：大久保敏弘・<span>NIRA</span>総合研究開発機構（<span>2026）</span>「<a href="/paper/research-report/2026/032605.html" target="_blank" rel="noopener">第4回デジタル経済・社会に関する就業者実態調査（速報）</a>」</span>
+            <span class="mfp-hide mnote" id="m_note03">3 各時期の詳細な結果については、以下の調査報告書を参照されたい。<br />2020年<span>1</span>～<span>3</span>月：大久保敏弘・<span>NIRA</span>総合研究開発機構（<span>2020）</span>「<a href="/paper/research-report/2020/post-17.html" target="_blank" rel="noopener">新型コロナウイルスの感染拡大がテレワークを活用した働き方、生活・意識などに及ぼす影響に関するアンケート調査結果に関する報告書</a>」<br />2020年<span>4</span>～<span>6</span>月：大久保敏弘・<span>NIRA</span>総合研究開発機構（<span>2020）</span>「<a href="/paper/research-report/2020/nira2.html" target="_blank" rel="noopener">第<span>2</span>回テレワークに関する就業者実態調査報告書</a>」<br />2020年<span>9</span>～<span>12</span>月：大久保敏弘・<span>NIRA</span>総合研究開発機構（<span>2021）</span>「<a href="/paper/research-report/2021/3.html" target="_blank" rel="noopener">第<span>3</span>回テレワークに関する就業者実態調査報告書</a>」<br />2021年<span>1</span>～<span>4</span>月：大久保敏弘・<span>NIRA</span>総合研究開発機構（<span>2021）</span>「<a href="/paper/research-report/2021/4.html" target="_blank" rel="noopener">第<span>4</span>回テレワークに関する就業者実態調査報告書</a>」<br />2021年<span>7</span>～<span>9</span>月：大久保敏弘・<span>NIRA</span>総合研究開発機構（<span>2021）</span>「<a href="/paper/research-report/2021/01.html" target="_blank" rel="noopener">第<span>5</span>回テレワークに関する就業者実態調査（速報）</a>」<br />2021年<span>12</span>月～<span>2022</span>年<span>1</span>月：大久保敏弘・<span>NIRA</span>総合研究開発機構（<span>2022）</span>「<a href="/paper/research-report/2022/19.html" target="_blank" rel="noopener">第<span>6</span>回テレワークに関する就業者実態調査（速報）</a>」<br /><span>2022</span><span>年3～5月：</span>大久保敏弘・<span>NIRA</span>総合研究開発機構（<span>2022）</span>「<a href="/paper/research-report/2022/092207.html" target="_blank" rel="noopener">第<span>7</span>回テレワークに関する就業者実態調査（速報）―『ウクライナ危機をめぐる安全保障に関する意識調査』を含む―</a>」<br />2022年<span>8</span>～<span>12</span>月：大久保敏弘・<span>NIRA</span>総合研究開発機構（<span>2023）</span>「<a href="/paper/research-report/2023/282301.html" target="_blank" rel="noopener">第<span>8</span>回テレワークに関する就業者実態調査（速報）<span>―</span>『ウクライナ危機をめぐる安全保障に関する意識調査』を含む―</a>」<br />2023年<span>3</span>月：大久保敏弘・<span>NIRA</span>総合研究開発機構（<span>2023）</span>「<a href="/paper/research-report/2023/032304.html" target="_blank" rel="noopener">第<span>9</span>回テレワークに関する就業者実態調査（速報）</a>」<br />2023年<span>4</span>～<span>10</span>月：大久保敏弘・<span>NIRA</span>総合研究開発機構（<span>2024）</span>「<a href="/paper/research-report/2024/322401.html" target="_blank" rel="noopener">第<span>10</span>回テレワークに関する就業者実態調査（速報）</a>」<br />2024年<span>5</span>月：大久保敏弘・<span>NIRA</span>総合研究開発機構（<span>2024）</span>「<a href="/paper/research-report/2024/132407.html" target="_blank" rel="noopener">第<span>1</span>回デジタル経済・社会に関する就業者実態調査（速報）</a>」<br />2024年<span>12</span>月：大久保敏弘・<span>NIRA</span>総合研究開発機構（<span>2025）</span>「<a href="/paper/research-report/2025/272504.html" target="_blank" rel="noopener">第<span>2</span>回デジタル経済・社会に関する就業者実態調査（速報）</a>」<br />2025年<span>7</span>月：大久保敏弘・<span>NIRA</span>総合研究開発機構（<span>2025）</span>「<a href="/paper/research-report/2025/212510.html" target="_blank" rel="noopener">第<span>3</span>回デジタル経済・社会に関する就業者実態調査（速報）</a>」<br />2026年<span>2</span>月：大久保敏弘・<span>NIRA</span>総合研究開発機構（<span>2026）</span>「<a href="/paper/research-report/2026/032605.html" target="_blank" rel="noopener">第4回デジタル経済・社会に関する就業者実態調査（速報）</a>」</span>
+            <br><span id="note04">4 テレワーク利用の要因分析に関しては<span>Okubo(</span><span>2022)</span>を参照。</span>
+            <span class="mfp-hide mnote" id="m_note04">4 テレワーク利用の要因分析に関しては<span>Okubo(</span><span>2022)</span>を参照。</span>
+            <br><span id="note05">5 回答者はあくまで自身の利用状況について回答しており、所属する会社・組織の導入状況を代表するものではない。</span>
+            <span class="mfp-hide mnote" id="m_note05">5 回答者はあくまで自身の利用状況について回答しており、所属する会社・組織の導入状況を代表するものではない。</span>
+            <br><span id="note06">6 本調査の選択肢に示したICTツールの区分は、以下のとおりである。<br />（1）コミュニケーションツール：テレビ会議・Web会議、チャットやSNSによる社内情報共有。<br />（2）共同作業ツール：ファイル共有・共同作業、リモートアクセス、タスク・プロジェクト管理。<br />（3）業務管理ツール：電子決裁、勤怠管理、グループウェア、従業員のメンタルヘルスチェック、生産管理・販売管理・在庫管理、営業管理、採用管理、人事管理、会計管理。<br />（4）オフィス・現場の自動化ツール：RPA（ロボティック・プロセス・オートメーション）、バーチャルオフィス、非接触型テクノロジー、自動翻訳、BIツール、画像認識・画像解析ツール。<br />なお、非接触型テクノロジーは2020年12月調査から、自動翻訳、BIツール、画像認識・画像解析ツールは2021年9月調査から追加した。2024年5月の集計に限り、生成AIを含み、バーチャルオフィスを含まない。調査回によって選択肢が異なるため、時点間の比較には留意が必要である。</span>
+            <span class="mfp-hide mnote" id="m_note06">6 本調査の選択肢に示したICTツールの区分は、以下のとおりである。<br />（1）コミュニケーションツール：テレビ会議・Web会議、チャットやSNSによる社内情報共有。<br />（2）共同作業ツール：ファイル共有・共同作業、リモートアクセス、タスク・プロジェクト管理。<br />（3）業務管理ツール：電子決裁、勤怠管理、グループウェア、従業員のメンタルヘルスチェック、生産管理・販売管理・在庫管理、営業管理、採用管理、人事管理、会計管理。<br />（4）オフィス・現場の自動化ツール：RPA（ロボティック・プロセス・オートメーション）、バーチャルオフィス、非接触型テクノロジー、自動翻訳、BIツール、画像認識・画像解析ツール。<br />なお、非接触型テクノロジーは2020年12月調査から、自動翻訳、BIツール、画像認識・画像解析ツールは2021年9月調査から追加した。2024年5月の集計に限り、生成AIを含み、バーチャルオフィスを含まない。調査回によって選択肢が異なるため、時点間の比較には留意が必要である。</span>
+            <br><span id="note07">7 （出典）厚生労働省「『外国人雇用状況』の届出状況まとめ（令和<span>7</span>年<span>10</span>月末時点）」、総務省統計局「統計ヘッドライン<span> No.190</span>（<span>2025</span>年<span>12</span>月）」掲載の『労働力調査』結果。外国人労働者数<span>2,571,037</span>人を就業者数<span>6,865</span>万人（公表値）で除した<span>3.7</span>％を整数に丸めた。なお、「外国人雇用状況」の届出対象には、事業主に雇用されていない自営業者、特別永住者、在留資格が「外交」または「公用」の人は含まれない。このため、分子と分母の対象範囲は一致しておらず、この比率は参考値である。</span>
+            <span class="mfp-hide mnote" id="m_note07">7 （出典）厚生労働省「『外国人雇用状況』の届出状況まとめ（令和<span>7</span>年<span>10</span>月末時点）」、総務省統計局「統計ヘッドライン<span> No.190</span>（<span>2025</span>年<span>12</span>月）」掲載の『労働力調査』結果。外国人労働者数<span>2,571,037</span>人を就業者数<span>6,865</span>万人（公表値）で除した<span>3.7</span>％を整数に丸めた。なお、「外国人雇用状況」の届出対象には、事業主に雇用されていない自営業者、特別永住者、在留資格が「外交」または「公用」の人は含まれない。このため、分子と分母の対象範囲は一致しておらず、この比率は参考値である。</span>
+            <br><span id="note08">8 AIに関する情報提供が政策への賛否に与える影響を検証するため、<span>Q14</span>の直前に回答者を無作為に2つのグループに分け、一方にのみ追加情報を提示した。<span>2026</span>年<span>8</span>月の集計は、追加情報を提示されなかった<span>5,937</span>人を対象としている。</span>
+            <span class="mfp-hide mnote" id="m_note08">8 AIに関する情報提供が政策への賛否に与える影響を検証するため、<span>Q14</span>の直前に回答者を無作為に2つのグループに分け、一方にのみ追加情報を提示した。<span>2026</span>年<span>8</span>月の集計は、追加情報を提示されなかった<span>5,937</span>人を対象としている。</span>
+            <br><span id="note09">9 第<span>1</span>回調査では、全国の<span>15</span>歳以上の就業者を調査対象とし、株式会社クロス・マーケティングの登録モニターに対してスクリーニング調査を実施した。スクリーニング調査で就業者に該当した者を本調査の対象とし、<span>2023</span>年の総務省『労働力調査』の結果に基づき、性別、年齢（<span>6</span>区分）、地域（<span>5</span>区分）別に割り付け、回収目標を<span>10,000</span>サンプルとして調査を実施した。</span>
+            <span class="mfp-hide mnote" id="m_note09">9 第<span>1</span>回調査では、全国の<span>15</span>歳以上の就業者を調査対象とし、株式会社クロス・マーケティングの登録モニターに対してスクリーニング調査を実施した。スクリーニング調査で就業者に該当した者を本調査の対象とし、<span>2023</span>年の総務省『労働力調査』の結果に基づき、性別、年齢（<span>6</span>区分）、地域（<span>5</span>区分）別に割り付け、回収目標を<span>10,000</span>サンプルとして調査を実施した。</span>
+        </p>
+    <div class="article-info">
+      <div class="article-print" onclick="location.href='/paper/print/research-report/2026/162611.html'"><img src="/images/icn_print.svg" alt="印刷する"></div>
+    <ul class="article-share">
+      <li>
+        <div class="fb-share-button" data-href="https://www.nira.or.jp/paper/research-report/2026/162611.html" data-layout="button" data-size="small"><a class="fb-xfbml-parse-ignore" target="_blank" href="https://www.facebook.com/sharer/sharer.php?u=https://www.nira.or.jp/paper/research-report/2026/162611.html">シェア</a></div>
+  </li>
+  <li><a class="twitter-share-button" href="https://x.com/share?ref_src=https://www.nira.or.jp/paper/research-report/2026/162611.html" data-show-count="false">Tweet</a>
+    <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
+  </li>
+  </ul>
+  </div>
+  </section>
+  </div>
+  </div>
+    <section class="article-rel">
+      <div class="c-column">
+        <h2 class="a-ttl-bd">関連公表物</h2>
+        <ul class="a-card -col4 article-rel__list">
+        <!-- 2568 -->
+            <li class="a-card__item"><a href="/paper/research-report/2026/032605.html">
+                  <div class="article-rel__image c-obj-fit">
+                    <img src="/paper/img/technology_ai02.webp"
+                         alt=""
+                         width="300"
+                         height="302">
+                  </div>
+              <div class="article-rel__text">
+                <p class="article-rel__ttl">第4回デジタル経済・社会に関する就業者実態調査（速報）</p>
+                <p class="article-rel__name">大久保敏弘　NIRA総研</p>
+              </div></a></li>
+        <!-- 2641 -->
+            <li class="a-card__item"><a href="/paper/my-vision/2026/85.html">
+                  <div class="article-rel__image c-obj-fit">
+                    <img src="/paper/img/technology_ai02.webp"
+                         alt=""
+                         width="300"
+                         height="302">
+                  </div>
+              <div class="article-rel__text">
+                <p class="article-rel__ttl">AIが変える市場の競争</p>
+                <p class="article-rel__name">柳川範之　茶谷栄治　松島法明　渡辺安虎　板倉陽一郎　稲谷龍彦</p>
+              </div></a></li>
+        <!-- 2431 -->
+            <li class="a-card__item"><a href="/paper/opinion-paper/2025/85.html">
+                  <div class="article-rel__image c-obj-fit">
+                    <img src="/paper/JPeconomy_innovation.jpg"
+                         alt=""
+                         width="280"
+                         height="280">
+                  </div>
+              <div class="article-rel__text">
+                <p class="article-rel__ttl">トランプ関税に日本はどう向き合うか</p>
+                <p class="article-rel__name">大久保敏弘</p>
+              </div></a></li>
+        <!-- 2246 -->
+            <li class="a-card__item"><a href="/paper/my-vision/2024/74.html">
+                  <div class="article-rel__image c-obj-fit">
+                    <img src="/paper/img/democracy_political_system.webp"
+                         alt=""
+                         width="180"
+                         height="181">
+                  </div>
+              <div class="article-rel__text">
+                <p class="article-rel__ttl">外国人の受け入れ、実態を踏まえた議論を</p>
+                <p class="article-rel__name">柳川範之　村山俊明　鈴木江理子　園田薫　ジョナサン・チャロフ　小路明善</p>
+              </div></a></li>
+    </ul>
+    </div>
+    </section>
+      <div class="article-cap">
+        <div class="c-column">
+          <p class="c-txt-cap">ⓒ公益財団法人NIRA総合研究開発機構<br><br>※本誌に関するご感想・ご意見をお寄せください。<a href="mailto:info@nira.or.jp">E-mail:info@nira.or.jp</a></p>
+        </div>
+      </div>
+  <div class="article-btns"><a class="c-btn" href="/paper/all/">研究の成果一覧へ</a></div>
+  </div>
+  </article>
+  <aside>
+    <div class="page-btn-mailmagazine btnleft">
+      <a href="https://nira.or.jp/news-letter/subscribe/" title="NIRA総研メールマガジン：ご登録はこちら"><img src="/images/home/bn_mailmaga3.png" width="228" height="52" alt="NIRA総研メールマガジン：ご登録はこちら"></a>
+      <span class="close-btn"></span>
+    </div>
+  </aside>
+  </main>
+  <footer class="st-footer">
+  <div class="st-footer__pagetop"> <a href="#"><img src="/images/pagetop.png" alt="ページトップに戻る" /></a></div>
+  <div class="st-sitemap" id="sitemap">
+    <div class="c-column">
+      <div class="st-sitemap__wrap">
+        <div class="st-sitemap__item">
+          <dl>
+            <dt>NIRA総研について</dt>
+            <dd>
+              <ul class="st-sitemap__list">
+                <li><a href="/about/message/">ご挨拶</a></li>
+                <li><a href="/about/overview/">財団概要</a>
+                  <ul class="st-sitemap__sub-list">
+                    <li><a href="/about/overview/#sec01">基本情報</a></li>
+                    <li><a href="/about/overview/#sec02">組織</a></li>
+                    <li><a href="/about/overview/#sec03">沿革</a></li>
+                    <li><a href="/about/overview/#sec04">採用情報</a></li>
+                  </ul>
+                </li>
+                <li><a href="/about/staff/">研究スタッフ</a></li>
+                <li><a href="/about/what-we-do/">事業活動</a></li>
+                <li><a href="/about/project/">研究プロジェクト</a></li>
+                <li><a href="/about/information/">情報公開</a>
+                  <ul class="st-sitemap__sub-list">
+                    <li><a href="/about/information/#sec01">財務資料等</a></li>
+                    <li><a href="/about/information/#sec03">研究評価委員会概要</a></li>
+                    <li><a href="/about/information/#sec04">規程等</a></li>
+                    <li><a href="/about/information/fuseiboshi/">研究不正防止</a></li>
+                  </ul>
+                </li>
+                <li><a href="/about/overview/#sec05">アクセス</a></li>
+                <li>
+                  <script>
+                    function converter(M) {
+                      var str = "", str_as = "";
+                      for (var i = 0; i < M.length; i++) {
+                        str_as = M.charCodeAt(i);
+                        str += String.fromCharCode(str_as + 1);
+                      }
+                      return str;
+                    }
+                    function mail_to(k_1, k_2) {
+                      eval(String.fromCharCode(108, 111, 99, 97, 116, 105, 111, 110, 46, 104, 114, 101, 102, 32,
+                          61, 32, 39, 109, 97, 105, 108, 116, 111, 58)
+                        + escape(k_1) +
+                        converter(String.fromCharCode(104, 109, 101, 110, 63, 109, 104, 113, 96, 45, 110, 113, 45, 105, 111,
+                          62, 114, 116, 97, 105, 100, 98, 115, 60))
+                        + escape(k_2) + "'");
+                    }
+                    document.write('<a href=JavaScript:mail_to("","")>お問い合わせ<\/a>');
+                  </script>
+                  <noscript>お問い合わせ</noscript>
+                </li>
+              </ul>
+            </dd>
+          </dl>
+        </div>
+        <div class="st-sitemap__item _w225">
+          <dl class="js-height">
+            <dt>研究テーマ</dt>
+            <dd>
+              <ul class="st-sitemap__list">
+                    <li><a href="/paper/../theme/democracy/">デモクラシー</a></li>
+                    <li><a href="/paper/../theme/regional-economies/">地域経済と市民社会</a></li>
+                    <li><a href="/paper/../theme/technology/">科学技術</a></li>
+                    <li><a href="/paper/../theme/japanese-economy/">日本経済と持続可能な成長</a></li>
+                    <li><a href="/paper/../theme/asia/">アジア地域</a></li>
+                    <li><a href="/paper/../theme/visions-for-2050/">2050年の夢</a></li>
+                    <li><a href="/paper/../theme/issues-in-japan-and-the-world/">日本と世界の課題</a></li>
+              </ul>
+            </dd>
+
+          </dl>
+          <dl>
+            <dt>研究者紹介</dt>
+            <dd>
+              <ul class="st-sitemap__list">
+                <li><a href="/researchfellow/">研究者一覧</a></li>
+              </ul>
+            </dd>
+          </dl>
+        </div>
+        <div class="st-sitemap__item">
+          <dl class="js-height">
+            <dt>研究の成果</dt>
+            <dd>
+              <ul class="st-sitemap__list">
+                <li><a href="/paper/opinion-paper/">NIRAオピニオン</a></li>
+                <li><a href="/paper/research-report/">研究報告書</a></li>
+                <li><a href="/paper/my-vision/">わたしの構想</a></li>
+                <li><a href="/paper/article/">論文</a></li>
+                <li><a href="/paper/research-policy-note/">政策研究ノート</a></li>
+                <li><a href="/paper/data/">データ</a></li>
+                <li><a href="/paper/policy-co-creation/">政策共創の場</a></li>
+              </ul>
+            </dd>
+          </dl>
+          <dl>
+            <dt>お知らせ</dt>
+            <dd>
+              <ul class="st-sitemap__list">
+                <li><a href="/news/">お知らせ一覧</a></li>
+              </ul>
+            </dd>
+          </dl>
+          <dl>
+            <dt>メディア掲載</dt>
+            <dd>
+              <ul class="st-sitemap__list">
+                <li><a href="/media/">メディア掲載一覧</a></li>
+              </ul>
+            </dd>
+          </dl>
+        </div>
+        <div class="st-sitemap__item">
+          <dl>
+            <dt>その他</dt>
+            <dd>
+              <ul class="st-sitemap__list">
+                <!--
+                <li><a href="" target="_blank" rel="noopener noreferrer">NIRAナビ(準備中)</a><div style="font-size: 50%; line-height: 20%;">ハイライト・音声・動画<br> <br></div></li>
+-->
+                <!--
+                <li>NIRAナビ<span style="font-size: 50%; line-height: 20%;">ハイライト・音声・動画<br> <br></span></li>
+                <li><a href="" target="_blank" rel="noopener noreferrer">NIRAナビ(準備中)</a><div style="font-size: 50%; line-height: 20%;">ハイライト・音声・動画<br> <br></div></li>
+-->
+                <li><a href="https://research.nira.or.jp/navi/" target="_blank" rel="noopener noreferrer">NIRAナビ<span style="font-size: 50%; line-height: 20%;">　研究を読み解く</span></a></li>
+                <li><a href="/sitepolicy/">サイトポリシー</a></li>
+                <li><a href="/privacypolicy/">個人情報保護方針</a></li>
+                <li><a href="/news-letter/subscribe/">メールマガジン</a></li>
+                <li><a href="/network/">政策研究のネットワーク</a></li>
+                <li><a href="https://www.spacenira.com" target="_blank" rel="noopener noreferrer">SPACE NIRA</a></li>
+                <li><a href="http://www.think-t.gr.jp" target="_blank" rel="noopener noreferrer">地方シンクタンク協議会</a></li>
+                <li>
+                  <font size="-1">過去の公表物</font>
+                </li>
+                <li><a href="/omnibus/archive/review/" target="_blank" rel="noopener noreferrer">　　政策レビュー</a></li>
+                <li><a href="/omnibus/archive/interview/" target="_blank" rel="noopener noreferrer">　　対談シリーズ</a></li>
+              </ul>
+            </dd>
+          </dl>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="st-footer__bottom">
+    <div class="c-column st-footer__bottom__inner">
+      <div class="st-footer__info">
+        <div class="st-footer__logo"><a href="/"> <img src="/images/logo.png" alt="NIRA総研ロゴ" /></a></div>
+        <div class="st-footer__info__text">
+          <p><span>公益財団法人NIRA総合研究開発機構</span>〒150-6034 東京都渋谷区恵比寿4-20-3　<br class="for-sp" />恵比寿ガーデンプレイスタワー34階<a class="for-pc" href="https://goo.gl/maps/dCDoWdJMnNJXWmrG7" target="_blank" rel="noopener noreferrer">Google MAP </a><br />TEL：03-5448-1710　<br class="for-sp" />E-mail：info@nira.or.jp</p>
+          <p class="for-sp"><a href="https://goo.gl/maps/dCDoWdJMnNJXWmrG7" target="_blank" rel="noopener noreferrer">Google MAP </a></p>
+        </div>
+      </div>
+      <ul class="st-footer__sns">
+        <li><a href="https://www.facebook.com/nira.japan" target="_blank" rel="noopener noreferrer"><img class="-fb" src="/images/icn_fb.svg" alt="Facebook" /></a></li>
+        <li><a href="https://www.youtube.com/channel/UCc0YeA8wW396gQXTTC7buBg/videos" target="_blank" rel="noopener noreferrer"><img class="-yt" src="/images/icn_yt.svg" alt="YouTube" /></a></li>
+        <li><a href="https://x.com/nira_japan/" target="_blank" rel="noopener noreferrer"><img class="-tw" src="/images/icn_tw.svg" alt="X" /></a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="st-footer__copy">
+    <div class="c-column">
+      <p class="copyright">Copyright © Nippon Institute for Research Advancement<br />Copyright © 公益財団法人 NIRA総合研究開発機構</p>
+      <div class="cc"><a href="http://creativecommons.org/licenses/by/4.0/deed.ja" class="img"><img src="/images/icn_ccby.webp" alt="クリエイティブ・コモンズ・ライセンス"></a>
+        <p>注があるものを除いて、このサイトの内容物は <a href="http://creativecommons.org/licenses/by/4.0/deed.ja" class="underline">クリエイティブ・コモンズ 表示 4.0 ライセンス</a>の下に提供されています。</p>
+      </div>
+    </div>
+  </div>
+</footer>
+
+  </div>
+  <script src="//code.jquery.com/jquery-3.5.1.min.js" integrity="sha256-9/aliU8dGd2tb6OSsuzixeV4y/faTqgFtohetphbbj0=" crossorigin="anonymous"></script>
+  <script type="text/javascript" src="//cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.min.js"></script>
+  <script type="text/javascript" src="//cdnjs.cloudflare.com/ajax/libs/magnific-popup.js/1.1.0/jquery.magnific-popup.min.js"></script>
+  <script src="//cdnjs.cloudflare.com/ajax/libs/jquery.matchHeight/0.7.2/jquery.matchHeight-min.js" type="text/javascript"></script>
+  <script src="//cdn.jsdelivr.net/npm/simplebar@latest/dist/simplebar.min.js"></script>
+  <script type="text/javascript" src="/js/script.js"></script>
+  <script src="//cdn.jsdelivr.net/npm/lazyload@2.0.0-rc.2/lazyload.min.js"></script>
+  <script src="//cdnjs.cloudflare.com/ajax/libs/stickyfill/2.1.0/stickyfill.min.js"></script>
+  <script type="text/javascript" src="/js/article.js"></script>
+      <script>
+        let notes=[];
+          notes.push("note01");
+          notes.push("note02");
+          notes.push("note03");
+          notes.push("note04");
+          notes.push("note05");
+          notes.push("note06");
+          notes.push("note07");
+          notes.push("note08");
+          notes.push("note09");
+        $(function() {
+        $('.article-main a').each(function(index, element) {
+          if($(element).attr('href')){
+            if($(element).attr('href').indexOf("#") == 0){
+              $.each(notes,function() {
+                var anc="#"+this;
+                if($(element).attr('href') == anc){
+                  $(element).attr('id',"p_"+this);
+                  $(element).addClass('tnp');
+                  if (window.matchMedia("(max-width: 768px)").matches) {
+                    $(element).attr('class',"js-inline-modal2");
+                    $(element).attr('href',"#m_"+this);
+                  }
+                  var ntext=$("#"+this).html();
+                  var ntext2=ntext.replace(/^(\d+)/,"[$1]<a class='np'>^</a>");
+                  $("#"+this).html(ntext2);
+                  $("#"+this+" a.np").attr('href',"#p_"+this);
+                }
+              });
+            }
+          }
+        });
+        $("a.np").on("click",function(e){
+          setScroll();
+        });
+        $('.js-inline-modal2').magnificPopup({
+          type: 'inline',
+          preloader: false,
+          fixedContentPos:true,
+          callbacks: {
+            beforeOpen: function() {
+              startWindowScroll = $(window).scrollTop();
+              $('body').addClass('mfp-active');
+              console.log("windowopen:"+startWindowScroll);
+            },
+            beforeClose: function() {
+              $('body').removeClass('mfp-active');
+              setTimeout(function(){
+                $('body').animate({ scrollTop: startWindowScroll }, 0);
+              }, 0);
+              console.log("windowclose:"+startWindowScroll);
+            }
+          }
+        });
+        });
+      </script>
+</body>
+</html>
+
+

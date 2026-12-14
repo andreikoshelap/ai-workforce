@@ -1,0 +1,42 @@
+{
+  "researchId": "japan-ai-adoption-2026",
+  "runId": "japan-2026-001",
+  "experimentId": "005",
+  "status": "partial",
+  "stopReason": "Round limit reached with finer tables and independent survey checks still needed. No fourth round.",
+  "escalationRequired": true,
+  "budgetLimits": {
+    "searchQueries": 40,
+    "documentRetrievals": 60,
+    "rounds": 3
+  },
+  "actualUsage": {
+    "searchQueries": 20,
+    "documentRetrievals": 25,
+    "rounds": 3
+  },
+  "roundsStarted": [
+    1,
+    2,
+    3
+  ],
+  "failedRetrievals": [
+    12,
+    13,
+    17,
+    39,
+    40
+  ],
+  "failedQueries": [],
+  "nextActions": [
+    "escalate_to_human",
+    "Seek separate permission to request single-age LFS totals and NIRA, PERSOL and GLOCOM weighted age by employment by weekly and daily use tables including nonusers, item wording, panel flags and variance files. No contact made.",
+    "A further search round requires human policy action."
+  ],
+  "limitations": [
+    "Web tool excerpts only, including incomplete PDF windows. No provider HTTP trace or guaranteed runtime cap. Session-level counters.",
+    "No validated evidence. Unknown dates held out. Publication dates for paired PDFs refer to publisher releases. Unknown recall periods left null.",
+    "Cell sizes, suppression, design variance, weights, overlap, resident eligibility and remote work coverage remain open across bands. Earlier waves need extrapolation."
+  ],
+  "laterStagesAuthorized": false
+}
