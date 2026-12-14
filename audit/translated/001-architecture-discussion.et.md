@@ -41,6 +41,8 @@ Kasutaja (tõlge): „Tuleks kuidagi rõhutada, et promptid on skaleeritavad ja 
 AI-assistent (kokkuvõte): pakuti välja Configuration-Driven Prompt Scalability põhimõte: üks research.yaml kui ühtne tõeallikas (SSOT), parametriseeritud mallid ning horisontaalne, vertikaalne ja ajaline laiendatavus toetatud stsenaariumides ilma malle muutmata. Pakuti malli näidet, ADR-010 ja korduskasutuse testimist. Lahendus ei ole veel realiseeritud.
 Kasutaja (tõlge): „Lisa see.”
 
+![Architecture v0.1](../diagrams/v0.1/architecture.svg)
+
 ## Täiendus: Evidence Acquisition Phase'i jaotamine (v0.2.0)
 ### Kasutaja (tõlge)
 Asume nüüd asja juurde. Koostame esimese prompti. Kas saan õigesti aru, et sinu käsitluses hõlmab Discovery prompt kõiki nelja varem nimetatud plokki (agenti?): Research Planner, Source Discovery, Evidence Validation ja Data Normalization? Või sain valesti aru?
@@ -99,6 +101,9 @@ Kasutaja lisas faili research-plan.json: researchId=japan-ai-adoption-2026, stat
 
 
 ## ADR-013 — Independent Evaluation and Feedback Loop
+
+![Architecture v0.2 — ADR-013](../diagrams/v0.2/architecture.svg)
+
 Kasutaja (tõlge): „Olen nõus vormistama ADR-013 — Independent Evaluation and Feedback Loop. Nagu ma aru saan, on sul mõlemad sisendfailid olemas; ootan väljundit.”
 
 Vastuse kokkuvõte (mitte täielik vestlus): konfiguratsiooni ja plaani eraldi metoodiline hindamine, väljund research-plan-review.json; tingimuslik heakskiidusoovitus, allikate otsing ei ole lubatud. Märkused R01–R09 on JSON-failis. Automatiseerimine ja iteratsioonide piir pole veel kinnitatud.
@@ -147,3 +152,5 @@ Experiment 005 lõppes olekuga partial: 20 päringut, 25 hankimist (5 ebaõnnest
 AI pakkus varianti A — kohe otsingut laiendada; B — esmalt hinnata olemasolevaid allikaid ja seejärel otsida konkreetsete puudujääkide põhjal. Kasutaja: „Variant B on muidugi perspektiivikam.“ AI selgitas ideaalse lineaarse Happy Path'i ja puudulike andmetega Degraded Path'i erinevust. Kasutaja nõustus otsused protokollis kajastama.
 
 ADR-017 on prototüübi jaoks vastu võetud. ADR-018 on vastu võetud arhitektuurilise kavandina, mitte teostusena. Evidence Validator tuvastab puudujäägid, Targeted Discovery otsib puuduvaid tõendeid, Orchestrator juhib üleminekuid ja eelarveid ning inimene lubab jätkamist. Pakutud evidence-gap-report.json leping ja tsüklite piirang vajavad veel täpsustamist. Eelarvet ei laiendata automaatselt ja puudujääki ei loeta kontrollimata lahendatuks. Experiment 006 ja uus otsing vajavad eraldi luba. Lahendamatute puudujääkide korral esitatakse piirangud, hinnangu piirid või mitteidentifitseeritavus, mitte väljamõeldud arvud.
+
+![Architecture v0.3 — ADR-017/018](../diagrams/v0.3/architecture.svg)
