@@ -1,0 +1,8 @@
+# Experiment 004 · japan-2026-001 · japan-ai-adoption-2026
+
+Recorded 2026-12-14T11:24:47.467127+00:00 in IntelliJ IDEA / Codex, isolated evaluation, iteration 1. Exact runtime model identifier unavailable. Completed with recommendation **approve**, awaiting human approval.
+
+1. Read ADR-016 and nine inputs. Destination absent. Identities matched where present. SHA-256 values and paths appear in [manifest](inputs/manifest.json). Seven migrated files matched both recorded digests. The template and migration log have no migration entries. All nine snapshots matched source bytes and hashes on reread.
+2. Attempt 002 returned awaiting_review. Both extracted objects matched the response by parsed equality. The earlier review digest matches the selection record. The revision context records subsequent human confirmation overriding pending selection only. Original reviewer input linkage remains human-attested. No original plan comparison was performed.
+3. Verified A1–A6 against the revision context and plan. Bound all four variables once. Evaluated the complete plan in this session. Checked reported paths and substantive claims against current content. R01–R06 resolved, including R05 through external policy. No open, new or regression findings detected. One of three revisions used, two left. Escalate at exhaustion.
+4. JSON parsing and contract checks passed for required fields, types, unique IDs, references, open-to-resolved transitions, recommendation and discoveryAuthorized=false. Corrected an initial validator assumption about nullable R06 acceptanceCondition. No formal schema validation. No optimizer, discovery, estimation, approval, budget change or commit.

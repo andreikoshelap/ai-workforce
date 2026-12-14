@@ -128,3 +128,9 @@ Fikseerime selle muudatuste logis ja arhitektuuri arutelus.
 
 ### Auditi piirang
 See osa on rekonstrueeritud kokkuvõte, mitte täielik vestlus. Kataloogipuu esitas kasutaja; migration-log.json ja manifest.json sisu ei ole kontrollitud. Migratsioon ei muuda uurimistöö olekut. Java ArtifactManager ja formaalsed skeemid pole veel realiseeritud.
+
+## 2026-12-14 — Experiment 004 ja täitmiskeskkonna täpsustus
+
+Arutelu kokkuvõte, mitte sõnasõnaline vestlus. Kasutaja täpsustas, et kõik varasemad eksperimendid toimusid Codexis eraldi sessioonides. Eelisteks on otsene juurdepääs projektile ja artefaktide salvestamine. ADR-012/013 täpsustus ei vaja uut ADR-i: rollide ja konteksti eraldamine ei nõua teist platvormi ega taga vigade sõltumatust. Hindaja ei muuda hinnatavat plaani.
+
+Experiment 004 lõpetati: R01–R06 lahendatud, soovitus approve, uusi puudusi ei tuvastatud, kasutatud üks kolmest parandustsüklist. Codex teatas üheksa sisendkoopia kontrollist ja seitsme migratsiooniräsi kattuvusest. Viie kättesaadava faili täiendav kontroll kinnitas räside kattuvust ja vastuvõtutingimuste säilimist. Plaanide võrdlus näitas vanuserühmade ja metoodiliste riskide säilimist; nimetaja ja hõlmatuse muudatused vastavad A1–A6 otsustele. See ei ole ammendav regressioonitest. Formaalset skeemi ega allikate kättesaadavust ei kontrollitud. Inimese lõplik plaanikinnitus ja Source Discovery luba on veel ootel.

@@ -58,3 +58,11 @@
 - Responsibility: Java ArtifactManager/orchestrator should perform snapshots, hashing, path resolution, schema validation and iteration bookkeeping; LLM performs methodological analysis. Codex currently combines these roles.
 - Evidence limitation: User supplied resulting directory tree, not migration-log.json or manifest contents. Byte preservation and migration hash verification are requirements, not independently verified results.
 - Consequences: Resolve historical references through migration mapping; use new paths for future executions. Migration consumes no revision budget and does not approve the plan.
+
+## 2026-12-14 — ADR-012 and ADR-013 clarification (supersedes earlier environment assumptions)
+
+- ADR-012 status: adopted for the prototype. Human operator confirms all experiments used separate Codex sessions in IntelliJ IDEA. Experiment 004 execution log records that environment; exact runtime model identifier unavailable. Java/Spring remains the target orchestrator.
+- ADR-013: independent evaluation means separate roles, sessions and explicit artifact-based inputs, not mandatory use of another platform. Reviewer writes its own outputs, never modifies the evaluated plan. Shared filesystem access is not a technical isolation guarantee.
+- Experiment 004: R01–R06 resolved, approve recommendation, awaiting_approval, discoveryAuthorized=false. One completed revision of three; two remain. No automatic approval.
+- ADR-016: re-review directory 05-re-review-i001 created according to execution report; nine snapshots and seven migration matches reported. Five available artifacts independently hash-matched. ADR-015 remains proposed; finding lineage demonstrated without implementing composite identity.
+- Limitations: no formal schema, empirical evidence or exhaustive regression test; original review linkage remains human-attested. Targeted comparison of original and revised plans performed after Experiment 004, not part of that experiment.

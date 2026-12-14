@@ -18,3 +18,10 @@
 - No final plan approval or Source Discovery authorization. Next stage: 05-re-review-i001.
 
 This changelog starts with the current update; no earlier CHANGELOG.md was available in the working copy. Merge this entry into any existing local changelog rather than replacing its history.
+
+## [Unreleased] — 2026-12-14 — Experiment 004
+
+- Independent re-evaluation completed in a separate IntelliJ IDEA / Codex session using the existing reviewer template. R01–R06 resolved; recommendation approve, no open or new findings. One of three revision cycles used.
+- Codex reported nine verified snapshots and seven matching migration hashes. Subsequent local verification matched five available artifact hashes and preserved acceptance conditions. Comparison of original and revised plans found unchanged dimensions and methodological risks, with intentional changes to eligibility, denominator and safeguards. This is a targeted comparison, not exhaustive regression testing.
+- Clarified ADR-012 and ADR-013: all experiments were performed in separate Codex sessions according to the human operator; independent roles do not imply independent model errors.
+- Formal schema, source availability, full runtime audit and original reviewer cryptographic linkage remain unverified. Final human approval and discovery authorization remain pending.
