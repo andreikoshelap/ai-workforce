@@ -33,3 +33,28 @@
 - Rationale: Detect methodological errors beyond syntax and schema checks; preserve traceability. Separate sessions do not guarantee independent errors.
 - Gate: No discovery before approval of the revised plan. Revision budget must be configured and approved; no automatic approval.
 - First review: approve_with_conditions; discoveryAuthorized=false.
+
+## ADR-014 — Fail-Closed Execution and Input Provenance
+- Date: 2026-12-13
+- Origin: AI proposal following observed prototype behavior; human approved A1–A6 and the revision budget.
+- Status: Adopted in the manual prototype; deterministic implementation pending.
+- Decision: Block revision on missing required inputs, ambiguous review selection, unverified linkage or missing approved budget. Never silently substitute a review. Preserve blocked attempts. Human-attested linkage with verified current hashes is permitted as an explicitly qualified exception, not original cryptographic proof.
+- Evidence: Experiment 003 attempt 001 returned blocked; attempt 002 returned awaiting_review after explicit selection, human attestation and hash checks. Formal JSON Schema remains unavailable.
+- Gate: Three completed revision cycles maximum; blocked preflight does not consume a cycle. One cycle used. Escalate at exhaustion. Separate final plan approval is mandatory; discoveryAuthorized=false.
+
+## ADR-015 — Review Identity and Finding Lifecycle
+- Date: 2026-12-13
+- Origin: AI proposal following conflicting R01 identifiers in manual and reusable reviews.
+- Status: Proposed; contract migration not implemented.
+- Decision proposed: Scope finding identifiers to a review identity (reviewId, findingId); maintain explicit predecessor linkage across re-reviews. Only the evaluator confirms resolution; optimizer reports actions, not closure.
+- Rationale: Prevent collisions between independent reviews and preserve finding lineage.
+
+## ADR-016 — Deterministic Artifact Management and Run Directory Convention
+- Date: 2026-12-13
+- Origin: Human requested removal of unnecessary nesting; AI proposed flat naming and manifest-based migration.
+- Status: Accepted; migration reported completed by user for japan-2026-001. Java implementation pending.
+- Decision: Use flat stage directories, embedding iteration and attempt in names (iNNN, aNNN). Keep input snapshots in a single inputs/ directory per attempt, with unique role-based names and manifest.json. Preserve original bytes, historical paths and blocked attempts; record path mapping and hash verification in migration-log.json. Do not rewrite historical artifacts to fit new paths.
+- Mapping: 01-research-planner unchanged; 01-review-manual -> 02-review-manual; experiment-002-independent-iteration-0 -> 03-review-i000; direct files of 01-revision/iteration-001 -> 04-revision-i001-a001; its attempt-002 -> 04-revision-i001-a002. Next stage: 05-re-review-i001 (not executed).
+- Responsibility: Java ArtifactManager/orchestrator should perform snapshots, hashing, path resolution, schema validation and iteration bookkeeping; LLM performs methodological analysis. Codex currently combines these roles.
+- Evidence limitation: User supplied resulting directory tree, not migration-log.json or manifest contents. Byte preservation and migration hash verification are requirements, not independently verified results.
+- Consequences: Resolve historical references through migration mapping; use new paths for future executions. Migration consumes no revision budget and does not approve the plan.

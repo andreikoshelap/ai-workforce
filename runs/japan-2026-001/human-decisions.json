@@ -1,0 +1,57 @@
+{
+  "researchId": "japan-ai-adoption-2026",
+  "runId": "japan-2026-001",
+  "decisionRecordId": "japan-2026-001-human-decisions-001",
+  "decisionDate": "2026-12-13",
+  "approvedBy": "Andrei Koshelap",
+  "approvalSource": "Explicit user message in ChatGPT",
+  "approvedDecisions": [
+    {
+      "id": "A1",
+      "status": "approved",
+      "decision": "Employed adults aged 18+. Absolute count is primary; percentage is supplementary, using employed adults as denominator."
+    },
+    {
+      "id": "A2",
+      "status": "approved",
+      "decision": "Employed residents of Japan, including remote workers. Do not require ordinary workplace in Japan."
+    },
+    {
+      "id": "A3",
+      "status": "approved",
+      "decision": "Employees, self-employed workers and unpaid family workers if classified as employed by the applicable official statistical definition."
+    },
+    {
+      "id": "A4",
+      "status": "approved",
+      "decision": "Recurring use at least weekly; daily use as sensitivity analysis."
+    },
+    {
+      "id": "A5",
+      "status": "approved",
+      "decision": "Active professional use of AI models; analyze generative AI separately where evidence permits."
+    },
+    {
+      "id": "A6",
+      "status": "approved",
+      "decision": "2026 as of 2026-12-10; explicitly label extrapolation."
+    }
+  ],
+  "approvedRevisionBudget": {
+    "maxRevisionCycles": 3,
+    "onBudgetExhausted": "escalate_to_human"
+  },
+  "requireHumanApproval": true,
+  "preserveAllVersions": true,
+  "planApproved": false,
+  "discoveryAuthorized": false,
+  "reviewSelection": {
+    "status": "pending_human_confirmation",
+    "proposedReviewId": "japan-2026-001-exp002",
+    "reviewPath": "runs/japan-2026-001/experiment-002-independent-iteration-0/research-plan-review.json",
+    "reviewSha256": "d13167367103c04364baa2deb376d4aaff018abe4827c1d8902e0d9a31dca92a",
+    "planPath": "runs/japan-2026-001/01-research-planner/research-plan.json",
+    "planSha256": "8fd0f4428801aab840c8e9334c3255f286bf281a6fb411c17ac6711a497dc621",
+    "provenance": "Hashes independently recomputed from uploaded files and match previous blocked runner context. Original reviewer input hash linkage is absent. Human confirmation of actual reviewed plan is required; do not fabricate original metadata."
+  }
+}

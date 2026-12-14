@@ -1,25 +1,20 @@
 # Changelog
 
-Record changes under **Unreleased** as you work. The **Commit message** block contains the message for the next commit. Update it for each commit and keep the release notes until the release.
+## [Unreleased] — 2026-12-13
 
-For a release, move the notes from **Unreleased** into a new section named after the version. Keep **Commit message** under **Unreleased** and update it for the release commit. Tag that commit with the version prefixed by `v`, for example `git tag -a v0.1.1 -m "Release v0.1.1"`. Push the commit and its tag to publish the version.
+### Added
+- Reusable research-plan reviewer and revision prompts; Experiment 002 returned revise (three required revisions, two human decisions, one retain-and-strengthen finding).
+- Human decision record for A1–A6 and a maximum of three completed revision cycles, with escalation at exhaustion.
+- ADR-014: fail-closed execution and qualified input provenance; ADR-015: proposed review-scoped finding identity; ADR-016: deterministic artifact management and flat run directory convention.
 
-## Unreleased
+### Changed
+- Experiment 003 attempt 001 blocked on missing expected review input, unverified selection/linkage and absent approved budget. Attempt 002 returned awaiting_review; one of three cycles used. Revised plan addresses uncertainty propagation, overlapping users and samples, actual conversation history, approved definitions and per-band discovery coverage.
+- Run directory migration reported complete for japan-2026-001: flat stages 01-research-planner, 02-review-manual, 03-review-i000, 04-revision-i001-a001 and 04-revision-i001-a002. Input snapshots flattened with role-based names and manifest.json; migration-log.json reported present. Historical references must resolve via migration mapping.
 
-- Added a changelog and documented how to record commits and tag releases.
-- Removed release numbers from the project context and master prompt headings.
+### Verification and limitations
+- Revised plan and revision report supplied; independent re-evaluation remains pending. Original reviewer input digest absent; linkage human-attested and hash-checked.
+- Migration tree supplied by user; manifest and migration log contents and byte-level integrity not independently verified.
+- Formal JSON Schema and Java ArtifactManager not implemented. ADR-015 remains proposed.
+- No final plan approval or Source Discovery authorization. Next stage: 05-re-review-i001.
 
-### Commit message
-
-```text
-docs: establish version tracking
-
-Record the initial project snapshot and document the release process.
-Remove release numbers from the project context and master prompt.
-```
-
-## 0.1.0
-
-- Established the research assignment, project context, and initial architecture decisions.
-- Added the draft master prompt and country-parameterized research configuration.
-- Added reconstructed architecture discussion summaries in Russian and Estonian.
+This changelog starts with the current update; no earlier CHANGELOG.md was available in the working copy. Merge this entry into any existing local changelog rather than replacing its history.

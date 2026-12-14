@@ -1,0 +1,340 @@
+{
+  "runRoot": "runs/japan-2026-001",
+  "pathsRelativeTo": "run root",
+  "migratedAtUtc": "2026-12-13T13:56:20.2786911Z",
+  "files": [
+    {
+      "old": "human-decisions.json",
+      "new": "human-decisions.json",
+      "sha256": "4781DFE6B8F7F17423AFBE54649C4469A5F8E49A93C42D9E997A95485147A0B1",
+      "actualSha256": "4781DFE6B8F7F17423AFBE54649C4469A5F8E49A93C42D9E997A95485147A0B1",
+      "verified": true
+    },
+    {
+      "old": "01-research-planner/01-research-planner.md",
+      "new": "01-research-planner/01-research-planner.md",
+      "sha256": "9C936B4D716A78553ACC2E7CE4D5A69183CDAF8D3743EED54097464387DC6CD6",
+      "actualSha256": "9C936B4D716A78553ACC2E7CE4D5A69183CDAF8D3743EED54097464387DC6CD6",
+      "verified": true
+    },
+    {
+      "old": "01-research-planner/execution-log.md",
+      "new": "01-research-planner/execution-log.md",
+      "sha256": "6F21485E7C44025730CC3687A58BDE4812228F8468735F64288C1948B44F6C4F",
+      "actualSha256": "6F21485E7C44025730CC3687A58BDE4812228F8468735F64288C1948B44F6C4F",
+      "verified": true
+    },
+    {
+      "old": "01-research-planner/execution-prompt.md",
+      "new": "01-research-planner/execution-prompt.md",
+      "sha256": "59CEC06BC52AF2AF82F9723949B3946DC3F01923D75633E1E158D0469D879ED9",
+      "actualSha256": "59CEC06BC52AF2AF82F9723949B3946DC3F01923D75633E1E158D0469D879ED9",
+      "verified": true
+    },
+    {
+      "old": "01-research-planner/rendered-prompt.md",
+      "new": "01-research-planner/rendered-prompt.md",
+      "sha256": "61439485CEA3B2F0749A9F11A075188F1CC29B864442F069F0F6F4905E97F893",
+      "actualSha256": "61439485CEA3B2F0749A9F11A075188F1CC29B864442F069F0F6F4905E97F893",
+      "verified": true
+    },
+    {
+      "old": "01-research-planner/research-plan.json",
+      "new": "01-research-planner/research-plan.json",
+      "sha256": "8FD0F4428801AAB840C8E9334C3255F286BF281A6FB411C17AC6711A497DC621",
+      "actualSha256": "8FD0F4428801AAB840C8E9334C3255F286BF281A6FB411C17AC6711A497DC621",
+      "verified": true
+    },
+    {
+      "old": "01-research-planner/research.yaml",
+      "new": "01-research-planner/research.yaml",
+      "sha256": "4C271B9C1E38642F0BF9DADBFF716C6B547E03431F153677D6A4568EE4FDBC03",
+      "actualSha256": "4C271B9C1E38642F0BF9DADBFF716C6B547E03431F153677D6A4568EE4FDBC03",
+      "verified": true
+    },
+    {
+      "old": "01-review-manual/research-plan-review.json",
+      "new": "02-review-manual/research-plan-review.json",
+      "sha256": "4A92DC6BC4CF9872F0EAEBA6D6A5C01E8E179729FD4F264CDB1637C2E7240CB5",
+      "actualSha256": "4A92DC6BC4CF9872F0EAEBA6D6A5C01E8E179729FD4F264CDB1637C2E7240CB5",
+      "verified": true
+    },
+    {
+      "old": "01-revision/iteration-001/execution-log.md",
+      "new": "04-revision-i001-a001/execution-log.md",
+      "sha256": "9133B7AE27A9A69009C56AAB7FD64E13F18B4AB76C935017102AAA31048C7E51",
+      "actualSha256": "9133B7AE27A9A69009C56AAB7FD64E13F18B4AB76C935017102AAA31048C7E51",
+      "verified": true
+    },
+    {
+      "old": "01-revision/iteration-001/execution-prompt.md",
+      "new": "04-revision-i001-a001/execution-prompt.md",
+      "sha256": "FF22E690A4157A02B4E598CA085B0ECA7F336832CBA42384A23DE1636FE5C9A3",
+      "actualSha256": "FF22E690A4157A02B4E598CA085B0ECA7F336832CBA42384A23DE1636FE5C9A3",
+      "verified": true
+    },
+    {
+      "old": "01-revision/iteration-001/rendered-prompt.md",
+      "new": "04-revision-i001-a001/rendered-prompt.md",
+      "sha256": "EA54E048A85F0308769257DCCC909F9E435D4D00E14282EC862A2773AAD09C83",
+      "actualSha256": "EA54E048A85F0308769257DCCC909F9E435D4D00E14282EC862A2773AAD09C83",
+      "verified": true
+    },
+    {
+      "old": "01-revision/iteration-001/revision-context.json",
+      "new": "04-revision-i001-a001/revision-context.json",
+      "sha256": "2DFA7F0A797514A2044213E12EFE911B93B3AAD0C65DD20527F4F9FC8AEF1C2A",
+      "actualSha256": "2DFA7F0A797514A2044213E12EFE911B93B3AAD0C65DD20527F4F9FC8AEF1C2A",
+      "verified": true
+    },
+    {
+      "old": "01-revision/iteration-001/revision-report.json",
+      "new": "04-revision-i001-a001/revision-report.json",
+      "sha256": "C7774B3C43E46BF3B2B817FC2EAA75F2F6691FE6DE65E8A7406F4022D1008FD1",
+      "actualSha256": "C7774B3C43E46BF3B2B817FC2EAA75F2F6691FE6DE65E8A7406F4022D1008FD1",
+      "verified": true
+    },
+    {
+      "old": "01-revision/iteration-001/revision-response.json",
+      "new": "04-revision-i001-a001/revision-response.json",
+      "sha256": "4DADE13A12BB562D5F7B8C595416199B13438340495DD8CCFE755D40F67F942D",
+      "actualSha256": "4DADE13A12BB562D5F7B8C595416199B13438340495DD8CCFE755D40F67F942D",
+      "verified": true
+    },
+    {
+      "old": "01-revision/iteration-001/attempt-002/conversation-history.md",
+      "new": "04-revision-i001-a002/conversation-history.md",
+      "sha256": "22F48E560753682D35C71F97A095DCB6BA6A92AB50A76178478604FF0AA1292E",
+      "actualSha256": "22F48E560753682D35C71F97A095DCB6BA6A92AB50A76178478604FF0AA1292E",
+      "verified": true
+    },
+    {
+      "old": "01-revision/iteration-001/attempt-002/execution-log.md",
+      "new": "04-revision-i001-a002/execution-log.md",
+      "sha256": "6CF87798FDEE2BCD72AB1EC39010F0773C7977522EBD6EE3912EBC2244D861D5",
+      "actualSha256": "6CF87798FDEE2BCD72AB1EC39010F0773C7977522EBD6EE3912EBC2244D861D5",
+      "verified": true
+    },
+    {
+      "old": "01-revision/iteration-001/attempt-002/execution-prompt.md",
+      "new": "04-revision-i001-a002/execution-prompt.md",
+      "sha256": "FF22E690A4157A02B4E598CA085B0ECA7F336832CBA42384A23DE1636FE5C9A3",
+      "actualSha256": "FF22E690A4157A02B4E598CA085B0ECA7F336832CBA42384A23DE1636FE5C9A3",
+      "verified": true
+    },
+    {
+      "old": "01-revision/iteration-001/attempt-002/human-attestation.md",
+      "new": "04-revision-i001-a002/human-attestation.md",
+      "sha256": "96478E68EA539100A82F19D44D036862021354AECE5542BFDB311C02B087CF60",
+      "actualSha256": "96478E68EA539100A82F19D44D036862021354AECE5542BFDB311C02B087CF60",
+      "verified": true
+    },
+    {
+      "old": "01-revision/iteration-001/attempt-002/rendered-prompt.md",
+      "new": "04-revision-i001-a002/rendered-prompt.md",
+      "sha256": "329D8554C5E3CA6AC5024B10D17D8AFD7DD9567D44F01DD81B42E1F7923896CB",
+      "actualSha256": "329D8554C5E3CA6AC5024B10D17D8AFD7DD9567D44F01DD81B42E1F7923896CB",
+      "verified": true
+    },
+    {
+      "old": "01-revision/iteration-001/attempt-002/research-plan.json",
+      "new": "04-revision-i001-a002/research-plan.json",
+      "sha256": "AAED370822334E9379597557E1C7B0A9B0EEDAD0E8623C894D4A5E993F10B3F2",
+      "actualSha256": "AAED370822334E9379597557E1C7B0A9B0EEDAD0E8623C894D4A5E993F10B3F2",
+      "verified": true
+    },
+    {
+      "old": "01-revision/iteration-001/attempt-002/revision-context.json",
+      "new": "04-revision-i001-a002/revision-context.json",
+      "sha256": "A12C43483AC8138B413528ED103DADBDBC90B2D6B50CBC22E913BA5CE002DD76",
+      "actualSha256": "A12C43483AC8138B413528ED103DADBDBC90B2D6B50CBC22E913BA5CE002DD76",
+      "verified": true
+    },
+    {
+      "old": "01-revision/iteration-001/attempt-002/revision-report.json",
+      "new": "04-revision-i001-a002/revision-report.json",
+      "sha256": "B5656683CA3506BAC84E86FCA154F473C6E4D0DD54762BE4867E94461DAF07A6",
+      "actualSha256": "B5656683CA3506BAC84E86FCA154F473C6E4D0DD54762BE4867E94461DAF07A6",
+      "verified": true
+    },
+    {
+      "old": "01-revision/iteration-001/attempt-002/revision-response.json",
+      "new": "04-revision-i001-a002/revision-response.json",
+      "sha256": "CA7D96C49DDF2B2377E425BDF031D1468E5ED04535E2107654F76F66FA9434D7",
+      "actualSha256": "CA7D96C49DDF2B2377E425BDF031D1468E5ED04535E2107654F76F66FA9434D7",
+      "verified": true
+    },
+    {
+      "old": "01-revision/iteration-001/attempt-002/inputs/prompts/reviewers/research-plan-revision.md",
+      "new": "04-revision-i001-a002/inputs/research-plan-revision.md",
+      "sha256": "10B6478CBDB10E637A821EF1A419C80B506EC7BD4875F1D9FF999EAA3C185C62",
+      "actualSha256": "10B6478CBDB10E637A821EF1A419C80B506EC7BD4875F1D9FF999EAA3C185C62",
+      "verified": true
+    },
+    {
+      "old": "01-revision/iteration-001/attempt-002/inputs/runs/japan-2026-001/human-decisions.json",
+      "new": "04-revision-i001-a002/inputs/human-decisions.json",
+      "sha256": "4781DFE6B8F7F17423AFBE54649C4469A5F8E49A93C42D9E997A95485147A0B1",
+      "actualSha256": "4781DFE6B8F7F17423AFBE54649C4469A5F8E49A93C42D9E997A95485147A0B1",
+      "verified": true
+    },
+    {
+      "old": "01-revision/iteration-001/attempt-002/inputs/runs/japan-2026-001/01-research-planner/01-research-planner.md",
+      "new": "04-revision-i001-a002/inputs/original-planner-prompt.md",
+      "sha256": "9C936B4D716A78553ACC2E7CE4D5A69183CDAF8D3743EED54097464387DC6CD6",
+      "actualSha256": "9C936B4D716A78553ACC2E7CE4D5A69183CDAF8D3743EED54097464387DC6CD6",
+      "verified": true
+    },
+    {
+      "old": "01-revision/iteration-001/attempt-002/inputs/runs/japan-2026-001/01-research-planner/execution-log.md",
+      "new": "04-revision-i001-a002/inputs/original-planner-execution-log.md",
+      "sha256": "6F21485E7C44025730CC3687A58BDE4812228F8468735F64288C1948B44F6C4F",
+      "actualSha256": "6F21485E7C44025730CC3687A58BDE4812228F8468735F64288C1948B44F6C4F",
+      "verified": true
+    },
+    {
+      "old": "01-revision/iteration-001/attempt-002/inputs/runs/japan-2026-001/01-research-planner/research-plan.json",
+      "new": "04-revision-i001-a002/inputs/original-research-plan.json",
+      "sha256": "8FD0F4428801AAB840C8E9334C3255F286BF281A6FB411C17AC6711A497DC621",
+      "actualSha256": "8FD0F4428801AAB840C8E9334C3255F286BF281A6FB411C17AC6711A497DC621",
+      "verified": true
+    },
+    {
+      "old": "01-revision/iteration-001/attempt-002/inputs/runs/japan-2026-001/01-research-planner/research.yaml",
+      "new": "04-revision-i001-a002/inputs/research.yaml",
+      "sha256": "4C271B9C1E38642F0BF9DADBFF716C6B547E03431F153677D6A4568EE4FDBC03",
+      "actualSha256": "4C271B9C1E38642F0BF9DADBFF716C6B547E03431F153677D6A4568EE4FDBC03",
+      "verified": true
+    },
+    {
+      "old": "01-revision/iteration-001/attempt-002/inputs/runs/japan-2026-001/01-revision/iteration-001/revision-context.json",
+      "new": "04-revision-i001-a002/inputs/previous-attempt-revision-context.json",
+      "sha256": "2DFA7F0A797514A2044213E12EFE911B93B3AAD0C65DD20527F4F9FC8AEF1C2A",
+      "actualSha256": "2DFA7F0A797514A2044213E12EFE911B93B3AAD0C65DD20527F4F9FC8AEF1C2A",
+      "verified": true
+    },
+    {
+      "old": "01-revision/iteration-001/attempt-002/inputs/runs/japan-2026-001/01-revision/iteration-001/revision-response.json",
+      "new": "04-revision-i001-a002/inputs/previous-attempt-revision-response.json",
+      "sha256": "4DADE13A12BB562D5F7B8C595416199B13438340495DD8CCFE755D40F67F942D",
+      "actualSha256": "4DADE13A12BB562D5F7B8C595416199B13438340495DD8CCFE755D40F67F942D",
+      "verified": true
+    },
+    {
+      "old": "01-revision/iteration-001/attempt-002/inputs/runs/japan-2026-001/experiment-002-independent-iteration-0/research-plan-review.json",
+      "new": "04-revision-i001-a002/inputs/independent-research-plan-review.json",
+      "sha256": "D13167367103C04364BAA2DEB376D4AAFF018ABE4827C1D8902E0D9A31DCA92A",
+      "actualSha256": "D13167367103C04364BAA2DEB376D4AAFF018ABE4827C1D8902E0D9A31DCA92A",
+      "verified": true
+    },
+    {
+      "old": "experiment-002-independent-iteration-0/research-plan-review.json",
+      "new": "03-review-i000/research-plan-review.json",
+      "sha256": "D13167367103C04364BAA2DEB376D4AAFF018ABE4827C1D8902E0D9A31DCA92A",
+      "actualSha256": "D13167367103C04364BAA2DEB376D4AAFF018ABE4827C1D8902E0D9A31DCA92A",
+      "verified": true
+    }
+  ],
+  "historicalPathMatches": [
+    {
+      "file": "human-decisions.json",
+      "lines": [
+        51
+      ]
+    },
+    {
+      "file": "04-revision-i001-a001/execution-prompt.md",
+      "lines": [
+        10,
+        12,
+        18
+      ]
+    },
+    {
+      "file": "04-revision-i001-a001/rendered-prompt.md",
+      "lines": [
+        306,
+        307,
+        317,
+        324
+      ]
+    },
+    {
+      "file": "04-revision-i001-a001/revision-context.json",
+      "lines": [
+        17,
+        18,
+        28,
+        35
+      ]
+    },
+    {
+      "file": "04-revision-i001-a002/conversation-history.md",
+      "lines": [
+        38,
+        63,
+        78,
+        80,
+        86,
+        98
+      ]
+    },
+    {
+      "file": "04-revision-i001-a002/execution-log.md",
+      "lines": [
+        7
+      ]
+    },
+    {
+      "file": "04-revision-i001-a002/execution-prompt.md",
+      "lines": [
+        10,
+        12,
+        18
+      ]
+    },
+    {
+      "file": "04-revision-i001-a002/human-attestation.md",
+      "lines": [
+        3
+      ]
+    },
+    {
+      "file": "04-revision-i001-a002/rendered-prompt.md",
+      "lines": [
+        482,
+        484,
+        486,
+        491,
+        496
+      ]
+    },
+    {
+      "file": "04-revision-i001-a002/revision-context.json",
+      "lines": [
+        54,
+        56,
+        58,
+        63,
+        68
+      ]
+    },
+    {
+      "file": "04-revision-i001-a002/inputs/human-decisions.json",
+      "lines": [
+        51
+      ]
+    },
+    {
+      "file": "04-revision-i001-a002/inputs/previous-attempt-revision-context.json",
+      "lines": [
+        17,
+        18,
+        28,
+        35
+      ]
+    }
+  ],
+  "manifest": "04-revision-i001-a002/inputs/manifest.json",
+  "manifestSha256": "6DE1170F41A8F5F10867842D0657E9A738B07E6F79FA14A35FABFEF4398697B3"
+}

@@ -102,3 +102,29 @@ Kasutaja lisas faili research-plan.json: researchId=japan-ai-adoption-2026, stat
 Kasutaja (tõlge): „Olen nõus vormistama ADR-013 — Independent Evaluation and Feedback Loop. Nagu ma aru saan, on sul mõlemad sisendfailid olemas; ootan väljundit.”
 
 Vastuse kokkuvõte (mitte täielik vestlus): konfiguratsiooni ja plaani eraldi metoodiline hindamine, väljund research-plan-review.json; tingimuslik heakskiidusoovitus, allikate otsing ei ole lubatud. Märkused R01–R09 on JSON-failis. Automatiseerimine ja iteratsioonide piir pole veel kinnitatud.
+
+## 2026-12-13 — Tagasisideahela kontroll ja artefaktide ümberkorraldamine (ADR-014–016)
+
+### Arutelu rekonstruktsioon (mitte stenogramm)
+Korduskasutatava Revieweriga Experiment 002 andis soovituse revise: kolm kohustuslikku parandust, kaks inimese otsust nõudvat märkust ja üks retain_and_strengthen märkus. Tuvastati vajadus arvestada N × p mõlema teguri määramatust, AI-mudelite kasutajate kattuvust ja sama valimi korduvpublikatsioone ning säilitada tegelikud päringud ja vastused. Varasem käsitsi hindamine andis approve_with_conditions; erinevus ei tõenda mudeli paremust.
+
+Experiment 003 esimene katse blokeeriti: oodatud asukohas puudus fail, retsensiooni valik ja seos plaaniga polnud kinnitatud ning iteratsioonipiir oli kinnitamata. Agent ei asendanud sisendeid omavoliliselt. Pakuti ADR-014 (fail-closed ja päritolu kontroll). Erinevates retsensioonides tähistab R01 erinevaid probleeme; pakuti ADR-015 (liitvõti reviewId + findingId ja märkuste jälgitavus), mille lepingut pole veel muudetud.
+
+Kasutaja kinnitas A1–A6: töötavad vähemalt 18-aastased, põhitulemus absoluutarv ja lisatulemus protsent; Jaapani residendid, sh kaugtöötajad; palgatöötajad, füüsilisest isikust ettevõtjad ja tasustamata pereliikmed, kui nad vastavad ametlikule hõivatuse määratlusele; regulaarne kasutus vähemalt kord nädalas, igapäevane kasutus tundlikkusanalüüsina; AI aktiivne tööalane kasutus, generatiivne AI eraldi võimaluse korral; 2026. aasta seisuga 10. detsember, ekstrapolatsioon eraldi. Kinnitati kolm parandustsüklit ja piiri saavutamisel otsustamise üleandmine inimesele. See ei ole plaani lõplik kinnitus.
+
+Teine katse lõppes olekuga awaiting_review, käsitleti R01–R06, kasutatud on üks tsükkel kolmest. Retsensiooni seos plaaniga on inimese kinnitatud ja räsidega kontrollitud; algne krüptograafiline tõend puudub. Formaalne JSON Schema puudub. Source Discovery ei ole lubatud. Kasutaja esitas parandatud plaani ja aruande; märkuste sulgemine nõuab sõltumatut kordushindamist.
+
+### Kasutaja (tõlge)
+Kas saame failistruktuuri muuta ja liigse pesastuse eemaldada?
+
+### AI-assistent (rekonstruktsioon)
+Codex säilitas inputs/ all kogu algse kataloogihierarhia, mis raskendab navigeerimist. Pakuti lamedat etapistruktuuri tähistega iNNN ja aNNN, eraldi katalooge mõlemale katsele, unikaalsete nimedega sisendkoopiaid ja manifest.json faili. Migratsioon peab säilitama failide baidid ja SHA-256 räsid, ajaloolised viited ning täieliku teekondade vastavuse failis migration-log.json. Vanu logisid ega prompte ei kirjutata ümber, duplikaate ei kustutata ja agente ei käivitata. Java sihtarhitektuuris vastutab selle eest deterministlik ArtifactManager, mitte LLM. Pakuti ADR-016.
+
+### Kasutaja teatatud tulemus
+Kataloogis runs/japan-2026-001/ on human-decisions.json ja migration-log.json ning kataloogid 01-research-planner, 02-review-manual, 03-review-i000, 04-revision-i001-a001 ja 04-revision-i001-a002. Viimase inputs/ sisaldab manifest.json faili ja üheksat koopiat: human-decisions.json, independent-research-plan-review.json, original-planner-execution-log.md, original-planner-prompt.md, original-research-plan.json, previous-attempt-revision-context.json, previous-attempt-revision-response.json, research-plan-revision.md, research.yaml. Projekti pesastatud kataloogipuu koopia on eemaldatud. Järgmist etappi 05-re-review-i001 pole veel käivitatud.
+
+### Kasutaja (tõlge)
+Fikseerime selle muudatuste logis ja arhitektuuri arutelus.
+
+### Auditi piirang
+See osa on rekonstrueeritud kokkuvõte, mitte täielik vestlus. Kataloogipuu esitas kasutaja; migration-log.json ja manifest.json sisu ei ole kontrollitud. Migratsioon ei muuda uurimistöö olekut. Java ArtifactManager ja formaalsed skeemid pole veel realiseeritud.
