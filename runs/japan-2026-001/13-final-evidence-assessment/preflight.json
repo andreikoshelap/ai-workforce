@@ -1,0 +1,45 @@
+{
+  "status": "passed",
+  "pathBase": "repository_root",
+  "approval": {
+    "path": "runs/japan-2026-001/13-final-evidence-assessment/approval.json",
+    "sha256": "e870a680f5043a22a26374e6f11c8781ec23b955e5a2d638f88dc9a206df9a92"
+  },
+  "controls": {
+    "bindingsSha256": "945928d0286e9c669d39233e46f170fde1c36405186a354459420ad3ed719c28",
+    "policySha256": "03c508d7b2ca7c3e59fccd0f11eb5fea957321c0a1d5afc0d524949c27425756",
+    "executionPromptSha256": "4671d235631fc282397aabb7baecb1b4df9c900035c00e9c0d7920ff1f0f41b0",
+    "reviewSha256": "9dc48acfadf87a862abaf54b97884498a7f110bac5c5df2ffe361b9e270987cc"
+  },
+  "boundFiles": 253,
+  "checks": [
+    "Unique repository paths, raw SHA-256, lstat reparse and traversal checks",
+    "Plan approval, recommendation and review manifest digests, validation bindings and subsequent stage control hashes",
+    "Historical snapshots and originals at declared bases. Legacy 07 relative references resolve to the declared originals. ADR-021 only, 65 mappings and five changed hashes checked."
+  ],
+  "manifestEntries": {
+    "runs/japan-2026-001/08-targeted-discovery-i001-a002/inputs/manifest.json": 101,
+    "runs/japan-2026-001/08-targeted-discovery-i001-a002/inputs/runs/japan-2026-001/06-source-discovery/inputs/manifest.json": 8,
+    "runs/japan-2026-001/08-targeted-discovery-i001-a002/inputs/runs/japan-2026-001/06-source-discovery/inputs/review-manifest.json": 9,
+    "runs/japan-2026-001/08-targeted-discovery-i001-a002/inputs/runs/japan-2026-001/06-source-discovery/sources/manifest.json": 45,
+    "runs/japan-2026-001/08-targeted-discovery-i001-a002/inputs/runs/japan-2026-001/07-evidence-validation/inputs/manifest.json": 65,
+    "runs/japan-2026-001/08-targeted-discovery-i001-a002/inputs/runs/japan-2026-001/07-evidence-validation/sources/manifest.json": 10,
+    "runs/japan-2026-001/08-targeted-discovery-i001-a002/output-manifest.json": 139,
+    "runs/japan-2026-001/08-targeted-discovery-i001-a002/sources/manifest.json": 21,
+    "runs/japan-2026-001/09-evidence-validation-i001/inputs/manifest.json": 146,
+    "runs/japan-2026-001/09-evidence-validation-i001/output-manifest.json": 28,
+    "runs/japan-2026-001/09-evidence-validation-i001/sources/manifest.json": 3,
+    "runs/japan-2026-001/10-deterministic-document-parsing/output-manifest.json": 21,
+    "runs/japan-2026-001/11-local-evidence-revalidation/inputs/manifest.json": 193,
+    "runs/japan-2026-001/11-local-evidence-revalidation/output-manifest.json": 16,
+    "runs/japan-2026-001/12-final-targeted-discovery/output-manifest.json": 37,
+    "runs/japan-2026-001/12-final-targeted-discovery/sources/manifest.json": 26
+  },
+  "plan": {
+    "revision": 1,
+    "attempt": 2,
+    "path": "runs/japan-2026-001/04-revision-i001-a002/research-plan.json",
+    "sha256": "aaed370822334e9379597557e1c7b0a9b0eedad0e8623c894d4a5e993f10b3f2"
+  },
+  "signatureVerified": false
+}

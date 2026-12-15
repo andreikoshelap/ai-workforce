@@ -1,0 +1,120 @@
+{
+  "expression": "N_age * p_age",
+  "tests": [
+    {
+      "ageGroup": "18-29",
+      "required": [
+        "N_age for eligible employed residents",
+        "p_age among those same people including nonusers, recurring weekly direct work use of any model in the same 2026 window",
+        "Joint design and dependence information for uncertainty"
+      ],
+      "available": {
+        "N_context": [
+          "O46",
+          "O47",
+          "O48"
+        ],
+        "ageFit": "disjoint components only",
+        "N_age": null,
+        "p_age": null
+      },
+      "decision": "not identifiable",
+      "rationale": "Separate published age components only. Eligibility unresolved. No corresponding joint rate. Different allocations of users across ages can give the same marginal responses. No justified interval."
+    },
+    {
+      "ageGroup": "30-39",
+      "required": [
+        "N_age for eligible employed residents",
+        "p_age among those same people including nonusers, recurring weekly direct work use of any model in the same 2026 window",
+        "Joint design and dependence information for uncertainty"
+      ],
+      "available": {
+        "N_context": [
+          "O49",
+          "O50"
+        ],
+        "ageFit": "disjoint components only",
+        "N_age": null,
+        "p_age": null
+      },
+      "decision": "not identifiable",
+      "rationale": "Separate published age components only. Eligibility unresolved. No corresponding joint rate. Different allocations of users across ages can give the same marginal responses. No justified interval."
+    },
+    {
+      "ageGroup": "40-49",
+      "required": [
+        "N_age for eligible employed residents",
+        "p_age among those same people including nonusers, recurring weekly direct work use of any model in the same 2026 window",
+        "Joint design and dependence information for uncertainty"
+      ],
+      "available": {
+        "N_context": [
+          "O51",
+          "O52"
+        ],
+        "ageFit": "disjoint components only",
+        "N_age": null,
+        "p_age": null
+      },
+      "decision": "not identifiable",
+      "rationale": "Separate published age components only. Eligibility unresolved. No corresponding joint rate. Different allocations of users across ages can give the same marginal responses. No justified interval."
+    },
+    {
+      "ageGroup": "50-59",
+      "required": [
+        "N_age for eligible employed residents",
+        "p_age among those same people including nonusers, recurring weekly direct work use of any model in the same 2026 window",
+        "Joint design and dependence information for uncertainty"
+      ],
+      "available": {
+        "N_context": [
+          "O53",
+          "O54"
+        ],
+        "ageFit": "disjoint components only",
+        "N_age": null,
+        "p_age": null
+      },
+      "decision": "not identifiable",
+      "rationale": "Separate published age components only. Eligibility unresolved. No corresponding joint rate. Different allocations of users across ages can give the same marginal responses. No justified interval."
+    },
+    {
+      "ageGroup": "60-69",
+      "required": [
+        "N_age for eligible employed residents",
+        "p_age among those same people including nonusers, recurring weekly direct work use of any model in the same 2026 window",
+        "Joint design and dependence information for uncertainty"
+      ],
+      "available": {
+        "N_context": [
+          "O55",
+          "O56"
+        ],
+        "ageFit": "disjoint components only",
+        "N_age": null,
+        "p_age": null
+      },
+      "decision": "not identifiable",
+      "rationale": "Separate published age components only. Eligibility unresolved. No corresponding joint rate. Different allocations of users across ages can give the same marginal responses. No justified interval."
+    },
+    {
+      "ageGroup": "70+",
+      "required": [
+        "N_age for eligible employed residents",
+        "p_age among those same people including nonusers, recurring weekly direct work use of any model in the same 2026 window",
+        "Joint design and dependence information for uncertainty"
+      ],
+      "available": {
+        "N_context": [
+          "O57"
+        ],
+        "ageFit": "exact",
+        "N_age": null,
+        "p_age": null
+      },
+      "decision": "not identifiable",
+      "rationale": "Exact age label still leaves eligibility unresolved. No corresponding joint rate. Different allocations of users across ages can give the same marginal responses. No justified interval."
+    }
+  ],
+  "decision": "Withhold all six counts, rates and intervals. No marginal reconstruction, independence assumption or 2025 substitution."
+}

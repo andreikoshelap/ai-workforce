@@ -1,0 +1,46 @@
+{
+  "pathBase": "runs/japan-2026-001/13-final-evidence-assessment",
+  "relativeTo": "repository_root",
+  "files": [
+    {
+      "path": "preflight.json",
+      "sha256": "3fa1ebd278421338068642d7a88f5359b12afa6208a0701b26c4fe0ffc60ce79"
+    },
+    {
+      "path": "final-evidence-assessment.json",
+      "sha256": "53c72c41e3faeeeb18b0eff4ff7af743f8fa58ff9fb79b41f7dce72c836314f1"
+    },
+    {
+      "path": "identifiability-report.json",
+      "sha256": "d4a611a039222547fbc87e3d96cb2a985c7acb9767d49323ba7e60cdf0c5aafe"
+    },
+    {
+      "path": "research-conclusion.json",
+      "sha256": "433fac6a890ac77ce0f981e70c7d706dda49c98e40d614afbad5005abf4e324a"
+    },
+    {
+      "path": "report-data.json",
+      "sha256": "b0e311da8df29af89d63c2486710ff72f99c1ab9cd55738c81e6d883db567ef8"
+    },
+    {
+      "path": "research-closure.json",
+      "sha256": "4cec39084425831efed97dac6fcef82a5f346c7a6a94ee174442b5f3ad444a5e"
+    },
+    {
+      "path": "conversation-history.md",
+      "sha256": "9d5abc2768c256c8cfe2b2f26136e2e75811a8f994b7a5dce61bbcb7fcaab0b4"
+    },
+    {
+      "path": "execution-log.md",
+      "sha256": "982d838cf258857a212d3356af9dfec76134cc3a4d37d57ef02bfb0737b4ca81"
+    },
+    {
+      "path": "conversation-audit-manifest.json",
+      "sha256": "cefc746d5ad70ea44c9c603c2fa0106c5a33ad75e2f0c81c98f48b861dce5c3e"
+    },
+    {
+      "path": "execution-summary.json",
+      "sha256": "b5e3c7bb047e353056f6a47e94eeea8466b17a0f6a2cfc3c78c6c32138b963f8"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "experiment": "012",
+  "search": "closed",
+  "evidence": "insufficient",
+  "open": [
+    "G001",
+    "G002"
+  ],
+  "deferred": [
+    "G003"
+  ],
+  "humanReview": "pending",
+  "productionReady": false,
+  "downstreamAuthorized": false,
+  "furtherExperimentsAuthorized": false,
+  "humanDeliverables": [
+    "Estonian Research Report PDF",
+    "Prompts and Conversation History Markdown"
+  ]
+}

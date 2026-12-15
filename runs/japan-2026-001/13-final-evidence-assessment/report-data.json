@@ -1,0 +1,654 @@
+{
+  "scope": "S47 October employment context only. Each row stands alone in published units of ten thousand persons. No sums or adoption estimates.",
+  "catalogueRow": "表番号 I-2 就業状態・従業上の地位・雇用形態(非農林業雇用者については従業者規模)・雇用契約期間・主な活動状態・農林業・非農林業・世帯の種類・世帯の家族類型，年齢階級別15歳以上人口 調査年月 2026年10月 公開（更新）日 2026-12-01 EXCEL EXCEL 閲覧用 DB",
+  "rows": [
+    {
+      "observationId": "O46",
+      "sourceId": "S47",
+      "datasetId": "D1",
+      "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040533437&fileKind=0",
+      "locator": "Sheet 1!T16, label M16, age row 12, unit row 13",
+      "originalQuestion": null,
+      "translatedQuestion": null,
+      "population": "Japan national LFS, both sexes",
+      "denominatorDefinition": "Population in published age stratum",
+      "numeratorDefinition": "Employed",
+      "dimensions": {
+        "age": "18・19歳",
+        "originalLabel": "就業者",
+        "translatedLabel": "Employed"
+      },
+      "referencePeriod": "2026-10",
+      "fieldworkPeriod": null,
+      "frequency": null,
+      "aiScope": null,
+      "value": 90,
+      "unit": "万人",
+      "sampleSize": null,
+      "effectiveSampleSize": null,
+      "rawSuccessCount": null,
+      "weighted": true,
+      "reportedUncertainty": null,
+      "classification": "proxy",
+      "permittedUses": [
+        "Restricted contextual comparison only"
+      ],
+      "limitations": [
+        "Survey estimate in ten thousands, not a sample count. Overlapping totals and classes. October I-2 supplies separate 18–19 and 70+ and intervening components. No aggregation authorized. Resident and remote scope, qualifying family definition, revision status and 2026 cell precision remain unverified."
+      ],
+      "catalogueUpdate": "2026-12-01",
+      "lineage": [
+        {
+          "sourceId": "S47",
+          "path": "runs/japan-2026-001/09-evidence-validation-i001/sources/L2.bin",
+          "sha256": "88ec5dc83616e101a6b3f4b202d7f6b9890ea766d0137881c6cf9082085a076b",
+          "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040533437&fileKind=0",
+          "locator": "Sheet 1!T16, label M16, age row 12, unit row 13",
+          "artifactKind": "original_document"
+        },
+        {
+          "sourceId": "S47",
+          "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/sources/R2.bin",
+          "sha256": "b1bd7feba939a5a89e948e90a5ecef8c1fc3d418355e139ef5c273c0936190e2",
+          "url": "https://www.e-stat.go.jp/stat-search/files?cycle=1&layout=datalist&month=24101210&page=1&tclass1=000001226584&tclass2=000001226585&tclass3val=0&toukei=00200531&tstat=000001226583&year=20260",
+          "locator": "HTML line 1511",
+          "artifactKind": "original_document"
+        }
+      ]
+    },
+    {
+      "observationId": "O47",
+      "sourceId": "S47",
+      "datasetId": "D1",
+      "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040533437&fileKind=0",
+      "locator": "Sheet 1!U16, label M16, age row 12, unit row 13",
+      "originalQuestion": null,
+      "translatedQuestion": null,
+      "population": "Japan national LFS, both sexes",
+      "denominatorDefinition": "Population in published age stratum",
+      "numeratorDefinition": "Employed",
+      "dimensions": {
+        "age": "20～24歳",
+        "originalLabel": "就業者",
+        "translatedLabel": "Employed"
+      },
+      "referencePeriod": "2026-10",
+      "fieldworkPeriod": null,
+      "frequency": null,
+      "aiScope": null,
+      "value": 473,
+      "unit": "万人",
+      "sampleSize": null,
+      "effectiveSampleSize": null,
+      "rawSuccessCount": null,
+      "weighted": true,
+      "reportedUncertainty": null,
+      "classification": "proxy",
+      "permittedUses": [
+        "Restricted contextual comparison only"
+      ],
+      "limitations": [
+        "Survey estimate in ten thousands, not a sample count. Overlapping totals and classes. October I-2 supplies separate 18–19 and 70+ and intervening components. No aggregation authorized. Resident and remote scope, qualifying family definition, revision status and 2026 cell precision remain unverified."
+      ],
+      "catalogueUpdate": "2026-12-01",
+      "lineage": [
+        {
+          "sourceId": "S47",
+          "path": "runs/japan-2026-001/09-evidence-validation-i001/sources/L2.bin",
+          "sha256": "88ec5dc83616e101a6b3f4b202d7f6b9890ea766d0137881c6cf9082085a076b",
+          "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040533437&fileKind=0",
+          "locator": "Sheet 1!U16, label M16, age row 12, unit row 13",
+          "artifactKind": "original_document"
+        },
+        {
+          "sourceId": "S47",
+          "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/sources/R2.bin",
+          "sha256": "b1bd7feba939a5a89e948e90a5ecef8c1fc3d418355e139ef5c273c0936190e2",
+          "url": "https://www.e-stat.go.jp/stat-search/files?cycle=1&layout=datalist&month=24101210&page=1&tclass1=000001226584&tclass2=000001226585&tclass3val=0&toukei=00200531&tstat=000001226583&year=20260",
+          "locator": "HTML line 1511",
+          "artifactKind": "original_document"
+        }
+      ]
+    },
+    {
+      "observationId": "O48",
+      "sourceId": "S47",
+      "datasetId": "D1",
+      "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040533437&fileKind=0",
+      "locator": "Sheet 1!Y16, label M16, age row 12, unit row 13",
+      "originalQuestion": null,
+      "translatedQuestion": null,
+      "population": "Japan national LFS, both sexes",
+      "denominatorDefinition": "Population in published age stratum",
+      "numeratorDefinition": "Employed",
+      "dimensions": {
+        "age": "25～29歳",
+        "originalLabel": "就業者",
+        "translatedLabel": "Employed"
+      },
+      "referencePeriod": "2026-10",
+      "fieldworkPeriod": null,
+      "frequency": null,
+      "aiScope": null,
+      "value": 591,
+      "unit": "万人",
+      "sampleSize": null,
+      "effectiveSampleSize": null,
+      "rawSuccessCount": null,
+      "weighted": true,
+      "reportedUncertainty": null,
+      "classification": "proxy",
+      "permittedUses": [
+        "Restricted contextual comparison only"
+      ],
+      "limitations": [
+        "Survey estimate in ten thousands, not a sample count. Overlapping totals and classes. October I-2 supplies separate 18–19 and 70+ and intervening components. No aggregation authorized. Resident and remote scope, qualifying family definition, revision status and 2026 cell precision remain unverified."
+      ],
+      "catalogueUpdate": "2026-12-01",
+      "lineage": [
+        {
+          "sourceId": "S47",
+          "path": "runs/japan-2026-001/09-evidence-validation-i001/sources/L2.bin",
+          "sha256": "88ec5dc83616e101a6b3f4b202d7f6b9890ea766d0137881c6cf9082085a076b",
+          "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040533437&fileKind=0",
+          "locator": "Sheet 1!Y16, label M16, age row 12, unit row 13",
+          "artifactKind": "original_document"
+        },
+        {
+          "sourceId": "S47",
+          "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/sources/R2.bin",
+          "sha256": "b1bd7feba939a5a89e948e90a5ecef8c1fc3d418355e139ef5c273c0936190e2",
+          "url": "https://www.e-stat.go.jp/stat-search/files?cycle=1&layout=datalist&month=24101210&page=1&tclass1=000001226584&tclass2=000001226585&tclass3val=0&toukei=00200531&tstat=000001226583&year=20260",
+          "locator": "HTML line 1511",
+          "artifactKind": "original_document"
+        }
+      ]
+    },
+    {
+      "observationId": "O49",
+      "sourceId": "S47",
+      "datasetId": "D1",
+      "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040533437&fileKind=0",
+      "locator": "Sheet 1!Z16, label M16, age row 12, unit row 13",
+      "originalQuestion": null,
+      "translatedQuestion": null,
+      "population": "Japan national LFS, both sexes",
+      "denominatorDefinition": "Population in published age stratum",
+      "numeratorDefinition": "Employed",
+      "dimensions": {
+        "age": "30～34歳",
+        "originalLabel": "就業者",
+        "translatedLabel": "Employed"
+      },
+      "referencePeriod": "2026-10",
+      "fieldworkPeriod": null,
+      "frequency": null,
+      "aiScope": null,
+      "value": 579,
+      "unit": "万人",
+      "sampleSize": null,
+      "effectiveSampleSize": null,
+      "rawSuccessCount": null,
+      "weighted": true,
+      "reportedUncertainty": null,
+      "classification": "proxy",
+      "permittedUses": [
+        "Restricted contextual comparison only"
+      ],
+      "limitations": [
+        "Survey estimate in ten thousands, not a sample count. Overlapping totals and classes. October I-2 supplies separate 18–19 and 70+ and intervening components. No aggregation authorized. Resident and remote scope, qualifying family definition, revision status and 2026 cell precision remain unverified."
+      ],
+      "catalogueUpdate": "2026-12-01",
+      "lineage": [
+        {
+          "sourceId": "S47",
+          "path": "runs/japan-2026-001/09-evidence-validation-i001/sources/L2.bin",
+          "sha256": "88ec5dc83616e101a6b3f4b202d7f6b9890ea766d0137881c6cf9082085a076b",
+          "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040533437&fileKind=0",
+          "locator": "Sheet 1!Z16, label M16, age row 12, unit row 13",
+          "artifactKind": "original_document"
+        },
+        {
+          "sourceId": "S47",
+          "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/sources/R2.bin",
+          "sha256": "b1bd7feba939a5a89e948e90a5ecef8c1fc3d418355e139ef5c273c0936190e2",
+          "url": "https://www.e-stat.go.jp/stat-search/files?cycle=1&layout=datalist&month=24101210&page=1&tclass1=000001226584&tclass2=000001226585&tclass3val=0&toukei=00200531&tstat=000001226583&year=20260",
+          "locator": "HTML line 1511",
+          "artifactKind": "original_document"
+        }
+      ]
+    },
+    {
+      "observationId": "O50",
+      "sourceId": "S47",
+      "datasetId": "D1",
+      "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040533437&fileKind=0",
+      "locator": "Sheet 1!AB16, label M16, age row 12, unit row 13",
+      "originalQuestion": null,
+      "translatedQuestion": null,
+      "population": "Japan national LFS, both sexes",
+      "denominatorDefinition": "Population in published age stratum",
+      "numeratorDefinition": "Employed",
+      "dimensions": {
+        "age": "35～39歳",
+        "originalLabel": "就業者",
+        "translatedLabel": "Employed"
+      },
+      "referencePeriod": "2026-10",
+      "fieldworkPeriod": null,
+      "frequency": null,
+      "aiScope": null,
+      "value": 578,
+      "unit": "万人",
+      "sampleSize": null,
+      "effectiveSampleSize": null,
+      "rawSuccessCount": null,
+      "weighted": true,
+      "reportedUncertainty": null,
+      "classification": "proxy",
+      "permittedUses": [
+        "Restricted contextual comparison only"
+      ],
+      "limitations": [
+        "Survey estimate in ten thousands, not a sample count. Overlapping totals and classes. October I-2 supplies separate 18–19 and 70+ and intervening components. No aggregation authorized. Resident and remote scope, qualifying family definition, revision status and 2026 cell precision remain unverified."
+      ],
+      "catalogueUpdate": "2026-12-01",
+      "lineage": [
+        {
+          "sourceId": "S47",
+          "path": "runs/japan-2026-001/09-evidence-validation-i001/sources/L2.bin",
+          "sha256": "88ec5dc83616e101a6b3f4b202d7f6b9890ea766d0137881c6cf9082085a076b",
+          "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040533437&fileKind=0",
+          "locator": "Sheet 1!AB16, label M16, age row 12, unit row 13",
+          "artifactKind": "original_document"
+        },
+        {
+          "sourceId": "S47",
+          "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/sources/R2.bin",
+          "sha256": "b1bd7feba939a5a89e948e90a5ecef8c1fc3d418355e139ef5c273c0936190e2",
+          "url": "https://www.e-stat.go.jp/stat-search/files?cycle=1&layout=datalist&month=24101210&page=1&tclass1=000001226584&tclass2=000001226585&tclass3val=0&toukei=00200531&tstat=000001226583&year=20260",
+          "locator": "HTML line 1511",
+          "artifactKind": "original_document"
+        }
+      ]
+    },
+    {
+      "observationId": "O51",
+      "sourceId": "S47",
+      "datasetId": "D1",
+      "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040533437&fileKind=0",
+      "locator": "Sheet 1!AC16, label M16, age row 12, unit row 13",
+      "originalQuestion": null,
+      "translatedQuestion": null,
+      "population": "Japan national LFS, both sexes",
+      "denominatorDefinition": "Population in published age stratum",
+      "numeratorDefinition": "Employed",
+      "dimensions": {
+        "age": "40～44歳",
+        "originalLabel": "就業者",
+        "translatedLabel": "Employed"
+      },
+      "referencePeriod": "2026-10",
+      "fieldworkPeriod": null,
+      "frequency": null,
+      "aiScope": null,
+      "value": 655,
+      "unit": "万人",
+      "sampleSize": null,
+      "effectiveSampleSize": null,
+      "rawSuccessCount": null,
+      "weighted": true,
+      "reportedUncertainty": null,
+      "classification": "proxy",
+      "permittedUses": [
+        "Restricted contextual comparison only"
+      ],
+      "limitations": [
+        "Survey estimate in ten thousands, not a sample count. Overlapping totals and classes. October I-2 supplies separate 18–19 and 70+ and intervening components. No aggregation authorized. Resident and remote scope, qualifying family definition, revision status and 2026 cell precision remain unverified."
+      ],
+      "catalogueUpdate": "2026-12-01",
+      "lineage": [
+        {
+          "sourceId": "S47",
+          "path": "runs/japan-2026-001/09-evidence-validation-i001/sources/L2.bin",
+          "sha256": "88ec5dc83616e101a6b3f4b202d7f6b9890ea766d0137881c6cf9082085a076b",
+          "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040533437&fileKind=0",
+          "locator": "Sheet 1!AC16, label M16, age row 12, unit row 13",
+          "artifactKind": "original_document"
+        },
+        {
+          "sourceId": "S47",
+          "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/sources/R2.bin",
+          "sha256": "b1bd7feba939a5a89e948e90a5ecef8c1fc3d418355e139ef5c273c0936190e2",
+          "url": "https://www.e-stat.go.jp/stat-search/files?cycle=1&layout=datalist&month=24101210&page=1&tclass1=000001226584&tclass2=000001226585&tclass3val=0&toukei=00200531&tstat=000001226583&year=20260",
+          "locator": "HTML line 1511",
+          "artifactKind": "original_document"
+        }
+      ]
+    },
+    {
+      "observationId": "O52",
+      "sourceId": "S47",
+      "datasetId": "D1",
+      "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040533437&fileKind=0",
+      "locator": "Sheet 1!AE16, label M16, age row 12, unit row 13",
+      "originalQuestion": null,
+      "translatedQuestion": null,
+      "population": "Japan national LFS, both sexes",
+      "denominatorDefinition": "Population in published age stratum",
+      "numeratorDefinition": "Employed",
+      "dimensions": {
+        "age": "45～49歳",
+        "originalLabel": "就業者",
+        "translatedLabel": "Employed"
+      },
+      "referencePeriod": "2026-10",
+      "fieldworkPeriod": null,
+      "frequency": null,
+      "aiScope": null,
+      "value": 731,
+      "unit": "万人",
+      "sampleSize": null,
+      "effectiveSampleSize": null,
+      "rawSuccessCount": null,
+      "weighted": true,
+      "reportedUncertainty": null,
+      "classification": "proxy",
+      "permittedUses": [
+        "Restricted contextual comparison only"
+      ],
+      "limitations": [
+        "Survey estimate in ten thousands, not a sample count. Overlapping totals and classes. October I-2 supplies separate 18–19 and 70+ and intervening components. No aggregation authorized. Resident and remote scope, qualifying family definition, revision status and 2026 cell precision remain unverified."
+      ],
+      "catalogueUpdate": "2026-12-01",
+      "lineage": [
+        {
+          "sourceId": "S47",
+          "path": "runs/japan-2026-001/09-evidence-validation-i001/sources/L2.bin",
+          "sha256": "88ec5dc83616e101a6b3f4b202d7f6b9890ea766d0137881c6cf9082085a076b",
+          "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040533437&fileKind=0",
+          "locator": "Sheet 1!AE16, label M16, age row 12, unit row 13",
+          "artifactKind": "original_document"
+        },
+        {
+          "sourceId": "S47",
+          "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/sources/R2.bin",
+          "sha256": "b1bd7feba939a5a89e948e90a5ecef8c1fc3d418355e139ef5c273c0936190e2",
+          "url": "https://www.e-stat.go.jp/stat-search/files?cycle=1&layout=datalist&month=24101210&page=1&tclass1=000001226584&tclass2=000001226585&tclass3val=0&toukei=00200531&tstat=000001226583&year=20260",
+          "locator": "HTML line 1511",
+          "artifactKind": "original_document"
+        }
+      ]
+    },
+    {
+      "observationId": "O53",
+      "sourceId": "S47",
+      "datasetId": "D1",
+      "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040533437&fileKind=0",
+      "locator": "Sheet 1!AF16, label M16, age row 12, unit row 13",
+      "originalQuestion": null,
+      "translatedQuestion": null,
+      "population": "Japan national LFS, both sexes",
+      "denominatorDefinition": "Population in published age stratum",
+      "numeratorDefinition": "Employed",
+      "dimensions": {
+        "age": "50～54歳",
+        "originalLabel": "就業者",
+        "translatedLabel": "Employed"
+      },
+      "referencePeriod": "2026-10",
+      "fieldworkPeriod": null,
+      "frequency": null,
+      "aiScope": null,
+      "value": 849,
+      "unit": "万人",
+      "sampleSize": null,
+      "effectiveSampleSize": null,
+      "rawSuccessCount": null,
+      "weighted": true,
+      "reportedUncertainty": null,
+      "classification": "proxy",
+      "permittedUses": [
+        "Restricted contextual comparison only"
+      ],
+      "limitations": [
+        "Survey estimate in ten thousands, not a sample count. Overlapping totals and classes. October I-2 supplies separate 18–19 and 70+ and intervening components. No aggregation authorized. Resident and remote scope, qualifying family definition, revision status and 2026 cell precision remain unverified."
+      ],
+      "catalogueUpdate": "2026-12-01",
+      "lineage": [
+        {
+          "sourceId": "S47",
+          "path": "runs/japan-2026-001/09-evidence-validation-i001/sources/L2.bin",
+          "sha256": "88ec5dc83616e101a6b3f4b202d7f6b9890ea766d0137881c6cf9082085a076b",
+          "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040533437&fileKind=0",
+          "locator": "Sheet 1!AF16, label M16, age row 12, unit row 13",
+          "artifactKind": "original_document"
+        },
+        {
+          "sourceId": "S47",
+          "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/sources/R2.bin",
+          "sha256": "b1bd7feba939a5a89e948e90a5ecef8c1fc3d418355e139ef5c273c0936190e2",
+          "url": "https://www.e-stat.go.jp/stat-search/files?cycle=1&layout=datalist&month=24101210&page=1&tclass1=000001226584&tclass2=000001226585&tclass3val=0&toukei=00200531&tstat=000001226583&year=20260",
+          "locator": "HTML line 1511",
+          "artifactKind": "original_document"
+        }
+      ]
+    },
+    {
+      "observationId": "O54",
+      "sourceId": "S47",
+      "datasetId": "D1",
+      "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040533437&fileKind=0",
+      "locator": "Sheet 1!AH16, label M16, age row 12, unit row 13",
+      "originalQuestion": null,
+      "translatedQuestion": null,
+      "population": "Japan national LFS, both sexes",
+      "denominatorDefinition": "Population in published age stratum",
+      "numeratorDefinition": "Employed",
+      "dimensions": {
+        "age": "55～59歳",
+        "originalLabel": "就業者",
+        "translatedLabel": "Employed"
+      },
+      "referencePeriod": "2026-10",
+      "fieldworkPeriod": null,
+      "frequency": null,
+      "aiScope": null,
+      "value": 778,
+      "unit": "万人",
+      "sampleSize": null,
+      "effectiveSampleSize": null,
+      "rawSuccessCount": null,
+      "weighted": true,
+      "reportedUncertainty": null,
+      "classification": "proxy",
+      "permittedUses": [
+        "Restricted contextual comparison only"
+      ],
+      "limitations": [
+        "Survey estimate in ten thousands, not a sample count. Overlapping totals and classes. October I-2 supplies separate 18–19 and 70+ and intervening components. No aggregation authorized. Resident and remote scope, qualifying family definition, revision status and 2026 cell precision remain unverified."
+      ],
+      "catalogueUpdate": "2026-12-01",
+      "lineage": [
+        {
+          "sourceId": "S47",
+          "path": "runs/japan-2026-001/09-evidence-validation-i001/sources/L2.bin",
+          "sha256": "88ec5dc83616e101a6b3f4b202d7f6b9890ea766d0137881c6cf9082085a076b",
+          "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040533437&fileKind=0",
+          "locator": "Sheet 1!AH16, label M16, age row 12, unit row 13",
+          "artifactKind": "original_document"
+        },
+        {
+          "sourceId": "S47",
+          "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/sources/R2.bin",
+          "sha256": "b1bd7feba939a5a89e948e90a5ecef8c1fc3d418355e139ef5c273c0936190e2",
+          "url": "https://www.e-stat.go.jp/stat-search/files?cycle=1&layout=datalist&month=24101210&page=1&tclass1=000001226584&tclass2=000001226585&tclass3val=0&toukei=00200531&tstat=000001226583&year=20260",
+          "locator": "HTML line 1511",
+          "artifactKind": "original_document"
+        }
+      ]
+    },
+    {
+      "observationId": "O55",
+      "sourceId": "S47",
+      "datasetId": "D1",
+      "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040533437&fileKind=0",
+      "locator": "Sheet 1!AI16, label M16, age row 12, unit row 13",
+      "originalQuestion": null,
+      "translatedQuestion": null,
+      "population": "Japan national LFS, both sexes",
+      "denominatorDefinition": "Population in published age stratum",
+      "numeratorDefinition": "Employed",
+      "dimensions": {
+        "age": "60～64歳",
+        "originalLabel": "就業者",
+        "translatedLabel": "Employed"
+      },
+      "referencePeriod": "2026-10",
+      "fieldworkPeriod": null,
+      "frequency": null,
+      "aiScope": null,
+      "value": 582,
+      "unit": "万人",
+      "sampleSize": null,
+      "effectiveSampleSize": null,
+      "rawSuccessCount": null,
+      "weighted": true,
+      "reportedUncertainty": null,
+      "classification": "proxy",
+      "permittedUses": [
+        "Restricted contextual comparison only"
+      ],
+      "limitations": [
+        "Survey estimate in ten thousands, not a sample count. Overlapping totals and classes. October I-2 supplies separate 18–19 and 70+ and intervening components. No aggregation authorized. Resident and remote scope, qualifying family definition, revision status and 2026 cell precision remain unverified."
+      ],
+      "catalogueUpdate": "2026-12-01",
+      "lineage": [
+        {
+          "sourceId": "S47",
+          "path": "runs/japan-2026-001/09-evidence-validation-i001/sources/L2.bin",
+          "sha256": "88ec5dc83616e101a6b3f4b202d7f6b9890ea766d0137881c6cf9082085a076b",
+          "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040533437&fileKind=0",
+          "locator": "Sheet 1!AI16, label M16, age row 12, unit row 13",
+          "artifactKind": "original_document"
+        },
+        {
+          "sourceId": "S47",
+          "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/sources/R2.bin",
+          "sha256": "b1bd7feba939a5a89e948e90a5ecef8c1fc3d418355e139ef5c273c0936190e2",
+          "url": "https://www.e-stat.go.jp/stat-search/files?cycle=1&layout=datalist&month=24101210&page=1&tclass1=000001226584&tclass2=000001226585&tclass3val=0&toukei=00200531&tstat=000001226583&year=20260",
+          "locator": "HTML line 1511",
+          "artifactKind": "original_document"
+        }
+      ]
+    },
+    {
+      "observationId": "O56",
+      "sourceId": "S47",
+      "datasetId": "D1",
+      "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040533437&fileKind=0",
+      "locator": "Sheet 1!AK16, label M16, age row 12, unit row 13",
+      "originalQuestion": null,
+      "translatedQuestion": null,
+      "population": "Japan national LFS, both sexes",
+      "denominatorDefinition": "Population in published age stratum",
+      "numeratorDefinition": "Employed",
+      "dimensions": {
+        "age": "65～69歳",
+        "originalLabel": "就業者",
+        "translatedLabel": "Employed"
+      },
+      "referencePeriod": "2026-10",
+      "fieldworkPeriod": null,
+      "frequency": null,
+      "aiScope": null,
+      "value": 398,
+      "unit": "万人",
+      "sampleSize": null,
+      "effectiveSampleSize": null,
+      "rawSuccessCount": null,
+      "weighted": true,
+      "reportedUncertainty": null,
+      "classification": "proxy",
+      "permittedUses": [
+        "Restricted contextual comparison only"
+      ],
+      "limitations": [
+        "Survey estimate in ten thousands, not a sample count. Overlapping totals and classes. October I-2 supplies separate 18–19 and 70+ and intervening components. No aggregation authorized. Resident and remote scope, qualifying family definition, revision status and 2026 cell precision remain unverified."
+      ],
+      "catalogueUpdate": "2026-12-01",
+      "lineage": [
+        {
+          "sourceId": "S47",
+          "path": "runs/japan-2026-001/09-evidence-validation-i001/sources/L2.bin",
+          "sha256": "88ec5dc83616e101a6b3f4b202d7f6b9890ea766d0137881c6cf9082085a076b",
+          "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040533437&fileKind=0",
+          "locator": "Sheet 1!AK16, label M16, age row 12, unit row 13",
+          "artifactKind": "original_document"
+        },
+        {
+          "sourceId": "S47",
+          "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/sources/R2.bin",
+          "sha256": "b1bd7feba939a5a89e948e90a5ecef8c1fc3d418355e139ef5c273c0936190e2",
+          "url": "https://www.e-stat.go.jp/stat-search/files?cycle=1&layout=datalist&month=24101210&page=1&tclass1=000001226584&tclass2=000001226585&tclass3val=0&toukei=00200531&tstat=000001226583&year=20260",
+          "locator": "HTML line 1511",
+          "artifactKind": "original_document"
+        }
+      ]
+    },
+    {
+      "observationId": "O57",
+      "sourceId": "S47",
+      "datasetId": "D1",
+      "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040533437&fileKind=0",
+      "locator": "Sheet 1!AL16, label M16, age row 12, unit row 13",
+      "originalQuestion": null,
+      "translatedQuestion": null,
+      "population": "Japan national LFS, both sexes",
+      "denominatorDefinition": "Population in published age stratum",
+      "numeratorDefinition": "Employed",
+      "dimensions": {
+        "age": "70歳以上",
+        "originalLabel": "就業者",
+        "translatedLabel": "Employed"
+      },
+      "referencePeriod": "2026-10",
+      "fieldworkPeriod": null,
+      "frequency": null,
+      "aiScope": null,
+      "value": 569,
+      "unit": "万人",
+      "sampleSize": null,
+      "effectiveSampleSize": null,
+      "rawSuccessCount": null,
+      "weighted": true,
+      "reportedUncertainty": null,
+      "classification": "direct",
+      "permittedUses": [
+        "Restricted contextual comparison only"
+      ],
+      "limitations": [
+        "Survey estimate in ten thousands, not a sample count. Overlapping totals and classes. October I-2 supplies separate 18–19 and 70+ and intervening components. No aggregation authorized. Resident and remote scope, qualifying family definition, revision status and 2026 cell precision remain unverified."
+      ],
+      "catalogueUpdate": "2026-12-01",
+      "lineage": [
+        {
+          "sourceId": "S47",
+          "path": "runs/japan-2026-001/09-evidence-validation-i001/sources/L2.bin",
+          "sha256": "88ec5dc83616e101a6b3f4b202d7f6b9890ea766d0137881c6cf9082085a076b",
+          "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040533437&fileKind=0",
+          "locator": "Sheet 1!AL16, label M16, age row 12, unit row 13",
+          "artifactKind": "original_document"
+        },
+        {
+          "sourceId": "S47",
+          "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/sources/R2.bin",
+          "sha256": "b1bd7feba939a5a89e948e90a5ecef8c1fc3d418355e139ef5c273c0936190e2",
+          "url": "https://www.e-stat.go.jp/stat-search/files?cycle=1&layout=datalist&month=24101210&page=1&tclass1=000001226584&tclass2=000001226585&tclass3val=0&toukei=00200531&tstat=000001226583&year=20260",
+          "locator": "HTML line 1511",
+          "artifactKind": "original_document"
+        }
+      ]
+    }
+  ]
+}

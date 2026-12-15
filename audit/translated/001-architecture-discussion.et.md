@@ -181,3 +181,6 @@ Taastatud kokkuvõte, mitte sõnasõnaline vestlus. Kasutaja kinnitas ühise ül
 
 ## 2026-12-15 — Experiment 011 (reconstructed summary)
 Inimene kinnitas katse 010 retsensiooni koos märkustega ning viimase otsingutsükli 011: 20 päringut, 30 dokumendipäringut, 2 vooru, lingisügavus 1. G002 on esmane, G001 teisene, G003 edasi lükatud. Pärast lõplikku valideerimist lõpetatakse uuring ka siis, kui hinnangut ei saa anda.
+
+## 2026-12-15 — Taastatud kokkuvõte (mitte sõnasõnaline vestlus)
+Inimene kinnitas katse 011 sõltumatu retsensiooni koos märkustega. Viimase otsingu 20 päringu limiit ammendus; seitse dokumendipäringut ei andnud nõusolekule suunamise tõttu originaaldokumente. Otsing lõpetatakse ning tehakse kaks kohalikku identifitseeritavuse hindamise vooru ilma normaliseerimise ja statistilise hindamiseta. Allikate kättesaamatus ei tõenda andmete puudumist. Pärast katse 012 retsensiooni koostatakse eestikeelne uurimisaruanne ning tegelike promptide ja vestluste audit, milles puuduvad kirjed on selgelt märgitud.

@@ -1,0 +1,43 @@
+{
+  "et": "Seisuga 10. detsember 2026 ei saa kontrollitud allikate põhjal üheski kuuest vanuserühmast kindlaks teha, kui palju vähemalt 18-aastaseid Jaapani hõivatud elanikke kasutas tööülesannete täitmiseks regulaarselt vähemalt kord nädalas mõnda tehisintellekti mudelit. Oktoobri tööhõiveandmed annavad tausta. Küsitlustest puudub samale sihtrühmale ja ajavahemikule vastav kasutusmäär vanuserühmade kaupa. Teadmata arv ei tähenda nulli.",
+  "en": "The October labour survey provides restricted age context. Eligibility and cell precision remain unresolved. Work GenAI responses lack the joint age, population, recall and model coverage required for a person-level rate. January 2026 fieldwork about December 2025 cannot establish 2026 use. No finding of absence follows.",
+  "results": [
+    {
+      "ageGroup": "18-29",
+      "count": null,
+      "percentage": null,
+      "interval": null
+    },
+    {
+      "ageGroup": "30-39",
+      "count": null,
+      "percentage": null,
+      "interval": null
+    },
+    {
+      "ageGroup": "40-49",
+      "count": null,
+      "percentage": null,
+      "interval": null
+    },
+    {
+      "ageGroup": "50-59",
+      "count": null,
+      "percentage": null,
+      "interval": null
+    },
+    {
+      "ageGroup": "60-69",
+      "count": null,
+      "percentage": null,
+      "interval": null
+    },
+    {
+      "ageGroup": "70+",
+      "count": null,
+      "percentage": null,
+      "interval": null
+    }
+  ],
+  "totalCount": null
+}

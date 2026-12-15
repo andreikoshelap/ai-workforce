@@ -141,3 +141,6 @@ Accepted — Prototype exercised, reviewed with findings. Human accepts joint re
 
 ## Research closure decision — 2026-12-15
 Review 010 accepted with findings. Final discovery 011 authorized with 20/30/2/depth 1; G002 primary, G001 secondary, G003 deferred. No further discovery cycles. Final validation requires separate approval. No unsupported estimate.
+
+## 2026-12-15 — Research closure authorization
+Independent Review 011 accepted with findings FDR-001–006. Final search exhausted; no new originals. Experiment 012 authorized for two offline assessment passes, no estimation or normalization. ADR-022 remains prototype exercised with findings. Search/retrieval provider separation deferred to future engineering work. Closure pending execution and human review.

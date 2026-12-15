@@ -1,0 +1,972 @@
+{
+  "plan": {
+    "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/inputs/runs/japan-2026-001/06-source-discovery/inputs/research-plan.json",
+    "sha256": "aaed370822334e9379597557e1c7b0a9b0eedad0e8623c894d4a5e993f10b3f2",
+    "pathBase": "repository_root"
+  },
+  "target": [
+    {
+      "definition": "Japan residents aged 18+ classified as employed during the observation period under the applicable official definition. Include employees, self-employed workers (including employers and own-account workers), qualifying unpaid family workers and remote workers regardless of workplace country. Exclude nonresidents.",
+      "denominator": "For the supplementary percentage use all eligible employed residents in the age band, including AI non-users. All adults include people outside this population and are not the approved denominator."
+    },
+    {
+      "definition": "Primary result by age band: absolute count of distinct eligible adults using AI models for work at least weekly. Count each person once across models, tools and jobs. Supplement with the percentage of eligible employed adults.",
+      "numerator": "Distinct eligible employed adults reporting direct use of at least one AI model for a work task at the agreed frequency. Exclude personal-only use and passive exposure.",
+      "frequency": "Recurring use at least weekly with documented recall period. One use in seven days alone does not demonstrate recurrence. Analyze daily use separately using documented wording.",
+      "aiScope": "Active professional use of any AI model, including generative and other models. Analyze generative AI separately where supported. Generative-only data cannot establish the broad total."
+    },
+    {
+      "year": 2026,
+      "asOf": "2026-12-10",
+      "minimumSourceYear": 2024,
+      "interpretation": "Target an aligned 2026 observation window available by 2026-12-10. Match workforce and survey windows. Record observation and publication dates. Label mixed-year inputs and any extrapolation explicitly, including projections beyond the cutoff. Do not present a full-year projection as observed."
+    }
+  ],
+  "cells": [
+    {
+      "datasetId": "D1",
+      "ageGroup": "18-29",
+      "required": true,
+      "status": "restricted",
+      "observationIds": [
+        "O46",
+        "O47",
+        "O48"
+      ],
+      "reason": "October I-2 supplies separate 18–19 and 70+ and intervening components. No aggregation authorized. Resident and remote scope, qualifying family definition, revision status and 2026 cell precision remain unverified.",
+      "ageEvidence": [
+        "18・19歳",
+        "20～24歳",
+        "25～29歳"
+      ],
+      "ageFit": "disjoint components only",
+      "classReferences": [
+        "O59",
+        "O72",
+        "O85",
+        "O60",
+        "O73",
+        "O86",
+        "O61",
+        "O74",
+        "O87"
+      ],
+      "quarterlyConflicts": "S/W on L3 sheet 1 row 17 cross boundaries",
+      "recommendation": "restricted",
+      "gapId": "G001",
+      "limitations": {
+        "age": "Partial. See six D1 rows. L2 October components fit. Neither L1 boundary cells nor L3 quarter substitutes for October.",
+        "population": "Unresolved. S17, S46, S47 and S50 support national household coverage with exclusions. Residence, overseas workplace and remote eligibility unverified.",
+        "classes": "Partial. O58–96 and L3 L18:L23 identify classes. Family worker label alone cannot establish official unpaid eligibility.",
+        "precision": "Missing. S49/S50 annual errors do not establish cell SEs, covariance, replication or fixed totals. Rounded survey units cannot imply precision.",
+        "vintage": "Partial. Catalogue updates precede cutoff. Revision flags, benchmark vintage and finality unresolved.",
+        "overlap": "Unresolved. S50 rotation, common LFS and duplicated O1/O45 prevent independence assumptions. No aligned D2 window."
+      }
+    },
+    {
+      "datasetId": "D2",
+      "ageGroup": "18-29",
+      "required": true,
+      "status": "unresolved",
+      "observationIds": [],
+      "reason": "No joint 2026 any-model recurring work item, eligible age base and survey precision. O21–25 and O97–102 are GenAI marginals only.",
+      "recommendation": "unresolved",
+      "gapId": "G002",
+      "excludedContext": [
+        "O21",
+        "O22",
+        "O23",
+        "O24",
+        "O25",
+        "O26",
+        "O27",
+        "O28",
+        "O29",
+        "O30",
+        "O31",
+        "O32",
+        "O33",
+        "O34",
+        "O35",
+        "O36",
+        "O37",
+        "O38",
+        "O39",
+        "O40",
+        "O41",
+        "O97",
+        "O98",
+        "O99",
+        "O100",
+        "O101",
+        "O102"
+      ],
+      "limitations": {
+        "period": "Partial. O21–28 fielded in 2026. O97–102 refer to December 2025. S48/S51 publication cutoff not independently verified.",
+        "scope": "Missing any-model active work item. O21–25 and O97–102 GenAI only. No person-level union across tools and jobs.",
+        "frequency": "Missing documented recurring threshold. S32 Q6 approximate frequency lacks fixed recall. S48 Q105 lacks once weekly. Almost daily cannot establish daily.",
+        "denominator": "Partial. Never options O23/O102 do not establish inclusion of all eligible employed residents, family or remote workers. Routing unresolved.",
+        "age": "Missing for all six joint cells. Panel calibration groups cannot replace cross-tabs.",
+        "weights": "Partial. S32 p49 and S51 pp10–11 describe weighting. Item weights, raw bases, nonresponse and suppression unresolved.",
+        "precision": "Missing cell design variance, clusters and replicates.",
+        "overlap": "Unknown across D1 and D2. S16/S32 repeat panel, S15/S18 linked baseline and S51 returnees preclude treating reports as independent."
+      }
+    },
+    {
+      "datasetId": "D1",
+      "ageGroup": "30-39",
+      "required": true,
+      "status": "restricted",
+      "observationIds": [
+        "O49",
+        "O50"
+      ],
+      "reason": "October I-2 supplies separate 18–19 and 70+ and intervening components. No aggregation authorized. Resident and remote scope, qualifying family definition, revision status and 2026 cell precision remain unverified.",
+      "ageEvidence": [
+        "30～34歳",
+        "35～39歳"
+      ],
+      "ageFit": "disjoint components only",
+      "classReferences": [
+        "O62",
+        "O75",
+        "O88",
+        "O63",
+        "O76",
+        "O89"
+      ],
+      "quarterlyConflicts": "W/AA on L3 sheet 1 row 17 cross boundaries",
+      "recommendation": "restricted",
+      "gapId": "G001",
+      "limitations": {
+        "age": "Partial. See six D1 rows. L2 October components fit. Neither L1 boundary cells nor L3 quarter substitutes for October.",
+        "population": "Unresolved. S17, S46, S47 and S50 support national household coverage with exclusions. Residence, overseas workplace and remote eligibility unverified.",
+        "classes": "Partial. O58–96 and L3 L18:L23 identify classes. Family worker label alone cannot establish official unpaid eligibility.",
+        "precision": "Missing. S49/S50 annual errors do not establish cell SEs, covariance, replication or fixed totals. Rounded survey units cannot imply precision.",
+        "vintage": "Partial. Catalogue updates precede cutoff. Revision flags, benchmark vintage and finality unresolved.",
+        "overlap": "Unresolved. S50 rotation, common LFS and duplicated O1/O45 prevent independence assumptions. No aligned D2 window."
+      }
+    },
+    {
+      "datasetId": "D2",
+      "ageGroup": "30-39",
+      "required": true,
+      "status": "unresolved",
+      "observationIds": [],
+      "reason": "No joint 2026 any-model recurring work item, eligible age base and survey precision. O21–25 and O97–102 are GenAI marginals only.",
+      "recommendation": "unresolved",
+      "gapId": "G002",
+      "excludedContext": [
+        "O21",
+        "O22",
+        "O23",
+        "O24",
+        "O25",
+        "O26",
+        "O27",
+        "O28",
+        "O29",
+        "O30",
+        "O31",
+        "O32",
+        "O33",
+        "O34",
+        "O35",
+        "O36",
+        "O37",
+        "O38",
+        "O39",
+        "O40",
+        "O41",
+        "O97",
+        "O98",
+        "O99",
+        "O100",
+        "O101",
+        "O102"
+      ],
+      "limitations": {
+        "period": "Partial. O21–28 fielded in 2026. O97–102 refer to December 2025. S48/S51 publication cutoff not independently verified.",
+        "scope": "Missing any-model active work item. O21–25 and O97–102 GenAI only. No person-level union across tools and jobs.",
+        "frequency": "Missing documented recurring threshold. S32 Q6 approximate frequency lacks fixed recall. S48 Q105 lacks once weekly. Almost daily cannot establish daily.",
+        "denominator": "Partial. Never options O23/O102 do not establish inclusion of all eligible employed residents, family or remote workers. Routing unresolved.",
+        "age": "Missing for all six joint cells. Panel calibration groups cannot replace cross-tabs.",
+        "weights": "Partial. S32 p49 and S51 pp10–11 describe weighting. Item weights, raw bases, nonresponse and suppression unresolved.",
+        "precision": "Missing cell design variance, clusters and replicates.",
+        "overlap": "Unknown across D1 and D2. S16/S32 repeat panel, S15/S18 linked baseline and S51 returnees preclude treating reports as independent."
+      }
+    },
+    {
+      "datasetId": "D1",
+      "ageGroup": "40-49",
+      "required": true,
+      "status": "restricted",
+      "observationIds": [
+        "O51",
+        "O52"
+      ],
+      "reason": "October I-2 supplies separate 18–19 and 70+ and intervening components. No aggregation authorized. Resident and remote scope, qualifying family definition, revision status and 2026 cell precision remain unverified.",
+      "ageEvidence": [
+        "40～44歳",
+        "45～49歳"
+      ],
+      "ageFit": "disjoint components only",
+      "classReferences": [
+        "O64",
+        "O77",
+        "O90",
+        "O65",
+        "O78",
+        "O91"
+      ],
+      "quarterlyConflicts": "AA/AE on L3 sheet 1 row 17 cross boundaries",
+      "recommendation": "restricted",
+      "gapId": "G001",
+      "limitations": {
+        "age": "Partial. See six D1 rows. L2 October components fit. Neither L1 boundary cells nor L3 quarter substitutes for October.",
+        "population": "Unresolved. S17, S46, S47 and S50 support national household coverage with exclusions. Residence, overseas workplace and remote eligibility unverified.",
+        "classes": "Partial. O58–96 and L3 L18:L23 identify classes. Family worker label alone cannot establish official unpaid eligibility.",
+        "precision": "Missing. S49/S50 annual errors do not establish cell SEs, covariance, replication or fixed totals. Rounded survey units cannot imply precision.",
+        "vintage": "Partial. Catalogue updates precede cutoff. Revision flags, benchmark vintage and finality unresolved.",
+        "overlap": "Unresolved. S50 rotation, common LFS and duplicated O1/O45 prevent independence assumptions. No aligned D2 window."
+      }
+    },
+    {
+      "datasetId": "D2",
+      "ageGroup": "40-49",
+      "required": true,
+      "status": "unresolved",
+      "observationIds": [],
+      "reason": "No joint 2026 any-model recurring work item, eligible age base and survey precision. O21–25 and O97–102 are GenAI marginals only.",
+      "recommendation": "unresolved",
+      "gapId": "G002",
+      "excludedContext": [
+        "O21",
+        "O22",
+        "O23",
+        "O24",
+        "O25",
+        "O26",
+        "O27",
+        "O28",
+        "O29",
+        "O30",
+        "O31",
+        "O32",
+        "O33",
+        "O34",
+        "O35",
+        "O36",
+        "O37",
+        "O38",
+        "O39",
+        "O40",
+        "O41",
+        "O97",
+        "O98",
+        "O99",
+        "O100",
+        "O101",
+        "O102"
+      ],
+      "limitations": {
+        "period": "Partial. O21–28 fielded in 2026. O97–102 refer to December 2025. S48/S51 publication cutoff not independently verified.",
+        "scope": "Missing any-model active work item. O21–25 and O97–102 GenAI only. No person-level union across tools and jobs.",
+        "frequency": "Missing documented recurring threshold. S32 Q6 approximate frequency lacks fixed recall. S48 Q105 lacks once weekly. Almost daily cannot establish daily.",
+        "denominator": "Partial. Never options O23/O102 do not establish inclusion of all eligible employed residents, family or remote workers. Routing unresolved.",
+        "age": "Missing for all six joint cells. Panel calibration groups cannot replace cross-tabs.",
+        "weights": "Partial. S32 p49 and S51 pp10–11 describe weighting. Item weights, raw bases, nonresponse and suppression unresolved.",
+        "precision": "Missing cell design variance, clusters and replicates.",
+        "overlap": "Unknown across D1 and D2. S16/S32 repeat panel, S15/S18 linked baseline and S51 returnees preclude treating reports as independent."
+      }
+    },
+    {
+      "datasetId": "D1",
+      "ageGroup": "50-59",
+      "required": true,
+      "status": "restricted",
+      "observationIds": [
+        "O53",
+        "O54"
+      ],
+      "reason": "October I-2 supplies separate 18–19 and 70+ and intervening components. No aggregation authorized. Resident and remote scope, qualifying family definition, revision status and 2026 cell precision remain unverified.",
+      "ageEvidence": [
+        "50～54歳",
+        "55～59歳"
+      ],
+      "ageFit": "disjoint components only",
+      "classReferences": [
+        "O66",
+        "O79",
+        "O92",
+        "O67",
+        "O80",
+        "O93"
+      ],
+      "quarterlyConflicts": "AE/AI on L3 sheet 1 row 17 cross boundaries",
+      "recommendation": "restricted",
+      "gapId": "G001",
+      "limitations": {
+        "age": "Partial. See six D1 rows. L2 October components fit. Neither L1 boundary cells nor L3 quarter substitutes for October.",
+        "population": "Unresolved. S17, S46, S47 and S50 support national household coverage with exclusions. Residence, overseas workplace and remote eligibility unverified.",
+        "classes": "Partial. O58–96 and L3 L18:L23 identify classes. Family worker label alone cannot establish official unpaid eligibility.",
+        "precision": "Missing. S49/S50 annual errors do not establish cell SEs, covariance, replication or fixed totals. Rounded survey units cannot imply precision.",
+        "vintage": "Partial. Catalogue updates precede cutoff. Revision flags, benchmark vintage and finality unresolved.",
+        "overlap": "Unresolved. S50 rotation, common LFS and duplicated O1/O45 prevent independence assumptions. No aligned D2 window."
+      }
+    },
+    {
+      "datasetId": "D2",
+      "ageGroup": "50-59",
+      "required": true,
+      "status": "unresolved",
+      "observationIds": [],
+      "reason": "No joint 2026 any-model recurring work item, eligible age base and survey precision. O21–25 and O97–102 are GenAI marginals only.",
+      "recommendation": "unresolved",
+      "gapId": "G002",
+      "excludedContext": [
+        "O21",
+        "O22",
+        "O23",
+        "O24",
+        "O25",
+        "O26",
+        "O27",
+        "O28",
+        "O29",
+        "O30",
+        "O31",
+        "O32",
+        "O33",
+        "O34",
+        "O35",
+        "O36",
+        "O37",
+        "O38",
+        "O39",
+        "O40",
+        "O41",
+        "O97",
+        "O98",
+        "O99",
+        "O100",
+        "O101",
+        "O102"
+      ],
+      "limitations": {
+        "period": "Partial. O21–28 fielded in 2026. O97–102 refer to December 2025. S48/S51 publication cutoff not independently verified.",
+        "scope": "Missing any-model active work item. O21–25 and O97–102 GenAI only. No person-level union across tools and jobs.",
+        "frequency": "Missing documented recurring threshold. S32 Q6 approximate frequency lacks fixed recall. S48 Q105 lacks once weekly. Almost daily cannot establish daily.",
+        "denominator": "Partial. Never options O23/O102 do not establish inclusion of all eligible employed residents, family or remote workers. Routing unresolved.",
+        "age": "Missing for all six joint cells. Panel calibration groups cannot replace cross-tabs.",
+        "weights": "Partial. S32 p49 and S51 pp10–11 describe weighting. Item weights, raw bases, nonresponse and suppression unresolved.",
+        "precision": "Missing cell design variance, clusters and replicates.",
+        "overlap": "Unknown across D1 and D2. S16/S32 repeat panel, S15/S18 linked baseline and S51 returnees preclude treating reports as independent."
+      }
+    },
+    {
+      "datasetId": "D1",
+      "ageGroup": "60-69",
+      "required": true,
+      "status": "restricted",
+      "observationIds": [
+        "O55",
+        "O56"
+      ],
+      "reason": "October I-2 supplies separate 18–19 and 70+ and intervening components. No aggregation authorized. Resident and remote scope, qualifying family definition, revision status and 2026 cell precision remain unverified.",
+      "ageEvidence": [
+        "60～64歳",
+        "65～69歳"
+      ],
+      "ageFit": "disjoint components only",
+      "classReferences": [
+        "O68",
+        "O81",
+        "O94",
+        "O69",
+        "O82",
+        "O95"
+      ],
+      "quarterlyConflicts": "AI/AM on L3 sheet 1 row 17 cross boundaries",
+      "recommendation": "restricted",
+      "gapId": "G001",
+      "limitations": {
+        "age": "Partial. See six D1 rows. L2 October components fit. Neither L1 boundary cells nor L3 quarter substitutes for October.",
+        "population": "Unresolved. S17, S46, S47 and S50 support national household coverage with exclusions. Residence, overseas workplace and remote eligibility unverified.",
+        "classes": "Partial. O58–96 and L3 L18:L23 identify classes. Family worker label alone cannot establish official unpaid eligibility.",
+        "precision": "Missing. S49/S50 annual errors do not establish cell SEs, covariance, replication or fixed totals. Rounded survey units cannot imply precision.",
+        "vintage": "Partial. Catalogue updates precede cutoff. Revision flags, benchmark vintage and finality unresolved.",
+        "overlap": "Unresolved. S50 rotation, common LFS and duplicated O1/O45 prevent independence assumptions. No aligned D2 window."
+      }
+    },
+    {
+      "datasetId": "D2",
+      "ageGroup": "60-69",
+      "required": true,
+      "status": "unresolved",
+      "observationIds": [],
+      "reason": "No joint 2026 any-model recurring work item, eligible age base and survey precision. O21–25 and O97–102 are GenAI marginals only.",
+      "recommendation": "unresolved",
+      "gapId": "G002",
+      "excludedContext": [
+        "O21",
+        "O22",
+        "O23",
+        "O24",
+        "O25",
+        "O26",
+        "O27",
+        "O28",
+        "O29",
+        "O30",
+        "O31",
+        "O32",
+        "O33",
+        "O34",
+        "O35",
+        "O36",
+        "O37",
+        "O38",
+        "O39",
+        "O40",
+        "O41",
+        "O97",
+        "O98",
+        "O99",
+        "O100",
+        "O101",
+        "O102"
+      ],
+      "limitations": {
+        "period": "Partial. O21–28 fielded in 2026. O97–102 refer to December 2025. S48/S51 publication cutoff not independently verified.",
+        "scope": "Missing any-model active work item. O21–25 and O97–102 GenAI only. No person-level union across tools and jobs.",
+        "frequency": "Missing documented recurring threshold. S32 Q6 approximate frequency lacks fixed recall. S48 Q105 lacks once weekly. Almost daily cannot establish daily.",
+        "denominator": "Partial. Never options O23/O102 do not establish inclusion of all eligible employed residents, family or remote workers. Routing unresolved.",
+        "age": "Missing for all six joint cells. Panel calibration groups cannot replace cross-tabs.",
+        "weights": "Partial. S32 p49 and S51 pp10–11 describe weighting. Item weights, raw bases, nonresponse and suppression unresolved.",
+        "precision": "Missing cell design variance, clusters and replicates.",
+        "overlap": "Unknown across D1 and D2. S16/S32 repeat panel, S15/S18 linked baseline and S51 returnees preclude treating reports as independent."
+      }
+    },
+    {
+      "datasetId": "D1",
+      "ageGroup": "70+",
+      "required": true,
+      "status": "restricted",
+      "observationIds": [
+        "O57"
+      ],
+      "reason": "October I-2 supplies separate 18–19 and 70+ and intervening components. No aggregation authorized. Resident and remote scope, qualifying family definition, revision status and 2026 cell precision remain unverified.",
+      "ageEvidence": [
+        "70歳以上"
+      ],
+      "ageFit": "exact",
+      "classReferences": [
+        "O70",
+        "O83",
+        "O96"
+      ],
+      "quarterlyConflicts": "AM on L3 sheet 1 row 17 cross boundaries",
+      "recommendation": "restricted",
+      "gapId": "G001",
+      "limitations": {
+        "age": "Partial. See six D1 rows. L2 October components fit. Neither L1 boundary cells nor L3 quarter substitutes for October.",
+        "population": "Unresolved. S17, S46, S47 and S50 support national household coverage with exclusions. Residence, overseas workplace and remote eligibility unverified.",
+        "classes": "Partial. O58–96 and L3 L18:L23 identify classes. Family worker label alone cannot establish official unpaid eligibility.",
+        "precision": "Missing. S49/S50 annual errors do not establish cell SEs, covariance, replication or fixed totals. Rounded survey units cannot imply precision.",
+        "vintage": "Partial. Catalogue updates precede cutoff. Revision flags, benchmark vintage and finality unresolved.",
+        "overlap": "Unresolved. S50 rotation, common LFS and duplicated O1/O45 prevent independence assumptions. No aligned D2 window."
+      }
+    },
+    {
+      "datasetId": "D2",
+      "ageGroup": "70+",
+      "required": true,
+      "status": "unresolved",
+      "observationIds": [],
+      "reason": "No joint 2026 any-model recurring work item, eligible age base and survey precision. O21–25 and O97–102 are GenAI marginals only.",
+      "recommendation": "unresolved",
+      "gapId": "G002",
+      "excludedContext": [
+        "O21",
+        "O22",
+        "O23",
+        "O24",
+        "O25",
+        "O26",
+        "O27",
+        "O28",
+        "O29",
+        "O30",
+        "O31",
+        "O32",
+        "O33",
+        "O34",
+        "O35",
+        "O36",
+        "O37",
+        "O38",
+        "O39",
+        "O40",
+        "O41",
+        "O97",
+        "O98",
+        "O99",
+        "O100",
+        "O101",
+        "O102"
+      ],
+      "limitations": {
+        "period": "Partial. O21–28 fielded in 2026. O97–102 refer to December 2025. S48/S51 publication cutoff not independently verified.",
+        "scope": "Missing any-model active work item. O21–25 and O97–102 GenAI only. No person-level union across tools and jobs.",
+        "frequency": "Missing documented recurring threshold. S32 Q6 approximate frequency lacks fixed recall. S48 Q105 lacks once weekly. Almost daily cannot establish daily.",
+        "denominator": "Partial. Never options O23/O102 do not establish inclusion of all eligible employed residents, family or remote workers. Routing unresolved.",
+        "age": "Missing for all six joint cells. Panel calibration groups cannot replace cross-tabs.",
+        "weights": "Partial. S32 p49 and S51 pp10–11 describe weighting. Item weights, raw bases, nonresponse and suppression unresolved.",
+        "precision": "Missing cell design variance, clusters and replicates.",
+        "overlap": "Unknown across D1 and D2. S16/S32 repeat panel, S15/S18 linked baseline and S51 returnees preclude treating reports as independent."
+      }
+    }
+  ],
+  "gaps": [
+    {
+      "gapId": "G001",
+      "status": "open",
+      "remaining": {
+        "age": "Partial. See six D1 rows. L2 October components fit. Neither L1 boundary cells nor L3 quarter substitutes for October.",
+        "population": "Unresolved. S17, S46, S47 and S50 support national household coverage with exclusions. Residence, overseas workplace and remote eligibility unverified.",
+        "classes": "Partial. O58–96 and L3 L18:L23 identify classes. Family worker label alone cannot establish official unpaid eligibility.",
+        "precision": "Missing. S49/S50 annual errors do not establish cell SEs, covariance, replication or fixed totals. Rounded survey units cannot imply precision.",
+        "vintage": "Partial. Catalogue updates precede cutoff. Revision flags, benchmark vintage and finality unresolved.",
+        "overlap": "Unresolved. S50 rotation, common LFS and duplicated O1/O45 prevent independence assumptions. No aligned D2 window."
+      },
+      "leads": [
+        "S55",
+        "S56",
+        "S57"
+      ]
+    },
+    {
+      "gapId": "G002",
+      "status": "open",
+      "remaining": {
+        "period": "Partial. O21–28 fielded in 2026. O97–102 refer to December 2025. S48/S51 publication cutoff not independently verified.",
+        "scope": "Missing any-model active work item. O21–25 and O97–102 GenAI only. No person-level union across tools and jobs.",
+        "frequency": "Missing documented recurring threshold. S32 Q6 approximate frequency lacks fixed recall. S48 Q105 lacks once weekly. Almost daily cannot establish daily.",
+        "denominator": "Partial. Never options O23/O102 do not establish inclusion of all eligible employed residents, family or remote workers. Routing unresolved.",
+        "age": "Missing for all six joint cells. Panel calibration groups cannot replace cross-tabs.",
+        "weights": "Partial. S32 p49 and S51 pp10–11 describe weighting. Item weights, raw bases, nonresponse and suppression unresolved.",
+        "precision": "Missing cell design variance, clusters and replicates.",
+        "overlap": "Unknown across D1 and D2. S16/S32 repeat panel, S15/S18 linked baseline and S51 returnees preclude treating reports as independent."
+      },
+      "leads": [
+        "S52",
+        "S53",
+        "S54"
+      ]
+    },
+    {
+      "gapId": "G003",
+      "status": "deferred",
+      "remaining": null,
+      "leads": []
+    }
+  ],
+  "deferred": [
+    "G003"
+  ],
+  "verifiedFacts": [
+    "55 original L1/L2 workbook observations match parsed values, units, labels and ages. Verification concerns transcription only.",
+    "S47 catalogue line 1511 links October I-2. Update dated 2026-12-01."
+  ],
+  "historicalObservations": {
+    "path": "runs/japan-2026-001/09-evidence-validation-i001/validated-evidence.json",
+    "sha256": "aa8e097c0de615b54bc748bc36862f00431773e3dab7f47b7aa3fb649b551bef"
+  },
+  "lineage": {
+    "path": "runs/japan-2026-001/11-local-evidence-revalidation/evidence-lineage.json",
+    "sha256": "10f146527d7bc1298d9ccff6bc48d8a1fc07e3c01ebafb24ce18a2685bbe8147"
+  },
+  "individualReviews": {
+    "path": "runs/japan-2026-001/11-local-evidence-revalidation/observation-review.json",
+    "sha256": "094881ace07a124e55655fed8250abd0fa790074fa511252bdf8d3b3141c36ed"
+  },
+  "workbookLimits": {
+    "L3": "National detailed I-3 updated 2026-11-10. Sheet 1 covers both sexes and all households. Sheets 2–24 are overlapping breakdowns. R9:AM13 merged age anchors distinguish totals from education subsets T:V, X:Z, AB:AD, AF:AH, AJ:AL and AN:AP. H15 defines 15+. L18 explicitly includes piecework at home (N21), which cannot establish cross-border remote eligibility. M19:M20 split employers and own-account workers. L22 does not specify unpaid criteria. M24 excludes executives. No precision, revision history or separate explanatory footnote resolving eligibility identified. R10 physical BLANK, F1 absent, T18 literal dash, T22 numeric zero. No L3 formulas or cached results used. No missing value imputed.",
+    "L1": "S46 national basic Q3 updated Oct 30. O42–44 total and crossing 15–19 and 65+ cells. O42 and L3 R17 differ even at 15+. Basic and detailed coverage may differ (S50 p1). No reconciliation or independent replication assumed.",
+    "L2": "S47 national October I-2 updated Dec 1. O45 duplicates the headline O1. O46–57 employed components. O58–96 self-employed, family and employee rows support class labels only. Original 万人 means ten thousand persons. No monthly to quarterly substitution.",
+    "S49/S50": "R4 pp1–2 corrects basic sampling errors. R5 pp1–4 describes rotating stratified sampling, detailed exclusions, ratio estimation and benchmark revisions. Annual 2025 precision cannot be transferred to 2026 age cells. No fixed-total justification.",
+    "S32/S16": "Q6 asks about ever using generative AI at work and approximate frequency. About weekly and almost daily are imprecise thresholds. Never users included. Wave 5 fieldwork Aug 29–Oct 5. S32 pp19–20,48–49 show no verified target cross-tab. 2025 LFS calibration by sex, six ages and five regions does not demonstrate target age coverage. Repeat participants link waves 4 and 5.",
+    "S48/S51": "R3 Q105 refers to December 2025 work GenAI despite Jan 2026 fieldwork. p80 left includes never and several times weekly but no once-weekly option. p72 gives default percent. N=35,044 is an item base, not verified raw eligible returns. p60 wording inherited from O97. R6 pp1–3,10–11 describe internet panel, LFS quotas, differential allocation and weight-back patterns. 55,894 valid vs appendix Q1 55,912 requires base reconciliation. No proof of eligible routing or item variance.",
+    "other": "O26–32 regular-employee restrictions or earlier baseline with overlap. O33–36 historical 20–69 panels. O37–41 incompatible or missing frequency. No marginal combination."
+  },
+  "unpromoted": [
+    "E010-L3-1-R17",
+    "E010-L3-1-S17",
+    "E010-L3-1-W17",
+    "E010-L3-1-AA17",
+    "E010-L3-1-AE17",
+    "E010-L3-1-AI17",
+    "E010-L3-1-AM17",
+    "E010-L3-1-R18",
+    "E010-L3-1-S18",
+    "E010-L3-1-W18",
+    "E010-L3-1-AA18",
+    "E010-L3-1-AE18",
+    "E010-L3-1-AI18",
+    "E010-L3-1-AM18",
+    "E010-L3-1-R22",
+    "E010-L3-1-S22",
+    "E010-L3-1-W22",
+    "E010-L3-1-AA22",
+    "E010-L3-1-AE22",
+    "E010-L3-1-AI22",
+    "E010-L3-1-AM22",
+    "E010-L3-1-R23",
+    "E010-L3-1-S23",
+    "E010-L3-1-W23",
+    "E010-L3-1-AA23",
+    "E010-L3-1-AE23",
+    "E010-L3-1-AI23",
+    "E010-L3-1-AM23"
+  ],
+  "unverifiedHeadlineLeads": [
+    "S52",
+    "S53",
+    "S54",
+    "S55",
+    "S56",
+    "S57"
+  ],
+  "leadRegister": {
+    "path": "runs/japan-2026-001/12-final-targeted-discovery/discovered-sources.json",
+    "sha256": "26cc53bdcf3b0e949bcbec7af2b45fb48aeb529928210794881dd8dc1117246e"
+  },
+  "excludedExamples": [
+    {
+      "observationId": "O21",
+      "sourceId": "S32",
+      "locator": "p19 Q6, Fig 4-1 discussion, pp48-49",
+      "fieldworkPeriod": "2026-08-29/2026-10-05",
+      "referencePeriod": "2026-08",
+      "limitations": [
+        "Cross Marketing online panel, 11846 returns including 7582 repeat and 4264 new. New workers 15+. Profile includes nonworkers, self-employed and family help, 15-19 and 65+ boundaries. Q6 employed base includes never users. Weighted to 2025 LFS sex, six ages and five regions. No verified Q6 age cells or fixed recall. Almost daily is distinct from daily.",
+        "No verified target cell precision. No conversion or pooling."
+      ]
+    },
+    {
+      "observationId": "O22",
+      "sourceId": "S32",
+      "locator": "p19 Q6, Fig 4-1 discussion, pp48-49",
+      "fieldworkPeriod": "2026-08-29/2026-10-05",
+      "referencePeriod": "2026-08",
+      "limitations": [
+        "Cross Marketing online panel, 11846 returns including 7582 repeat and 4264 new. New workers 15+. Profile includes nonworkers, self-employed and family help, 15-19 and 65+ boundaries. Q6 employed base includes never users. Weighted to 2025 LFS sex, six ages and five regions. No verified Q6 age cells or fixed recall. Almost daily is distinct from daily.",
+        "No verified target cell precision. No conversion or pooling."
+      ]
+    },
+    {
+      "observationId": "O23",
+      "sourceId": "S32",
+      "locator": "p19 Q6, Fig 4-1 discussion, pp48-49",
+      "fieldworkPeriod": "2026-08-29/2026-10-05",
+      "referencePeriod": "2026-08",
+      "limitations": [
+        "Cross Marketing online panel, 11846 returns including 7582 repeat and 4264 new. New workers 15+. Profile includes nonworkers, self-employed and family help, 15-19 and 65+ boundaries. Q6 employed base includes never users. Weighted to 2025 LFS sex, six ages and five regions. No verified Q6 age cells or fixed recall. Almost daily is distinct from daily.",
+        "No verified target cell precision. No conversion or pooling."
+      ]
+    },
+    {
+      "observationId": "O24",
+      "sourceId": "S16",
+      "locator": "Q6 paragraph before Fig 4-1",
+      "fieldworkPeriod": "2026-02-08/2026-03-23",
+      "referencePeriod": "2026-02",
+      "limitations": [
+        "Wave 4 February 8 to March 23, 8215 returning participants. Exact Q6 base and weights unresolved. Same panel as wave 5.",
+        "No verified target cell precision. No conversion or pooling."
+      ]
+    },
+    {
+      "observationId": "O25",
+      "sourceId": "S16",
+      "locator": "Q6 paragraph before Fig 4-1",
+      "fieldworkPeriod": "2026-02-08/2026-03-23",
+      "referencePeriod": "2026-02",
+      "limitations": [
+        "Wave 4 February 8 to March 23, 8215 returning participants. Exact Q6 base and weights unresolved. Same panel as wave 5.",
+        "No verified target cell precision. No conversion or pooling."
+      ]
+    },
+    {
+      "observationId": "O26",
+      "sourceId": "S15",
+      "locator": "L84",
+      "fieldworkPeriod": "Returnees 2026-04-22/05-07, new 2026-04-23/05-07",
+      "referencePeriod": "2026-05",
+      "limitations": [
+        "Online panel, LFS sex and decade screening quotas. October returnees and new recruits. Regular employees only for headline comparison. Four-plus days cannot identify daily. Fresh GET 404.",
+        "No verified target cell precision. No conversion or pooling."
+      ]
+    },
+    {
+      "observationId": "O27",
+      "sourceId": "S15",
+      "locator": "L84",
+      "fieldworkPeriod": "Returnees 2026-04-22/05-07, new 2026-04-23/05-07",
+      "referencePeriod": "2026-05",
+      "limitations": [
+        "Online panel, LFS sex and decade screening quotas. October returnees and new recruits. Regular employees only for headline comparison. Four-plus days cannot identify daily. Fresh GET 404.",
+        "No verified target cell precision. No conversion or pooling."
+      ]
+    },
+    {
+      "observationId": "O28",
+      "sourceId": "S15",
+      "locator": "L84",
+      "fieldworkPeriod": "Returnees 2026-04-22/05-07, new 2026-04-23/05-07",
+      "referencePeriod": "2026-05",
+      "limitations": [
+        "Online panel, LFS sex and decade screening quotas. October returnees and new recruits. Regular employees only for headline comparison. Four-plus days cannot identify daily. Fresh GET 404.",
+        "No verified target cell precision. No conversion or pooling."
+      ]
+    },
+    {
+      "observationId": "O29",
+      "sourceId": "S18",
+      "locator": "L81",
+      "fieldworkPeriod": "Users Oct 24-26, nonusers Oct 27-28, 2025",
+      "referencePeriod": "2025-10",
+      "limitations": [
+        "Online screening quotas by sex and decade. October 2025 national worker summary includes nonusers. No verified frequency by age. Overlaps S15 baseline.",
+        "No verified target cell precision. No conversion or pooling."
+      ]
+    },
+    {
+      "observationId": "O30",
+      "sourceId": "S18",
+      "locator": "L81",
+      "fieldworkPeriod": "Users Oct 24-26, nonusers Oct 27-28, 2025",
+      "referencePeriod": "2025-10",
+      "limitations": [
+        "Online screening quotas by sex and decade. October 2025 national worker summary includes nonusers. No verified frequency by age. Overlaps S15 baseline.",
+        "No verified target cell precision. No conversion or pooling."
+      ]
+    },
+    {
+      "observationId": "O31",
+      "sourceId": "S18",
+      "locator": "L81",
+      "fieldworkPeriod": "Users Oct 24-26, nonusers Oct 27-28, 2025",
+      "referencePeriod": "2025-10",
+      "limitations": [
+        "Online screening quotas by sex and decade. October 2025 national worker summary includes nonusers. No verified frequency by age. Overlaps S15 baseline.",
+        "No verified target cell precision. No conversion or pooling."
+      ]
+    },
+    {
+      "observationId": "O32",
+      "sourceId": "S18",
+      "locator": "L81",
+      "fieldworkPeriod": "Users Oct 24-26, nonusers Oct 27-28, 2025",
+      "referencePeriod": "2025-10",
+      "limitations": [
+        "Online screening quotas by sex and decade. October 2025 national worker summary includes nonusers. No verified frequency by age. Overlaps S15 baseline.",
+        "No verified target cell precision. No conversion or pooling."
+      ]
+    },
+    {
+      "observationId": "O33",
+      "sourceId": "S12",
+      "locator": "p25 section 2.2 Fig 2.3",
+      "fieldworkPeriod": "2025-10-17/2025-10-26",
+      "referencePeriod": null,
+      "limitations": [
+        "MyVoice web panel aged 20-69. October 2025 screen 20000, main 5000, sex and age quotas. Work base excludes students, homemakers and unemployed or retired. Frequency conditional on users. April project listing S23, exact PDF release unknown.",
+        "No verified target cell precision. No conversion or pooling."
+      ]
+    },
+    {
+      "observationId": "O34",
+      "sourceId": "S12",
+      "locator": "pp32-33 Fig 2.12",
+      "fieldworkPeriod": "2025-10-17/2025-10-26",
+      "referencePeriod": null,
+      "limitations": [
+        "MyVoice web panel aged 20-69. October 2025 screen 20000, main 5000, sex and age quotas. Work base excludes students, homemakers and unemployed or retired. Frequency conditional on users. April project listing S23, exact PDF release unknown.",
+        "No verified target cell precision. No conversion or pooling."
+      ]
+    },
+    {
+      "observationId": "O35",
+      "sourceId": "S13",
+      "locator": "pp18-19 section 3-2",
+      "fieldworkPeriod": "2025-05-01/2025-05-10",
+      "referencePeriod": null,
+      "limitations": [
+        "January 2026 report. Freeasy age and sex allocation, 99421 initial, 62468 analyzed aged 20-69. Overlapping modes explicitly grouped by publisher. Weekly times by purpose among users cannot identify person recurrence.",
+        "No verified target cell precision. No conversion or pooling."
+      ]
+    },
+    {
+      "observationId": "O36",
+      "sourceId": "S13",
+      "locator": "p22 A",
+      "fieldworkPeriod": "2025-05-01/2025-05-10",
+      "referencePeriod": null,
+      "limitations": [
+        "January 2026 report. Freeasy age and sex allocation, 99421 initial, 62468 analyzed aged 20-69. Overlapping modes explicitly grouped by publisher. Weekly times by purpose among users cannot identify person recurrence.",
+        "No verified target cell precision. No conversion or pooling."
+      ]
+    },
+    {
+      "observationId": "O37",
+      "sourceId": "S25",
+      "locator": "L112,165-168",
+      "fieldworkPeriod": "2026-05-29/2026-06-04",
+      "referencePeriod": null,
+      "limitations": [
+        "Web screen ages 18-69 includes people without verified employment. Main 503 selected for work use. Mixed frequency option.",
+        "No verified target cell precision. No conversion or pooling."
+      ]
+    },
+    {
+      "observationId": "O38",
+      "sourceId": "S26",
+      "locator": "L50,55-67",
+      "fieldworkPeriod": "2026-05-28/2026-06-10",
+      "referencePeriod": null,
+      "limitations": [
+        "Pasona Masters web registrants, 312 including 82 nonworking. Experience by decade. Work follow-up conditional on 175 employed experienced users.",
+        "No verified target cell precision. No conversion or pooling."
+      ]
+    },
+    {
+      "observationId": "O39",
+      "sourceId": "S26",
+      "locator": "L50,55-67",
+      "fieldworkPeriod": "2026-05-28/2026-06-10",
+      "referencePeriod": null,
+      "limitations": [
+        "Pasona Masters web registrants, 312 including 82 nonworking. Experience by decade. Work follow-up conditional on 175 employed experienced users.",
+        "No verified target cell precision. No conversion or pooling."
+      ]
+    },
+    {
+      "observationId": "O40",
+      "sourceId": "S38",
+      "locator": "L47,50 Fig 1",
+      "fieldworkPeriod": "2024-05-27/2024-06-27",
+      "referencePeriod": null,
+      "limitations": [
+        "May-June 2024 web monitors, employees including public sector. Census quotas by occupation, employment, sex, five ages and region. Frequency ignored per S39.",
+        "No verified target cell precision. No conversion or pooling."
+      ]
+    },
+    {
+      "observationId": "O41",
+      "sourceId": "S43",
+      "locator": "L51-64,77",
+      "fieldworkPeriod": "2026-03-17/2026-04-17",
+      "referencePeriod": "End February 2026",
+      "limitations": [
+        "Firms with 30+ workers. 2354 firm returns (23.5%), 8720 regular worker returns (14.5%). Most/some/hardly any/unknown workplace use. Firm measure cannot identify recurring individual use.",
+        "No verified target cell precision. No conversion or pooling."
+      ]
+    },
+    {
+      "observationId": "O97",
+      "sourceId": "S48",
+      "locator": "PDF p80 left Q105 option 1, p72 unit, p60 wording",
+      "fieldworkPeriod": "2026-01-05/2026-01-30",
+      "referencePeriod": "2025-12",
+      "limitations": [
+        "Q105 measures December 2025 work GenAI, with nonusers but no target age split or explicit once-weekly category. S32 Q6 is also GenAI. No verified 2026 all-model recurring work item with aligned age bases and precision.",
+        "Publication cutoff, routing, item weights and variance unverified. No conversion."
+      ]
+    },
+    {
+      "observationId": "O98",
+      "sourceId": "S48",
+      "locator": "PDF p80 left Q105 option 2, p72 unit, p60 wording",
+      "fieldworkPeriod": "2026-01-05/2026-01-30",
+      "referencePeriod": "2025-12",
+      "limitations": [
+        "Q105 measures December 2025 work GenAI, with nonusers but no target age split or explicit once-weekly category. S32 Q6 is also GenAI. No verified 2026 all-model recurring work item with aligned age bases and precision.",
+        "Publication cutoff, routing, item weights and variance unverified. No conversion."
+      ]
+    },
+    {
+      "observationId": "O99",
+      "sourceId": "S48",
+      "locator": "PDF p80 left Q105 option 3, p72 unit, p60 wording",
+      "fieldworkPeriod": "2026-01-05/2026-01-30",
+      "referencePeriod": "2025-12",
+      "limitations": [
+        "Q105 measures December 2025 work GenAI, with nonusers but no target age split or explicit once-weekly category. S32 Q6 is also GenAI. No verified 2026 all-model recurring work item with aligned age bases and precision.",
+        "Publication cutoff, routing, item weights and variance unverified. No conversion."
+      ]
+    },
+    {
+      "observationId": "O100",
+      "sourceId": "S48",
+      "locator": "PDF p80 left Q105 option 4, p72 unit, p60 wording",
+      "fieldworkPeriod": "2026-01-05/2026-01-30",
+      "referencePeriod": "2025-12",
+      "limitations": [
+        "Q105 measures December 2025 work GenAI, with nonusers but no target age split or explicit once-weekly category. S32 Q6 is also GenAI. No verified 2026 all-model recurring work item with aligned age bases and precision.",
+        "Publication cutoff, routing, item weights and variance unverified. No conversion."
+      ]
+    },
+    {
+      "observationId": "O101",
+      "sourceId": "S48",
+      "locator": "PDF p80 left Q105 option 5, p72 unit, p60 wording",
+      "fieldworkPeriod": "2026-01-05/2026-01-30",
+      "referencePeriod": "2025-12",
+      "limitations": [
+        "Q105 measures December 2025 work GenAI, with nonusers but no target age split or explicit once-weekly category. S32 Q6 is also GenAI. No verified 2026 all-model recurring work item with aligned age bases and precision.",
+        "Publication cutoff, routing, item weights and variance unverified. No conversion."
+      ]
+    },
+    {
+      "observationId": "O102",
+      "sourceId": "S48",
+      "locator": "PDF p80 left Q105 option 6, p72 unit, p60 wording",
+      "fieldworkPeriod": "2026-01-05/2026-01-30",
+      "referencePeriod": "2025-12",
+      "limitations": [
+        "Q105 measures December 2025 work GenAI, with nonusers but no target age split or explicit once-weekly category. S32 Q6 is also GenAI. No verified 2026 all-model recurring work item with aligned age bases and precision.",
+        "Publication cutoff, routing, item weights and variance unverified. No conversion."
+      ]
+    }
+  ],
+  "searchAllBands": {
+    "earlier": "S2 and S15 HTTP 404. Excerpts limited to visible content. PDF extraction may omit charts.",
+    "lastCycle": {
+      "budget": {
+        "searchQueries": 20,
+        "documentRetrievals": 7,
+        "rounds": 2,
+        "maximumDepthUsed": 0,
+        "redirectsFollowed": 0,
+        "linked": 0,
+        "unusedRetrievals": 23
+      },
+      "round1": "Japanese and English joint-use and LFS queries. Google consent, DuckDuckGo challenge, Yahoo 403, Bing no results.",
+      "round2": "Thresholds, worker surveys, age and LFS coverage and definitions. Brave 429, Bing RSS empty, search18 TLS timeout. News index only.",
+      "rssItemCounts": {
+        "13": 70,
+        "14": 0,
+        "15": 23,
+        "16": 47,
+        "17": 68,
+        "19": 9,
+        "20": 30
+      },
+      "limitations": "Selective headline screening. Feed timestamps are not reliable publication dates. No questionnaire, table, population or precision verified. No originals or linked artifacts."
+    },
+    "stop": "Search cap reached. All seven direct result URLs redirected to consent. No useful distinct accessible leads remained.",
+    "limits": "No alternate retrieval provider. Canonical URLs and independence unknown. Access failure cannot establish absence. Search authorization exhausted for every band."
+  }
+}

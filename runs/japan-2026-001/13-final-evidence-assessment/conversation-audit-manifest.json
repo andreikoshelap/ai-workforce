@@ -1,0 +1,1002 @@
+{
+  "pathBase": "repository_root",
+  "complete": false,
+  "records": [
+    {
+      "path": "audit/DECISION_LOG.md",
+      "sha256": "30c137434983fba4b768ed85a0e913187b594e3c709e8661d86f6925b1bb445c",
+      "kind": "review or decision record",
+      "languageHint": "unknown",
+      "status": "unbound, collect and verify manually",
+      "originalPath": "audit/DECISION_LOG.md"
+    },
+    {
+      "path": "audit/original/001-architecture-discussion.ru.md",
+      "sha256": "cd5d107f96f3f07cdaad07428c5a82770fdb099c9dc69444807205676356c877",
+      "kind": "review or decision record",
+      "languageHint": "unknown",
+      "status": "unbound, collect and verify manually",
+      "originalPath": "audit/original/001-architecture-discussion.ru.md"
+    },
+    {
+      "path": "audit/reviews/experiment006-independent-review.md",
+      "sha256": "2dfb24a7d6840074a916f70cb735653d62d8fa5688751836de82f6f22af3b72d",
+      "kind": "review or decision record",
+      "languageHint": "unknown",
+      "status": "unbound, collect and verify manually",
+      "originalPath": "audit/reviews/experiment006-independent-review.md"
+    },
+    {
+      "path": "audit/reviews/experiment007-independent-review.md",
+      "sha256": "227a1659c7cc308f4bb7aa4ce42fb0365602f5d029bb2220a4648bd3fe3f2e72",
+      "kind": "review or decision record",
+      "languageHint": "unknown",
+      "status": "unbound, collect and verify manually",
+      "originalPath": "audit/reviews/experiment007-independent-review.md"
+    },
+    {
+      "path": "audit/reviews/experiment008-009-independent-review.md",
+      "sha256": "0b94dcc4ade4461f6e9b1d9fe7a1652c368e9945faa2b47bcb715a1efcaffc84",
+      "kind": "review or decision record",
+      "languageHint": "en",
+      "status": "bound artifact only",
+      "originalPath": "audit/reviews/experiment008-009-independent-review.md"
+    },
+    {
+      "path": "audit/reviews/experiment010-independent-review.md",
+      "sha256": "2960d53bac4175a8b9d7594af3986a032b0483f12047aac2121c2e8bf26cedc3",
+      "kind": "review or decision record",
+      "languageHint": "en",
+      "status": "bound artifact only",
+      "originalPath": "audit/reviews/experiment010-independent-review.md"
+    },
+    {
+      "path": "audit/reviews/experiment011-independent-review.md",
+      "sha256": "9dc48acfadf87a862abaf54b97884498a7f110bac5c5df2ffe361b9e270987cc",
+      "kind": "review or decision record",
+      "languageHint": "en",
+      "status": "bound artifact only",
+      "originalPath": "audit/reviews/experiment011-independent-review.md"
+    },
+    {
+      "path": "audit/translated/001-architecture-discussion.et.md",
+      "sha256": "cc67c66e015c55885650cec4b9a4c757f91ead940ad75a60ecb388a3c8d6539e",
+      "kind": "review or decision record",
+      "languageHint": "unknown",
+      "status": "unbound, collect and verify manually",
+      "originalPath": "audit/translated/001-architecture-discussion.et.md"
+    },
+    {
+      "path": "MASTER_PROMPT.md",
+      "sha256": "f6c5255785009e767561fa17f3b6f5b9ac7c249c2b7fc9d4b560e8f4a76718f3",
+      "kind": "template or prompt",
+      "languageHint": "unknown",
+      "status": "unbound, collect and verify manually",
+      "originalPath": "MASTER_PROMPT.md"
+    },
+    {
+      "path": "prompts/01-research-planner.md",
+      "sha256": "9c936b4d716a78553acc2e7ce4d5a69183cdaf8d3743eed54097464387dc6cd6",
+      "kind": "template or prompt",
+      "languageHint": "unknown",
+      "status": "unbound, collect and verify manually",
+      "originalPath": "prompts/01-research-planner.md"
+    },
+    {
+      "path": "prompts/02-source-discovery.md",
+      "sha256": "b1877f7524fe2536a09fdd065789c46dc815db06dd7f1c875f0d7500872f3b91",
+      "kind": "template or prompt",
+      "languageHint": "unknown",
+      "status": "unbound, collect and verify manually",
+      "originalPath": "prompts/02-source-discovery.md"
+    },
+    {
+      "path": "prompts/03-evidence-validation.md",
+      "sha256": "ca9fa561568de8d89d914e9010ec6abe341877123f920f92c347a2352c91e16f",
+      "kind": "template or prompt",
+      "languageHint": "unknown",
+      "status": "unbound, collect and verify manually",
+      "originalPath": "prompts/03-evidence-validation.md"
+    },
+    {
+      "path": "prompts/04-data-normalization.md",
+      "sha256": "d24ebcadb28c9eb0725b37299d434997691173851695834e799ca837a8bee297",
+      "kind": "template or prompt",
+      "languageHint": "unknown",
+      "status": "unbound, collect and verify manually",
+      "originalPath": "prompts/04-data-normalization.md"
+    },
+    {
+      "path": "prompts/05-targeted-source-discovery.md",
+      "sha256": "ab489bbe6e4573ca4c75ee089829ca565642acda2e5477aa39a3d2f8cbc826a4",
+      "kind": "template or prompt",
+      "languageHint": "unknown",
+      "status": "unbound, collect and verify manually",
+      "originalPath": "prompts/05-targeted-source-discovery.md"
+    },
+    {
+      "path": "prompts/discovery-policy.yaml",
+      "sha256": "6872a7905079e812e1fa6f135c2ce247774fe87ac8f9f6b46fa1fe14cf4d65b0",
+      "kind": "template or prompt",
+      "languageHint": "unknown",
+      "status": "unbound, collect and verify manually",
+      "originalPath": "prompts/discovery-policy.yaml"
+    },
+    {
+      "path": "prompts/README.md",
+      "sha256": "46246ade3fa22f44fb659a0151b0821c982ef042a65ca85c33a9a08d0763a9ac",
+      "kind": "template or prompt",
+      "languageHint": "unknown",
+      "status": "unbound, collect and verify manually",
+      "originalPath": "prompts/README.md"
+    },
+    {
+      "path": "prompts/reviewers/research-plan-reviewer.md",
+      "sha256": "43b7ac1ec2659d5f5af96cfc21fa7a2acc48c14aa9892a17a3325e619c7ebce7",
+      "kind": "template or prompt",
+      "languageHint": "unknown",
+      "status": "unbound, collect and verify manually",
+      "originalPath": "prompts/reviewers/research-plan-reviewer.md"
+    },
+    {
+      "path": "prompts/reviewers/research-plan-revision.md",
+      "sha256": "10b6478cbdb10e637a821ef1a419c80b506ec7bd4875f1d9ff999eaa3c185c62",
+      "kind": "template or prompt",
+      "languageHint": "unknown",
+      "status": "unbound, collect and verify manually",
+      "originalPath": "prompts/reviewers/research-plan-revision.md"
+    },
+    {
+      "path": "runs/japan-2026-001/01-research-planner/execution-log.md",
+      "sha256": "6f21485e7c44025730cc3687a58bde4812228f8468735f64288c1948b44f6c4f",
+      "kind": "log summary or tool record",
+      "languageHint": "unknown",
+      "status": "unbound, collect and verify manually",
+      "originalPath": "runs/japan-2026-001/01-research-planner/execution-log.md"
+    },
+    {
+      "path": "runs/japan-2026-001/01-research-planner/execution-prompt.md",
+      "sha256": "59cec06bc52af2af82f9723949b3946dc3f01923d75633e1e158d0469d879ed9",
+      "kind": "template or prompt",
+      "languageHint": "unknown",
+      "status": "unbound, collect and verify manually",
+      "originalPath": "runs/japan-2026-001/01-research-planner/execution-prompt.md"
+    },
+    {
+      "path": "runs/japan-2026-001/01-research-planner/rendered-prompt.md",
+      "sha256": "61439485cea3b2f0749a9f11a075188f1cc29b864442f069f0f6f4905e97f893",
+      "kind": "rendered prompt",
+      "languageHint": "unknown",
+      "status": "unbound, collect and verify manually",
+      "originalPath": "runs/japan-2026-001/01-research-planner/rendered-prompt.md"
+    },
+    {
+      "path": "runs/japan-2026-001/02-review-manual/research-plan-review.json",
+      "sha256": "4a92dc6bc4cf9872f0eaeba6d6a5c01e8e179729fd4f264cdb1637c2e7240cb5",
+      "kind": "review or decision record",
+      "languageHint": "unknown",
+      "status": "unbound, collect and verify manually",
+      "originalPath": "runs/japan-2026-001/02-review-manual/research-plan-review.json"
+    },
+    {
+      "path": "runs/japan-2026-001/03-review-i000/research-plan-review.json",
+      "sha256": "d13167367103c04364baa2deb376d4aaff018abe4827c1d8902e0d9a31dca92a",
+      "kind": "review or decision record",
+      "languageHint": "unknown",
+      "status": "unbound, collect and verify manually",
+      "originalPath": "runs/japan-2026-001/03-review-i000/research-plan-review.json"
+    },
+    {
+      "path": "runs/japan-2026-001/04-revision-i001-a001/execution-log.md",
+      "sha256": "9133b7ae27a9a69009c56aab7fd64e13f18b4ab76c935017102aaa31048c7e51",
+      "kind": "log summary or tool record",
+      "languageHint": "unknown",
+      "status": "unbound, collect and verify manually",
+      "originalPath": "runs/japan-2026-001/04-revision-i001-a001/execution-log.md"
+    },
+    {
+      "path": "runs/japan-2026-001/04-revision-i001-a001/execution-prompt.md",
+      "sha256": "ff22e690a4157a02b4e598ca085b0eca7f336832cba42384a23de1636fe5c9a3",
+      "kind": "template or prompt",
+      "languageHint": "unknown",
+      "status": "unbound, collect and verify manually",
+      "originalPath": "runs/japan-2026-001/04-revision-i001-a001/execution-prompt.md"
+    },
+    {
+      "path": "runs/japan-2026-001/04-revision-i001-a001/rendered-prompt.md",
+      "sha256": "ea54e048a85f0308769257dccc909f9e435d4d00e14282ec862a2773aad09c83",
+      "kind": "rendered prompt",
+      "languageHint": "unknown",
+      "status": "unbound, collect and verify manually",
+      "originalPath": "runs/japan-2026-001/04-revision-i001-a001/rendered-prompt.md"
+    },
+    {
+      "path": "runs/japan-2026-001/04-revision-i001-a001/revision-response.json",
+      "sha256": "4dade13a12bb562d5f7b8c595416199b13438340495dd8ccfe755d40f67f942d",
+      "kind": "review or decision record",
+      "languageHint": "unknown",
+      "status": "unbound, collect and verify manually",
+      "originalPath": "runs/japan-2026-001/04-revision-i001-a001/revision-response.json"
+    },
+    {
+      "path": "runs/japan-2026-001/04-revision-i001-a002/conversation-history.md",
+      "sha256": "e083cc915438ca5c5bd1acd810faa46223a79177fac4e9263ce318d7dbc6173a",
+      "kind": "conversation",
+      "languageHint": "unknown",
+      "status": "unbound, collect and verify manually",
+      "originalPath": "runs/japan-2026-001/04-revision-i001-a002/conversation-history.md"
+    },
+    {
+      "path": "runs/japan-2026-001/04-revision-i001-a002/execution-log.md",
+      "sha256": "6cf87798fdee2bcd72ab1ec39010f0773c7977522ebd6ee3912ebc2244d861d5",
+      "kind": "log summary or tool record",
+      "languageHint": "unknown",
+      "status": "unbound, collect and verify manually",
+      "originalPath": "runs/japan-2026-001/04-revision-i001-a002/execution-log.md"
+    },
+    {
+      "path": "runs/japan-2026-001/04-revision-i001-a002/execution-prompt.md",
+      "sha256": "ff22e690a4157a02b4e598ca085b0eca7f336832cba42384a23de1636fe5c9a3",
+      "kind": "template or prompt",
+      "languageHint": "unknown",
+      "status": "unbound, collect and verify manually",
+      "originalPath": "runs/japan-2026-001/04-revision-i001-a002/execution-prompt.md"
+    },
+    {
+      "path": "runs/japan-2026-001/04-revision-i001-a002/inputs/human-decisions.json",
+      "sha256": "4781dfe6b8f7f17423afbe54649c4469a5f8e49a93c42d9e997a95485147a0b1",
+      "kind": "review or decision record",
+      "languageHint": "unknown",
+      "status": "unbound, collect and verify manually",
+      "originalPath": "runs/japan-2026-001/04-revision-i001-a002/inputs/human-decisions.json"
+    },
+    {
+      "path": "runs/japan-2026-001/04-revision-i001-a002/inputs/independent-research-plan-review.json",
+      "sha256": "d13167367103c04364baa2deb376d4aaff018abe4827c1d8902e0d9a31dca92a",
+      "kind": "review or decision record",
+      "languageHint": "unknown",
+      "status": "unbound, collect and verify manually",
+      "originalPath": "runs/japan-2026-001/04-revision-i001-a002/inputs/independent-research-plan-review.json"
+    },
+    {
+      "path": "runs/japan-2026-001/04-revision-i001-a002/inputs/original-planner-execution-log.md",
+      "sha256": "6f21485e7c44025730cc3687a58bde4812228f8468735f64288c1948b44f6c4f",
+      "kind": "log summary or tool record",
+      "languageHint": "unknown",
+      "status": "unbound, collect and verify manually",
+      "originalPath": "runs/japan-2026-001/04-revision-i001-a002/inputs/original-planner-execution-log.md"
+    },
+    {
+      "path": "runs/japan-2026-001/04-revision-i001-a002/inputs/original-planner-prompt.md",
+      "sha256": "9c936b4d716a78553acc2e7ce4d5a69183cdaf8d3743eed54097464387dc6cd6",
+      "kind": "template or prompt",
+      "languageHint": "unknown",
+      "status": "unbound, collect and verify manually",
+      "originalPath": "runs/japan-2026-001/04-revision-i001-a002/inputs/original-planner-prompt.md"
+    },
+    {
+      "path": "runs/japan-2026-001/04-revision-i001-a002/inputs/previous-attempt-revision-response.json",
+      "sha256": "4dade13a12bb562d5f7b8c595416199b13438340495dd8ccfe755d40f67f942d",
+      "kind": "review or decision record",
+      "languageHint": "unknown",
+      "status": "unbound, collect and verify manually",
+      "originalPath": "runs/japan-2026-001/04-revision-i001-a002/inputs/previous-attempt-revision-response.json"
+    },
+    {
+      "path": "runs/japan-2026-001/04-revision-i001-a002/rendered-prompt.md",
+      "sha256": "329d8554c5e3ca6ac5024b10d17d8afd7dd9567d44f01dd81b42e1f7923896cb",
+      "kind": "rendered prompt",
+      "languageHint": "unknown",
+      "status": "unbound, collect and verify manually",
+      "originalPath": "runs/japan-2026-001/04-revision-i001-a002/rendered-prompt.md"
+    },
+    {
+      "path": "runs/japan-2026-001/04-revision-i001-a002/revision-response.json",
+      "sha256": "ca7d96c49ddf2b2377e425bdf031d1468e5ed04535e2107654f76f66fa9434d7",
+      "kind": "review or decision record",
+      "languageHint": "unknown",
+      "status": "unbound, collect and verify manually",
+      "originalPath": "runs/japan-2026-001/04-revision-i001-a002/revision-response.json"
+    },
+    {
+      "path": "runs/japan-2026-001/05-re-review-i001/conversation-history.md",
+      "sha256": "f8921dfefe9de501d5b1fb3bda7d12075f9b9821fd8a934456df380521fed8a7",
+      "kind": "conversation",
+      "languageHint": "unknown",
+      "status": "unbound, collect and verify manually",
+      "originalPath": "runs/japan-2026-001/05-re-review-i001/conversation-history.md"
+    },
+    {
+      "path": "runs/japan-2026-001/05-re-review-i001/execution-log.md",
+      "sha256": "3da607e98ad6617b3683b969beaf35478acbdbad1039ea75b485259ff932c098",
+      "kind": "log summary or tool record",
+      "languageHint": "unknown",
+      "status": "unbound, collect and verify manually",
+      "originalPath": "runs/japan-2026-001/05-re-review-i001/execution-log.md"
+    },
+    {
+      "path": "runs/japan-2026-001/05-re-review-i001/execution-prompt.md",
+      "sha256": "806da809c9b96341f477734fe4766414d7a7a4e7be67bde9c008955429e23ef4",
+      "kind": "template or prompt",
+      "languageHint": "unknown",
+      "status": "unbound, collect and verify manually",
+      "originalPath": "runs/japan-2026-001/05-re-review-i001/execution-prompt.md"
+    },
+    {
+      "path": "runs/japan-2026-001/05-re-review-i001/inputs/human-decisions.json",
+      "sha256": "4781dfe6b8f7f17423afbe54649c4469a5f8e49a93c42d9e997a95485147a0b1",
+      "kind": "review or decision record",
+      "languageHint": "unknown",
+      "status": "unbound, collect and verify manually",
+      "originalPath": "runs/japan-2026-001/05-re-review-i001/inputs/human-decisions.json"
+    },
+    {
+      "path": "runs/japan-2026-001/05-re-review-i001/inputs/manifest.json",
+      "sha256": "3a6c88957c27c351f2a3fd851e8ba8d5e2e06a7ef64ff4e8daa8bcda76f28a9f",
+      "kind": "review or decision record",
+      "languageHint": "unknown",
+      "status": "unbound, collect and verify manually",
+      "originalPath": "runs/japan-2026-001/05-re-review-i001/inputs/manifest.json"
+    },
+    {
+      "path": "runs/japan-2026-001/05-re-review-i001/inputs/migration-log.json",
+      "sha256": "9c464b554e53d936a98d84cbc270188f56adf3694d33c149271e8595b8ea3f31",
+      "kind": "log summary or tool record",
+      "languageHint": "unknown",
+      "status": "unbound, collect and verify manually",
+      "originalPath": "runs/japan-2026-001/05-re-review-i001/inputs/migration-log.json"
+    },
+    {
+      "path": "runs/japan-2026-001/05-re-review-i001/inputs/previous-review.json",
+      "sha256": "d13167367103c04364baa2deb376d4aaff018abe4827c1d8902e0d9a31dca92a",
+      "kind": "review or decision record",
+      "languageHint": "unknown",
+      "status": "unbound, collect and verify manually",
+      "originalPath": "runs/japan-2026-001/05-re-review-i001/inputs/previous-review.json"
+    },
+    {
+      "path": "runs/japan-2026-001/05-re-review-i001/inputs/research-config.yaml",
+      "sha256": "4c271b9c1e38642f0bf9dadbff716c6b547e03431f153677d6a4568ee4fdbc03",
+      "kind": "review or decision record",
+      "languageHint": "unknown",
+      "status": "unbound, collect and verify manually",
+      "originalPath": "runs/japan-2026-001/05-re-review-i001/inputs/research-config.yaml"
+    },
+    {
+      "path": "runs/japan-2026-001/05-re-review-i001/inputs/reviewer-template.md",
+      "sha256": "43b7ac1ec2659d5f5af96cfc21fa7a2acc48c14aa9892a17a3325e619c7ebce7",
+      "kind": "template or prompt",
+      "languageHint": "unknown",
+      "status": "unbound, collect and verify manually",
+      "originalPath": "runs/japan-2026-001/05-re-review-i001/inputs/reviewer-template.md"
+    },
+    {
+      "path": "runs/japan-2026-001/05-re-review-i001/inputs/revised-plan.json",
+      "sha256": "aaed370822334e9379597557e1c7b0a9b0eedad0e8623c894d4a5e993f10b3f2",
+      "kind": "review or decision record",
+      "languageHint": "unknown",
+      "status": "unbound, collect and verify manually",
+      "originalPath": "runs/japan-2026-001/05-re-review-i001/inputs/revised-plan.json"
+    },
+    {
+      "path": "runs/japan-2026-001/05-re-review-i001/inputs/revision-context.json",
+      "sha256": "a12c43483ac8138b413528ed103dadbdbc90b2d6b50cbc22e913ba5ce002dd76",
+      "kind": "review or decision record",
+      "languageHint": "unknown",
+      "status": "unbound, collect and verify manually",
+      "originalPath": "runs/japan-2026-001/05-re-review-i001/inputs/revision-context.json"
+    },
+    {
+      "path": "runs/japan-2026-001/05-re-review-i001/inputs/revision-report.json",
+      "sha256": "b5656683ca3506bac84e86fca154f473c6e4d0dd54762be4867e94461daf07a6",
+      "kind": "review or decision record",
+      "languageHint": "unknown",
+      "status": "unbound, collect and verify manually",
+      "originalPath": "runs/japan-2026-001/05-re-review-i001/inputs/revision-report.json"
+    },
+    {
+      "path": "runs/japan-2026-001/05-re-review-i001/inputs/revision-response.json",
+      "sha256": "ca7d96c49ddf2b2377e425bdf031d1468e5ed04535e2107654f76f66fa9434d7",
+      "kind": "review or decision record",
+      "languageHint": "unknown",
+      "status": "unbound, collect and verify manually",
+      "originalPath": "runs/japan-2026-001/05-re-review-i001/inputs/revision-response.json"
+    },
+    {
+      "path": "runs/japan-2026-001/05-re-review-i001/rendered-prompt.md",
+      "sha256": "8f5a80ab4d5b75ef81030d6388607a7c20815b64683ca339c32f6e5937d80971",
+      "kind": "rendered prompt",
+      "languageHint": "unknown",
+      "status": "unbound, collect and verify manually",
+      "originalPath": "runs/japan-2026-001/05-re-review-i001/rendered-prompt.md"
+    },
+    {
+      "path": "runs/japan-2026-001/05-re-review-i001/research-plan-review.json",
+      "sha256": "a93f0f14d3ded9e220f02580a1ae58aa26aec4fd19a025f56c831bfcaf1b3c79",
+      "kind": "review or decision record",
+      "languageHint": "unknown",
+      "status": "unbound, collect and verify manually",
+      "originalPath": "runs/japan-2026-001/05-re-review-i001/research-plan-review.json"
+    },
+    {
+      "path": "runs/japan-2026-001/05-re-review-i001/review-context.json",
+      "sha256": "7424231d615ca45100b7557dd00081a92508018f954089110cb93444c59fb607",
+      "kind": "review or decision record",
+      "languageHint": "unknown",
+      "status": "unbound, collect and verify manually",
+      "originalPath": "runs/japan-2026-001/05-re-review-i001/review-context.json"
+    },
+    {
+      "path": "runs/japan-2026-001/06-source-discovery/conversation-history.md",
+      "sha256": "5f925a830a732d2c9342c0bee2542d54268ef1bf73b5364c3840b1893c06c14f",
+      "kind": "conversation",
+      "languageHint": "unknown",
+      "status": "unbound, collect and verify manually",
+      "originalPath": "runs/japan-2026-001/06-source-discovery/conversation-history.md"
+    },
+    {
+      "path": "runs/japan-2026-001/06-source-discovery/execution-log.md",
+      "sha256": "981aa830e10c1a25fbc51adf39027c229c1423191b8f57957447c50e850f9a5f",
+      "kind": "log summary or tool record",
+      "languageHint": "unknown",
+      "status": "unbound, collect and verify manually",
+      "originalPath": "runs/japan-2026-001/06-source-discovery/execution-log.md"
+    },
+    {
+      "path": "runs/japan-2026-001/06-source-discovery/execution-prompt.md",
+      "sha256": "cfb415bf03f942642ec8dc33223e9b219c5c92065fcd32865dc43d82a4dd441d",
+      "kind": "template or prompt",
+      "languageHint": "unknown",
+      "status": "unbound, collect and verify manually",
+      "originalPath": "runs/japan-2026-001/06-source-discovery/execution-prompt.md"
+    },
+    {
+      "path": "runs/japan-2026-001/06-source-discovery/inputs/approval-record.json",
+      "sha256": "27aa92a7807286115598533dfa06522f1514d446c70e7a9c1dd2f840cfd9c81b",
+      "kind": "review or decision record",
+      "languageHint": "unknown",
+      "status": "unbound, collect and verify manually",
+      "originalPath": "runs/japan-2026-001/06-source-discovery/inputs/approval-record.json"
+    },
+    {
+      "path": "runs/japan-2026-001/06-source-discovery/inputs/human-decisions.json",
+      "sha256": "4781dfe6b8f7f17423afbe54649c4469a5f8e49a93c42d9e997a95485147a0b1",
+      "kind": "review or decision record",
+      "languageHint": "unknown",
+      "status": "unbound, collect and verify manually",
+      "originalPath": "runs/japan-2026-001/06-source-discovery/inputs/human-decisions.json"
+    },
+    {
+      "path": "runs/japan-2026-001/06-source-discovery/inputs/plan-review.json",
+      "sha256": "a93f0f14d3ded9e220f02580a1ae58aa26aec4fd19a025f56c831bfcaf1b3c79",
+      "kind": "review or decision record",
+      "languageHint": "unknown",
+      "status": "unbound, collect and verify manually",
+      "originalPath": "runs/japan-2026-001/06-source-discovery/inputs/plan-review.json"
+    },
+    {
+      "path": "runs/japan-2026-001/06-source-discovery/inputs/review-manifest.json",
+      "sha256": "3a6c88957c27c351f2a3fd851e8ba8d5e2e06a7ef64ff4e8daa8bcda76f28a9f",
+      "kind": "review or decision record",
+      "languageHint": "unknown",
+      "status": "unbound, collect and verify manually",
+      "originalPath": "runs/japan-2026-001/06-source-discovery/inputs/review-manifest.json"
+    },
+    {
+      "path": "runs/japan-2026-001/06-source-discovery/inputs/template.md",
+      "sha256": "b1877f7524fe2536a09fdd065789c46dc815db06dd7f1c875f0d7500872f3b91",
+      "kind": "template or prompt",
+      "languageHint": "unknown",
+      "status": "unbound, collect and verify manually",
+      "originalPath": "runs/japan-2026-001/06-source-discovery/inputs/template.md"
+    },
+    {
+      "path": "runs/japan-2026-001/06-source-discovery/rendered-prompt.md",
+      "sha256": "161d09fe0d01faedbd3138ff09d1403e0acab613d96893aca792df4720f0bfd7",
+      "kind": "rendered prompt",
+      "languageHint": "unknown",
+      "status": "unbound, collect and verify manually",
+      "originalPath": "runs/japan-2026-001/06-source-discovery/rendered-prompt.md"
+    },
+    {
+      "path": "runs/japan-2026-001/06-source-discovery/tool-log.jsonl",
+      "sha256": "b25d73fc79576ef935be7e36554c97d96c64f087d7790aed477e694459106bbb",
+      "kind": "log summary or tool record",
+      "languageHint": "unknown",
+      "status": "unbound, collect and verify manually",
+      "originalPath": "runs/japan-2026-001/06-source-discovery/tool-log.jsonl"
+    },
+    {
+      "path": "runs/japan-2026-001/07-evidence-validation/conversation-history.md",
+      "sha256": "f5c6a755692eda0d4aa17d588ec5e5953d3896e2f82df680c4aa2f2c336e8eb0",
+      "kind": "conversation",
+      "languageHint": "unknown",
+      "status": "unbound, collect and verify manually",
+      "originalPath": "runs/japan-2026-001/07-evidence-validation/conversation-history.md"
+    },
+    {
+      "path": "runs/japan-2026-001/07-evidence-validation/execution-log.md",
+      "sha256": "f071c55c4525728f13e51fc3c2b830b093800bbc548f5410888eef9bdda9d884",
+      "kind": "log summary or tool record",
+      "languageHint": "unknown",
+      "status": "unbound, collect and verify manually",
+      "originalPath": "runs/japan-2026-001/07-evidence-validation/execution-log.md"
+    },
+    {
+      "path": "runs/japan-2026-001/07-evidence-validation/execution-prompt.md",
+      "sha256": "63e146c243553f5b2088c40312a97d6efd7ef0365c55c5df1b27934d140cbec0",
+      "kind": "template or prompt",
+      "languageHint": "unknown",
+      "status": "unbound, collect and verify manually",
+      "originalPath": "runs/japan-2026-001/07-evidence-validation/execution-prompt.md"
+    },
+    {
+      "path": "runs/japan-2026-001/07-evidence-validation/rendered-prompt.md",
+      "sha256": "5cba94887ddb33f3c5a842e24e701cb110f52fcf85c0cf79d9d4ac066d983a59",
+      "kind": "rendered prompt",
+      "languageHint": "unknown",
+      "status": "unbound, collect and verify manually",
+      "originalPath": "runs/japan-2026-001/07-evidence-validation/rendered-prompt.md"
+    },
+    {
+      "path": "runs/japan-2026-001/07-evidence-validation/tool-log.jsonl",
+      "sha256": "f96cb6b18d3674c906c2bbac1b7430798379c7c6ebb10cf6eb613b7872e4382f",
+      "kind": "log summary or tool record",
+      "languageHint": "unknown",
+      "status": "unbound, collect and verify manually",
+      "originalPath": "runs/japan-2026-001/07-evidence-validation/tool-log.jsonl"
+    },
+    {
+      "path": "runs/japan-2026-001/08-targeted-discovery-i001/execution-prompt.md",
+      "sha256": "26dd0fc0a669f5a1cad3eb23cdf1149e0f56914d19edb143a27089021854dc3a",
+      "kind": "template or prompt",
+      "languageHint": "unknown",
+      "status": "unbound, collect and verify manually",
+      "originalPath": "runs/japan-2026-001/08-targeted-discovery-i001/execution-prompt.md"
+    },
+    {
+      "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/conversation-history.md",
+      "sha256": "d27aea0a0eb39e8e09a8a745054bbd7f88f3e5d7c93dca23b5f01583ae967f5e",
+      "kind": "conversation",
+      "languageHint": "en",
+      "status": "bound, partial user and assistant record",
+      "originalPath": "runs/japan-2026-001/08-targeted-discovery-i001-a002/conversation-history.md"
+    },
+    {
+      "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/execution-log.md",
+      "sha256": "3966787acf870231ab81d673dc206985fddec7b60394fddc34ef3910231eb49b",
+      "kind": "log summary or tool record",
+      "languageHint": "en",
+      "status": "bound artifact only",
+      "originalPath": "runs/japan-2026-001/08-targeted-discovery-i001-a002/execution-log.md"
+    },
+    {
+      "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/execution-prompt.md",
+      "sha256": "0a1d263b622a9149a2022657a0b4a4d94a6cc7b78f0653d176c1fbca61455441",
+      "kind": "template or prompt",
+      "languageHint": "en",
+      "status": "bound artifact only",
+      "originalPath": "runs/japan-2026-001/08-targeted-discovery-i001-a002/execution-prompt.md"
+    },
+    {
+      "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/inputs/prompts/03-evidence-validation.md",
+      "sha256": "ca9fa561568de8d89d914e9010ec6abe341877123f920f92c347a2352c91e16f",
+      "kind": "template or prompt",
+      "languageHint": "en",
+      "status": "bound artifact only",
+      "originalPath": "prompts/03-evidence-validation.md"
+    },
+    {
+      "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/inputs/prompts/05-targeted-source-discovery.md",
+      "sha256": "ab489bbe6e4573ca4c75ee089829ca565642acda2e5477aa39a3d2f8cbc826a4",
+      "kind": "template or prompt",
+      "languageHint": "en",
+      "status": "bound artifact only",
+      "originalPath": "prompts/05-targeted-source-discovery.md"
+    },
+    {
+      "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/inputs/runs/japan-2026-001/06-source-discovery/inputs/approval-record.json",
+      "sha256": "27aa92a7807286115598533dfa06522f1514d446c70e7a9c1dd2f840cfd9c81b",
+      "kind": "review or decision record",
+      "languageHint": "en + ru",
+      "status": "bound artifact only",
+      "originalPath": "runs/japan-2026-001/06-source-discovery/inputs/approval-record.json"
+    },
+    {
+      "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/inputs/runs/japan-2026-001/06-source-discovery/inputs/human-decisions.json",
+      "sha256": "4781dfe6b8f7f17423afbe54649c4469a5f8e49a93c42d9e997a95485147a0b1",
+      "kind": "review or decision record",
+      "languageHint": "en",
+      "status": "bound artifact only",
+      "originalPath": "runs/japan-2026-001/06-source-discovery/inputs/human-decisions.json"
+    },
+    {
+      "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/inputs/runs/japan-2026-001/06-source-discovery/inputs/plan-review.json",
+      "sha256": "a93f0f14d3ded9e220f02580a1ae58aa26aec4fd19a025f56c831bfcaf1b3c79",
+      "kind": "review or decision record",
+      "languageHint": "en",
+      "status": "bound artifact only",
+      "originalPath": "runs/japan-2026-001/06-source-discovery/inputs/plan-review.json"
+    },
+    {
+      "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/inputs/runs/japan-2026-001/06-source-discovery/inputs/review-manifest.json",
+      "sha256": "3a6c88957c27c351f2a3fd851e8ba8d5e2e06a7ef64ff4e8daa8bcda76f28a9f",
+      "kind": "review or decision record",
+      "languageHint": "en",
+      "status": "bound artifact only",
+      "originalPath": "runs/japan-2026-001/06-source-discovery/inputs/review-manifest.json"
+    },
+    {
+      "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/inputs/runs/japan-2026-001/06-source-discovery/inputs/template.md",
+      "sha256": "b1877f7524fe2536a09fdd065789c46dc815db06dd7f1c875f0d7500872f3b91",
+      "kind": "template or prompt",
+      "languageHint": "en",
+      "status": "bound artifact only",
+      "originalPath": "runs/japan-2026-001/06-source-discovery/inputs/template.md"
+    },
+    {
+      "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/inputs/runs/japan-2026-001/06-source-discovery/tool-log.jsonl",
+      "sha256": "b25d73fc79576ef935be7e36554c97d96c64f087d7790aed477e694459106bbb",
+      "kind": "log summary or tool record",
+      "languageHint": "en",
+      "status": "bound artifact only",
+      "originalPath": "runs/japan-2026-001/06-source-discovery/tool-log.jsonl"
+    },
+    {
+      "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/inputs/runs/japan-2026-001/07-evidence-validation/conversation-history.md",
+      "sha256": "f5c6a755692eda0d4aa17d588ec5e5953d3896e2f82df680c4aa2f2c336e8eb0",
+      "kind": "conversation",
+      "languageHint": "en",
+      "status": "bound, partial user and assistant record",
+      "originalPath": "runs/japan-2026-001/07-evidence-validation/conversation-history.md"
+    },
+    {
+      "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/inputs/runs/japan-2026-001/07-evidence-validation/execution-log.md",
+      "sha256": "f071c55c4525728f13e51fc3c2b830b093800bbc548f5410888eef9bdda9d884",
+      "kind": "log summary or tool record",
+      "languageHint": "en",
+      "status": "bound artifact only",
+      "originalPath": "runs/japan-2026-001/07-evidence-validation/execution-log.md"
+    },
+    {
+      "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/inputs/runs/japan-2026-001/07-evidence-validation/execution-prompt.md",
+      "sha256": "63e146c243553f5b2088c40312a97d6efd7ef0365c55c5df1b27934d140cbec0",
+      "kind": "template or prompt",
+      "languageHint": "en",
+      "status": "bound artifact only",
+      "originalPath": "runs/japan-2026-001/07-evidence-validation/execution-prompt.md"
+    },
+    {
+      "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/inputs/runs/japan-2026-001/07-evidence-validation/rendered-prompt.md",
+      "sha256": "5cba94887ddb33f3c5a842e24e701cb110f52fcf85c0cf79d9d4ac066d983a59",
+      "kind": "rendered prompt",
+      "languageHint": "en + ja",
+      "status": "bound artifact only",
+      "originalPath": "runs/japan-2026-001/07-evidence-validation/rendered-prompt.md"
+    },
+    {
+      "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/inputs/runs/japan-2026-001/07-evidence-validation/tool-log.jsonl",
+      "sha256": "f96cb6b18d3674c906c2bbac1b7430798379c7c6ebb10cf6eb613b7872e4382f",
+      "kind": "log summary or tool record",
+      "languageHint": "en",
+      "status": "bound artifact only",
+      "originalPath": "runs/japan-2026-001/07-evidence-validation/tool-log.jsonl"
+    },
+    {
+      "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/inputs/runs/japan-2026-001/08-targeted-discovery-i001/execution-prompt.md",
+      "sha256": "26dd0fc0a669f5a1cad3eb23cdf1149e0f56914d19edb143a27089021854dc3a",
+      "kind": "template or prompt",
+      "languageHint": "en",
+      "status": "bound artifact only",
+      "originalPath": "runs/japan-2026-001/08-targeted-discovery-i001/execution-prompt.md"
+    },
+    {
+      "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/inputs/runs/japan-2026-001/08-targeted-discovery-i001-a002/execution-prompt.md",
+      "sha256": "0a1d263b622a9149a2022657a0b4a4d94a6cc7b78f0653d176c1fbca61455441",
+      "kind": "template or prompt",
+      "languageHint": "en",
+      "status": "bound artifact only",
+      "originalPath": "runs/japan-2026-001/08-targeted-discovery-i001-a002/execution-prompt.md"
+    },
+    {
+      "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/inputs/runs/japan-2026-001/08-targeted-discovery-i001-a002/prior-approval.json",
+      "sha256": "508f5b76db76a4cb8c159540d4a9de346a58e68c53070e57663ed3212ac68078",
+      "kind": "review or decision record",
+      "languageHint": "en + ru",
+      "status": "bound artifact only",
+      "originalPath": "runs/japan-2026-001/08-targeted-discovery-i001-a002/prior-approval.json"
+    },
+    {
+      "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/inputs/runs/japan-2026-001/08-targeted-discovery-i001-a002/targeted-discovery-approval.json",
+      "sha256": "944551ec1bdb998cd53d308feb461e0d14fe2ddc9c44e609aa8b1c5cfcdb7f61",
+      "kind": "review or decision record",
+      "languageHint": "en + ru",
+      "status": "bound artifact only",
+      "originalPath": "runs/japan-2026-001/08-targeted-discovery-i001-a002/targeted-discovery-approval.json"
+    },
+    {
+      "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/inputs/runs/japan-2026-001/targeted-discovery-approval.json",
+      "sha256": "508f5b76db76a4cb8c159540d4a9de346a58e68c53070e57663ed3212ac68078",
+      "kind": "review or decision record",
+      "languageHint": "en + ru",
+      "status": "bound artifact only",
+      "originalPath": "runs/japan-2026-001/targeted-discovery-approval.json"
+    },
+    {
+      "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/inputs/runs/japan-2026-001/validation-approval.json",
+      "sha256": "c78214f08455040646134c4a547beffbb6382b47cb06632fc835da92550a1379",
+      "kind": "review or decision record",
+      "languageHint": "en + ru",
+      "status": "bound artifact only",
+      "originalPath": "runs/japan-2026-001/validation-approval.json"
+    },
+    {
+      "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/prior-approval.json",
+      "sha256": "508f5b76db76a4cb8c159540d4a9de346a58e68c53070e57663ed3212ac68078",
+      "kind": "review or decision record",
+      "languageHint": "en + ru",
+      "status": "bound artifact only",
+      "originalPath": "runs/japan-2026-001/08-targeted-discovery-i001-a002/prior-approval.json"
+    },
+    {
+      "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/rendered-prompt.md",
+      "sha256": "bf4c10825c7cf81acabc20851eb845220164812cc813abea21ab9eaacc33b5f1",
+      "kind": "rendered prompt",
+      "languageHint": "en + ru + ja",
+      "status": "bound artifact only",
+      "originalPath": "runs/japan-2026-001/08-targeted-discovery-i001-a002/rendered-prompt.md"
+    },
+    {
+      "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/targeted-discovery-approval.json",
+      "sha256": "944551ec1bdb998cd53d308feb461e0d14fe2ddc9c44e609aa8b1c5cfcdb7f61",
+      "kind": "review or decision record",
+      "languageHint": "en + ru",
+      "status": "bound artifact only",
+      "originalPath": "runs/japan-2026-001/08-targeted-discovery-i001-a002/targeted-discovery-approval.json"
+    },
+    {
+      "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/tool-log.jsonl",
+      "sha256": "fb96dc889c7191be6d3b1fe52d3d74d421128e733e6fa334c5e15b48d176e64c",
+      "kind": "log summary or tool record",
+      "languageHint": "en",
+      "status": "bound artifact only",
+      "originalPath": "runs/japan-2026-001/08-targeted-discovery-i001-a002/tool-log.jsonl"
+    },
+    {
+      "path": "runs/japan-2026-001/09-evidence-validation-i001/approval.json",
+      "sha256": "78ed815fb15a06f0848a3f7f4a87474e33ed65d98afc2b35cd36f9cfb7f00eb8",
+      "kind": "review or decision record",
+      "languageHint": "en + ru",
+      "status": "bound artifact only",
+      "originalPath": "runs/japan-2026-001/09-evidence-validation-i001/approval.json"
+    },
+    {
+      "path": "runs/japan-2026-001/09-evidence-validation-i001/conversation-history.md",
+      "sha256": "8acdbf737379a200ee45e7364591bb944d952d4a8ea457bdfb3e8d854ab32643",
+      "kind": "conversation",
+      "languageHint": "en",
+      "status": "bound, partial user and assistant record",
+      "originalPath": "runs/japan-2026-001/09-evidence-validation-i001/conversation-history.md"
+    },
+    {
+      "path": "runs/japan-2026-001/09-evidence-validation-i001/execution-log.md",
+      "sha256": "f76cfd2587de8ba064d6087f3d19754d9caef9a3b34cb8d28e69df711b6b99be",
+      "kind": "log summary or tool record",
+      "languageHint": "en",
+      "status": "bound artifact only",
+      "originalPath": "runs/japan-2026-001/09-evidence-validation-i001/execution-log.md"
+    },
+    {
+      "path": "runs/japan-2026-001/09-evidence-validation-i001/execution-prompt.md",
+      "sha256": "5ff2079f05cb7fd57b8563ecddd6a90148d66d5713a8b59f35b7caeca7f9452c",
+      "kind": "template or prompt",
+      "languageHint": "en",
+      "status": "bound artifact only",
+      "originalPath": "runs/japan-2026-001/09-evidence-validation-i001/execution-prompt.md"
+    },
+    {
+      "path": "runs/japan-2026-001/09-evidence-validation-i001/rendered-prompt.md",
+      "sha256": "faccd533498551e80811c430edf5b66b1eab2ef8d4fce36a209f104b4ab42e68",
+      "kind": "rendered prompt",
+      "languageHint": "en + ja",
+      "status": "bound artifact only",
+      "originalPath": "runs/japan-2026-001/09-evidence-validation-i001/rendered-prompt.md"
+    },
+    {
+      "path": "runs/japan-2026-001/09-evidence-validation-i001/tool-log.jsonl",
+      "sha256": "f6a9b6e0837ae60c2a02cee043279c217bef3c05ff0d00f1fb1a6757e4797b0d",
+      "kind": "log summary or tool record",
+      "languageHint": "en",
+      "status": "bound artifact only",
+      "originalPath": "runs/japan-2026-001/09-evidence-validation-i001/tool-log.jsonl"
+    },
+    {
+      "path": "runs/japan-2026-001/10-deterministic-document-parsing/approval.json",
+      "sha256": "372abf0af3c3e51268488109ec04174c705291b7c09952c2d9e1e041e2e94f67",
+      "kind": "review or decision record",
+      "languageHint": "en + ru",
+      "status": "bound artifact only",
+      "originalPath": "runs/japan-2026-001/10-deterministic-document-parsing/approval.json"
+    },
+    {
+      "path": "runs/japan-2026-001/10-deterministic-document-parsing/conversation-history.md",
+      "sha256": "d585abd447a5ca92e591d4e73005223538687dbc8dea6365ce2ae1bfff939428",
+      "kind": "conversation",
+      "languageHint": "en",
+      "status": "bound, partial user and assistant record",
+      "originalPath": "runs/japan-2026-001/10-deterministic-document-parsing/conversation-history.md"
+    },
+    {
+      "path": "runs/japan-2026-001/10-deterministic-document-parsing/execution-log.md",
+      "sha256": "c41b01e20ab2d63683f34b87ec9dc40c94eb239dd11a4f94174f6e9321270119",
+      "kind": "log summary or tool record",
+      "languageHint": "en",
+      "status": "bound artifact only",
+      "originalPath": "runs/japan-2026-001/10-deterministic-document-parsing/execution-log.md"
+    },
+    {
+      "path": "runs/japan-2026-001/10-deterministic-document-parsing/execution-prompt.md",
+      "sha256": "2b70619f78bd3efe623e6785dcf3df7ee89c228901b375f95621e69e440bb2fd",
+      "kind": "template or prompt",
+      "languageHint": "en",
+      "status": "bound artifact only",
+      "originalPath": "runs/japan-2026-001/10-deterministic-document-parsing/execution-prompt.md"
+    },
+    {
+      "path": "runs/japan-2026-001/11-local-evidence-revalidation/approval.json",
+      "sha256": "6958adb345a275e21c9d29837974634d4515eb85234abe41b312c101731c017f",
+      "kind": "review or decision record",
+      "languageHint": "en + ru",
+      "status": "bound artifact only",
+      "originalPath": "runs/japan-2026-001/11-local-evidence-revalidation/approval.json"
+    },
+    {
+      "path": "runs/japan-2026-001/11-local-evidence-revalidation/conversation-history.md",
+      "sha256": "ad2bd3bdcf7c1fbf522aa9daeacc1565f03fb2ca1101cb0602653d47b89afb00",
+      "kind": "conversation",
+      "languageHint": "en + ru",
+      "status": "bound, partial user and assistant record",
+      "originalPath": "runs/japan-2026-001/11-local-evidence-revalidation/conversation-history.md"
+    },
+    {
+      "path": "runs/japan-2026-001/11-local-evidence-revalidation/execution-log.md",
+      "sha256": "abe8d4a1b23f1451862aa249caec4375665d2d5110e0eb429c2573e8725dd62e",
+      "kind": "log summary or tool record",
+      "languageHint": "en",
+      "status": "bound artifact only",
+      "originalPath": "runs/japan-2026-001/11-local-evidence-revalidation/execution-log.md"
+    },
+    {
+      "path": "runs/japan-2026-001/11-local-evidence-revalidation/execution-prompt.md",
+      "sha256": "56597dc0755cc66f4cb8042904fdae4fb0f6f5b7b9ff0597d9b75461e657691c",
+      "kind": "template or prompt",
+      "languageHint": "en",
+      "status": "bound artifact only",
+      "originalPath": "runs/japan-2026-001/11-local-evidence-revalidation/execution-prompt.md"
+    },
+    {
+      "path": "runs/japan-2026-001/11-local-evidence-revalidation/tool-log.jsonl",
+      "sha256": "66745522a823549dcd09f97ba2b7c7f789c5e49957c7858705094dd9c463cee3",
+      "kind": "log summary or tool record",
+      "languageHint": "en",
+      "status": "bound artifact only",
+      "originalPath": "runs/japan-2026-001/11-local-evidence-revalidation/tool-log.jsonl"
+    },
+    {
+      "path": "runs/japan-2026-001/12-final-targeted-discovery/approval.json",
+      "sha256": "e43299ca3229a2a275c10b5623857cf5913ee24ff45f4c8bde34b2ef2a2e9d22",
+      "kind": "review or decision record",
+      "languageHint": "en + ru",
+      "status": "bound artifact only",
+      "originalPath": "runs/japan-2026-001/12-final-targeted-discovery/approval.json"
+    },
+    {
+      "path": "runs/japan-2026-001/12-final-targeted-discovery/conversation-history.md",
+      "sha256": "fae4fca05d9664c488e460273cd3aa93ff21907f74c77ddf06c644842bc342f3",
+      "kind": "conversation",
+      "languageHint": "en",
+      "status": "bound, partial user and assistant record",
+      "originalPath": "runs/japan-2026-001/12-final-targeted-discovery/conversation-history.md"
+    },
+    {
+      "path": "runs/japan-2026-001/12-final-targeted-discovery/execution-log.md",
+      "sha256": "c85b1183212eb7ee841e794c1eadd271d56cd30e240967015f23a49243c91813",
+      "kind": "log summary or tool record",
+      "languageHint": "en",
+      "status": "bound artifact only",
+      "originalPath": "runs/japan-2026-001/12-final-targeted-discovery/execution-log.md"
+    },
+    {
+      "path": "runs/japan-2026-001/12-final-targeted-discovery/execution-prompt.md",
+      "sha256": "a2aee1a417c72d986f285f96de4e5dbbd21c4fe4013e140dfb49e34e23960569",
+      "kind": "template or prompt",
+      "languageHint": "en + ja",
+      "status": "bound artifact only",
+      "originalPath": "runs/japan-2026-001/12-final-targeted-discovery/execution-prompt.md"
+    },
+    {
+      "path": "runs/japan-2026-001/12-final-targeted-discovery/rendered-prompt.md",
+      "sha256": "8b8744041c2a7964990ce21f3da364c43329f84bb83487a988ddee1e975a6754",
+      "kind": "rendered prompt",
+      "languageHint": "en + ja",
+      "status": "bound artifact only",
+      "originalPath": "runs/japan-2026-001/12-final-targeted-discovery/rendered-prompt.md"
+    },
+    {
+      "path": "runs/japan-2026-001/12-final-targeted-discovery/tool-log.jsonl",
+      "sha256": "a08750b9c055e2cd3f1b80fce62621be6d0c7ca2c98d65cae47d6affc269cd14",
+      "kind": "log summary or tool record",
+      "languageHint": "en + ja",
+      "status": "bound artifact only",
+      "originalPath": "runs/japan-2026-001/12-final-targeted-discovery/tool-log.jsonl"
+    },
+    {
+      "path": "runs/japan-2026-001/13-final-evidence-assessment/approval.json",
+      "sha256": "e870a680f5043a22a26374e6f11c8781ec23b955e5a2d638f88dc9a206df9a92",
+      "kind": "review or decision record",
+      "languageHint": "en + ru",
+      "status": "bound artifact only",
+      "originalPath": "runs/japan-2026-001/13-final-evidence-assessment/approval.json"
+    },
+    {
+      "path": "runs/japan-2026-001/13-final-evidence-assessment/execution-prompt.md",
+      "sha256": "4671d235631fc282397aabb7baecb1b4df9c900035c00e9c0d7920ff1f0f41b0",
+      "kind": "template or prompt",
+      "languageHint": "en",
+      "status": "bound artifact only",
+      "originalPath": "runs/japan-2026-001/13-final-evidence-assessment/execution-prompt.md"
+    },
+    {
+      "path": "runs/japan-2026-001/approval.json",
+      "sha256": "27aa92a7807286115598533dfa06522f1514d446c70e7a9c1dd2f840cfd9c81b",
+      "kind": "review or decision record",
+      "languageHint": "unknown",
+      "status": "unbound, collect and verify manually",
+      "originalPath": "runs/japan-2026-001/approval.json"
+    },
+    {
+      "path": "runs/japan-2026-001/execution-prompt.md",
+      "sha256": "178de17ee793c90ba5bceb084401ec0d2e246875b3cd6397b7199373217928b6",
+      "kind": "template or prompt",
+      "languageHint": "unknown",
+      "status": "unbound, collect and verify manually",
+      "originalPath": "runs/japan-2026-001/execution-prompt.md"
+    },
+    {
+      "path": "runs/japan-2026-001/human-decisions.json",
+      "sha256": "4781dfe6b8f7f17423afbe54649c4469a5f8e49a93c42d9e997a95485147a0b1",
+      "kind": "review or decision record",
+      "languageHint": "unknown",
+      "status": "unbound, collect and verify manually",
+      "originalPath": "runs/japan-2026-001/human-decisions.json"
+    },
+    {
+      "path": "runs/japan-2026-001/targeted-discovery-approval.json",
+      "sha256": "508f5b76db76a4cb8c159540d4a9de346a58e68c53070e57663ed3212ac68078",
+      "kind": "review or decision record",
+      "languageHint": "unknown",
+      "status": "unbound, collect and verify manually",
+      "originalPath": "runs/japan-2026-001/targeted-discovery-approval.json"
+    },
+    {
+      "path": "runs/japan-2026-001/validation-approval.json",
+      "sha256": "c78214f08455040646134c4a547beffbb6382b47cb06632fc835da92550a1379",
+      "kind": "review or decision record",
+      "languageHint": "unknown",
+      "status": "unbound, collect and verify manually",
+      "originalPath": "runs/japan-2026-001/validation-approval.json"
+    },
+    {
+      "path": "runs/japan-2026-001/13-final-evidence-assessment/conversation-history.md",
+      "sha256": "9d5abc2768c256c8cfe2b2f26136e2e75811a8f994b7a5dce61bbcb7fcaab0b4",
+      "languageHint": "en",
+      "status": "current partial user and assistant record"
+    }
+  ],
+  "missing": [
+    "No complete bound dialogue for stages 01–05, 06 discovery or blocked attempts. Collect unbound originals separately.",
+    "Available histories for 006–011 are partial. Full shell exchanges and omitted turns unverified. Logs and summaries are not verbatim dialogue.",
+    "012 final reply and full tool transcript outside snapshot. No separate rendered prompt created."
+  ],
+  "note": "Paths and hashes identify files only. Language hints by script for bound records. Use the actual linked histories for turns. Templates, approvals and reviews do not prove delivery or replies."
+}

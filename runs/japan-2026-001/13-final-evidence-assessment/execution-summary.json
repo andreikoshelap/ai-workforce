@@ -1,0 +1,19 @@
+{
+  "experiment": "012",
+  "status": "closed_pending_human_review",
+  "searchQueries": 0,
+  "networkRetrievals": 0,
+  "localAssessmentPasses": 2,
+  "observations": 102,
+  "lineageEqual": true,
+  "unpromoted": 28,
+  "unverifiedLeads": 6,
+  "promotions": 0,
+  "validation": [
+    "Bound file hashes rechecked",
+    "102 lineage chains checked",
+    "55 workbook records compared with extracted fields",
+    "JSON readback and manifest checks, no schema validation"
+  ],
+  "operations": "execution-log.md"
+}
