@@ -1,0 +1,23 @@
+{
+  "budget": {
+    "searchQueries": 20,
+    "documentRetrievals": 7,
+    "rounds": 2,
+    "maximumDepthUsed": 0,
+    "redirectsFollowed": 0,
+    "linked": 0,
+    "unusedRetrievals": 23
+  },
+  "round1": "Japanese and English joint-use and LFS queries. Google consent, DuckDuckGo challenge, Yahoo 403, Bing no results.",
+  "round2": "Thresholds, worker surveys, age and LFS coverage and definitions. Brave 429, Bing RSS empty, search18 TLS timeout. News index only.",
+  "rssItemCounts": {
+    "13": 70,
+    "14": 0,
+    "15": 23,
+    "16": 47,
+    "17": 68,
+    "19": 9,
+    "20": 30
+  },
+  "limitations": "Selective headline screening. Feed timestamps are not reliable publication dates. No questionnaire, table, population or precision verified. No originals or linked artifacts."
+}

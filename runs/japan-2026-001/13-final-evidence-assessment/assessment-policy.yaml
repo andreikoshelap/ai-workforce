@@ -1,0 +1,12 @@
+experiment: '012'
+searchQueries: 0
+documentRetrievals: 0
+maxLocalPasses: 2
+maxLinkedDepth: 0
+furtherDiscoveryCycles: 0
+statisticalEstimation: false
+normalization: false
+researchClosure: true
+reportPreparation: true
+activeGaps: [G001, G002]
+deferredGaps: [G003]

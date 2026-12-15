@@ -1,0 +1,37 @@
+{
+  "experiment": "011",
+  "status": "partial",
+  "budget": {
+    "searchQueries": 20,
+    "documentRetrievals": 7,
+    "rounds": 2,
+    "maximumDepthUsed": 0,
+    "redirectsFollowed": 0,
+    "linked": 0,
+    "unusedRetrievals": 23
+  },
+  "authorized": {
+    "searchQueries": 20,
+    "documentRetrievals": 30,
+    "maxRounds": 2,
+    "maxLinkedDepth": 1
+  },
+  "rounds": [
+    {
+      "searches": 11,
+      "retrievals": 0
+    },
+    {
+      "searches": 9,
+      "retrievals": 7
+    }
+  ],
+  "stop": "Search cap reached. All seven direct result URLs redirected to consent. No useful distinct accessible leads remained.",
+  "newHeadlineLeads": 6,
+  "originalDocuments": 0,
+  "observationsPreserved": 102,
+  "candidatesPreservedUnpromoted": 28,
+  "promotions": 0,
+  "recommendation": "Insufficient evidence. Return to human reviewer. No further discovery cycles. Experiment 012 requires separate approval.",
+  "downstreamAuthorized": false
+}

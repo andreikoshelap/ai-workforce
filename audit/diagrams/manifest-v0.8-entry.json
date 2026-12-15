@@ -1,0 +1,22 @@
+{
+  "version": "0.8",
+  "status": "design; 012 pending",
+  "reconstructed": true,
+  "experiment": "012",
+  "adr": [
+    "018",
+    "020",
+    "021",
+    "022"
+  ],
+  "files": [
+    {
+      "path": "audit/diagrams/v0.8/architecture.dot",
+      "sha256": "c0dde9f4cbe274a0a943940d2be00b6da34228b55e9aea56806a647a554827e6"
+    },
+    {
+      "path": "audit/diagrams/v0.8/architecture.svg",
+      "sha256": "2d29d2f629dfd311ca1adddc06bccbb5f6da1468987ebb965879c97023ff2d32"
+    }
+  ]
+}

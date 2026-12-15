@@ -1,0 +1,21 @@
+{
+  "approvalId": "japan-2026-001-closure-012",
+  "date": "2026-12-15",
+  "humanStatement": "Утверждаю Independent Review 011 — Accept with Findings с указанными ограничениями. Авторизую Experiment 012 — Final Evidence Assessment and Research Closure: 0 поисков, 0 сетевых загрузок, 2 локальных прохода, без статистического оценивания. Подготовь ZIP, Architecture v0.8 в DOT/SVG, Decision Log и RU/ET Discussion Protocol. После Experiment 012 переходим к двум итоговым документам.",
+  "scope": "final local evidence assessment and research closure",
+  "budget": {
+    "searchQueries": 0,
+    "documentRetrievals": 0,
+    "maxLocalPasses": 2,
+    "maxLinkedDepth": 0
+  },
+  "bindingsSha256": "945928d0286e9c669d39233e46f170fde1c36405186a354459420ad3ed719c28",
+  "policySha256": "03c508d7b2ca7c3e59fccd0f11eb5fea957321c0a1d5afc0d524949c27425756",
+  "executionPromptSha256": "4671d235631fc282397aabb7baecb1b4df9c900035c00e9c0d7920ff1f0f41b0",
+  "reviewSha256": "9dc48acfadf87a862abaf54b97884498a7f110bac5c5df2ffe361b9e270987cc",
+  "normalizationAuthorized": false,
+  "estimationAuthorized": false,
+  "furtherDiscoveryCycles": 0,
+  "reportPreparationAuthorized": true,
+  "signature": null
+}

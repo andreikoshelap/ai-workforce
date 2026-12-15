@@ -1,0 +1,49 @@
+{
+  "prior": "runs/japan-2026-001/11-local-evidence-revalidation/gap-assessment.json",
+  "pathBase": "repository_root",
+  "gaps": [
+    {
+      "gapId": "G001",
+      "status": "open",
+      "remaining": {
+        "age": "Partial. See six D1 rows. L2 October components fit. Neither L1 boundary cells nor L3 quarter substitutes for October.",
+        "population": "Unresolved. S17, S46, S47 and S50 support national household coverage with exclusions. Residence, overseas workplace and remote eligibility unverified.",
+        "classes": "Partial. O58–96 and L3 L18:L23 identify classes. Family worker label alone cannot establish official unpaid eligibility.",
+        "precision": "Missing. S49/S50 annual errors do not establish cell SEs, covariance, replication or fixed totals. Rounded survey units cannot imply precision.",
+        "vintage": "Partial. Catalogue updates precede cutoff. Revision flags, benchmark vintage and finality unresolved.",
+        "overlap": "Unresolved. S50 rotation, common LFS and duplicated O1/O45 prevent independence assumptions. No aligned D2 window."
+      },
+      "leads": [
+        "S55",
+        "S56",
+        "S57"
+      ]
+    },
+    {
+      "gapId": "G002",
+      "status": "open",
+      "remaining": {
+        "period": "Partial. O21–28 fielded in 2026. O97–102 refer to December 2025. S48/S51 publication cutoff not independently verified.",
+        "scope": "Missing any-model active work item. O21–25 and O97–102 GenAI only. No person-level union across tools and jobs.",
+        "frequency": "Missing documented recurring threshold. S32 Q6 approximate frequency lacks fixed recall. S48 Q105 lacks once weekly. Almost daily cannot establish daily.",
+        "denominator": "Partial. Never options O23/O102 do not establish inclusion of all eligible employed residents, family or remote workers. Routing unresolved.",
+        "age": "Missing for all six joint cells. Panel calibration groups cannot replace cross-tabs.",
+        "weights": "Partial. S32 p49 and S51 pp10–11 describe weighting. Item weights, raw bases, nonresponse and suppression unresolved.",
+        "precision": "Missing cell design variance, clusters and replicates.",
+        "overlap": "Unknown across D1 and D2. S16/S32 repeat panel, S15/S18 linked baseline and S51 returnees preclude treating reports as independent."
+      },
+      "leads": [
+        "S52",
+        "S53",
+        "S54"
+      ]
+    },
+    {
+      "gapId": "G003",
+      "status": "deferred",
+      "remaining": null,
+      "leads": []
+    }
+  ],
+  "change": "No methodological reassessment or closure."
+}

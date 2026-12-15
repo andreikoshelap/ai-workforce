@@ -1,0 +1,189 @@
+{
+  "pathBase": "12-final-targeted-discovery",
+  "storageType": "snapshot",
+  "description": "HTTP response bodies only. Search indexes, errors and empty redirect bodies, no publisher originals. See tool-log.jsonl for headers and requests.",
+  "files": [
+    {
+      "id": "search1",
+      "path": "sources/search1.bin",
+      "sha256": "01665281d09b550a0786fe58ade317bcd2a91d8018dfb04111cedba217c5eb59",
+      "bytes": 734,
+      "status": 302
+    },
+    {
+      "id": "search2",
+      "path": "sources/search2.bin",
+      "sha256": "c7ac644aad6f1e664de6e40cf1c1545b3a41058050ff744abadcd21fd0704f76",
+      "bytes": 97987,
+      "status": 200
+    },
+    {
+      "id": "search3",
+      "path": "sources/search3.bin",
+      "sha256": "5658b371474ed5156376b60e45836e4a4075ba8cea59168e84489acf80f30f75",
+      "bytes": 15220,
+      "status": 202
+    },
+    {
+      "id": "search4",
+      "path": "sources/search4.bin",
+      "sha256": "ae97b45362096c079f51de99d60833ee729b9daca0d414bf20dd797395b4717b",
+      "bytes": 10051,
+      "status": 403
+    },
+    {
+      "id": "search5",
+      "path": "sources/search5.bin",
+      "sha256": "aaa8ade55ee6f49d14af930e20eaa4970c9aa16d32d1a3ef52e8bd3fdbb9ac3a",
+      "bytes": 114076,
+      "status": 200
+    },
+    {
+      "id": "search6",
+      "path": "sources/search6.bin",
+      "sha256": "41daec289d3f9f1d7fc79ce0812bc729e3606f551cd2810b9823184d8b339099",
+      "bytes": 94080,
+      "status": 200
+    },
+    {
+      "id": "search7",
+      "path": "sources/search7.bin",
+      "sha256": "6d027879ade2a7e426fecaff61cf0ce783e91f5b6ffb758a09700669539eaa85",
+      "bytes": 93886,
+      "status": 200
+    },
+    {
+      "id": "search8",
+      "path": "sources/search8.bin",
+      "sha256": "d6ae73d6bb2a7935f5d60cfd5121d81e1df096664116500d270a7f72bc7f662e",
+      "bytes": 93291,
+      "status": 200
+    },
+    {
+      "id": "search9",
+      "path": "sources/search9.bin",
+      "sha256": "390fd28463befdeff863810945d4dc3f1ca822175dfe9cd272f5eeca8f1c0ccd",
+      "bytes": 109920,
+      "status": 200
+    },
+    {
+      "id": "search10",
+      "path": "sources/search10.bin",
+      "sha256": "8fdac0831a08b53390ec8894a95a5a3d0079140cb1c7c47bfe90b8835144579f",
+      "bytes": 112653,
+      "status": 200
+    },
+    {
+      "id": "search11",
+      "path": "sources/search11.bin",
+      "sha256": "2ff1fecc4278ea9ee32d70754e51d7c13d06df22289d19a0dbf12a438dba03b0",
+      "bytes": 110446,
+      "status": 200
+    },
+    {
+      "id": "search12",
+      "path": "sources/search12.bin",
+      "sha256": "1bc6e247af363500d07726cecaa8a4fb10f888dfe5a5eaca881168cd7501c811",
+      "bytes": 82813,
+      "status": 429
+    },
+    {
+      "id": "search13",
+      "path": "sources/search13.bin",
+      "sha256": "ba0e6e2298e54ec3e1411b80aac127fc9ba304ca7a057d8565fb44539bb85a49",
+      "bytes": 77944,
+      "status": 200
+    },
+    {
+      "id": "search14",
+      "path": "sources/search14.bin",
+      "sha256": "89cd4cc1a271ed2916d35a14741c296a9e1ddb8c7adfae47afb0d83a2cd32552",
+      "bytes": 1445,
+      "status": 200
+    },
+    {
+      "id": "search15",
+      "path": "sources/search15.bin",
+      "sha256": "3a91124e38e2c56ebda45773fcb8469210c4f6e45d0b6427ed1d912712c6e680",
+      "bytes": 26906,
+      "status": 200
+    },
+    {
+      "id": "search16",
+      "path": "sources/search16.bin",
+      "sha256": "13c395c8dd819b201f6ffd62e7eef4d2d7318725e6d50815ad54e8fb67d8d14f",
+      "bytes": 53316,
+      "status": 200
+    },
+    {
+      "id": "search17",
+      "path": "sources/search17.bin",
+      "sha256": "5f4e7d72916ef7114090163b6198a146bcfd0d66f4bd0741d6cc99d5ef0d1004",
+      "bytes": 63146,
+      "status": 200
+    },
+    {
+      "id": "retrieval1",
+      "path": "sources/retrieval1.bin",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "status": 302
+    },
+    {
+      "id": "retrieval2",
+      "path": "sources/retrieval2.bin",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "status": 302
+    },
+    {
+      "id": "search19",
+      "path": "sources/search19.bin",
+      "sha256": "661e6dc0d10d383e7859859f185caa624d887748ad32bee41134f1e5892bdff8",
+      "bytes": 11227,
+      "status": 200
+    },
+    {
+      "id": "search20",
+      "path": "sources/search20.bin",
+      "sha256": "0870f524d3b9ec72035a21d559518a8b412349cb52534493665b2644a372ce15",
+      "bytes": 29944,
+      "status": 200
+    },
+    {
+      "id": "retrieval3",
+      "path": "sources/retrieval3.bin",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "status": 302
+    },
+    {
+      "id": "retrieval4",
+      "path": "sources/retrieval4.bin",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "status": 302
+    },
+    {
+      "id": "retrieval5",
+      "path": "sources/retrieval5.bin",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "status": 302
+    },
+    {
+      "id": "retrieval6",
+      "path": "sources/retrieval6.bin",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "status": 302
+    },
+    {
+      "id": "retrieval7",
+      "path": "sources/retrieval7.bin",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "status": 302
+    }
+  ]
+}
