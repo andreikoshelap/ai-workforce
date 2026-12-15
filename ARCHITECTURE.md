@@ -76,3 +76,6 @@ Experiment 007 reviewed; ADR-020 accepted for 008 only. ADR-018 return to valida
  Java 21, Maven, Apache POI HSSF/XSSF, JUnit 5 for prototype. Use read-only original bytes, exact SHA-256, format signatures and workbook validation. Preserve sheet/cell coordinates, raw typed values, display format, formula and cached result, merged ranges, labels, units and footnotes. Never evaluate formulas or external links, execute macros, infer missing cells or change evidence classifications. Apply resource limits and fail closed on unsupported/encrypted/malformed input. Parsing is deterministic; LLM remains responsible for methodological interpretation, not runtime extraction. PDF/HTML/CSV adapters deferred. No Spring dependency in prototype.
 
 See audit/diagrams/v0.6/architecture.svg.
+
+## v0.7
+ADR-022 spreadsheet prototype exercised (009); local methodological revalidation (010) planned. See `audit/diagrams/v0.7/architecture.svg`. Both feedback loops retained. Parser outputs are not validated evidence until methodological assessment.

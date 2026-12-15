@@ -1,0 +1,17 @@
+version: "1.0"
+experiment: "010"
+run_id: japan-2026-001
+budget:
+  max_search_queries: 0
+  max_document_retrievals: 0
+  max_link_depth: 0
+  max_local_review_passes: 2
+active_gaps: [G001, G002]
+deferred_gaps: [G003]
+allow_network: false
+allow_dependency_downloads: false
+allow_linked_retrieval: false
+allow_normalization: false
+allow_estimation: false
+allow_automatic_rediscovery: false
+allow_historical_mutation: false

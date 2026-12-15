@@ -1,0 +1,27 @@
+{
+  "experiment": "010",
+  "status": "partial",
+  "reviewComplete": true,
+  "passes": 2,
+  "historicalObservations": 102,
+  "newCandidates": 28,
+  "promotions": 0,
+  "G001": "open",
+  "G002": "open",
+  "G003": "deferred",
+  "network": {
+    "requests": 0,
+    "searches": 0,
+    "retrievals": 0,
+    "redirects": 0,
+    "linked": 0,
+    "downloads": 0
+  },
+  "limitations": [
+    "No independent workbook decoding or full transitive audit beyond recorded checks.",
+    "R3 p60 image wording from O97, p80 categories checked directly. R5 formula glyphs partly undecodable and excluded. Earlier assessments retained where text unavailable. Saved search snippets are excerpts only.",
+    "No approved schema validation. No target estimate supported."
+  ],
+  "downstreamAuthorized": false,
+  "next": "Human review"
+}

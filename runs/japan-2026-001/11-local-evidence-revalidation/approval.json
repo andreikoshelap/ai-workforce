@@ -1,0 +1,18 @@
+{
+  "approvalId": "japan-2026-001-local-revalidation-approval-010",
+  "date": "2026-12-14",
+  "humanStatement": "Утверждаю Independent Review 008/009 — Accept with Findings с указанными ограничениями. Обнови ADR-022, Decision Log, русский и эстонский Discussion Protocol, подготовь архитектурную диаграмму v0.7 в DOT и SVG и Experiment 010 — Local Evidence Revalidation and Research Gap Assessment без сетевых запросов. Подготовь ZIP.",
+  "scope": "local evidence revalidation only",
+  "budget": {
+    "searchQueries": 0,
+    "documentRetrievals": 0,
+    "maxLocalReviewPasses": 2
+  },
+  "bindingsSha256": "5553c7af19ffade1d2beda35ba14299bc8bf77eb3932346a41e9c2693a07888c",
+  "policySha256": "aed375cb3043e4e19507abacfb7fe6213a42ab29a85bf1173673bfdf676d39b3",
+  "executionPromptSha256": "56597dc0755cc66f4cb8042904fdae4fb0f6f5b7b9ff0597d9b75461e657691c",
+  "reviewSha256": "0b94dcc4ade4461f6e9b1d9fe7a1652c368e9945faa2b47bcb715a1efcaffc84",
+  "downstreamAuthorized": false,
+  "signature": null,
+  "note": "Human statement transcribed; two local passes are a conservative design limit, not a separately stated human budget."
+}

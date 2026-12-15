@@ -1,0 +1,15 @@
+experiment: '011'
+runId: japan-2026-001
+asOf: '2026-12-10'
+searchQueries: 20
+documentRetrievals: 30
+maxRounds: 2
+maxLinkedDepth: 1
+primaryGap: G002
+secondaryGap: G001
+deferredGaps: [G003]
+languages: [ja, en]
+furtherDiscoveryCycles: 0
+validationAuthorized: false
+normalizationAuthorized: false
+estimationAuthorized: false

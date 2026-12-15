@@ -175,3 +175,9 @@ Taastatud kokkuvõte, mitte sõnasõnaline protokoll. Kasutaja kinnitas Accept w
 ![Architecture v0.5](../diagrams/v0.5/architecture.svg)
 ## ADR-022 — 14.12.2026 (taastatud kokkuvõte)
 Kinnitati dokumentide deterministliku lugemise ja metoodilise hindamise eraldamine. L3 on OLE/XLS-vormingus, mida openpyxl ei toeta. Java 21 ja Apache POI HSSF/XSSF kontrollivad L1–L3 lokaalselt, ilma võrgu ja LLM-ita käitusajal. O42–O96 võrdlus ei muuda algseid vaatlusi. Katse 008 lõplik sõltumatu ülevaatus jääb avatuks.
+
+## 2026-12-14 — Experiment 008/009 → 010
+Taastatud kokkuvõte, mitte sõnasõnaline vestlus. Kasutaja kinnitas ühise ülevaatuse tulemuse Accept with Findings koos piirangutega. Java parser kõrvaldas XLS-vormingu tehnilise takistuse; 55 vaatluse kokkulangevus ei tõenda statistilist sobivust. L3 vajab metoodilist hindamist, D2 jääb peamiseks piiranguks. Eelistatud on kohalik tõendite kordushindamine, tehnilised märkused jäävad avatuks. Võrgupäringud, normaliseerimine ja statistiline hindamine on keelatud. ADR-022 on katsetatud prototüübi tasemel.
+
+## 2026-12-15 — Experiment 011 (reconstructed summary)
+Inimene kinnitas katse 010 retsensiooni koos märkustega ning viimase otsingutsükli 011: 20 päringut, 30 dokumendipäringut, 2 vooru, lingisügavus 1. G002 on esmane, G001 teisene, G003 edasi lükatud. Pärast lõplikku valideerimist lõpetatakse uuring ka siis, kui hinnangut ei saa anda.

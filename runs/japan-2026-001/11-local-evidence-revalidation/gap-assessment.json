@@ -1,0 +1,115 @@
+{
+  "prior": {
+    "path": "runs/japan-2026-001/09-evidence-validation-i001/evidence-gap-report.json",
+    "sha256": "01b8945d539fb1aa24ff364d33e30f305182c81068d95fa71d635d3a089f6e1e",
+    "pathBase": "repository_root"
+  },
+  "humanApprovalRequired": true,
+  "authorizedQueries": 0,
+  "gaps": [
+    {
+      "gapId": "G001",
+      "recommendation": "retain open",
+      "localSufficient": false,
+      "affected": [
+        "18-29",
+        "30-39",
+        "40-49",
+        "50-59",
+        "60-69",
+        "70+"
+      ],
+      "facets": {
+        "age": "Partial. See six D1 rows. L2 October components fit. Neither L1 boundary cells nor L3 quarter substitutes for October.",
+        "population": "Unresolved. S17, S46, S47 and S50 support national household coverage with exclusions. Residence, overseas workplace and remote eligibility unverified.",
+        "classes": "Partial. O58–96 and L3 L18:L23 identify classes. Family worker label alone cannot establish official unpaid eligibility.",
+        "precision": "Missing. S49/S50 annual errors do not establish cell SEs, covariance, replication or fixed totals. Rounded survey units cannot imply precision.",
+        "vintage": "Partial. Catalogue updates precede cutoff. Revision flags, benchmark vintage and finality unresolved.",
+        "overlap": "Unresolved. S50 rotation, common LFS and duplicated O1/O45 prevent independence assumptions. No aligned D2 window."
+      },
+      "nextQueriesProposedOnly": [
+        "Japan LFS October 2026 basic I-2 age cell covariance replicate weights revisions benchmark",
+        "労働力調査 調査対象 常住 海外勤務 在宅勤務 無給の家族従業者 定義"
+      ],
+      "next": "Targeted methodology discovery justified only after approval. Recheck timing against any eligible D2 wave."
+    },
+    {
+      "gapId": "G002",
+      "recommendation": "retain open",
+      "localSufficient": false,
+      "affected": [
+        "18-29",
+        "30-39",
+        "40-49",
+        "50-59",
+        "60-69",
+        "70+"
+      ],
+      "facets": {
+        "period": "Partial. O21–28 fielded in 2026. O97–102 refer to December 2025. S48/S51 publication cutoff not independently verified.",
+        "scope": "Missing any-model active work item. O21–25 and O97–102 GenAI only. No person-level union across tools and jobs.",
+        "frequency": "Missing documented recurring threshold. S32 Q6 approximate frequency lacks fixed recall. S48 Q105 lacks once weekly. Almost daily cannot establish daily.",
+        "denominator": "Partial. Never options O23/O102 do not establish inclusion of all eligible employed residents, family or remote workers. Routing unresolved.",
+        "age": "Missing for all six joint cells. Panel calibration groups cannot replace cross-tabs.",
+        "weights": "Partial. S32 p49 and S51 pp10–11 describe weighting. Item weights, raw bases, nonresponse and suppression unresolved.",
+        "precision": "Missing cell design variance, clusters and replicates.",
+        "overlap": "Unknown across D1 and D2. S16/S32 repeat panel, S15/S18 linked baseline and S51 returnees preclude treating reports as independent."
+      },
+      "next": "Report insufficient evidence now. Only a separately approved search for joint data could change this conclusion.",
+      "nextQueriesProposedOnly": [
+        "2026 日本 就業者 生成AI以外を含む AI 業務利用 週1回以上 年齢別 非利用者 調査票 個票 ウェイト"
+      ]
+    },
+    {
+      "gapId": "G003",
+      "action": "deferred",
+      "prior": {
+        "gapId": "G003",
+        "datasetId": "D3",
+        "affectedAgeGroups": [
+          "18-29",
+          "30-39",
+          "40-49",
+          "50-59",
+          "60-69",
+          "70+"
+        ],
+        "gapType": "incompatible_age",
+        "priority": "low",
+        "requiredEvidence": {
+          "population": "Japan residents aged 18+",
+          "frequency": null,
+          "usageContext": null,
+          "description": "Optional aligned resident totals by single year with revision basis"
+        },
+        "reason": "November five-year strata only. Ages 15-19 cross the adult boundary. No aggregation performed.",
+        "sourceIds": [
+          "S14",
+          "S34",
+          "S35"
+        ],
+        "observationIds": [
+          "O3",
+          "O4",
+          "O5",
+          "O6",
+          "O7",
+          "O8",
+          "O9",
+          "O10",
+          "O11",
+          "O12",
+          "O13",
+          "O14",
+          "O15",
+          "O16",
+          "O17",
+          "O18",
+          "O19",
+          "O20"
+        ],
+        "resolutionStatus": "open"
+      }
+    }
+  ]
+}

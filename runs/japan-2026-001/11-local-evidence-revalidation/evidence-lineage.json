@@ -1,0 +1,2579 @@
+{
+  "candidates": {
+    "E010-L3-1-R17": {
+      "path": "runs/japan-2026-001/09-evidence-validation-i001/sources/L3.bin",
+      "sha256": "bcb3158bffffe2530a9291eb1743c56e474b9303334a6d8f9b6c843b9e815b60",
+      "pathBase": "repository_root",
+      "artifact": "L3",
+      "parent": "S17 HTML line 1191",
+      "sheet": "1",
+      "cell": "R17",
+      "label": "J17",
+      "age": "R9",
+      "period": "H8",
+      "sex": "Q8",
+      "household": "R8",
+      "unit": "Z8",
+      "population": "H15",
+      "table": "R4:S7",
+      "parser": {
+        "path": "runs/japan-2026-001/10-deterministic-document-parsing/extracted-cells.json",
+        "sha256": "52c2e362704f53e2ef0361970f26560f555cb3704ce05a66c5efd8ad3cc4cc14",
+        "pathBase": "repository_root"
+      }
+    },
+    "E010-L3-1-S17": {
+      "path": "runs/japan-2026-001/09-evidence-validation-i001/sources/L3.bin",
+      "sha256": "bcb3158bffffe2530a9291eb1743c56e474b9303334a6d8f9b6c843b9e815b60",
+      "pathBase": "repository_root",
+      "artifact": "L3",
+      "parent": "S17 HTML line 1191",
+      "sheet": "1",
+      "cell": "S17",
+      "label": "J17",
+      "age": "S9",
+      "period": "H8",
+      "sex": "Q8",
+      "household": "R8",
+      "unit": "Z8",
+      "population": "H15",
+      "table": "R4:S7",
+      "parser": {
+        "path": "runs/japan-2026-001/10-deterministic-document-parsing/extracted-cells.json",
+        "sha256": "52c2e362704f53e2ef0361970f26560f555cb3704ce05a66c5efd8ad3cc4cc14",
+        "pathBase": "repository_root"
+      }
+    },
+    "E010-L3-1-W17": {
+      "path": "runs/japan-2026-001/09-evidence-validation-i001/sources/L3.bin",
+      "sha256": "bcb3158bffffe2530a9291eb1743c56e474b9303334a6d8f9b6c843b9e815b60",
+      "pathBase": "repository_root",
+      "artifact": "L3",
+      "parent": "S17 HTML line 1191",
+      "sheet": "1",
+      "cell": "W17",
+      "label": "J17",
+      "age": "W9",
+      "period": "H8",
+      "sex": "Q8",
+      "household": "R8",
+      "unit": "Z8",
+      "population": "H15",
+      "table": "R4:S7",
+      "parser": {
+        "path": "runs/japan-2026-001/10-deterministic-document-parsing/extracted-cells.json",
+        "sha256": "52c2e362704f53e2ef0361970f26560f555cb3704ce05a66c5efd8ad3cc4cc14",
+        "pathBase": "repository_root"
+      }
+    },
+    "E010-L3-1-AA17": {
+      "path": "runs/japan-2026-001/09-evidence-validation-i001/sources/L3.bin",
+      "sha256": "bcb3158bffffe2530a9291eb1743c56e474b9303334a6d8f9b6c843b9e815b60",
+      "pathBase": "repository_root",
+      "artifact": "L3",
+      "parent": "S17 HTML line 1191",
+      "sheet": "1",
+      "cell": "AA17",
+      "label": "J17",
+      "age": "AA9",
+      "period": "H8",
+      "sex": "Q8",
+      "household": "R8",
+      "unit": "Z8",
+      "population": "H15",
+      "table": "R4:S7",
+      "parser": {
+        "path": "runs/japan-2026-001/10-deterministic-document-parsing/extracted-cells.json",
+        "sha256": "52c2e362704f53e2ef0361970f26560f555cb3704ce05a66c5efd8ad3cc4cc14",
+        "pathBase": "repository_root"
+      }
+    },
+    "E010-L3-1-AE17": {
+      "path": "runs/japan-2026-001/09-evidence-validation-i001/sources/L3.bin",
+      "sha256": "bcb3158bffffe2530a9291eb1743c56e474b9303334a6d8f9b6c843b9e815b60",
+      "pathBase": "repository_root",
+      "artifact": "L3",
+      "parent": "S17 HTML line 1191",
+      "sheet": "1",
+      "cell": "AE17",
+      "label": "J17",
+      "age": "AE9",
+      "period": "H8",
+      "sex": "Q8",
+      "household": "R8",
+      "unit": "Z8",
+      "population": "H15",
+      "table": "R4:S7",
+      "parser": {
+        "path": "runs/japan-2026-001/10-deterministic-document-parsing/extracted-cells.json",
+        "sha256": "52c2e362704f53e2ef0361970f26560f555cb3704ce05a66c5efd8ad3cc4cc14",
+        "pathBase": "repository_root"
+      }
+    },
+    "E010-L3-1-AI17": {
+      "path": "runs/japan-2026-001/09-evidence-validation-i001/sources/L3.bin",
+      "sha256": "bcb3158bffffe2530a9291eb1743c56e474b9303334a6d8f9b6c843b9e815b60",
+      "pathBase": "repository_root",
+      "artifact": "L3",
+      "parent": "S17 HTML line 1191",
+      "sheet": "1",
+      "cell": "AI17",
+      "label": "J17",
+      "age": "AI9",
+      "period": "H8",
+      "sex": "Q8",
+      "household": "R8",
+      "unit": "Z8",
+      "population": "H15",
+      "table": "R4:S7",
+      "parser": {
+        "path": "runs/japan-2026-001/10-deterministic-document-parsing/extracted-cells.json",
+        "sha256": "52c2e362704f53e2ef0361970f26560f555cb3704ce05a66c5efd8ad3cc4cc14",
+        "pathBase": "repository_root"
+      }
+    },
+    "E010-L3-1-AM17": {
+      "path": "runs/japan-2026-001/09-evidence-validation-i001/sources/L3.bin",
+      "sha256": "bcb3158bffffe2530a9291eb1743c56e474b9303334a6d8f9b6c843b9e815b60",
+      "pathBase": "repository_root",
+      "artifact": "L3",
+      "parent": "S17 HTML line 1191",
+      "sheet": "1",
+      "cell": "AM17",
+      "label": "J17",
+      "age": "AM9",
+      "period": "H8",
+      "sex": "Q8",
+      "household": "R8",
+      "unit": "Z8",
+      "population": "H15",
+      "table": "R4:S7",
+      "parser": {
+        "path": "runs/japan-2026-001/10-deterministic-document-parsing/extracted-cells.json",
+        "sha256": "52c2e362704f53e2ef0361970f26560f555cb3704ce05a66c5efd8ad3cc4cc14",
+        "pathBase": "repository_root"
+      }
+    },
+    "E010-L3-1-R18": {
+      "path": "runs/japan-2026-001/09-evidence-validation-i001/sources/L3.bin",
+      "sha256": "bcb3158bffffe2530a9291eb1743c56e474b9303334a6d8f9b6c843b9e815b60",
+      "pathBase": "repository_root",
+      "artifact": "L3",
+      "parent": "S17 HTML line 1191",
+      "sheet": "1",
+      "cell": "R18",
+      "label": "L18",
+      "age": "R9",
+      "period": "H8",
+      "sex": "Q8",
+      "household": "R8",
+      "unit": "Z8",
+      "population": "H15",
+      "table": "R4:S7",
+      "parser": {
+        "path": "runs/japan-2026-001/10-deterministic-document-parsing/extracted-cells.json",
+        "sha256": "52c2e362704f53e2ef0361970f26560f555cb3704ce05a66c5efd8ad3cc4cc14",
+        "pathBase": "repository_root"
+      }
+    },
+    "E010-L3-1-S18": {
+      "path": "runs/japan-2026-001/09-evidence-validation-i001/sources/L3.bin",
+      "sha256": "bcb3158bffffe2530a9291eb1743c56e474b9303334a6d8f9b6c843b9e815b60",
+      "pathBase": "repository_root",
+      "artifact": "L3",
+      "parent": "S17 HTML line 1191",
+      "sheet": "1",
+      "cell": "S18",
+      "label": "L18",
+      "age": "S9",
+      "period": "H8",
+      "sex": "Q8",
+      "household": "R8",
+      "unit": "Z8",
+      "population": "H15",
+      "table": "R4:S7",
+      "parser": {
+        "path": "runs/japan-2026-001/10-deterministic-document-parsing/extracted-cells.json",
+        "sha256": "52c2e362704f53e2ef0361970f26560f555cb3704ce05a66c5efd8ad3cc4cc14",
+        "pathBase": "repository_root"
+      }
+    },
+    "E010-L3-1-W18": {
+      "path": "runs/japan-2026-001/09-evidence-validation-i001/sources/L3.bin",
+      "sha256": "bcb3158bffffe2530a9291eb1743c56e474b9303334a6d8f9b6c843b9e815b60",
+      "pathBase": "repository_root",
+      "artifact": "L3",
+      "parent": "S17 HTML line 1191",
+      "sheet": "1",
+      "cell": "W18",
+      "label": "L18",
+      "age": "W9",
+      "period": "H8",
+      "sex": "Q8",
+      "household": "R8",
+      "unit": "Z8",
+      "population": "H15",
+      "table": "R4:S7",
+      "parser": {
+        "path": "runs/japan-2026-001/10-deterministic-document-parsing/extracted-cells.json",
+        "sha256": "52c2e362704f53e2ef0361970f26560f555cb3704ce05a66c5efd8ad3cc4cc14",
+        "pathBase": "repository_root"
+      }
+    },
+    "E010-L3-1-AA18": {
+      "path": "runs/japan-2026-001/09-evidence-validation-i001/sources/L3.bin",
+      "sha256": "bcb3158bffffe2530a9291eb1743c56e474b9303334a6d8f9b6c843b9e815b60",
+      "pathBase": "repository_root",
+      "artifact": "L3",
+      "parent": "S17 HTML line 1191",
+      "sheet": "1",
+      "cell": "AA18",
+      "label": "L18",
+      "age": "AA9",
+      "period": "H8",
+      "sex": "Q8",
+      "household": "R8",
+      "unit": "Z8",
+      "population": "H15",
+      "table": "R4:S7",
+      "parser": {
+        "path": "runs/japan-2026-001/10-deterministic-document-parsing/extracted-cells.json",
+        "sha256": "52c2e362704f53e2ef0361970f26560f555cb3704ce05a66c5efd8ad3cc4cc14",
+        "pathBase": "repository_root"
+      }
+    },
+    "E010-L3-1-AE18": {
+      "path": "runs/japan-2026-001/09-evidence-validation-i001/sources/L3.bin",
+      "sha256": "bcb3158bffffe2530a9291eb1743c56e474b9303334a6d8f9b6c843b9e815b60",
+      "pathBase": "repository_root",
+      "artifact": "L3",
+      "parent": "S17 HTML line 1191",
+      "sheet": "1",
+      "cell": "AE18",
+      "label": "L18",
+      "age": "AE9",
+      "period": "H8",
+      "sex": "Q8",
+      "household": "R8",
+      "unit": "Z8",
+      "population": "H15",
+      "table": "R4:S7",
+      "parser": {
+        "path": "runs/japan-2026-001/10-deterministic-document-parsing/extracted-cells.json",
+        "sha256": "52c2e362704f53e2ef0361970f26560f555cb3704ce05a66c5efd8ad3cc4cc14",
+        "pathBase": "repository_root"
+      }
+    },
+    "E010-L3-1-AI18": {
+      "path": "runs/japan-2026-001/09-evidence-validation-i001/sources/L3.bin",
+      "sha256": "bcb3158bffffe2530a9291eb1743c56e474b9303334a6d8f9b6c843b9e815b60",
+      "pathBase": "repository_root",
+      "artifact": "L3",
+      "parent": "S17 HTML line 1191",
+      "sheet": "1",
+      "cell": "AI18",
+      "label": "L18",
+      "age": "AI9",
+      "period": "H8",
+      "sex": "Q8",
+      "household": "R8",
+      "unit": "Z8",
+      "population": "H15",
+      "table": "R4:S7",
+      "parser": {
+        "path": "runs/japan-2026-001/10-deterministic-document-parsing/extracted-cells.json",
+        "sha256": "52c2e362704f53e2ef0361970f26560f555cb3704ce05a66c5efd8ad3cc4cc14",
+        "pathBase": "repository_root"
+      }
+    },
+    "E010-L3-1-AM18": {
+      "path": "runs/japan-2026-001/09-evidence-validation-i001/sources/L3.bin",
+      "sha256": "bcb3158bffffe2530a9291eb1743c56e474b9303334a6d8f9b6c843b9e815b60",
+      "pathBase": "repository_root",
+      "artifact": "L3",
+      "parent": "S17 HTML line 1191",
+      "sheet": "1",
+      "cell": "AM18",
+      "label": "L18",
+      "age": "AM9",
+      "period": "H8",
+      "sex": "Q8",
+      "household": "R8",
+      "unit": "Z8",
+      "population": "H15",
+      "table": "R4:S7",
+      "parser": {
+        "path": "runs/japan-2026-001/10-deterministic-document-parsing/extracted-cells.json",
+        "sha256": "52c2e362704f53e2ef0361970f26560f555cb3704ce05a66c5efd8ad3cc4cc14",
+        "pathBase": "repository_root"
+      }
+    },
+    "E010-L3-1-R22": {
+      "path": "runs/japan-2026-001/09-evidence-validation-i001/sources/L3.bin",
+      "sha256": "bcb3158bffffe2530a9291eb1743c56e474b9303334a6d8f9b6c843b9e815b60",
+      "pathBase": "repository_root",
+      "artifact": "L3",
+      "parent": "S17 HTML line 1191",
+      "sheet": "1",
+      "cell": "R22",
+      "label": "L22",
+      "age": "R9",
+      "period": "H8",
+      "sex": "Q8",
+      "household": "R8",
+      "unit": "Z8",
+      "population": "H15",
+      "table": "R4:S7",
+      "parser": {
+        "path": "runs/japan-2026-001/10-deterministic-document-parsing/extracted-cells.json",
+        "sha256": "52c2e362704f53e2ef0361970f26560f555cb3704ce05a66c5efd8ad3cc4cc14",
+        "pathBase": "repository_root"
+      }
+    },
+    "E010-L3-1-S22": {
+      "path": "runs/japan-2026-001/09-evidence-validation-i001/sources/L3.bin",
+      "sha256": "bcb3158bffffe2530a9291eb1743c56e474b9303334a6d8f9b6c843b9e815b60",
+      "pathBase": "repository_root",
+      "artifact": "L3",
+      "parent": "S17 HTML line 1191",
+      "sheet": "1",
+      "cell": "S22",
+      "label": "L22",
+      "age": "S9",
+      "period": "H8",
+      "sex": "Q8",
+      "household": "R8",
+      "unit": "Z8",
+      "population": "H15",
+      "table": "R4:S7",
+      "parser": {
+        "path": "runs/japan-2026-001/10-deterministic-document-parsing/extracted-cells.json",
+        "sha256": "52c2e362704f53e2ef0361970f26560f555cb3704ce05a66c5efd8ad3cc4cc14",
+        "pathBase": "repository_root"
+      }
+    },
+    "E010-L3-1-W22": {
+      "path": "runs/japan-2026-001/09-evidence-validation-i001/sources/L3.bin",
+      "sha256": "bcb3158bffffe2530a9291eb1743c56e474b9303334a6d8f9b6c843b9e815b60",
+      "pathBase": "repository_root",
+      "artifact": "L3",
+      "parent": "S17 HTML line 1191",
+      "sheet": "1",
+      "cell": "W22",
+      "label": "L22",
+      "age": "W9",
+      "period": "H8",
+      "sex": "Q8",
+      "household": "R8",
+      "unit": "Z8",
+      "population": "H15",
+      "table": "R4:S7",
+      "parser": {
+        "path": "runs/japan-2026-001/10-deterministic-document-parsing/extracted-cells.json",
+        "sha256": "52c2e362704f53e2ef0361970f26560f555cb3704ce05a66c5efd8ad3cc4cc14",
+        "pathBase": "repository_root"
+      }
+    },
+    "E010-L3-1-AA22": {
+      "path": "runs/japan-2026-001/09-evidence-validation-i001/sources/L3.bin",
+      "sha256": "bcb3158bffffe2530a9291eb1743c56e474b9303334a6d8f9b6c843b9e815b60",
+      "pathBase": "repository_root",
+      "artifact": "L3",
+      "parent": "S17 HTML line 1191",
+      "sheet": "1",
+      "cell": "AA22",
+      "label": "L22",
+      "age": "AA9",
+      "period": "H8",
+      "sex": "Q8",
+      "household": "R8",
+      "unit": "Z8",
+      "population": "H15",
+      "table": "R4:S7",
+      "parser": {
+        "path": "runs/japan-2026-001/10-deterministic-document-parsing/extracted-cells.json",
+        "sha256": "52c2e362704f53e2ef0361970f26560f555cb3704ce05a66c5efd8ad3cc4cc14",
+        "pathBase": "repository_root"
+      }
+    },
+    "E010-L3-1-AE22": {
+      "path": "runs/japan-2026-001/09-evidence-validation-i001/sources/L3.bin",
+      "sha256": "bcb3158bffffe2530a9291eb1743c56e474b9303334a6d8f9b6c843b9e815b60",
+      "pathBase": "repository_root",
+      "artifact": "L3",
+      "parent": "S17 HTML line 1191",
+      "sheet": "1",
+      "cell": "AE22",
+      "label": "L22",
+      "age": "AE9",
+      "period": "H8",
+      "sex": "Q8",
+      "household": "R8",
+      "unit": "Z8",
+      "population": "H15",
+      "table": "R4:S7",
+      "parser": {
+        "path": "runs/japan-2026-001/10-deterministic-document-parsing/extracted-cells.json",
+        "sha256": "52c2e362704f53e2ef0361970f26560f555cb3704ce05a66c5efd8ad3cc4cc14",
+        "pathBase": "repository_root"
+      }
+    },
+    "E010-L3-1-AI22": {
+      "path": "runs/japan-2026-001/09-evidence-validation-i001/sources/L3.bin",
+      "sha256": "bcb3158bffffe2530a9291eb1743c56e474b9303334a6d8f9b6c843b9e815b60",
+      "pathBase": "repository_root",
+      "artifact": "L3",
+      "parent": "S17 HTML line 1191",
+      "sheet": "1",
+      "cell": "AI22",
+      "label": "L22",
+      "age": "AI9",
+      "period": "H8",
+      "sex": "Q8",
+      "household": "R8",
+      "unit": "Z8",
+      "population": "H15",
+      "table": "R4:S7",
+      "parser": {
+        "path": "runs/japan-2026-001/10-deterministic-document-parsing/extracted-cells.json",
+        "sha256": "52c2e362704f53e2ef0361970f26560f555cb3704ce05a66c5efd8ad3cc4cc14",
+        "pathBase": "repository_root"
+      }
+    },
+    "E010-L3-1-AM22": {
+      "path": "runs/japan-2026-001/09-evidence-validation-i001/sources/L3.bin",
+      "sha256": "bcb3158bffffe2530a9291eb1743c56e474b9303334a6d8f9b6c843b9e815b60",
+      "pathBase": "repository_root",
+      "artifact": "L3",
+      "parent": "S17 HTML line 1191",
+      "sheet": "1",
+      "cell": "AM22",
+      "label": "L22",
+      "age": "AM9",
+      "period": "H8",
+      "sex": "Q8",
+      "household": "R8",
+      "unit": "Z8",
+      "population": "H15",
+      "table": "R4:S7",
+      "parser": {
+        "path": "runs/japan-2026-001/10-deterministic-document-parsing/extracted-cells.json",
+        "sha256": "52c2e362704f53e2ef0361970f26560f555cb3704ce05a66c5efd8ad3cc4cc14",
+        "pathBase": "repository_root"
+      }
+    },
+    "E010-L3-1-R23": {
+      "path": "runs/japan-2026-001/09-evidence-validation-i001/sources/L3.bin",
+      "sha256": "bcb3158bffffe2530a9291eb1743c56e474b9303334a6d8f9b6c843b9e815b60",
+      "pathBase": "repository_root",
+      "artifact": "L3",
+      "parent": "S17 HTML line 1191",
+      "sheet": "1",
+      "cell": "R23",
+      "label": "L23",
+      "age": "R9",
+      "period": "H8",
+      "sex": "Q8",
+      "household": "R8",
+      "unit": "Z8",
+      "population": "H15",
+      "table": "R4:S7",
+      "parser": {
+        "path": "runs/japan-2026-001/10-deterministic-document-parsing/extracted-cells.json",
+        "sha256": "52c2e362704f53e2ef0361970f26560f555cb3704ce05a66c5efd8ad3cc4cc14",
+        "pathBase": "repository_root"
+      }
+    },
+    "E010-L3-1-S23": {
+      "path": "runs/japan-2026-001/09-evidence-validation-i001/sources/L3.bin",
+      "sha256": "bcb3158bffffe2530a9291eb1743c56e474b9303334a6d8f9b6c843b9e815b60",
+      "pathBase": "repository_root",
+      "artifact": "L3",
+      "parent": "S17 HTML line 1191",
+      "sheet": "1",
+      "cell": "S23",
+      "label": "L23",
+      "age": "S9",
+      "period": "H8",
+      "sex": "Q8",
+      "household": "R8",
+      "unit": "Z8",
+      "population": "H15",
+      "table": "R4:S7",
+      "parser": {
+        "path": "runs/japan-2026-001/10-deterministic-document-parsing/extracted-cells.json",
+        "sha256": "52c2e362704f53e2ef0361970f26560f555cb3704ce05a66c5efd8ad3cc4cc14",
+        "pathBase": "repository_root"
+      }
+    },
+    "E010-L3-1-W23": {
+      "path": "runs/japan-2026-001/09-evidence-validation-i001/sources/L3.bin",
+      "sha256": "bcb3158bffffe2530a9291eb1743c56e474b9303334a6d8f9b6c843b9e815b60",
+      "pathBase": "repository_root",
+      "artifact": "L3",
+      "parent": "S17 HTML line 1191",
+      "sheet": "1",
+      "cell": "W23",
+      "label": "L23",
+      "age": "W9",
+      "period": "H8",
+      "sex": "Q8",
+      "household": "R8",
+      "unit": "Z8",
+      "population": "H15",
+      "table": "R4:S7",
+      "parser": {
+        "path": "runs/japan-2026-001/10-deterministic-document-parsing/extracted-cells.json",
+        "sha256": "52c2e362704f53e2ef0361970f26560f555cb3704ce05a66c5efd8ad3cc4cc14",
+        "pathBase": "repository_root"
+      }
+    },
+    "E010-L3-1-AA23": {
+      "path": "runs/japan-2026-001/09-evidence-validation-i001/sources/L3.bin",
+      "sha256": "bcb3158bffffe2530a9291eb1743c56e474b9303334a6d8f9b6c843b9e815b60",
+      "pathBase": "repository_root",
+      "artifact": "L3",
+      "parent": "S17 HTML line 1191",
+      "sheet": "1",
+      "cell": "AA23",
+      "label": "L23",
+      "age": "AA9",
+      "period": "H8",
+      "sex": "Q8",
+      "household": "R8",
+      "unit": "Z8",
+      "population": "H15",
+      "table": "R4:S7",
+      "parser": {
+        "path": "runs/japan-2026-001/10-deterministic-document-parsing/extracted-cells.json",
+        "sha256": "52c2e362704f53e2ef0361970f26560f555cb3704ce05a66c5efd8ad3cc4cc14",
+        "pathBase": "repository_root"
+      }
+    },
+    "E010-L3-1-AE23": {
+      "path": "runs/japan-2026-001/09-evidence-validation-i001/sources/L3.bin",
+      "sha256": "bcb3158bffffe2530a9291eb1743c56e474b9303334a6d8f9b6c843b9e815b60",
+      "pathBase": "repository_root",
+      "artifact": "L3",
+      "parent": "S17 HTML line 1191",
+      "sheet": "1",
+      "cell": "AE23",
+      "label": "L23",
+      "age": "AE9",
+      "period": "H8",
+      "sex": "Q8",
+      "household": "R8",
+      "unit": "Z8",
+      "population": "H15",
+      "table": "R4:S7",
+      "parser": {
+        "path": "runs/japan-2026-001/10-deterministic-document-parsing/extracted-cells.json",
+        "sha256": "52c2e362704f53e2ef0361970f26560f555cb3704ce05a66c5efd8ad3cc4cc14",
+        "pathBase": "repository_root"
+      }
+    },
+    "E010-L3-1-AI23": {
+      "path": "runs/japan-2026-001/09-evidence-validation-i001/sources/L3.bin",
+      "sha256": "bcb3158bffffe2530a9291eb1743c56e474b9303334a6d8f9b6c843b9e815b60",
+      "pathBase": "repository_root",
+      "artifact": "L3",
+      "parent": "S17 HTML line 1191",
+      "sheet": "1",
+      "cell": "AI23",
+      "label": "L23",
+      "age": "AI9",
+      "period": "H8",
+      "sex": "Q8",
+      "household": "R8",
+      "unit": "Z8",
+      "population": "H15",
+      "table": "R4:S7",
+      "parser": {
+        "path": "runs/japan-2026-001/10-deterministic-document-parsing/extracted-cells.json",
+        "sha256": "52c2e362704f53e2ef0361970f26560f555cb3704ce05a66c5efd8ad3cc4cc14",
+        "pathBase": "repository_root"
+      }
+    },
+    "E010-L3-1-AM23": {
+      "path": "runs/japan-2026-001/09-evidence-validation-i001/sources/L3.bin",
+      "sha256": "bcb3158bffffe2530a9291eb1743c56e474b9303334a6d8f9b6c843b9e815b60",
+      "pathBase": "repository_root",
+      "artifact": "L3",
+      "parent": "S17 HTML line 1191",
+      "sheet": "1",
+      "cell": "AM23",
+      "label": "L23",
+      "age": "AM9",
+      "period": "H8",
+      "sex": "Q8",
+      "household": "R8",
+      "unit": "Z8",
+      "population": "H15",
+      "table": "R4:S7",
+      "parser": {
+        "path": "runs/japan-2026-001/10-deterministic-document-parsing/extracted-cells.json",
+        "sha256": "52c2e362704f53e2ef0361970f26560f555cb3704ce05a66c5efd8ad3cc4cc14",
+        "pathBase": "repository_root"
+      }
+    }
+  },
+  "priorManifest": {
+    "path": "runs/japan-2026-001/09-evidence-validation-i001/evidence-lineage.json",
+    "sha256": "206c0cf760ca79a12329b2ae073d43a50c4a11aabe118bf341d84de84c6874a1",
+    "pathBase": "repository_root"
+  },
+  "priorBases": {
+    "O1–O41": "runs/japan-2026-001/07-evidence-validation",
+    "O42–O102": "repository_root"
+  },
+  "prior": {
+    "O1": [
+      {
+        "path": "../06-source-discovery/sources/op44.json",
+        "sha256": "c44226db4aaeba1c7573a8bf650cfd6597435aa486058f1f8f38ca98f98c2d8c",
+        "sourceId": "S44",
+        "url": "https://www.stat.go.jp/data/roudou/sokuhou/tsuki/index.html",
+        "locator": "L88-95",
+        "artifactKind": "publisher_excerpt"
+      }
+    ],
+    "O2": [
+      {
+        "path": "../06-source-discovery/sources/op24.json",
+        "sha256": "aed359bb638158ed2bbb98603616bcd77a6eb6084a19d88e4702f182094a0c03",
+        "sourceId": "S24",
+        "url": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=2&statInfId=000040525811#page=7",
+        "locator": "p1 L1-5",
+        "artifactKind": "publisher_excerpt"
+      }
+    ],
+    "O3": [
+      {
+        "path": "../06-source-discovery/sources/op14.json",
+        "sha256": "e1402cd09fb6219e5a49122582ba87bd329df9355c285cd34cae621edff6f532",
+        "sourceId": "S14",
+        "url": "https://www.stat.go.jp/data/jinsui/pdf/202611.pdf#page=1",
+        "locator": "p1 L22, November provisional both sexes, L13-17,62-65",
+        "artifactKind": "publisher_excerpt"
+      }
+    ],
+    "O4": [
+      {
+        "path": "../06-source-discovery/sources/op14.json",
+        "sha256": "e1402cd09fb6219e5a49122582ba87bd329df9355c285cd34cae621edff6f532",
+        "sourceId": "S14",
+        "url": "https://www.stat.go.jp/data/jinsui/pdf/202611.pdf#page=1",
+        "locator": "p1 L23, November provisional both sexes, L13-17,62-65",
+        "artifactKind": "publisher_excerpt"
+      }
+    ],
+    "O5": [
+      {
+        "path": "../06-source-discovery/sources/op14.json",
+        "sha256": "e1402cd09fb6219e5a49122582ba87bd329df9355c285cd34cae621edff6f532",
+        "sourceId": "S14",
+        "url": "https://www.stat.go.jp/data/jinsui/pdf/202611.pdf#page=1",
+        "locator": "p1 L24, November provisional both sexes, L13-17,62-65",
+        "artifactKind": "publisher_excerpt"
+      }
+    ],
+    "O6": [
+      {
+        "path": "../06-source-discovery/sources/op14.json",
+        "sha256": "e1402cd09fb6219e5a49122582ba87bd329df9355c285cd34cae621edff6f532",
+        "sourceId": "S14",
+        "url": "https://www.stat.go.jp/data/jinsui/pdf/202611.pdf#page=1",
+        "locator": "p1 L25, November provisional both sexes, L13-17,62-65",
+        "artifactKind": "publisher_excerpt"
+      }
+    ],
+    "O7": [
+      {
+        "path": "../06-source-discovery/sources/op14.json",
+        "sha256": "e1402cd09fb6219e5a49122582ba87bd329df9355c285cd34cae621edff6f532",
+        "sourceId": "S14",
+        "url": "https://www.stat.go.jp/data/jinsui/pdf/202611.pdf#page=1",
+        "locator": "p1 L26, November provisional both sexes, L13-17,62-65",
+        "artifactKind": "publisher_excerpt"
+      }
+    ],
+    "O8": [
+      {
+        "path": "../06-source-discovery/sources/op14.json",
+        "sha256": "e1402cd09fb6219e5a49122582ba87bd329df9355c285cd34cae621edff6f532",
+        "sourceId": "S14",
+        "url": "https://www.stat.go.jp/data/jinsui/pdf/202611.pdf#page=1",
+        "locator": "p1 L27, November provisional both sexes, L13-17,62-65",
+        "artifactKind": "publisher_excerpt"
+      }
+    ],
+    "O9": [
+      {
+        "path": "../06-source-discovery/sources/op14.json",
+        "sha256": "e1402cd09fb6219e5a49122582ba87bd329df9355c285cd34cae621edff6f532",
+        "sourceId": "S14",
+        "url": "https://www.stat.go.jp/data/jinsui/pdf/202611.pdf#page=1",
+        "locator": "p1 L28, November provisional both sexes, L13-17,62-65",
+        "artifactKind": "publisher_excerpt"
+      }
+    ],
+    "O10": [
+      {
+        "path": "../06-source-discovery/sources/op14.json",
+        "sha256": "e1402cd09fb6219e5a49122582ba87bd329df9355c285cd34cae621edff6f532",
+        "sourceId": "S14",
+        "url": "https://www.stat.go.jp/data/jinsui/pdf/202611.pdf#page=1",
+        "locator": "p1 L29, November provisional both sexes, L13-17,62-65",
+        "artifactKind": "publisher_excerpt"
+      }
+    ],
+    "O11": [
+      {
+        "path": "../06-source-discovery/sources/op14.json",
+        "sha256": "e1402cd09fb6219e5a49122582ba87bd329df9355c285cd34cae621edff6f532",
+        "sourceId": "S14",
+        "url": "https://www.stat.go.jp/data/jinsui/pdf/202611.pdf#page=1",
+        "locator": "p1 L30, November provisional both sexes, L13-17,62-65",
+        "artifactKind": "publisher_excerpt"
+      }
+    ],
+    "O12": [
+      {
+        "path": "../06-source-discovery/sources/op14.json",
+        "sha256": "e1402cd09fb6219e5a49122582ba87bd329df9355c285cd34cae621edff6f532",
+        "sourceId": "S14",
+        "url": "https://www.stat.go.jp/data/jinsui/pdf/202611.pdf#page=1",
+        "locator": "p1 L31, November provisional both sexes, L13-17,62-65",
+        "artifactKind": "publisher_excerpt"
+      }
+    ],
+    "O13": [
+      {
+        "path": "../06-source-discovery/sources/op14.json",
+        "sha256": "e1402cd09fb6219e5a49122582ba87bd329df9355c285cd34cae621edff6f532",
+        "sourceId": "S14",
+        "url": "https://www.stat.go.jp/data/jinsui/pdf/202611.pdf#page=1",
+        "locator": "p1 L32, November provisional both sexes, L13-17,62-65",
+        "artifactKind": "publisher_excerpt"
+      }
+    ],
+    "O14": [
+      {
+        "path": "../06-source-discovery/sources/op14.json",
+        "sha256": "e1402cd09fb6219e5a49122582ba87bd329df9355c285cd34cae621edff6f532",
+        "sourceId": "S14",
+        "url": "https://www.stat.go.jp/data/jinsui/pdf/202611.pdf#page=1",
+        "locator": "p1 L33, November provisional both sexes, L13-17,62-65",
+        "artifactKind": "publisher_excerpt"
+      }
+    ],
+    "O15": [
+      {
+        "path": "../06-source-discovery/sources/op14.json",
+        "sha256": "e1402cd09fb6219e5a49122582ba87bd329df9355c285cd34cae621edff6f532",
+        "sourceId": "S14",
+        "url": "https://www.stat.go.jp/data/jinsui/pdf/202611.pdf#page=1",
+        "locator": "p1 L34, November provisional both sexes, L13-17,62-65",
+        "artifactKind": "publisher_excerpt"
+      }
+    ],
+    "O16": [
+      {
+        "path": "../06-source-discovery/sources/op14.json",
+        "sha256": "e1402cd09fb6219e5a49122582ba87bd329df9355c285cd34cae621edff6f532",
+        "sourceId": "S14",
+        "url": "https://www.stat.go.jp/data/jinsui/pdf/202611.pdf#page=1",
+        "locator": "p1 L35, November provisional both sexes, L13-17,62-65",
+        "artifactKind": "publisher_excerpt"
+      }
+    ],
+    "O17": [
+      {
+        "path": "../06-source-discovery/sources/op14.json",
+        "sha256": "e1402cd09fb6219e5a49122582ba87bd329df9355c285cd34cae621edff6f532",
+        "sourceId": "S14",
+        "url": "https://www.stat.go.jp/data/jinsui/pdf/202611.pdf#page=1",
+        "locator": "p1 L36, November provisional both sexes, L13-17,62-65",
+        "artifactKind": "publisher_excerpt"
+      }
+    ],
+    "O18": [
+      {
+        "path": "../06-source-discovery/sources/op14.json",
+        "sha256": "e1402cd09fb6219e5a49122582ba87bd329df9355c285cd34cae621edff6f532",
+        "sourceId": "S14",
+        "url": "https://www.stat.go.jp/data/jinsui/pdf/202611.pdf#page=1",
+        "locator": "p1 L37, November provisional both sexes, L13-17,62-65",
+        "artifactKind": "publisher_excerpt"
+      }
+    ],
+    "O19": [
+      {
+        "path": "../06-source-discovery/sources/op14.json",
+        "sha256": "e1402cd09fb6219e5a49122582ba87bd329df9355c285cd34cae621edff6f532",
+        "sourceId": "S14",
+        "url": "https://www.stat.go.jp/data/jinsui/pdf/202611.pdf#page=1",
+        "locator": "p1 L38, November provisional both sexes, L13-17,62-65",
+        "artifactKind": "publisher_excerpt"
+      }
+    ],
+    "O20": [
+      {
+        "path": "../06-source-discovery/sources/op14.json",
+        "sha256": "e1402cd09fb6219e5a49122582ba87bd329df9355c285cd34cae621edff6f532",
+        "sourceId": "S14",
+        "url": "https://www.stat.go.jp/data/jinsui/pdf/202611.pdf#page=1",
+        "locator": "p1 L39, November provisional both sexes, L13-17,62-65",
+        "artifactKind": "publisher_excerpt"
+      }
+    ],
+    "O21": [
+      {
+        "path": "sources/S32.bin",
+        "sha256": "044657eaa16c6e27d4963bab28ac1651e832564e33e43fbbf30b1d01f744c6e4",
+        "sourceId": "S32",
+        "url": "https://www.nira.or.jp/paper/8f732c90eee5dc9a3b48239eefaa33c35119e648.pdf#page=48",
+        "locator": "p19 Q6, Fig 4-1 discussion, pp48-49",
+        "artifactKind": "original_document"
+      }
+    ],
+    "O22": [
+      {
+        "path": "sources/S32.bin",
+        "sha256": "044657eaa16c6e27d4963bab28ac1651e832564e33e43fbbf30b1d01f744c6e4",
+        "sourceId": "S32",
+        "url": "https://www.nira.or.jp/paper/8f732c90eee5dc9a3b48239eefaa33c35119e648.pdf#page=48",
+        "locator": "p19 Q6, Fig 4-1 discussion, pp48-49",
+        "artifactKind": "original_document"
+      }
+    ],
+    "O23": [
+      {
+        "path": "sources/S32.bin",
+        "sha256": "044657eaa16c6e27d4963bab28ac1651e832564e33e43fbbf30b1d01f744c6e4",
+        "sourceId": "S32",
+        "url": "https://www.nira.or.jp/paper/8f732c90eee5dc9a3b48239eefaa33c35119e648.pdf#page=48",
+        "locator": "p19 Q6, Fig 4-1 discussion, pp48-49",
+        "artifactKind": "original_document"
+      }
+    ],
+    "O24": [
+      {
+        "path": "sources/S16.bin",
+        "sha256": "c39393932dc61f8ea89db0b47fcd120d3a7c0728b980e5c56650f1a0f54c05d2",
+        "sourceId": "S16",
+        "url": "https://www.nira.or.jp/paper/research-report/2026/032605.html",
+        "locator": "Q6 paragraph before Fig 4-1",
+        "artifactKind": "original_document"
+      }
+    ],
+    "O25": [
+      {
+        "path": "sources/S16.bin",
+        "sha256": "c39393932dc61f8ea89db0b47fcd120d3a7c0728b980e5c56650f1a0f54c05d2",
+        "sourceId": "S16",
+        "url": "https://www.nira.or.jp/paper/research-report/2026/032605.html",
+        "locator": "Q6 paragraph before Fig 4-1",
+        "artifactKind": "original_document"
+      }
+    ],
+    "O26": [
+      {
+        "path": "../06-source-discovery/sources/op15.json",
+        "sha256": "eeb7c586f463ce8f96c7d03f9b2b71f1e70a4694289188653f8c8db4bd7ce284",
+        "sourceId": "S15",
+        "url": "https://rc.persol-group.co.jp/thinktank/data/ai-management/",
+        "locator": "L84",
+        "artifactKind": "publisher_excerpt"
+      }
+    ],
+    "O27": [
+      {
+        "path": "../06-source-discovery/sources/op15.json",
+        "sha256": "eeb7c586f463ce8f96c7d03f9b2b71f1e70a4694289188653f8c8db4bd7ce284",
+        "sourceId": "S15",
+        "url": "https://rc.persol-group.co.jp/thinktank/data/ai-management/",
+        "locator": "L84",
+        "artifactKind": "publisher_excerpt"
+      }
+    ],
+    "O28": [
+      {
+        "path": "../06-source-discovery/sources/op15.json",
+        "sha256": "eeb7c586f463ce8f96c7d03f9b2b71f1e70a4694289188653f8c8db4bd7ce284",
+        "sourceId": "S15",
+        "url": "https://rc.persol-group.co.jp/thinktank/data/ai-management/",
+        "locator": "L84",
+        "artifactKind": "publisher_excerpt"
+      }
+    ],
+    "O29": [
+      {
+        "path": "../06-source-discovery/sources/op18.json",
+        "sha256": "e4133426e0611d5f15cdad8a477b181a28579704e3723ce60c285f194e4b6633",
+        "sourceId": "S18",
+        "url": "https://rc.persol-group.co.jp/thinktank/data/generative-ai/",
+        "locator": "L81",
+        "artifactKind": "publisher_excerpt"
+      }
+    ],
+    "O30": [
+      {
+        "path": "../06-source-discovery/sources/op18.json",
+        "sha256": "e4133426e0611d5f15cdad8a477b181a28579704e3723ce60c285f194e4b6633",
+        "sourceId": "S18",
+        "url": "https://rc.persol-group.co.jp/thinktank/data/generative-ai/",
+        "locator": "L81",
+        "artifactKind": "publisher_excerpt"
+      }
+    ],
+    "O31": [
+      {
+        "path": "../06-source-discovery/sources/op18.json",
+        "sha256": "e4133426e0611d5f15cdad8a477b181a28579704e3723ce60c285f194e4b6633",
+        "sourceId": "S18",
+        "url": "https://rc.persol-group.co.jp/thinktank/data/generative-ai/",
+        "locator": "L81",
+        "artifactKind": "publisher_excerpt"
+      }
+    ],
+    "O32": [
+      {
+        "path": "../06-source-discovery/sources/op18.json",
+        "sha256": "e4133426e0611d5f15cdad8a477b181a28579704e3723ce60c285f194e4b6633",
+        "sourceId": "S18",
+        "url": "https://rc.persol-group.co.jp/thinktank/data/generative-ai/",
+        "locator": "L81",
+        "artifactKind": "publisher_excerpt"
+      }
+    ],
+    "O33": [
+      {
+        "path": "sources/S12.bin",
+        "sha256": "1816e9a6012e1fca5662187d7cbd9f34d67fa093f3d1721883dc4130e65de230",
+        "sourceId": "S12",
+        "url": "https://www.glocom.ac.jp/wp-content/uploads/2026/04/InnovationNippon2026_report_full.pdf#page=156",
+        "locator": "p25 section 2.2 Fig 2.3",
+        "artifactKind": "original_document"
+      }
+    ],
+    "O34": [
+      {
+        "path": "sources/S12.bin",
+        "sha256": "1816e9a6012e1fca5662187d7cbd9f34d67fa093f3d1721883dc4130e65de230",
+        "sourceId": "S12",
+        "url": "https://www.glocom.ac.jp/wp-content/uploads/2026/04/InnovationNippon2026_report_full.pdf#page=156",
+        "locator": "pp32-33 Fig 2.12",
+        "artifactKind": "original_document"
+      }
+    ],
+    "O35": [
+      {
+        "path": "sources/S13.bin",
+        "sha256": "99517b7a0e2501436a52bed5458eca66cf78741ab5ce67cf3b7a4b838730f38f",
+        "sourceId": "S13",
+        "url": "https://www.glocom.ac.jp/wp-content/uploads/2026/01/GLOCOM%E5%A0%B1%E5%91%8A%E6%9B%B8_%E6%97%A5%E6%9C%AC%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E7%94%9F%E6%88%90AI%E5%88%A9%E7%94%A8%E3%82%92%E9%80%B2%E3%82%81%E3%82%8B%E3%81%9F%E3%82%81%E3%81%AB_v1.1.pdf#page=21",
+        "locator": "pp18-19 section 3-2",
+        "artifactKind": "original_document"
+      }
+    ],
+    "O36": [
+      {
+        "path": "sources/S13.bin",
+        "sha256": "99517b7a0e2501436a52bed5458eca66cf78741ab5ce67cf3b7a4b838730f38f",
+        "sourceId": "S13",
+        "url": "https://www.glocom.ac.jp/wp-content/uploads/2026/01/GLOCOM%E5%A0%B1%E5%91%8A%E6%9B%B8_%E6%97%A5%E6%9C%AC%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E7%94%9F%E6%88%90AI%E5%88%A9%E7%94%A8%E3%82%92%E9%80%B2%E3%82%81%E3%82%8B%E3%81%9F%E3%82%81%E3%81%AB_v1.1.pdf#page=21",
+        "locator": "p22 A",
+        "artifactKind": "original_document"
+      }
+    ],
+    "O37": [
+      {
+        "path": "../06-source-discovery/sources/op25.json",
+        "sha256": "a6cfcb84cad6a508b94c4a134508efb51e0bf6eba8f66f796427acdee033acae",
+        "sourceId": "S25",
+        "url": "https://mmdlabo.jp/investigation/detail_2540.html",
+        "locator": "L112,165-168",
+        "artifactKind": "publisher_excerpt"
+      }
+    ],
+    "O38": [
+      {
+        "path": "../06-source-discovery/sources/op26.json",
+        "sha256": "6f72a3e8eeb5a2d1c09453eb650e72c7b6797ea77615c1c7a99c61e64faf8e67",
+        "sourceId": "S26",
+        "url": "https://www.pasonagroup.co.jp/news/index112.html?dispmid=798&itemid=5881",
+        "locator": "L50,55-67",
+        "artifactKind": "publisher_excerpt"
+      }
+    ],
+    "O39": [
+      {
+        "path": "../06-source-discovery/sources/op26.json",
+        "sha256": "6f72a3e8eeb5a2d1c09453eb650e72c7b6797ea77615c1c7a99c61e64faf8e67",
+        "sourceId": "S26",
+        "url": "https://www.pasonagroup.co.jp/news/index112.html?dispmid=798&itemid=5881",
+        "locator": "L50,55-67",
+        "artifactKind": "publisher_excerpt"
+      }
+    ],
+    "O40": [
+      {
+        "path": "../06-source-discovery/sources/op38.json",
+        "sha256": "40cd5e2abb8856be952ca3e40a984297d0e67476cba78109701f9d0c50092f6d",
+        "sourceId": "S38",
+        "url": "https://www.jil.go.jp/institute/research/2025/256.html",
+        "locator": "L47,50 Fig 1",
+        "artifactKind": "publisher_excerpt"
+      }
+    ],
+    "O41": [
+      {
+        "path": "../06-source-discovery/sources/op43.json",
+        "sha256": "f59806fb7d87e62e4e18cfbfc67dac4cad075f206b1d6912312584927405fb7d",
+        "sourceId": "S43",
+        "url": "https://www.jil.go.jp/institute/research/2026/272.html",
+        "locator": "L51-64,77",
+        "artifactKind": "publisher_excerpt"
+      }
+    ],
+    "O42": [
+      {
+        "sourceId": "S46",
+        "path": "runs/japan-2026-001/09-evidence-validation-i001/sources/L1.bin",
+        "sha256": "e467e205b6c84f8e303a845b4e8fa6c8db154eb3d40fc57820b8102e288d4a70",
+        "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040521673&fileKind=0",
+        "locator": "Sheet 1!O15, label M15, age row 10, unit row 11",
+        "artifactKind": "original_document"
+      },
+      {
+        "sourceId": "S46",
+        "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/sources/R1.bin",
+        "sha256": "1d4f5feb7302619168762235e926fbcfbe38bf886be4ae0ca73bc9042e793504",
+        "url": "https://www.e-stat.go.jp/stat-search/files?cycle=2&layout=datalist&month=23070900&page=1&tclass1=000001226847&tclass2=000001226848&toukei=00200531&tstat=000001226583&year=20260",
+        "locator": "HTML line 1454",
+        "artifactKind": "original_document"
+      },
+      {
+        "sourceId": "S50",
+        "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/sources/R5.bin",
+        "sha256": "7b684cfa11ec2df584bdf4693d54cc40f077fbd0e11efde1ed319a856638fc12",
+        "url": "https://www.stat.go.jp/english/data/roudou/pdf/samplerr.pdf#page=4",
+        "locator": "pp1–2 survey design",
+        "artifactKind": "original_document"
+      }
+    ],
+    "O43": [
+      {
+        "sourceId": "S46",
+        "path": "runs/japan-2026-001/09-evidence-validation-i001/sources/L1.bin",
+        "sha256": "e467e205b6c84f8e303a845b4e8fa6c8db154eb3d40fc57820b8102e288d4a70",
+        "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040521673&fileKind=0",
+        "locator": "Sheet 1!Q15, label M15, age row 10, unit row 11",
+        "artifactKind": "original_document"
+      },
+      {
+        "sourceId": "S46",
+        "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/sources/R1.bin",
+        "sha256": "1d4f5feb7302619168762235e926fbcfbe38bf886be4ae0ca73bc9042e793504",
+        "url": "https://www.e-stat.go.jp/stat-search/files?cycle=2&layout=datalist&month=23070900&page=1&tclass1=000001226847&tclass2=000001226848&toukei=00200531&tstat=000001226583&year=20260",
+        "locator": "HTML line 1454",
+        "artifactKind": "original_document"
+      },
+      {
+        "sourceId": "S50",
+        "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/sources/R5.bin",
+        "sha256": "7b684cfa11ec2df584bdf4693d54cc40f077fbd0e11efde1ed319a856638fc12",
+        "url": "https://www.stat.go.jp/english/data/roudou/pdf/samplerr.pdf#page=4",
+        "locator": "pp1–2 survey design",
+        "artifactKind": "original_document"
+      }
+    ],
+    "O44": [
+      {
+        "sourceId": "S46",
+        "path": "runs/japan-2026-001/09-evidence-validation-i001/sources/L1.bin",
+        "sha256": "e467e205b6c84f8e303a845b4e8fa6c8db154eb3d40fc57820b8102e288d4a70",
+        "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040521673&fileKind=0",
+        "locator": "Sheet 1!AE15, label M15, age row 10, unit row 11",
+        "artifactKind": "original_document"
+      },
+      {
+        "sourceId": "S46",
+        "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/sources/R1.bin",
+        "sha256": "1d4f5feb7302619168762235e926fbcfbe38bf886be4ae0ca73bc9042e793504",
+        "url": "https://www.e-stat.go.jp/stat-search/files?cycle=2&layout=datalist&month=23070900&page=1&tclass1=000001226847&tclass2=000001226848&toukei=00200531&tstat=000001226583&year=20260",
+        "locator": "HTML line 1454",
+        "artifactKind": "original_document"
+      },
+      {
+        "sourceId": "S50",
+        "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/sources/R5.bin",
+        "sha256": "7b684cfa11ec2df584bdf4693d54cc40f077fbd0e11efde1ed319a856638fc12",
+        "url": "https://www.stat.go.jp/english/data/roudou/pdf/samplerr.pdf#page=4",
+        "locator": "pp1–2 survey design",
+        "artifactKind": "original_document"
+      }
+    ],
+    "O45": [
+      {
+        "sourceId": "S47",
+        "path": "runs/japan-2026-001/09-evidence-validation-i001/sources/L2.bin",
+        "sha256": "88ec5dc83616e101a6b3f4b202d7f6b9890ea766d0137881c6cf9082085a076b",
+        "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040533437&fileKind=0",
+        "locator": "Sheet 1!O16, label M16, age row 12, unit row 13",
+        "artifactKind": "original_document"
+      },
+      {
+        "sourceId": "S47",
+        "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/sources/R2.bin",
+        "sha256": "b1bd7feba939a5a89e948e90a5ecef8c1fc3d418355e139ef5c273c0936190e2",
+        "url": "https://www.e-stat.go.jp/stat-search/files?cycle=1&layout=datalist&month=24101210&page=1&tclass1=000001226584&tclass2=000001226585&tclass3val=0&toukei=00200531&tstat=000001226583&year=20260",
+        "locator": "HTML line 1511",
+        "artifactKind": "original_document"
+      },
+      {
+        "sourceId": "S50",
+        "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/sources/R5.bin",
+        "sha256": "7b684cfa11ec2df584bdf4693d54cc40f077fbd0e11efde1ed319a856638fc12",
+        "url": "https://www.stat.go.jp/english/data/roudou/pdf/samplerr.pdf#page=4",
+        "locator": "pp1–2 survey design",
+        "artifactKind": "original_document"
+      }
+    ],
+    "O46": [
+      {
+        "sourceId": "S47",
+        "path": "runs/japan-2026-001/09-evidence-validation-i001/sources/L2.bin",
+        "sha256": "88ec5dc83616e101a6b3f4b202d7f6b9890ea766d0137881c6cf9082085a076b",
+        "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040533437&fileKind=0",
+        "locator": "Sheet 1!T16, label M16, age row 12, unit row 13",
+        "artifactKind": "original_document"
+      },
+      {
+        "sourceId": "S47",
+        "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/sources/R2.bin",
+        "sha256": "b1bd7feba939a5a89e948e90a5ecef8c1fc3d418355e139ef5c273c0936190e2",
+        "url": "https://www.e-stat.go.jp/stat-search/files?cycle=1&layout=datalist&month=24101210&page=1&tclass1=000001226584&tclass2=000001226585&tclass3val=0&toukei=00200531&tstat=000001226583&year=20260",
+        "locator": "HTML line 1511",
+        "artifactKind": "original_document"
+      },
+      {
+        "sourceId": "S50",
+        "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/sources/R5.bin",
+        "sha256": "7b684cfa11ec2df584bdf4693d54cc40f077fbd0e11efde1ed319a856638fc12",
+        "url": "https://www.stat.go.jp/english/data/roudou/pdf/samplerr.pdf#page=4",
+        "locator": "pp1–2 survey design",
+        "artifactKind": "original_document"
+      }
+    ],
+    "O47": [
+      {
+        "sourceId": "S47",
+        "path": "runs/japan-2026-001/09-evidence-validation-i001/sources/L2.bin",
+        "sha256": "88ec5dc83616e101a6b3f4b202d7f6b9890ea766d0137881c6cf9082085a076b",
+        "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040533437&fileKind=0",
+        "locator": "Sheet 1!U16, label M16, age row 12, unit row 13",
+        "artifactKind": "original_document"
+      },
+      {
+        "sourceId": "S47",
+        "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/sources/R2.bin",
+        "sha256": "b1bd7feba939a5a89e948e90a5ecef8c1fc3d418355e139ef5c273c0936190e2",
+        "url": "https://www.e-stat.go.jp/stat-search/files?cycle=1&layout=datalist&month=24101210&page=1&tclass1=000001226584&tclass2=000001226585&tclass3val=0&toukei=00200531&tstat=000001226583&year=20260",
+        "locator": "HTML line 1511",
+        "artifactKind": "original_document"
+      },
+      {
+        "sourceId": "S50",
+        "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/sources/R5.bin",
+        "sha256": "7b684cfa11ec2df584bdf4693d54cc40f077fbd0e11efde1ed319a856638fc12",
+        "url": "https://www.stat.go.jp/english/data/roudou/pdf/samplerr.pdf#page=4",
+        "locator": "pp1–2 survey design",
+        "artifactKind": "original_document"
+      }
+    ],
+    "O48": [
+      {
+        "sourceId": "S47",
+        "path": "runs/japan-2026-001/09-evidence-validation-i001/sources/L2.bin",
+        "sha256": "88ec5dc83616e101a6b3f4b202d7f6b9890ea766d0137881c6cf9082085a076b",
+        "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040533437&fileKind=0",
+        "locator": "Sheet 1!Y16, label M16, age row 12, unit row 13",
+        "artifactKind": "original_document"
+      },
+      {
+        "sourceId": "S47",
+        "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/sources/R2.bin",
+        "sha256": "b1bd7feba939a5a89e948e90a5ecef8c1fc3d418355e139ef5c273c0936190e2",
+        "url": "https://www.e-stat.go.jp/stat-search/files?cycle=1&layout=datalist&month=24101210&page=1&tclass1=000001226584&tclass2=000001226585&tclass3val=0&toukei=00200531&tstat=000001226583&year=20260",
+        "locator": "HTML line 1511",
+        "artifactKind": "original_document"
+      },
+      {
+        "sourceId": "S50",
+        "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/sources/R5.bin",
+        "sha256": "7b684cfa11ec2df584bdf4693d54cc40f077fbd0e11efde1ed319a856638fc12",
+        "url": "https://www.stat.go.jp/english/data/roudou/pdf/samplerr.pdf#page=4",
+        "locator": "pp1–2 survey design",
+        "artifactKind": "original_document"
+      }
+    ],
+    "O49": [
+      {
+        "sourceId": "S47",
+        "path": "runs/japan-2026-001/09-evidence-validation-i001/sources/L2.bin",
+        "sha256": "88ec5dc83616e101a6b3f4b202d7f6b9890ea766d0137881c6cf9082085a076b",
+        "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040533437&fileKind=0",
+        "locator": "Sheet 1!Z16, label M16, age row 12, unit row 13",
+        "artifactKind": "original_document"
+      },
+      {
+        "sourceId": "S47",
+        "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/sources/R2.bin",
+        "sha256": "b1bd7feba939a5a89e948e90a5ecef8c1fc3d418355e139ef5c273c0936190e2",
+        "url": "https://www.e-stat.go.jp/stat-search/files?cycle=1&layout=datalist&month=24101210&page=1&tclass1=000001226584&tclass2=000001226585&tclass3val=0&toukei=00200531&tstat=000001226583&year=20260",
+        "locator": "HTML line 1511",
+        "artifactKind": "original_document"
+      },
+      {
+        "sourceId": "S50",
+        "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/sources/R5.bin",
+        "sha256": "7b684cfa11ec2df584bdf4693d54cc40f077fbd0e11efde1ed319a856638fc12",
+        "url": "https://www.stat.go.jp/english/data/roudou/pdf/samplerr.pdf#page=4",
+        "locator": "pp1–2 survey design",
+        "artifactKind": "original_document"
+      }
+    ],
+    "O50": [
+      {
+        "sourceId": "S47",
+        "path": "runs/japan-2026-001/09-evidence-validation-i001/sources/L2.bin",
+        "sha256": "88ec5dc83616e101a6b3f4b202d7f6b9890ea766d0137881c6cf9082085a076b",
+        "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040533437&fileKind=0",
+        "locator": "Sheet 1!AB16, label M16, age row 12, unit row 13",
+        "artifactKind": "original_document"
+      },
+      {
+        "sourceId": "S47",
+        "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/sources/R2.bin",
+        "sha256": "b1bd7feba939a5a89e948e90a5ecef8c1fc3d418355e139ef5c273c0936190e2",
+        "url": "https://www.e-stat.go.jp/stat-search/files?cycle=1&layout=datalist&month=24101210&page=1&tclass1=000001226584&tclass2=000001226585&tclass3val=0&toukei=00200531&tstat=000001226583&year=20260",
+        "locator": "HTML line 1511",
+        "artifactKind": "original_document"
+      },
+      {
+        "sourceId": "S50",
+        "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/sources/R5.bin",
+        "sha256": "7b684cfa11ec2df584bdf4693d54cc40f077fbd0e11efde1ed319a856638fc12",
+        "url": "https://www.stat.go.jp/english/data/roudou/pdf/samplerr.pdf#page=4",
+        "locator": "pp1–2 survey design",
+        "artifactKind": "original_document"
+      }
+    ],
+    "O51": [
+      {
+        "sourceId": "S47",
+        "path": "runs/japan-2026-001/09-evidence-validation-i001/sources/L2.bin",
+        "sha256": "88ec5dc83616e101a6b3f4b202d7f6b9890ea766d0137881c6cf9082085a076b",
+        "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040533437&fileKind=0",
+        "locator": "Sheet 1!AC16, label M16, age row 12, unit row 13",
+        "artifactKind": "original_document"
+      },
+      {
+        "sourceId": "S47",
+        "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/sources/R2.bin",
+        "sha256": "b1bd7feba939a5a89e948e90a5ecef8c1fc3d418355e139ef5c273c0936190e2",
+        "url": "https://www.e-stat.go.jp/stat-search/files?cycle=1&layout=datalist&month=24101210&page=1&tclass1=000001226584&tclass2=000001226585&tclass3val=0&toukei=00200531&tstat=000001226583&year=20260",
+        "locator": "HTML line 1511",
+        "artifactKind": "original_document"
+      },
+      {
+        "sourceId": "S50",
+        "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/sources/R5.bin",
+        "sha256": "7b684cfa11ec2df584bdf4693d54cc40f077fbd0e11efde1ed319a856638fc12",
+        "url": "https://www.stat.go.jp/english/data/roudou/pdf/samplerr.pdf#page=4",
+        "locator": "pp1–2 survey design",
+        "artifactKind": "original_document"
+      }
+    ],
+    "O52": [
+      {
+        "sourceId": "S47",
+        "path": "runs/japan-2026-001/09-evidence-validation-i001/sources/L2.bin",
+        "sha256": "88ec5dc83616e101a6b3f4b202d7f6b9890ea766d0137881c6cf9082085a076b",
+        "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040533437&fileKind=0",
+        "locator": "Sheet 1!AE16, label M16, age row 12, unit row 13",
+        "artifactKind": "original_document"
+      },
+      {
+        "sourceId": "S47",
+        "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/sources/R2.bin",
+        "sha256": "b1bd7feba939a5a89e948e90a5ecef8c1fc3d418355e139ef5c273c0936190e2",
+        "url": "https://www.e-stat.go.jp/stat-search/files?cycle=1&layout=datalist&month=24101210&page=1&tclass1=000001226584&tclass2=000001226585&tclass3val=0&toukei=00200531&tstat=000001226583&year=20260",
+        "locator": "HTML line 1511",
+        "artifactKind": "original_document"
+      },
+      {
+        "sourceId": "S50",
+        "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/sources/R5.bin",
+        "sha256": "7b684cfa11ec2df584bdf4693d54cc40f077fbd0e11efde1ed319a856638fc12",
+        "url": "https://www.stat.go.jp/english/data/roudou/pdf/samplerr.pdf#page=4",
+        "locator": "pp1–2 survey design",
+        "artifactKind": "original_document"
+      }
+    ],
+    "O53": [
+      {
+        "sourceId": "S47",
+        "path": "runs/japan-2026-001/09-evidence-validation-i001/sources/L2.bin",
+        "sha256": "88ec5dc83616e101a6b3f4b202d7f6b9890ea766d0137881c6cf9082085a076b",
+        "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040533437&fileKind=0",
+        "locator": "Sheet 1!AF16, label M16, age row 12, unit row 13",
+        "artifactKind": "original_document"
+      },
+      {
+        "sourceId": "S47",
+        "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/sources/R2.bin",
+        "sha256": "b1bd7feba939a5a89e948e90a5ecef8c1fc3d418355e139ef5c273c0936190e2",
+        "url": "https://www.e-stat.go.jp/stat-search/files?cycle=1&layout=datalist&month=24101210&page=1&tclass1=000001226584&tclass2=000001226585&tclass3val=0&toukei=00200531&tstat=000001226583&year=20260",
+        "locator": "HTML line 1511",
+        "artifactKind": "original_document"
+      },
+      {
+        "sourceId": "S50",
+        "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/sources/R5.bin",
+        "sha256": "7b684cfa11ec2df584bdf4693d54cc40f077fbd0e11efde1ed319a856638fc12",
+        "url": "https://www.stat.go.jp/english/data/roudou/pdf/samplerr.pdf#page=4",
+        "locator": "pp1–2 survey design",
+        "artifactKind": "original_document"
+      }
+    ],
+    "O54": [
+      {
+        "sourceId": "S47",
+        "path": "runs/japan-2026-001/09-evidence-validation-i001/sources/L2.bin",
+        "sha256": "88ec5dc83616e101a6b3f4b202d7f6b9890ea766d0137881c6cf9082085a076b",
+        "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040533437&fileKind=0",
+        "locator": "Sheet 1!AH16, label M16, age row 12, unit row 13",
+        "artifactKind": "original_document"
+      },
+      {
+        "sourceId": "S47",
+        "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/sources/R2.bin",
+        "sha256": "b1bd7feba939a5a89e948e90a5ecef8c1fc3d418355e139ef5c273c0936190e2",
+        "url": "https://www.e-stat.go.jp/stat-search/files?cycle=1&layout=datalist&month=24101210&page=1&tclass1=000001226584&tclass2=000001226585&tclass3val=0&toukei=00200531&tstat=000001226583&year=20260",
+        "locator": "HTML line 1511",
+        "artifactKind": "original_document"
+      },
+      {
+        "sourceId": "S50",
+        "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/sources/R5.bin",
+        "sha256": "7b684cfa11ec2df584bdf4693d54cc40f077fbd0e11efde1ed319a856638fc12",
+        "url": "https://www.stat.go.jp/english/data/roudou/pdf/samplerr.pdf#page=4",
+        "locator": "pp1–2 survey design",
+        "artifactKind": "original_document"
+      }
+    ],
+    "O55": [
+      {
+        "sourceId": "S47",
+        "path": "runs/japan-2026-001/09-evidence-validation-i001/sources/L2.bin",
+        "sha256": "88ec5dc83616e101a6b3f4b202d7f6b9890ea766d0137881c6cf9082085a076b",
+        "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040533437&fileKind=0",
+        "locator": "Sheet 1!AI16, label M16, age row 12, unit row 13",
+        "artifactKind": "original_document"
+      },
+      {
+        "sourceId": "S47",
+        "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/sources/R2.bin",
+        "sha256": "b1bd7feba939a5a89e948e90a5ecef8c1fc3d418355e139ef5c273c0936190e2",
+        "url": "https://www.e-stat.go.jp/stat-search/files?cycle=1&layout=datalist&month=24101210&page=1&tclass1=000001226584&tclass2=000001226585&tclass3val=0&toukei=00200531&tstat=000001226583&year=20260",
+        "locator": "HTML line 1511",
+        "artifactKind": "original_document"
+      },
+      {
+        "sourceId": "S50",
+        "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/sources/R5.bin",
+        "sha256": "7b684cfa11ec2df584bdf4693d54cc40f077fbd0e11efde1ed319a856638fc12",
+        "url": "https://www.stat.go.jp/english/data/roudou/pdf/samplerr.pdf#page=4",
+        "locator": "pp1–2 survey design",
+        "artifactKind": "original_document"
+      }
+    ],
+    "O56": [
+      {
+        "sourceId": "S47",
+        "path": "runs/japan-2026-001/09-evidence-validation-i001/sources/L2.bin",
+        "sha256": "88ec5dc83616e101a6b3f4b202d7f6b9890ea766d0137881c6cf9082085a076b",
+        "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040533437&fileKind=0",
+        "locator": "Sheet 1!AK16, label M16, age row 12, unit row 13",
+        "artifactKind": "original_document"
+      },
+      {
+        "sourceId": "S47",
+        "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/sources/R2.bin",
+        "sha256": "b1bd7feba939a5a89e948e90a5ecef8c1fc3d418355e139ef5c273c0936190e2",
+        "url": "https://www.e-stat.go.jp/stat-search/files?cycle=1&layout=datalist&month=24101210&page=1&tclass1=000001226584&tclass2=000001226585&tclass3val=0&toukei=00200531&tstat=000001226583&year=20260",
+        "locator": "HTML line 1511",
+        "artifactKind": "original_document"
+      },
+      {
+        "sourceId": "S50",
+        "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/sources/R5.bin",
+        "sha256": "7b684cfa11ec2df584bdf4693d54cc40f077fbd0e11efde1ed319a856638fc12",
+        "url": "https://www.stat.go.jp/english/data/roudou/pdf/samplerr.pdf#page=4",
+        "locator": "pp1–2 survey design",
+        "artifactKind": "original_document"
+      }
+    ],
+    "O57": [
+      {
+        "sourceId": "S47",
+        "path": "runs/japan-2026-001/09-evidence-validation-i001/sources/L2.bin",
+        "sha256": "88ec5dc83616e101a6b3f4b202d7f6b9890ea766d0137881c6cf9082085a076b",
+        "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040533437&fileKind=0",
+        "locator": "Sheet 1!AL16, label M16, age row 12, unit row 13",
+        "artifactKind": "original_document"
+      },
+      {
+        "sourceId": "S47",
+        "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/sources/R2.bin",
+        "sha256": "b1bd7feba939a5a89e948e90a5ecef8c1fc3d418355e139ef5c273c0936190e2",
+        "url": "https://www.e-stat.go.jp/stat-search/files?cycle=1&layout=datalist&month=24101210&page=1&tclass1=000001226584&tclass2=000001226585&tclass3val=0&toukei=00200531&tstat=000001226583&year=20260",
+        "locator": "HTML line 1511",
+        "artifactKind": "original_document"
+      },
+      {
+        "sourceId": "S50",
+        "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/sources/R5.bin",
+        "sha256": "7b684cfa11ec2df584bdf4693d54cc40f077fbd0e11efde1ed319a856638fc12",
+        "url": "https://www.stat.go.jp/english/data/roudou/pdf/samplerr.pdf#page=4",
+        "locator": "pp1–2 survey design",
+        "artifactKind": "original_document"
+      }
+    ],
+    "O58": [
+      {
+        "sourceId": "S47",
+        "path": "runs/japan-2026-001/09-evidence-validation-i001/sources/L2.bin",
+        "sha256": "88ec5dc83616e101a6b3f4b202d7f6b9890ea766d0137881c6cf9082085a076b",
+        "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040533437&fileKind=0",
+        "locator": "Sheet 1!O24, label M24, age row 12, unit row 13",
+        "artifactKind": "original_document"
+      },
+      {
+        "sourceId": "S47",
+        "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/sources/R2.bin",
+        "sha256": "b1bd7feba939a5a89e948e90a5ecef8c1fc3d418355e139ef5c273c0936190e2",
+        "url": "https://www.e-stat.go.jp/stat-search/files?cycle=1&layout=datalist&month=24101210&page=1&tclass1=000001226584&tclass2=000001226585&tclass3val=0&toukei=00200531&tstat=000001226583&year=20260",
+        "locator": "HTML line 1511",
+        "artifactKind": "original_document"
+      },
+      {
+        "sourceId": "S50",
+        "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/sources/R5.bin",
+        "sha256": "7b684cfa11ec2df584bdf4693d54cc40f077fbd0e11efde1ed319a856638fc12",
+        "url": "https://www.stat.go.jp/english/data/roudou/pdf/samplerr.pdf#page=4",
+        "locator": "pp1–2 survey design",
+        "artifactKind": "original_document"
+      }
+    ],
+    "O59": [
+      {
+        "sourceId": "S47",
+        "path": "runs/japan-2026-001/09-evidence-validation-i001/sources/L2.bin",
+        "sha256": "88ec5dc83616e101a6b3f4b202d7f6b9890ea766d0137881c6cf9082085a076b",
+        "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040533437&fileKind=0",
+        "locator": "Sheet 1!T24, label M24, age row 12, unit row 13",
+        "artifactKind": "original_document"
+      },
+      {
+        "sourceId": "S47",
+        "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/sources/R2.bin",
+        "sha256": "b1bd7feba939a5a89e948e90a5ecef8c1fc3d418355e139ef5c273c0936190e2",
+        "url": "https://www.e-stat.go.jp/stat-search/files?cycle=1&layout=datalist&month=24101210&page=1&tclass1=000001226584&tclass2=000001226585&tclass3val=0&toukei=00200531&tstat=000001226583&year=20260",
+        "locator": "HTML line 1511",
+        "artifactKind": "original_document"
+      },
+      {
+        "sourceId": "S50",
+        "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/sources/R5.bin",
+        "sha256": "7b684cfa11ec2df584bdf4693d54cc40f077fbd0e11efde1ed319a856638fc12",
+        "url": "https://www.stat.go.jp/english/data/roudou/pdf/samplerr.pdf#page=4",
+        "locator": "pp1–2 survey design",
+        "artifactKind": "original_document"
+      }
+    ],
+    "O60": [
+      {
+        "sourceId": "S47",
+        "path": "runs/japan-2026-001/09-evidence-validation-i001/sources/L2.bin",
+        "sha256": "88ec5dc83616e101a6b3f4b202d7f6b9890ea766d0137881c6cf9082085a076b",
+        "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040533437&fileKind=0",
+        "locator": "Sheet 1!U24, label M24, age row 12, unit row 13",
+        "artifactKind": "original_document"
+      },
+      {
+        "sourceId": "S47",
+        "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/sources/R2.bin",
+        "sha256": "b1bd7feba939a5a89e948e90a5ecef8c1fc3d418355e139ef5c273c0936190e2",
+        "url": "https://www.e-stat.go.jp/stat-search/files?cycle=1&layout=datalist&month=24101210&page=1&tclass1=000001226584&tclass2=000001226585&tclass3val=0&toukei=00200531&tstat=000001226583&year=20260",
+        "locator": "HTML line 1511",
+        "artifactKind": "original_document"
+      },
+      {
+        "sourceId": "S50",
+        "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/sources/R5.bin",
+        "sha256": "7b684cfa11ec2df584bdf4693d54cc40f077fbd0e11efde1ed319a856638fc12",
+        "url": "https://www.stat.go.jp/english/data/roudou/pdf/samplerr.pdf#page=4",
+        "locator": "pp1–2 survey design",
+        "artifactKind": "original_document"
+      }
+    ],
+    "O61": [
+      {
+        "sourceId": "S47",
+        "path": "runs/japan-2026-001/09-evidence-validation-i001/sources/L2.bin",
+        "sha256": "88ec5dc83616e101a6b3f4b202d7f6b9890ea766d0137881c6cf9082085a076b",
+        "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040533437&fileKind=0",
+        "locator": "Sheet 1!Y24, label M24, age row 12, unit row 13",
+        "artifactKind": "original_document"
+      },
+      {
+        "sourceId": "S47",
+        "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/sources/R2.bin",
+        "sha256": "b1bd7feba939a5a89e948e90a5ecef8c1fc3d418355e139ef5c273c0936190e2",
+        "url": "https://www.e-stat.go.jp/stat-search/files?cycle=1&layout=datalist&month=24101210&page=1&tclass1=000001226584&tclass2=000001226585&tclass3val=0&toukei=00200531&tstat=000001226583&year=20260",
+        "locator": "HTML line 1511",
+        "artifactKind": "original_document"
+      },
+      {
+        "sourceId": "S50",
+        "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/sources/R5.bin",
+        "sha256": "7b684cfa11ec2df584bdf4693d54cc40f077fbd0e11efde1ed319a856638fc12",
+        "url": "https://www.stat.go.jp/english/data/roudou/pdf/samplerr.pdf#page=4",
+        "locator": "pp1–2 survey design",
+        "artifactKind": "original_document"
+      }
+    ],
+    "O62": [
+      {
+        "sourceId": "S47",
+        "path": "runs/japan-2026-001/09-evidence-validation-i001/sources/L2.bin",
+        "sha256": "88ec5dc83616e101a6b3f4b202d7f6b9890ea766d0137881c6cf9082085a076b",
+        "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040533437&fileKind=0",
+        "locator": "Sheet 1!Z24, label M24, age row 12, unit row 13",
+        "artifactKind": "original_document"
+      },
+      {
+        "sourceId": "S47",
+        "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/sources/R2.bin",
+        "sha256": "b1bd7feba939a5a89e948e90a5ecef8c1fc3d418355e139ef5c273c0936190e2",
+        "url": "https://www.e-stat.go.jp/stat-search/files?cycle=1&layout=datalist&month=24101210&page=1&tclass1=000001226584&tclass2=000001226585&tclass3val=0&toukei=00200531&tstat=000001226583&year=20260",
+        "locator": "HTML line 1511",
+        "artifactKind": "original_document"
+      },
+      {
+        "sourceId": "S50",
+        "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/sources/R5.bin",
+        "sha256": "7b684cfa11ec2df584bdf4693d54cc40f077fbd0e11efde1ed319a856638fc12",
+        "url": "https://www.stat.go.jp/english/data/roudou/pdf/samplerr.pdf#page=4",
+        "locator": "pp1–2 survey design",
+        "artifactKind": "original_document"
+      }
+    ],
+    "O63": [
+      {
+        "sourceId": "S47",
+        "path": "runs/japan-2026-001/09-evidence-validation-i001/sources/L2.bin",
+        "sha256": "88ec5dc83616e101a6b3f4b202d7f6b9890ea766d0137881c6cf9082085a076b",
+        "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040533437&fileKind=0",
+        "locator": "Sheet 1!AB24, label M24, age row 12, unit row 13",
+        "artifactKind": "original_document"
+      },
+      {
+        "sourceId": "S47",
+        "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/sources/R2.bin",
+        "sha256": "b1bd7feba939a5a89e948e90a5ecef8c1fc3d418355e139ef5c273c0936190e2",
+        "url": "https://www.e-stat.go.jp/stat-search/files?cycle=1&layout=datalist&month=24101210&page=1&tclass1=000001226584&tclass2=000001226585&tclass3val=0&toukei=00200531&tstat=000001226583&year=20260",
+        "locator": "HTML line 1511",
+        "artifactKind": "original_document"
+      },
+      {
+        "sourceId": "S50",
+        "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/sources/R5.bin",
+        "sha256": "7b684cfa11ec2df584bdf4693d54cc40f077fbd0e11efde1ed319a856638fc12",
+        "url": "https://www.stat.go.jp/english/data/roudou/pdf/samplerr.pdf#page=4",
+        "locator": "pp1–2 survey design",
+        "artifactKind": "original_document"
+      }
+    ],
+    "O64": [
+      {
+        "sourceId": "S47",
+        "path": "runs/japan-2026-001/09-evidence-validation-i001/sources/L2.bin",
+        "sha256": "88ec5dc83616e101a6b3f4b202d7f6b9890ea766d0137881c6cf9082085a076b",
+        "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040533437&fileKind=0",
+        "locator": "Sheet 1!AC24, label M24, age row 12, unit row 13",
+        "artifactKind": "original_document"
+      },
+      {
+        "sourceId": "S47",
+        "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/sources/R2.bin",
+        "sha256": "b1bd7feba939a5a89e948e90a5ecef8c1fc3d418355e139ef5c273c0936190e2",
+        "url": "https://www.e-stat.go.jp/stat-search/files?cycle=1&layout=datalist&month=24101210&page=1&tclass1=000001226584&tclass2=000001226585&tclass3val=0&toukei=00200531&tstat=000001226583&year=20260",
+        "locator": "HTML line 1511",
+        "artifactKind": "original_document"
+      },
+      {
+        "sourceId": "S50",
+        "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/sources/R5.bin",
+        "sha256": "7b684cfa11ec2df584bdf4693d54cc40f077fbd0e11efde1ed319a856638fc12",
+        "url": "https://www.stat.go.jp/english/data/roudou/pdf/samplerr.pdf#page=4",
+        "locator": "pp1–2 survey design",
+        "artifactKind": "original_document"
+      }
+    ],
+    "O65": [
+      {
+        "sourceId": "S47",
+        "path": "runs/japan-2026-001/09-evidence-validation-i001/sources/L2.bin",
+        "sha256": "88ec5dc83616e101a6b3f4b202d7f6b9890ea766d0137881c6cf9082085a076b",
+        "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040533437&fileKind=0",
+        "locator": "Sheet 1!AE24, label M24, age row 12, unit row 13",
+        "artifactKind": "original_document"
+      },
+      {
+        "sourceId": "S47",
+        "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/sources/R2.bin",
+        "sha256": "b1bd7feba939a5a89e948e90a5ecef8c1fc3d418355e139ef5c273c0936190e2",
+        "url": "https://www.e-stat.go.jp/stat-search/files?cycle=1&layout=datalist&month=24101210&page=1&tclass1=000001226584&tclass2=000001226585&tclass3val=0&toukei=00200531&tstat=000001226583&year=20260",
+        "locator": "HTML line 1511",
+        "artifactKind": "original_document"
+      },
+      {
+        "sourceId": "S50",
+        "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/sources/R5.bin",
+        "sha256": "7b684cfa11ec2df584bdf4693d54cc40f077fbd0e11efde1ed319a856638fc12",
+        "url": "https://www.stat.go.jp/english/data/roudou/pdf/samplerr.pdf#page=4",
+        "locator": "pp1–2 survey design",
+        "artifactKind": "original_document"
+      }
+    ],
+    "O66": [
+      {
+        "sourceId": "S47",
+        "path": "runs/japan-2026-001/09-evidence-validation-i001/sources/L2.bin",
+        "sha256": "88ec5dc83616e101a6b3f4b202d7f6b9890ea766d0137881c6cf9082085a076b",
+        "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040533437&fileKind=0",
+        "locator": "Sheet 1!AF24, label M24, age row 12, unit row 13",
+        "artifactKind": "original_document"
+      },
+      {
+        "sourceId": "S47",
+        "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/sources/R2.bin",
+        "sha256": "b1bd7feba939a5a89e948e90a5ecef8c1fc3d418355e139ef5c273c0936190e2",
+        "url": "https://www.e-stat.go.jp/stat-search/files?cycle=1&layout=datalist&month=24101210&page=1&tclass1=000001226584&tclass2=000001226585&tclass3val=0&toukei=00200531&tstat=000001226583&year=20260",
+        "locator": "HTML line 1511",
+        "artifactKind": "original_document"
+      },
+      {
+        "sourceId": "S50",
+        "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/sources/R5.bin",
+        "sha256": "7b684cfa11ec2df584bdf4693d54cc40f077fbd0e11efde1ed319a856638fc12",
+        "url": "https://www.stat.go.jp/english/data/roudou/pdf/samplerr.pdf#page=4",
+        "locator": "pp1–2 survey design",
+        "artifactKind": "original_document"
+      }
+    ],
+    "O67": [
+      {
+        "sourceId": "S47",
+        "path": "runs/japan-2026-001/09-evidence-validation-i001/sources/L2.bin",
+        "sha256": "88ec5dc83616e101a6b3f4b202d7f6b9890ea766d0137881c6cf9082085a076b",
+        "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040533437&fileKind=0",
+        "locator": "Sheet 1!AH24, label M24, age row 12, unit row 13",
+        "artifactKind": "original_document"
+      },
+      {
+        "sourceId": "S47",
+        "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/sources/R2.bin",
+        "sha256": "b1bd7feba939a5a89e948e90a5ecef8c1fc3d418355e139ef5c273c0936190e2",
+        "url": "https://www.e-stat.go.jp/stat-search/files?cycle=1&layout=datalist&month=24101210&page=1&tclass1=000001226584&tclass2=000001226585&tclass3val=0&toukei=00200531&tstat=000001226583&year=20260",
+        "locator": "HTML line 1511",
+        "artifactKind": "original_document"
+      },
+      {
+        "sourceId": "S50",
+        "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/sources/R5.bin",
+        "sha256": "7b684cfa11ec2df584bdf4693d54cc40f077fbd0e11efde1ed319a856638fc12",
+        "url": "https://www.stat.go.jp/english/data/roudou/pdf/samplerr.pdf#page=4",
+        "locator": "pp1–2 survey design",
+        "artifactKind": "original_document"
+      }
+    ],
+    "O68": [
+      {
+        "sourceId": "S47",
+        "path": "runs/japan-2026-001/09-evidence-validation-i001/sources/L2.bin",
+        "sha256": "88ec5dc83616e101a6b3f4b202d7f6b9890ea766d0137881c6cf9082085a076b",
+        "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040533437&fileKind=0",
+        "locator": "Sheet 1!AI24, label M24, age row 12, unit row 13",
+        "artifactKind": "original_document"
+      },
+      {
+        "sourceId": "S47",
+        "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/sources/R2.bin",
+        "sha256": "b1bd7feba939a5a89e948e90a5ecef8c1fc3d418355e139ef5c273c0936190e2",
+        "url": "https://www.e-stat.go.jp/stat-search/files?cycle=1&layout=datalist&month=24101210&page=1&tclass1=000001226584&tclass2=000001226585&tclass3val=0&toukei=00200531&tstat=000001226583&year=20260",
+        "locator": "HTML line 1511",
+        "artifactKind": "original_document"
+      },
+      {
+        "sourceId": "S50",
+        "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/sources/R5.bin",
+        "sha256": "7b684cfa11ec2df584bdf4693d54cc40f077fbd0e11efde1ed319a856638fc12",
+        "url": "https://www.stat.go.jp/english/data/roudou/pdf/samplerr.pdf#page=4",
+        "locator": "pp1–2 survey design",
+        "artifactKind": "original_document"
+      }
+    ],
+    "O69": [
+      {
+        "sourceId": "S47",
+        "path": "runs/japan-2026-001/09-evidence-validation-i001/sources/L2.bin",
+        "sha256": "88ec5dc83616e101a6b3f4b202d7f6b9890ea766d0137881c6cf9082085a076b",
+        "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040533437&fileKind=0",
+        "locator": "Sheet 1!AK24, label M24, age row 12, unit row 13",
+        "artifactKind": "original_document"
+      },
+      {
+        "sourceId": "S47",
+        "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/sources/R2.bin",
+        "sha256": "b1bd7feba939a5a89e948e90a5ecef8c1fc3d418355e139ef5c273c0936190e2",
+        "url": "https://www.e-stat.go.jp/stat-search/files?cycle=1&layout=datalist&month=24101210&page=1&tclass1=000001226584&tclass2=000001226585&tclass3val=0&toukei=00200531&tstat=000001226583&year=20260",
+        "locator": "HTML line 1511",
+        "artifactKind": "original_document"
+      },
+      {
+        "sourceId": "S50",
+        "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/sources/R5.bin",
+        "sha256": "7b684cfa11ec2df584bdf4693d54cc40f077fbd0e11efde1ed319a856638fc12",
+        "url": "https://www.stat.go.jp/english/data/roudou/pdf/samplerr.pdf#page=4",
+        "locator": "pp1–2 survey design",
+        "artifactKind": "original_document"
+      }
+    ],
+    "O70": [
+      {
+        "sourceId": "S47",
+        "path": "runs/japan-2026-001/09-evidence-validation-i001/sources/L2.bin",
+        "sha256": "88ec5dc83616e101a6b3f4b202d7f6b9890ea766d0137881c6cf9082085a076b",
+        "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040533437&fileKind=0",
+        "locator": "Sheet 1!AL24, label M24, age row 12, unit row 13",
+        "artifactKind": "original_document"
+      },
+      {
+        "sourceId": "S47",
+        "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/sources/R2.bin",
+        "sha256": "b1bd7feba939a5a89e948e90a5ecef8c1fc3d418355e139ef5c273c0936190e2",
+        "url": "https://www.e-stat.go.jp/stat-search/files?cycle=1&layout=datalist&month=24101210&page=1&tclass1=000001226584&tclass2=000001226585&tclass3val=0&toukei=00200531&tstat=000001226583&year=20260",
+        "locator": "HTML line 1511",
+        "artifactKind": "original_document"
+      },
+      {
+        "sourceId": "S50",
+        "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/sources/R5.bin",
+        "sha256": "7b684cfa11ec2df584bdf4693d54cc40f077fbd0e11efde1ed319a856638fc12",
+        "url": "https://www.stat.go.jp/english/data/roudou/pdf/samplerr.pdf#page=4",
+        "locator": "pp1–2 survey design",
+        "artifactKind": "original_document"
+      }
+    ],
+    "O71": [
+      {
+        "sourceId": "S47",
+        "path": "runs/japan-2026-001/09-evidence-validation-i001/sources/L2.bin",
+        "sha256": "88ec5dc83616e101a6b3f4b202d7f6b9890ea766d0137881c6cf9082085a076b",
+        "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040533437&fileKind=0",
+        "locator": "Sheet 1!O29, label M29, age row 12, unit row 13",
+        "artifactKind": "original_document"
+      },
+      {
+        "sourceId": "S47",
+        "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/sources/R2.bin",
+        "sha256": "b1bd7feba939a5a89e948e90a5ecef8c1fc3d418355e139ef5c273c0936190e2",
+        "url": "https://www.e-stat.go.jp/stat-search/files?cycle=1&layout=datalist&month=24101210&page=1&tclass1=000001226584&tclass2=000001226585&tclass3val=0&toukei=00200531&tstat=000001226583&year=20260",
+        "locator": "HTML line 1511",
+        "artifactKind": "original_document"
+      },
+      {
+        "sourceId": "S50",
+        "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/sources/R5.bin",
+        "sha256": "7b684cfa11ec2df584bdf4693d54cc40f077fbd0e11efde1ed319a856638fc12",
+        "url": "https://www.stat.go.jp/english/data/roudou/pdf/samplerr.pdf#page=4",
+        "locator": "pp1–2 survey design",
+        "artifactKind": "original_document"
+      }
+    ],
+    "O72": [
+      {
+        "sourceId": "S47",
+        "path": "runs/japan-2026-001/09-evidence-validation-i001/sources/L2.bin",
+        "sha256": "88ec5dc83616e101a6b3f4b202d7f6b9890ea766d0137881c6cf9082085a076b",
+        "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040533437&fileKind=0",
+        "locator": "Sheet 1!T29, label M29, age row 12, unit row 13",
+        "artifactKind": "original_document"
+      },
+      {
+        "sourceId": "S47",
+        "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/sources/R2.bin",
+        "sha256": "b1bd7feba939a5a89e948e90a5ecef8c1fc3d418355e139ef5c273c0936190e2",
+        "url": "https://www.e-stat.go.jp/stat-search/files?cycle=1&layout=datalist&month=24101210&page=1&tclass1=000001226584&tclass2=000001226585&tclass3val=0&toukei=00200531&tstat=000001226583&year=20260",
+        "locator": "HTML line 1511",
+        "artifactKind": "original_document"
+      },
+      {
+        "sourceId": "S50",
+        "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/sources/R5.bin",
+        "sha256": "7b684cfa11ec2df584bdf4693d54cc40f077fbd0e11efde1ed319a856638fc12",
+        "url": "https://www.stat.go.jp/english/data/roudou/pdf/samplerr.pdf#page=4",
+        "locator": "pp1–2 survey design",
+        "artifactKind": "original_document"
+      }
+    ],
+    "O73": [
+      {
+        "sourceId": "S47",
+        "path": "runs/japan-2026-001/09-evidence-validation-i001/sources/L2.bin",
+        "sha256": "88ec5dc83616e101a6b3f4b202d7f6b9890ea766d0137881c6cf9082085a076b",
+        "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040533437&fileKind=0",
+        "locator": "Sheet 1!U29, label M29, age row 12, unit row 13",
+        "artifactKind": "original_document"
+      },
+      {
+        "sourceId": "S47",
+        "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/sources/R2.bin",
+        "sha256": "b1bd7feba939a5a89e948e90a5ecef8c1fc3d418355e139ef5c273c0936190e2",
+        "url": "https://www.e-stat.go.jp/stat-search/files?cycle=1&layout=datalist&month=24101210&page=1&tclass1=000001226584&tclass2=000001226585&tclass3val=0&toukei=00200531&tstat=000001226583&year=20260",
+        "locator": "HTML line 1511",
+        "artifactKind": "original_document"
+      },
+      {
+        "sourceId": "S50",
+        "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/sources/R5.bin",
+        "sha256": "7b684cfa11ec2df584bdf4693d54cc40f077fbd0e11efde1ed319a856638fc12",
+        "url": "https://www.stat.go.jp/english/data/roudou/pdf/samplerr.pdf#page=4",
+        "locator": "pp1–2 survey design",
+        "artifactKind": "original_document"
+      }
+    ],
+    "O74": [
+      {
+        "sourceId": "S47",
+        "path": "runs/japan-2026-001/09-evidence-validation-i001/sources/L2.bin",
+        "sha256": "88ec5dc83616e101a6b3f4b202d7f6b9890ea766d0137881c6cf9082085a076b",
+        "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040533437&fileKind=0",
+        "locator": "Sheet 1!Y29, label M29, age row 12, unit row 13",
+        "artifactKind": "original_document"
+      },
+      {
+        "sourceId": "S47",
+        "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/sources/R2.bin",
+        "sha256": "b1bd7feba939a5a89e948e90a5ecef8c1fc3d418355e139ef5c273c0936190e2",
+        "url": "https://www.e-stat.go.jp/stat-search/files?cycle=1&layout=datalist&month=24101210&page=1&tclass1=000001226584&tclass2=000001226585&tclass3val=0&toukei=00200531&tstat=000001226583&year=20260",
+        "locator": "HTML line 1511",
+        "artifactKind": "original_document"
+      },
+      {
+        "sourceId": "S50",
+        "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/sources/R5.bin",
+        "sha256": "7b684cfa11ec2df584bdf4693d54cc40f077fbd0e11efde1ed319a856638fc12",
+        "url": "https://www.stat.go.jp/english/data/roudou/pdf/samplerr.pdf#page=4",
+        "locator": "pp1–2 survey design",
+        "artifactKind": "original_document"
+      }
+    ],
+    "O75": [
+      {
+        "sourceId": "S47",
+        "path": "runs/japan-2026-001/09-evidence-validation-i001/sources/L2.bin",
+        "sha256": "88ec5dc83616e101a6b3f4b202d7f6b9890ea766d0137881c6cf9082085a076b",
+        "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040533437&fileKind=0",
+        "locator": "Sheet 1!Z29, label M29, age row 12, unit row 13",
+        "artifactKind": "original_document"
+      },
+      {
+        "sourceId": "S47",
+        "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/sources/R2.bin",
+        "sha256": "b1bd7feba939a5a89e948e90a5ecef8c1fc3d418355e139ef5c273c0936190e2",
+        "url": "https://www.e-stat.go.jp/stat-search/files?cycle=1&layout=datalist&month=24101210&page=1&tclass1=000001226584&tclass2=000001226585&tclass3val=0&toukei=00200531&tstat=000001226583&year=20260",
+        "locator": "HTML line 1511",
+        "artifactKind": "original_document"
+      },
+      {
+        "sourceId": "S50",
+        "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/sources/R5.bin",
+        "sha256": "7b684cfa11ec2df584bdf4693d54cc40f077fbd0e11efde1ed319a856638fc12",
+        "url": "https://www.stat.go.jp/english/data/roudou/pdf/samplerr.pdf#page=4",
+        "locator": "pp1–2 survey design",
+        "artifactKind": "original_document"
+      }
+    ],
+    "O76": [
+      {
+        "sourceId": "S47",
+        "path": "runs/japan-2026-001/09-evidence-validation-i001/sources/L2.bin",
+        "sha256": "88ec5dc83616e101a6b3f4b202d7f6b9890ea766d0137881c6cf9082085a076b",
+        "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040533437&fileKind=0",
+        "locator": "Sheet 1!AB29, label M29, age row 12, unit row 13",
+        "artifactKind": "original_document"
+      },
+      {
+        "sourceId": "S47",
+        "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/sources/R2.bin",
+        "sha256": "b1bd7feba939a5a89e948e90a5ecef8c1fc3d418355e139ef5c273c0936190e2",
+        "url": "https://www.e-stat.go.jp/stat-search/files?cycle=1&layout=datalist&month=24101210&page=1&tclass1=000001226584&tclass2=000001226585&tclass3val=0&toukei=00200531&tstat=000001226583&year=20260",
+        "locator": "HTML line 1511",
+        "artifactKind": "original_document"
+      },
+      {
+        "sourceId": "S50",
+        "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/sources/R5.bin",
+        "sha256": "7b684cfa11ec2df584bdf4693d54cc40f077fbd0e11efde1ed319a856638fc12",
+        "url": "https://www.stat.go.jp/english/data/roudou/pdf/samplerr.pdf#page=4",
+        "locator": "pp1–2 survey design",
+        "artifactKind": "original_document"
+      }
+    ],
+    "O77": [
+      {
+        "sourceId": "S47",
+        "path": "runs/japan-2026-001/09-evidence-validation-i001/sources/L2.bin",
+        "sha256": "88ec5dc83616e101a6b3f4b202d7f6b9890ea766d0137881c6cf9082085a076b",
+        "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040533437&fileKind=0",
+        "locator": "Sheet 1!AC29, label M29, age row 12, unit row 13",
+        "artifactKind": "original_document"
+      },
+      {
+        "sourceId": "S47",
+        "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/sources/R2.bin",
+        "sha256": "b1bd7feba939a5a89e948e90a5ecef8c1fc3d418355e139ef5c273c0936190e2",
+        "url": "https://www.e-stat.go.jp/stat-search/files?cycle=1&layout=datalist&month=24101210&page=1&tclass1=000001226584&tclass2=000001226585&tclass3val=0&toukei=00200531&tstat=000001226583&year=20260",
+        "locator": "HTML line 1511",
+        "artifactKind": "original_document"
+      },
+      {
+        "sourceId": "S50",
+        "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/sources/R5.bin",
+        "sha256": "7b684cfa11ec2df584bdf4693d54cc40f077fbd0e11efde1ed319a856638fc12",
+        "url": "https://www.stat.go.jp/english/data/roudou/pdf/samplerr.pdf#page=4",
+        "locator": "pp1–2 survey design",
+        "artifactKind": "original_document"
+      }
+    ],
+    "O78": [
+      {
+        "sourceId": "S47",
+        "path": "runs/japan-2026-001/09-evidence-validation-i001/sources/L2.bin",
+        "sha256": "88ec5dc83616e101a6b3f4b202d7f6b9890ea766d0137881c6cf9082085a076b",
+        "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040533437&fileKind=0",
+        "locator": "Sheet 1!AE29, label M29, age row 12, unit row 13",
+        "artifactKind": "original_document"
+      },
+      {
+        "sourceId": "S47",
+        "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/sources/R2.bin",
+        "sha256": "b1bd7feba939a5a89e948e90a5ecef8c1fc3d418355e139ef5c273c0936190e2",
+        "url": "https://www.e-stat.go.jp/stat-search/files?cycle=1&layout=datalist&month=24101210&page=1&tclass1=000001226584&tclass2=000001226585&tclass3val=0&toukei=00200531&tstat=000001226583&year=20260",
+        "locator": "HTML line 1511",
+        "artifactKind": "original_document"
+      },
+      {
+        "sourceId": "S50",
+        "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/sources/R5.bin",
+        "sha256": "7b684cfa11ec2df584bdf4693d54cc40f077fbd0e11efde1ed319a856638fc12",
+        "url": "https://www.stat.go.jp/english/data/roudou/pdf/samplerr.pdf#page=4",
+        "locator": "pp1–2 survey design",
+        "artifactKind": "original_document"
+      }
+    ],
+    "O79": [
+      {
+        "sourceId": "S47",
+        "path": "runs/japan-2026-001/09-evidence-validation-i001/sources/L2.bin",
+        "sha256": "88ec5dc83616e101a6b3f4b202d7f6b9890ea766d0137881c6cf9082085a076b",
+        "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040533437&fileKind=0",
+        "locator": "Sheet 1!AF29, label M29, age row 12, unit row 13",
+        "artifactKind": "original_document"
+      },
+      {
+        "sourceId": "S47",
+        "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/sources/R2.bin",
+        "sha256": "b1bd7feba939a5a89e948e90a5ecef8c1fc3d418355e139ef5c273c0936190e2",
+        "url": "https://www.e-stat.go.jp/stat-search/files?cycle=1&layout=datalist&month=24101210&page=1&tclass1=000001226584&tclass2=000001226585&tclass3val=0&toukei=00200531&tstat=000001226583&year=20260",
+        "locator": "HTML line 1511",
+        "artifactKind": "original_document"
+      },
+      {
+        "sourceId": "S50",
+        "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/sources/R5.bin",
+        "sha256": "7b684cfa11ec2df584bdf4693d54cc40f077fbd0e11efde1ed319a856638fc12",
+        "url": "https://www.stat.go.jp/english/data/roudou/pdf/samplerr.pdf#page=4",
+        "locator": "pp1–2 survey design",
+        "artifactKind": "original_document"
+      }
+    ],
+    "O80": [
+      {
+        "sourceId": "S47",
+        "path": "runs/japan-2026-001/09-evidence-validation-i001/sources/L2.bin",
+        "sha256": "88ec5dc83616e101a6b3f4b202d7f6b9890ea766d0137881c6cf9082085a076b",
+        "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040533437&fileKind=0",
+        "locator": "Sheet 1!AH29, label M29, age row 12, unit row 13",
+        "artifactKind": "original_document"
+      },
+      {
+        "sourceId": "S47",
+        "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/sources/R2.bin",
+        "sha256": "b1bd7feba939a5a89e948e90a5ecef8c1fc3d418355e139ef5c273c0936190e2",
+        "url": "https://www.e-stat.go.jp/stat-search/files?cycle=1&layout=datalist&month=24101210&page=1&tclass1=000001226584&tclass2=000001226585&tclass3val=0&toukei=00200531&tstat=000001226583&year=20260",
+        "locator": "HTML line 1511",
+        "artifactKind": "original_document"
+      },
+      {
+        "sourceId": "S50",
+        "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/sources/R5.bin",
+        "sha256": "7b684cfa11ec2df584bdf4693d54cc40f077fbd0e11efde1ed319a856638fc12",
+        "url": "https://www.stat.go.jp/english/data/roudou/pdf/samplerr.pdf#page=4",
+        "locator": "pp1–2 survey design",
+        "artifactKind": "original_document"
+      }
+    ],
+    "O81": [
+      {
+        "sourceId": "S47",
+        "path": "runs/japan-2026-001/09-evidence-validation-i001/sources/L2.bin",
+        "sha256": "88ec5dc83616e101a6b3f4b202d7f6b9890ea766d0137881c6cf9082085a076b",
+        "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040533437&fileKind=0",
+        "locator": "Sheet 1!AI29, label M29, age row 12, unit row 13",
+        "artifactKind": "original_document"
+      },
+      {
+        "sourceId": "S47",
+        "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/sources/R2.bin",
+        "sha256": "b1bd7feba939a5a89e948e90a5ecef8c1fc3d418355e139ef5c273c0936190e2",
+        "url": "https://www.e-stat.go.jp/stat-search/files?cycle=1&layout=datalist&month=24101210&page=1&tclass1=000001226584&tclass2=000001226585&tclass3val=0&toukei=00200531&tstat=000001226583&year=20260",
+        "locator": "HTML line 1511",
+        "artifactKind": "original_document"
+      },
+      {
+        "sourceId": "S50",
+        "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/sources/R5.bin",
+        "sha256": "7b684cfa11ec2df584bdf4693d54cc40f077fbd0e11efde1ed319a856638fc12",
+        "url": "https://www.stat.go.jp/english/data/roudou/pdf/samplerr.pdf#page=4",
+        "locator": "pp1–2 survey design",
+        "artifactKind": "original_document"
+      }
+    ],
+    "O82": [
+      {
+        "sourceId": "S47",
+        "path": "runs/japan-2026-001/09-evidence-validation-i001/sources/L2.bin",
+        "sha256": "88ec5dc83616e101a6b3f4b202d7f6b9890ea766d0137881c6cf9082085a076b",
+        "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040533437&fileKind=0",
+        "locator": "Sheet 1!AK29, label M29, age row 12, unit row 13",
+        "artifactKind": "original_document"
+      },
+      {
+        "sourceId": "S47",
+        "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/sources/R2.bin",
+        "sha256": "b1bd7feba939a5a89e948e90a5ecef8c1fc3d418355e139ef5c273c0936190e2",
+        "url": "https://www.e-stat.go.jp/stat-search/files?cycle=1&layout=datalist&month=24101210&page=1&tclass1=000001226584&tclass2=000001226585&tclass3val=0&toukei=00200531&tstat=000001226583&year=20260",
+        "locator": "HTML line 1511",
+        "artifactKind": "original_document"
+      },
+      {
+        "sourceId": "S50",
+        "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/sources/R5.bin",
+        "sha256": "7b684cfa11ec2df584bdf4693d54cc40f077fbd0e11efde1ed319a856638fc12",
+        "url": "https://www.stat.go.jp/english/data/roudou/pdf/samplerr.pdf#page=4",
+        "locator": "pp1–2 survey design",
+        "artifactKind": "original_document"
+      }
+    ],
+    "O83": [
+      {
+        "sourceId": "S47",
+        "path": "runs/japan-2026-001/09-evidence-validation-i001/sources/L2.bin",
+        "sha256": "88ec5dc83616e101a6b3f4b202d7f6b9890ea766d0137881c6cf9082085a076b",
+        "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040533437&fileKind=0",
+        "locator": "Sheet 1!AL29, label M29, age row 12, unit row 13",
+        "artifactKind": "original_document"
+      },
+      {
+        "sourceId": "S47",
+        "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/sources/R2.bin",
+        "sha256": "b1bd7feba939a5a89e948e90a5ecef8c1fc3d418355e139ef5c273c0936190e2",
+        "url": "https://www.e-stat.go.jp/stat-search/files?cycle=1&layout=datalist&month=24101210&page=1&tclass1=000001226584&tclass2=000001226585&tclass3val=0&toukei=00200531&tstat=000001226583&year=20260",
+        "locator": "HTML line 1511",
+        "artifactKind": "original_document"
+      },
+      {
+        "sourceId": "S50",
+        "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/sources/R5.bin",
+        "sha256": "7b684cfa11ec2df584bdf4693d54cc40f077fbd0e11efde1ed319a856638fc12",
+        "url": "https://www.stat.go.jp/english/data/roudou/pdf/samplerr.pdf#page=4",
+        "locator": "pp1–2 survey design",
+        "artifactKind": "original_document"
+      }
+    ],
+    "O84": [
+      {
+        "sourceId": "S47",
+        "path": "runs/japan-2026-001/09-evidence-validation-i001/sources/L2.bin",
+        "sha256": "88ec5dc83616e101a6b3f4b202d7f6b9890ea766d0137881c6cf9082085a076b",
+        "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040533437&fileKind=0",
+        "locator": "Sheet 1!O31, label M31, age row 12, unit row 13",
+        "artifactKind": "original_document"
+      },
+      {
+        "sourceId": "S47",
+        "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/sources/R2.bin",
+        "sha256": "b1bd7feba939a5a89e948e90a5ecef8c1fc3d418355e139ef5c273c0936190e2",
+        "url": "https://www.e-stat.go.jp/stat-search/files?cycle=1&layout=datalist&month=24101210&page=1&tclass1=000001226584&tclass2=000001226585&tclass3val=0&toukei=00200531&tstat=000001226583&year=20260",
+        "locator": "HTML line 1511",
+        "artifactKind": "original_document"
+      },
+      {
+        "sourceId": "S50",
+        "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/sources/R5.bin",
+        "sha256": "7b684cfa11ec2df584bdf4693d54cc40f077fbd0e11efde1ed319a856638fc12",
+        "url": "https://www.stat.go.jp/english/data/roudou/pdf/samplerr.pdf#page=4",
+        "locator": "pp1–2 survey design",
+        "artifactKind": "original_document"
+      }
+    ],
+    "O85": [
+      {
+        "sourceId": "S47",
+        "path": "runs/japan-2026-001/09-evidence-validation-i001/sources/L2.bin",
+        "sha256": "88ec5dc83616e101a6b3f4b202d7f6b9890ea766d0137881c6cf9082085a076b",
+        "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040533437&fileKind=0",
+        "locator": "Sheet 1!T31, label M31, age row 12, unit row 13",
+        "artifactKind": "original_document"
+      },
+      {
+        "sourceId": "S47",
+        "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/sources/R2.bin",
+        "sha256": "b1bd7feba939a5a89e948e90a5ecef8c1fc3d418355e139ef5c273c0936190e2",
+        "url": "https://www.e-stat.go.jp/stat-search/files?cycle=1&layout=datalist&month=24101210&page=1&tclass1=000001226584&tclass2=000001226585&tclass3val=0&toukei=00200531&tstat=000001226583&year=20260",
+        "locator": "HTML line 1511",
+        "artifactKind": "original_document"
+      },
+      {
+        "sourceId": "S50",
+        "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/sources/R5.bin",
+        "sha256": "7b684cfa11ec2df584bdf4693d54cc40f077fbd0e11efde1ed319a856638fc12",
+        "url": "https://www.stat.go.jp/english/data/roudou/pdf/samplerr.pdf#page=4",
+        "locator": "pp1–2 survey design",
+        "artifactKind": "original_document"
+      }
+    ],
+    "O86": [
+      {
+        "sourceId": "S47",
+        "path": "runs/japan-2026-001/09-evidence-validation-i001/sources/L2.bin",
+        "sha256": "88ec5dc83616e101a6b3f4b202d7f6b9890ea766d0137881c6cf9082085a076b",
+        "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040533437&fileKind=0",
+        "locator": "Sheet 1!U31, label M31, age row 12, unit row 13",
+        "artifactKind": "original_document"
+      },
+      {
+        "sourceId": "S47",
+        "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/sources/R2.bin",
+        "sha256": "b1bd7feba939a5a89e948e90a5ecef8c1fc3d418355e139ef5c273c0936190e2",
+        "url": "https://www.e-stat.go.jp/stat-search/files?cycle=1&layout=datalist&month=24101210&page=1&tclass1=000001226584&tclass2=000001226585&tclass3val=0&toukei=00200531&tstat=000001226583&year=20260",
+        "locator": "HTML line 1511",
+        "artifactKind": "original_document"
+      },
+      {
+        "sourceId": "S50",
+        "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/sources/R5.bin",
+        "sha256": "7b684cfa11ec2df584bdf4693d54cc40f077fbd0e11efde1ed319a856638fc12",
+        "url": "https://www.stat.go.jp/english/data/roudou/pdf/samplerr.pdf#page=4",
+        "locator": "pp1–2 survey design",
+        "artifactKind": "original_document"
+      }
+    ],
+    "O87": [
+      {
+        "sourceId": "S47",
+        "path": "runs/japan-2026-001/09-evidence-validation-i001/sources/L2.bin",
+        "sha256": "88ec5dc83616e101a6b3f4b202d7f6b9890ea766d0137881c6cf9082085a076b",
+        "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040533437&fileKind=0",
+        "locator": "Sheet 1!Y31, label M31, age row 12, unit row 13",
+        "artifactKind": "original_document"
+      },
+      {
+        "sourceId": "S47",
+        "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/sources/R2.bin",
+        "sha256": "b1bd7feba939a5a89e948e90a5ecef8c1fc3d418355e139ef5c273c0936190e2",
+        "url": "https://www.e-stat.go.jp/stat-search/files?cycle=1&layout=datalist&month=24101210&page=1&tclass1=000001226584&tclass2=000001226585&tclass3val=0&toukei=00200531&tstat=000001226583&year=20260",
+        "locator": "HTML line 1511",
+        "artifactKind": "original_document"
+      },
+      {
+        "sourceId": "S50",
+        "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/sources/R5.bin",
+        "sha256": "7b684cfa11ec2df584bdf4693d54cc40f077fbd0e11efde1ed319a856638fc12",
+        "url": "https://www.stat.go.jp/english/data/roudou/pdf/samplerr.pdf#page=4",
+        "locator": "pp1–2 survey design",
+        "artifactKind": "original_document"
+      }
+    ],
+    "O88": [
+      {
+        "sourceId": "S47",
+        "path": "runs/japan-2026-001/09-evidence-validation-i001/sources/L2.bin",
+        "sha256": "88ec5dc83616e101a6b3f4b202d7f6b9890ea766d0137881c6cf9082085a076b",
+        "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040533437&fileKind=0",
+        "locator": "Sheet 1!Z31, label M31, age row 12, unit row 13",
+        "artifactKind": "original_document"
+      },
+      {
+        "sourceId": "S47",
+        "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/sources/R2.bin",
+        "sha256": "b1bd7feba939a5a89e948e90a5ecef8c1fc3d418355e139ef5c273c0936190e2",
+        "url": "https://www.e-stat.go.jp/stat-search/files?cycle=1&layout=datalist&month=24101210&page=1&tclass1=000001226584&tclass2=000001226585&tclass3val=0&toukei=00200531&tstat=000001226583&year=20260",
+        "locator": "HTML line 1511",
+        "artifactKind": "original_document"
+      },
+      {
+        "sourceId": "S50",
+        "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/sources/R5.bin",
+        "sha256": "7b684cfa11ec2df584bdf4693d54cc40f077fbd0e11efde1ed319a856638fc12",
+        "url": "https://www.stat.go.jp/english/data/roudou/pdf/samplerr.pdf#page=4",
+        "locator": "pp1–2 survey design",
+        "artifactKind": "original_document"
+      }
+    ],
+    "O89": [
+      {
+        "sourceId": "S47",
+        "path": "runs/japan-2026-001/09-evidence-validation-i001/sources/L2.bin",
+        "sha256": "88ec5dc83616e101a6b3f4b202d7f6b9890ea766d0137881c6cf9082085a076b",
+        "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040533437&fileKind=0",
+        "locator": "Sheet 1!AB31, label M31, age row 12, unit row 13",
+        "artifactKind": "original_document"
+      },
+      {
+        "sourceId": "S47",
+        "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/sources/R2.bin",
+        "sha256": "b1bd7feba939a5a89e948e90a5ecef8c1fc3d418355e139ef5c273c0936190e2",
+        "url": "https://www.e-stat.go.jp/stat-search/files?cycle=1&layout=datalist&month=24101210&page=1&tclass1=000001226584&tclass2=000001226585&tclass3val=0&toukei=00200531&tstat=000001226583&year=20260",
+        "locator": "HTML line 1511",
+        "artifactKind": "original_document"
+      },
+      {
+        "sourceId": "S50",
+        "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/sources/R5.bin",
+        "sha256": "7b684cfa11ec2df584bdf4693d54cc40f077fbd0e11efde1ed319a856638fc12",
+        "url": "https://www.stat.go.jp/english/data/roudou/pdf/samplerr.pdf#page=4",
+        "locator": "pp1–2 survey design",
+        "artifactKind": "original_document"
+      }
+    ],
+    "O90": [
+      {
+        "sourceId": "S47",
+        "path": "runs/japan-2026-001/09-evidence-validation-i001/sources/L2.bin",
+        "sha256": "88ec5dc83616e101a6b3f4b202d7f6b9890ea766d0137881c6cf9082085a076b",
+        "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040533437&fileKind=0",
+        "locator": "Sheet 1!AC31, label M31, age row 12, unit row 13",
+        "artifactKind": "original_document"
+      },
+      {
+        "sourceId": "S47",
+        "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/sources/R2.bin",
+        "sha256": "b1bd7feba939a5a89e948e90a5ecef8c1fc3d418355e139ef5c273c0936190e2",
+        "url": "https://www.e-stat.go.jp/stat-search/files?cycle=1&layout=datalist&month=24101210&page=1&tclass1=000001226584&tclass2=000001226585&tclass3val=0&toukei=00200531&tstat=000001226583&year=20260",
+        "locator": "HTML line 1511",
+        "artifactKind": "original_document"
+      },
+      {
+        "sourceId": "S50",
+        "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/sources/R5.bin",
+        "sha256": "7b684cfa11ec2df584bdf4693d54cc40f077fbd0e11efde1ed319a856638fc12",
+        "url": "https://www.stat.go.jp/english/data/roudou/pdf/samplerr.pdf#page=4",
+        "locator": "pp1–2 survey design",
+        "artifactKind": "original_document"
+      }
+    ],
+    "O91": [
+      {
+        "sourceId": "S47",
+        "path": "runs/japan-2026-001/09-evidence-validation-i001/sources/L2.bin",
+        "sha256": "88ec5dc83616e101a6b3f4b202d7f6b9890ea766d0137881c6cf9082085a076b",
+        "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040533437&fileKind=0",
+        "locator": "Sheet 1!AE31, label M31, age row 12, unit row 13",
+        "artifactKind": "original_document"
+      },
+      {
+        "sourceId": "S47",
+        "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/sources/R2.bin",
+        "sha256": "b1bd7feba939a5a89e948e90a5ecef8c1fc3d418355e139ef5c273c0936190e2",
+        "url": "https://www.e-stat.go.jp/stat-search/files?cycle=1&layout=datalist&month=24101210&page=1&tclass1=000001226584&tclass2=000001226585&tclass3val=0&toukei=00200531&tstat=000001226583&year=20260",
+        "locator": "HTML line 1511",
+        "artifactKind": "original_document"
+      },
+      {
+        "sourceId": "S50",
+        "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/sources/R5.bin",
+        "sha256": "7b684cfa11ec2df584bdf4693d54cc40f077fbd0e11efde1ed319a856638fc12",
+        "url": "https://www.stat.go.jp/english/data/roudou/pdf/samplerr.pdf#page=4",
+        "locator": "pp1–2 survey design",
+        "artifactKind": "original_document"
+      }
+    ],
+    "O92": [
+      {
+        "sourceId": "S47",
+        "path": "runs/japan-2026-001/09-evidence-validation-i001/sources/L2.bin",
+        "sha256": "88ec5dc83616e101a6b3f4b202d7f6b9890ea766d0137881c6cf9082085a076b",
+        "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040533437&fileKind=0",
+        "locator": "Sheet 1!AF31, label M31, age row 12, unit row 13",
+        "artifactKind": "original_document"
+      },
+      {
+        "sourceId": "S47",
+        "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/sources/R2.bin",
+        "sha256": "b1bd7feba939a5a89e948e90a5ecef8c1fc3d418355e139ef5c273c0936190e2",
+        "url": "https://www.e-stat.go.jp/stat-search/files?cycle=1&layout=datalist&month=24101210&page=1&tclass1=000001226584&tclass2=000001226585&tclass3val=0&toukei=00200531&tstat=000001226583&year=20260",
+        "locator": "HTML line 1511",
+        "artifactKind": "original_document"
+      },
+      {
+        "sourceId": "S50",
+        "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/sources/R5.bin",
+        "sha256": "7b684cfa11ec2df584bdf4693d54cc40f077fbd0e11efde1ed319a856638fc12",
+        "url": "https://www.stat.go.jp/english/data/roudou/pdf/samplerr.pdf#page=4",
+        "locator": "pp1–2 survey design",
+        "artifactKind": "original_document"
+      }
+    ],
+    "O93": [
+      {
+        "sourceId": "S47",
+        "path": "runs/japan-2026-001/09-evidence-validation-i001/sources/L2.bin",
+        "sha256": "88ec5dc83616e101a6b3f4b202d7f6b9890ea766d0137881c6cf9082085a076b",
+        "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040533437&fileKind=0",
+        "locator": "Sheet 1!AH31, label M31, age row 12, unit row 13",
+        "artifactKind": "original_document"
+      },
+      {
+        "sourceId": "S47",
+        "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/sources/R2.bin",
+        "sha256": "b1bd7feba939a5a89e948e90a5ecef8c1fc3d418355e139ef5c273c0936190e2",
+        "url": "https://www.e-stat.go.jp/stat-search/files?cycle=1&layout=datalist&month=24101210&page=1&tclass1=000001226584&tclass2=000001226585&tclass3val=0&toukei=00200531&tstat=000001226583&year=20260",
+        "locator": "HTML line 1511",
+        "artifactKind": "original_document"
+      },
+      {
+        "sourceId": "S50",
+        "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/sources/R5.bin",
+        "sha256": "7b684cfa11ec2df584bdf4693d54cc40f077fbd0e11efde1ed319a856638fc12",
+        "url": "https://www.stat.go.jp/english/data/roudou/pdf/samplerr.pdf#page=4",
+        "locator": "pp1–2 survey design",
+        "artifactKind": "original_document"
+      }
+    ],
+    "O94": [
+      {
+        "sourceId": "S47",
+        "path": "runs/japan-2026-001/09-evidence-validation-i001/sources/L2.bin",
+        "sha256": "88ec5dc83616e101a6b3f4b202d7f6b9890ea766d0137881c6cf9082085a076b",
+        "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040533437&fileKind=0",
+        "locator": "Sheet 1!AI31, label M31, age row 12, unit row 13",
+        "artifactKind": "original_document"
+      },
+      {
+        "sourceId": "S47",
+        "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/sources/R2.bin",
+        "sha256": "b1bd7feba939a5a89e948e90a5ecef8c1fc3d418355e139ef5c273c0936190e2",
+        "url": "https://www.e-stat.go.jp/stat-search/files?cycle=1&layout=datalist&month=24101210&page=1&tclass1=000001226584&tclass2=000001226585&tclass3val=0&toukei=00200531&tstat=000001226583&year=20260",
+        "locator": "HTML line 1511",
+        "artifactKind": "original_document"
+      },
+      {
+        "sourceId": "S50",
+        "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/sources/R5.bin",
+        "sha256": "7b684cfa11ec2df584bdf4693d54cc40f077fbd0e11efde1ed319a856638fc12",
+        "url": "https://www.stat.go.jp/english/data/roudou/pdf/samplerr.pdf#page=4",
+        "locator": "pp1–2 survey design",
+        "artifactKind": "original_document"
+      }
+    ],
+    "O95": [
+      {
+        "sourceId": "S47",
+        "path": "runs/japan-2026-001/09-evidence-validation-i001/sources/L2.bin",
+        "sha256": "88ec5dc83616e101a6b3f4b202d7f6b9890ea766d0137881c6cf9082085a076b",
+        "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040533437&fileKind=0",
+        "locator": "Sheet 1!AK31, label M31, age row 12, unit row 13",
+        "artifactKind": "original_document"
+      },
+      {
+        "sourceId": "S47",
+        "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/sources/R2.bin",
+        "sha256": "b1bd7feba939a5a89e948e90a5ecef8c1fc3d418355e139ef5c273c0936190e2",
+        "url": "https://www.e-stat.go.jp/stat-search/files?cycle=1&layout=datalist&month=24101210&page=1&tclass1=000001226584&tclass2=000001226585&tclass3val=0&toukei=00200531&tstat=000001226583&year=20260",
+        "locator": "HTML line 1511",
+        "artifactKind": "original_document"
+      },
+      {
+        "sourceId": "S50",
+        "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/sources/R5.bin",
+        "sha256": "7b684cfa11ec2df584bdf4693d54cc40f077fbd0e11efde1ed319a856638fc12",
+        "url": "https://www.stat.go.jp/english/data/roudou/pdf/samplerr.pdf#page=4",
+        "locator": "pp1–2 survey design",
+        "artifactKind": "original_document"
+      }
+    ],
+    "O96": [
+      {
+        "sourceId": "S47",
+        "path": "runs/japan-2026-001/09-evidence-validation-i001/sources/L2.bin",
+        "sha256": "88ec5dc83616e101a6b3f4b202d7f6b9890ea766d0137881c6cf9082085a076b",
+        "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040533437&fileKind=0",
+        "locator": "Sheet 1!AL31, label M31, age row 12, unit row 13",
+        "artifactKind": "original_document"
+      },
+      {
+        "sourceId": "S47",
+        "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/sources/R2.bin",
+        "sha256": "b1bd7feba939a5a89e948e90a5ecef8c1fc3d418355e139ef5c273c0936190e2",
+        "url": "https://www.e-stat.go.jp/stat-search/files?cycle=1&layout=datalist&month=24101210&page=1&tclass1=000001226584&tclass2=000001226585&tclass3val=0&toukei=00200531&tstat=000001226583&year=20260",
+        "locator": "HTML line 1511",
+        "artifactKind": "original_document"
+      },
+      {
+        "sourceId": "S50",
+        "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/sources/R5.bin",
+        "sha256": "7b684cfa11ec2df584bdf4693d54cc40f077fbd0e11efde1ed319a856638fc12",
+        "url": "https://www.stat.go.jp/english/data/roudou/pdf/samplerr.pdf#page=4",
+        "locator": "pp1–2 survey design",
+        "artifactKind": "original_document"
+      }
+    ],
+    "O97": [
+      {
+        "sourceId": "S48",
+        "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/sources/R3.bin",
+        "sha256": "353eb2723e36c8cddfdf9e8caf2b7371218ae0e8698b5a7b88c0b458b407efcb",
+        "url": "https://www.works-i.com/surveys/item/jpsed_tyousahyou2026.pdf#page=60",
+        "locator": "PDF p80 left Q105 option 1, p72 unit, p60 wording",
+        "artifactKind": "original_document"
+      },
+      {
+        "sourceId": "S51",
+        "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/sources/R6.bin",
+        "sha256": "451f3fd2a49c2e47ca62d38bf1bade3e562115da47fb76fde4c4e61acb212a10",
+        "url": "https://www.works-i.com/surveys/item/jpsed_sekkei2026.pdf#page=1",
+        "locator": "pp1–2,10 fieldwork and design",
+        "artifactKind": "original_document"
+      }
+    ],
+    "O98": [
+      {
+        "sourceId": "S48",
+        "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/sources/R3.bin",
+        "sha256": "353eb2723e36c8cddfdf9e8caf2b7371218ae0e8698b5a7b88c0b458b407efcb",
+        "url": "https://www.works-i.com/surveys/item/jpsed_tyousahyou2026.pdf#page=60",
+        "locator": "PDF p80 left Q105 option 2, p72 unit, p60 wording",
+        "artifactKind": "original_document"
+      },
+      {
+        "sourceId": "S51",
+        "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/sources/R6.bin",
+        "sha256": "451f3fd2a49c2e47ca62d38bf1bade3e562115da47fb76fde4c4e61acb212a10",
+        "url": "https://www.works-i.com/surveys/item/jpsed_sekkei2026.pdf#page=1",
+        "locator": "pp1–2,10 fieldwork and design",
+        "artifactKind": "original_document"
+      }
+    ],
+    "O99": [
+      {
+        "sourceId": "S48",
+        "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/sources/R3.bin",
+        "sha256": "353eb2723e36c8cddfdf9e8caf2b7371218ae0e8698b5a7b88c0b458b407efcb",
+        "url": "https://www.works-i.com/surveys/item/jpsed_tyousahyou2026.pdf#page=60",
+        "locator": "PDF p80 left Q105 option 3, p72 unit, p60 wording",
+        "artifactKind": "original_document"
+      },
+      {
+        "sourceId": "S51",
+        "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/sources/R6.bin",
+        "sha256": "451f3fd2a49c2e47ca62d38bf1bade3e562115da47fb76fde4c4e61acb212a10",
+        "url": "https://www.works-i.com/surveys/item/jpsed_sekkei2026.pdf#page=1",
+        "locator": "pp1–2,10 fieldwork and design",
+        "artifactKind": "original_document"
+      }
+    ],
+    "O100": [
+      {
+        "sourceId": "S48",
+        "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/sources/R3.bin",
+        "sha256": "353eb2723e36c8cddfdf9e8caf2b7371218ae0e8698b5a7b88c0b458b407efcb",
+        "url": "https://www.works-i.com/surveys/item/jpsed_tyousahyou2026.pdf#page=60",
+        "locator": "PDF p80 left Q105 option 4, p72 unit, p60 wording",
+        "artifactKind": "original_document"
+      },
+      {
+        "sourceId": "S51",
+        "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/sources/R6.bin",
+        "sha256": "451f3fd2a49c2e47ca62d38bf1bade3e562115da47fb76fde4c4e61acb212a10",
+        "url": "https://www.works-i.com/surveys/item/jpsed_sekkei2026.pdf#page=1",
+        "locator": "pp1–2,10 fieldwork and design",
+        "artifactKind": "original_document"
+      }
+    ],
+    "O101": [
+      {
+        "sourceId": "S48",
+        "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/sources/R3.bin",
+        "sha256": "353eb2723e36c8cddfdf9e8caf2b7371218ae0e8698b5a7b88c0b458b407efcb",
+        "url": "https://www.works-i.com/surveys/item/jpsed_tyousahyou2026.pdf#page=60",
+        "locator": "PDF p80 left Q105 option 5, p72 unit, p60 wording",
+        "artifactKind": "original_document"
+      },
+      {
+        "sourceId": "S51",
+        "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/sources/R6.bin",
+        "sha256": "451f3fd2a49c2e47ca62d38bf1bade3e562115da47fb76fde4c4e61acb212a10",
+        "url": "https://www.works-i.com/surveys/item/jpsed_sekkei2026.pdf#page=1",
+        "locator": "pp1–2,10 fieldwork and design",
+        "artifactKind": "original_document"
+      }
+    ],
+    "O102": [
+      {
+        "sourceId": "S48",
+        "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/sources/R3.bin",
+        "sha256": "353eb2723e36c8cddfdf9e8caf2b7371218ae0e8698b5a7b88c0b458b407efcb",
+        "url": "https://www.works-i.com/surveys/item/jpsed_tyousahyou2026.pdf#page=60",
+        "locator": "PDF p80 left Q105 option 6, p72 unit, p60 wording",
+        "artifactKind": "original_document"
+      },
+      {
+        "sourceId": "S51",
+        "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/sources/R6.bin",
+        "sha256": "451f3fd2a49c2e47ca62d38bf1bade3e562115da47fb76fde4c4e61acb212a10",
+        "url": "https://www.works-i.com/surveys/item/jpsed_sekkei2026.pdf#page=1",
+        "locator": "pp1–2,10 fieldwork and design",
+        "artifactKind": "original_document"
+      }
+    ]
+  }
+}

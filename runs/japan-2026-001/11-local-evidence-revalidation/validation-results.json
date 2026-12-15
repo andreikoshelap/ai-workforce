@@ -1,0 +1,13 @@
+{
+  "status": "passed",
+  "schemaValidation": false,
+  "checks": [
+    "JSON and JSONL parsing",
+    "193 raw bindings rechecked",
+    "102 prior IDs and prior lineage equality",
+    "28 distinct candidate references disjoint from prior IDs",
+    "18 unique coverage rows and observation references",
+    "D3 prior rows unchanged",
+    "Pass 2 cell comparisons 220 prior fields and 28 candidate values with header checks"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "approvalId": "japan-2026-001-final-discovery-011",
+  "date": "2026-12-15",
+  "humanStatement": "Утверждаю Independent Review 010 — Accept with Findings с указанными ограничениями. Подготовь ZIP для Experiment 011 — Final Targeted Discovery. Бюджет 20 поисковых запросов, 30 загрузок документов, 2 раунда, linked depth 1. Приоритет G002, вторичный G001. Это последний цикл поиска.",
+  "scope": "final targeted discovery only",
+  "budget": {
+    "searchQueries": 20,
+    "documentRetrievals": 30,
+    "maxRounds": 2,
+    "maxLinkedDepth": 1
+  },
+  "primaryGap": "G002",
+  "secondaryGap": "G001",
+  "deferred": [
+    "G003"
+  ],
+  "furtherDiscoveryCycles": 0,
+  "bindingsSha256": "014c00ba57a0fb1fc8669bcdb9de4a811626d02157d3f59fb15563009640db2c",
+  "policySha256": "ffe7d27150c7603720cd0fbb9a3bd852f39a09d6a34488e40be81f802f5399fc",
+  "executionPromptSha256": "a2aee1a417c72d986f285f96de4e5dbbd21c4fe4013e140dfb49e34e23960569",
+  "reviewSha256": "2960d53bac4175a8b9d7594af3986a032b0483f12047aac2121c2e8bf26cedc3",
+  "downstreamAuthorized": false,
+  "signature": null
+}

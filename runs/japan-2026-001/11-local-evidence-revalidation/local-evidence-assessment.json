@@ -1,0 +1,3135 @@
+{
+  "plan": {
+    "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/inputs/runs/japan-2026-001/06-source-discovery/inputs/research-plan.json",
+    "sha256": "aaed370822334e9379597557e1c7b0a9b0eedad0e8623c894d4a5e993f10b3f2",
+    "pathBase": "repository_root"
+  },
+  "approval": {
+    "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/inputs/runs/japan-2026-001/06-source-discovery/inputs/approval-record.json",
+    "sha256": "27aa92a7807286115598533dfa06522f1514d446c70e7a9c1dd2f840cfd9c81b",
+    "pathBase": "repository_root"
+  },
+  "decisions": {
+    "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/inputs/runs/japan-2026-001/06-source-discovery/inputs/human-decisions.json",
+    "sha256": "4781dfe6b8f7f17423afbe54649c4469a5f8e49a93c42d9e997a95485147a0b1",
+    "pathBase": "repository_root"
+  },
+  "config": {
+    "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/inputs/runs/japan-2026-001/06-source-discovery/inputs/research-config.yaml",
+    "sha256": "4c271b9c1e38642f0bf9dadbff716c6b547e03431f153677d6a4568ee4fdbc03",
+    "pathBase": "repository_root"
+  },
+  "scope": {
+    "targetPopulation": {
+      "definition": "Japan residents aged 18+ classified as employed during the observation period under the applicable official definition. Include employees, self-employed workers (including employers and own-account workers), qualifying unpaid family workers and remote workers regardless of workplace country. Exclude nonresidents.",
+      "denominator": "For the supplementary percentage use all eligible employed residents in the age band, including AI non-users. All adults include people outside this population and are not the approved denominator."
+    },
+    "targetMetric": {
+      "definition": "Primary result by age band: absolute count of distinct eligible adults using AI models for work at least weekly. Count each person once across models, tools and jobs. Supplement with the percentage of eligible employed adults.",
+      "numerator": "Distinct eligible employed adults reporting direct use of at least one AI model for a work task at the agreed frequency. Exclude personal-only use and passive exposure.",
+      "frequency": "Recurring use at least weekly with documented recall period. One use in seven days alone does not demonstrate recurrence. Analyze daily use separately using documented wording.",
+      "aiScope": "Active professional use of any AI model, including generative and other models. Analyze generative AI separately where supported. Generative-only data cannot establish the broad total."
+    },
+    "referencePeriod": {
+      "year": 2026,
+      "asOf": "2026-12-10",
+      "minimumSourceYear": 2024,
+      "interpretation": "Target an aligned 2026 observation window available by 2026-12-10. Match workforce and survey windows. Record observation and publication dates. Label mixed-year inputs and any extrapolation explicitly, including projections beyond the cutoff. Do not present a full-year projection as observed."
+    },
+    "dimensions": {
+      "ageGroups": [
+        "18-29",
+        "30-39",
+        "40-49",
+        "50-59",
+        "60-69",
+        "70+"
+      ],
+      "alignment": "Use age at observation and combine disjoint source strata only when boundaries and denominators support valid aggregation. Request finer cross-tabs or weighted microdata for overlapping bands. If unavailable, report only supported bands or gaps."
+    },
+    "requiredDatasets": [
+      {
+        "id": "D1",
+        "purpose": "Official employed population counts by target age band in the aligned reference window.",
+        "requiredFields": [
+          "Age or fine age bands",
+          "Weighted counts and units",
+          "Employment class including self-employment",
+          "Residence and workplace coverage",
+          "Reference and publication dates",
+          "Geographic scope",
+          "Weighting and revision notes",
+          "Resident coverage including remote workers and qualifying unpaid family workers",
+          "Design-based precision, replication information or justification for fixed totals",
+          "Sample and wave identifiers for overlap checks"
+        ],
+        "preferredSourceTypes": [
+          "Official national labour force survey tables",
+          "Official administrative or census tabulations with comparable coverage"
+        ]
+      },
+      {
+        "id": "D2",
+        "purpose": "Primary cross-tabs or microdata for professional AI use frequency among eligible workers by age.",
+        "requiredFields": [
+          "Age",
+          "Employment class and geography",
+          "Exact question wording and AI scope",
+          "Professional-use and frequency responses including non-users",
+          "Recall period",
+          "Fieldwork and publication dates",
+          "Sample frame and recruitment",
+          "Weighted denominators and numerators or proportions",
+          "Unweighted cell sizes",
+          "Weights and variance information",
+          "Nonresponse and suppression rules",
+          "Any-model item, deduplicated respondent data or joint use across models and jobs",
+          "Survey and wave identifiers, sample overlap with D1 and other reports",
+          "Strata, clusters, replicate weights or published design-based uncertainty",
+          "Resident and remote worker eligibility including workplace restrictions"
+        ],
+        "preferredSourceTypes": [
+          "Nationally representative primary surveys with technical documentation",
+          "Transparent primary worker surveys with documented coverage"
+        ]
+      },
+      {
+        "id": "D3",
+        "purpose": "Optional resident totals for coverage consistency checks only. Do not compute an all-adult rate.",
+        "requiredFields": [
+          "Age or fine age bands",
+          "Resident population counts and units",
+          "Geography and residence definition",
+          "Reference and publication dates",
+          "Revision notes"
+        ],
+        "preferredSourceTypes": [
+          "Official population estimates or census tabulations"
+        ]
+      }
+    ]
+  },
+  "workbooks": [
+    {
+      "rootSourceId": "S46",
+      "parentArtifactId": "R1",
+      "parentPath": "runs/japan-2026-001/08-targeted-discovery-i001-a002/sources/R1.bin",
+      "parentSha256": "1d4f5feb7302619168762235e926fbcfbe38bf886be4ae0ca73bc9042e793504",
+      "parentUrl": "https://www.e-stat.go.jp/stat-search/files?cycle=2&layout=datalist&month=23070900&page=1&tclass1=000001226847&tclass2=000001226848&toukei=00200531&tstat=000001226583&year=20260",
+      "locator": "HTML line 1454",
+      "href": "/stat-search/file-download?statInfId=000040521673&fileKind=0",
+      "resolvedTargetUrl": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040521673&fileKind=0",
+      "publisherVerification": "Official e-Stat LFS 00200531 survey catalogue, internal export control within the same MIC survey table row, no third-party handoff",
+      "title": "労働力調査 労働力調査（公表資料、時系列結果など） 地域別結果（結果原表） 基本集計 四半期 2026年7～9月期 | ファイル | 統計データを探す | 政府統計の総合窓口",
+      "row": "表番号 1 就業状態・主な活動状態・従業上の地位・雇用契約期間・産業，年齢階級別15歳以上人口 全国 調査年月 2026年7～9月期 公開（更新）日 2026-10-30 EXCEL EXCEL 閲覧用 DB",
+      "depth": 1,
+      "round": 2,
+      "artifactId": "L1",
+      "authorization": "approved",
+      "httpOutcome": 200,
+      "responseSha256": "e467e205b6c84f8e303a845b4e8fa6c8db154eb3d40fc57820b8102e288d4a70",
+      "dns": [
+        "192.29.183.38",
+        "192.29.56.104",
+        "192.29.61.251"
+      ],
+      "location": null,
+      "contentType": "application/octet-stream",
+      "path": "runs/japan-2026-001/09-evidence-validation-i001/sources/L1.bin",
+      "bytes": 63326
+    },
+    {
+      "rootSourceId": "S47",
+      "parentArtifactId": "R2",
+      "parentPath": "runs/japan-2026-001/08-targeted-discovery-i001-a002/sources/R2.bin",
+      "parentSha256": "b1bd7feba939a5a89e948e90a5ecef8c1fc3d418355e139ef5c273c0936190e2",
+      "parentUrl": "https://www.e-stat.go.jp/stat-search/files?cycle=1&layout=datalist&month=24101210&page=1&tclass1=000001226584&tclass2=000001226585&tclass3val=0&toukei=00200531&tstat=000001226583&year=20260",
+      "locator": "HTML line 1511",
+      "href": "/stat-search/file-download?statInfId=000040533437&fileKind=0",
+      "resolvedTargetUrl": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040533437&fileKind=0",
+      "publisherVerification": "Official e-Stat LFS 00200531 survey catalogue, internal export control within the same MIC survey table row, no third-party handoff",
+      "title": "労働力調査 労働力調査（公表資料、時系列結果など） 結果原表（各期の最も詳細な結果）※全国結果のみ 基本集計 月次 2026年10月 | ファイル | 統計データを探す | 政府統計の総合窓口",
+      "row": "表番号 I-2 就業状態・従業上の地位・雇用形態(非農林業雇用者については従業者規模)・雇用契約期間・主な活動状態・農林業・非農林業・世帯の種類・世帯の家族類型，年齢階級別15歳以上人口 調査年月 2026年10月 公開（更新）日 2026-12-01 EXCEL EXCEL 閲覧用 DB",
+      "depth": 1,
+      "round": 2,
+      "artifactId": "L2",
+      "authorization": "approved",
+      "httpOutcome": 200,
+      "responseSha256": "88ec5dc83616e101a6b3f4b202d7f6b9890ea766d0137881c6cf9082085a076b",
+      "dns": [
+        "192.29.183.38",
+        "192.29.56.104",
+        "192.29.61.251"
+      ],
+      "location": null,
+      "contentType": "application/octet-stream",
+      "path": "runs/japan-2026-001/09-evidence-validation-i001/sources/L2.bin",
+      "bytes": 115398
+    },
+    {
+      "rootSourceId": "S17",
+      "parentArtifactId": "S17",
+      "parentPath": "runs/japan-2026-001/08-targeted-discovery-i001-a002/inputs/runs/japan-2026-001/07-evidence-validation/sources/S17.bin",
+      "parentSha256": "43369a49786a215eb078e79b4519fcc5a3a4af303c5fbe52c02238f8031d2e78",
+      "parentUrl": "https://www.e-stat.go.jp/en/stat-search/files?cycle=2&layout=datalist&month=23070900&page=1&result_back=1&result_page=1&tclass1=000001226584&tclass2=000001226627&tclass3val=0&toukei=00200531&tstat=000001226583&year=20260",
+      "locator": "HTML line 1191",
+      "href": "/en/stat-search/file-download?statInfId=000040525537&fileKind=4",
+      "resolvedTargetUrl": "https://www.e-stat.go.jp/en/stat-search/file-download?statInfId=000040525537&fileKind=4",
+      "publisherVerification": "Official e-Stat LFS 00200531 survey catalogue, internal export control within the same MIC survey table row, no third-party handoff",
+      "title": "Labour Force Survey Labour force survey (Public documents, Historical data) Statistical tables (Most detailed figures for each period) *National results only Detailed tabulation Quarterly 2026Jul.-Sep. | File | Browse Statistics | 政府統計の総合窓口",
+      "row": "Table number I-3 Population aged 15 years old and over by labour force status, status in employment, type of employment, agri-/non-agriculture, reason for seeking a job, reason for leaving the previous job, kind of job sought, whether wishing to work, reason not to seek a job, age, education and relationship to the head of household Survey date 2026Jul.-Sep. Update date 2026-11-10 EXCEL Report",
+      "depth": 1,
+      "round": 2,
+      "artifactId": "L3",
+      "authorization": "approved",
+      "httpOutcome": 200,
+      "responseSha256": "bcb3158bffffe2530a9291eb1743c56e474b9303334a6d8f9b6c843b9e815b60",
+      "dns": [
+        "192.29.183.38",
+        "192.29.56.104",
+        "192.29.61.251"
+      ],
+      "location": null,
+      "contentType": "application/octet-stream",
+      "path": "runs/japan-2026-001/09-evidence-validation-i001/sources/L3.bin",
+      "bytes": 1014784
+    }
+  ],
+  "L3SheetInventory": [
+    {
+      "name": "1",
+      "mergedRanges": [
+        "AE9:AE13",
+        "AI9:AI13",
+        "AF11:AF13",
+        "AG11:AG13",
+        "AH11:AH13",
+        "AB11:AB13",
+        "AC11:AC13",
+        "AD11:AD13",
+        "R9:R13",
+        "S9:S13",
+        "W9:W13",
+        "AA9:AA13",
+        "T11:T13",
+        "U11:U13",
+        "V11:V13",
+        "X11:X13",
+        "Y11:Y13",
+        "Z11:Z13",
+        "AJ11:AJ13",
+        "AK11:AK13",
+        "AL11:AL13",
+        "AN11:AN13",
+        "AO11:AO13",
+        "AP11:AP13",
+        "AM9:AM13"
+      ],
+      "physicalCells": 4191,
+      "headers": {
+        "H8": "July-Sept. 2026",
+        "Q8": "Both sexes",
+        "R8": "Total",
+        "Z8": "(Ten thousand persons)",
+        "R9": "Total",
+        "S9": "15 to \n24 years old",
+        "W9": "25 to \n34 years old",
+        "AA9": "35 to \n44 years old",
+        "AE9": "45 to \n54 years old",
+        "AI9": "55 to \n64 years old",
+        "AM9": "65 years old and over\n"
+      },
+      "formulas": 0
+    },
+    {
+      "name": "2",
+      "mergedRanges": [
+        "AE9:AE13",
+        "AI9:AI13",
+        "AF11:AF13",
+        "AG11:AG13",
+        "AH11:AH13",
+        "AB11:AB13",
+        "AC11:AC13",
+        "AD11:AD13",
+        "R9:R13",
+        "S9:S13",
+        "W9:W13",
+        "AA9:AA13",
+        "T11:T13",
+        "U11:U13",
+        "V11:V13",
+        "X11:X13",
+        "Y11:Y13",
+        "Z11:Z13",
+        "AJ11:AJ13",
+        "AK11:AK13",
+        "AL11:AL13",
+        "AN11:AN13",
+        "AO11:AO13",
+        "AP11:AP13",
+        "AM9:AM13"
+      ],
+      "physicalCells": 4191,
+      "headers": {
+        "H8": "July-Sept. 2026",
+        "Q8": "Both sexes",
+        "R8": "Two-or-more-person household Total",
+        "Z8": "(Ten thousand persons)",
+        "R9": "Total",
+        "S9": "15 to \n24 years old",
+        "W9": "25 to \n34 years old",
+        "AA9": "35 to \n44 years old",
+        "AE9": "45 to \n54 years old",
+        "AI9": "55 to \n64 years old",
+        "AM9": "65 years old and over\n"
+      },
+      "formulas": 0
+    },
+    {
+      "name": "3",
+      "mergedRanges": [
+        "AE9:AE13",
+        "AI9:AI13",
+        "AF11:AF13",
+        "AG11:AG13",
+        "AH11:AH13",
+        "AB11:AB13",
+        "AC11:AC13",
+        "AD11:AD13",
+        "R9:R13",
+        "S9:S13",
+        "W9:W13",
+        "AA9:AA13",
+        "T11:T13",
+        "U11:U13",
+        "V11:V13",
+        "X11:X13",
+        "Y11:Y13",
+        "Z11:Z13",
+        "AJ11:AJ13",
+        "AK11:AK13",
+        "AL11:AL13",
+        "AN11:AN13",
+        "AO11:AO13",
+        "AP11:AP13",
+        "AM9:AM13"
+      ],
+      "physicalCells": 4191,
+      "headers": {
+        "H8": "July-Sept. 2026",
+        "Q8": "Both sexes",
+        "R8": "Two-or-more-person household of which the head of household",
+        "Z8": "(Ten thousand persons)",
+        "R9": "Total",
+        "S9": "15 to \n24 years old",
+        "W9": "25 to \n34 years old",
+        "AA9": "35 to \n44 years old",
+        "AE9": "45 to \n54 years old",
+        "AI9": "55 to \n64 years old",
+        "AM9": "65 years old and over\n"
+      },
+      "formulas": 0
+    },
+    {
+      "name": "4",
+      "mergedRanges": [
+        "AE9:AE13",
+        "AI9:AI13",
+        "AF11:AF13",
+        "AG11:AG13",
+        "AH11:AH13",
+        "AB11:AB13",
+        "AC11:AC13",
+        "AD11:AD13",
+        "R9:R13",
+        "S9:S13",
+        "W9:W13",
+        "AA9:AA13",
+        "T11:T13",
+        "U11:U13",
+        "V11:V13",
+        "X11:X13",
+        "Y11:Y13",
+        "Z11:Z13",
+        "AJ11:AJ13",
+        "AK11:AK13",
+        "AL11:AL13",
+        "AN11:AN13",
+        "AO11:AO13",
+        "AP11:AP13",
+        "AM9:AM13"
+      ],
+      "physicalCells": 4191,
+      "headers": {
+        "H8": "July-Sept. 2026",
+        "Q8": "Both sexes",
+        "R8": "Two-or-more-person household of which spouse of the head",
+        "Z8": "(Ten thousand persons)",
+        "R9": "Total",
+        "S9": "15 to \n24 years old",
+        "W9": "25 to \n34 years old",
+        "AA9": "35 to \n44 years old",
+        "AE9": "45 to \n54 years old",
+        "AI9": "55 to \n64 years old",
+        "AM9": "65 years old and over\n"
+      },
+      "formulas": 0
+    },
+    {
+      "name": "5",
+      "mergedRanges": [
+        "AE9:AE13",
+        "AI9:AI13",
+        "AF11:AF13",
+        "AG11:AG13",
+        "AH11:AH13",
+        "AB11:AB13",
+        "AC11:AC13",
+        "AD11:AD13",
+        "R9:R13",
+        "S9:S13",
+        "W9:W13",
+        "AA9:AA13",
+        "T11:T13",
+        "U11:U13",
+        "V11:V13",
+        "X11:X13",
+        "Y11:Y13",
+        "Z11:Z13",
+        "AJ11:AJ13",
+        "AK11:AK13",
+        "AL11:AL13",
+        "AN11:AN13",
+        "AO11:AO13",
+        "AP11:AP13",
+        "AM9:AM13"
+      ],
+      "physicalCells": 4191,
+      "headers": {
+        "H8": "July-Sept. 2026",
+        "Q8": "Both sexes",
+        "R8": "Two-or-more-person household of which other family members",
+        "Z8": "(Ten thousand persons)",
+        "R9": "Total",
+        "S9": "15 to \n24 years old",
+        "W9": "25 to \n34 years old",
+        "AA9": "35 to \n44 years old",
+        "AE9": "45 to \n54 years old",
+        "AI9": "55 to \n64 years old",
+        "AM9": "65 years old and over\n"
+      },
+      "formulas": 0
+    },
+    {
+      "name": "6",
+      "mergedRanges": [
+        "AE9:AE13",
+        "AI9:AI13",
+        "AF11:AF13",
+        "AG11:AG13",
+        "AH11:AH13",
+        "AB11:AB13",
+        "AC11:AC13",
+        "AD11:AD13",
+        "R9:R13",
+        "S9:S13",
+        "W9:W13",
+        "AA9:AA13",
+        "T11:T13",
+        "U11:U13",
+        "V11:V13",
+        "X11:X13",
+        "Y11:Y13",
+        "Z11:Z13",
+        "AJ11:AJ13",
+        "AK11:AK13",
+        "AL11:AL13",
+        "AN11:AN13",
+        "AO11:AO13",
+        "AP11:AP13",
+        "AM9:AM13"
+      ],
+      "physicalCells": 4191,
+      "headers": {
+        "H8": "July-Sept. 2026",
+        "Q8": "Both sexes",
+        "R8": "Other family members of which child or spouse of child",
+        "Z8": "(Ten thousand persons)",
+        "R9": "Total",
+        "S9": "15 to \n24 years old",
+        "W9": "25 to \n34 years old",
+        "AA9": "35 to \n44 years old",
+        "AE9": "45 to \n54 years old",
+        "AI9": "55 to \n64 years old",
+        "AM9": "65 years old and over\n"
+      },
+      "formulas": 0
+    },
+    {
+      "name": "7",
+      "mergedRanges": [
+        "AE9:AE13",
+        "AI9:AI13",
+        "AF11:AF13",
+        "AG11:AG13",
+        "AH11:AH13",
+        "AB11:AB13",
+        "AC11:AC13",
+        "AD11:AD13",
+        "R9:R13",
+        "S9:S13",
+        "W9:W13",
+        "AA9:AA13",
+        "T11:T13",
+        "U11:U13",
+        "V11:V13",
+        "X11:X13",
+        "Y11:Y13",
+        "Z11:Z13",
+        "AJ11:AJ13",
+        "AK11:AK13",
+        "AL11:AL13",
+        "AN11:AN13",
+        "AO11:AO13",
+        "AP11:AP13",
+        "AM9:AM13"
+      ],
+      "physicalCells": 4191,
+      "headers": {
+        "H8": "July-Sept. 2026",
+        "Q8": "Both sexes",
+        "R8": "Other family members of which other relative household",
+        "Z8": "(Ten thousand persons)",
+        "R9": "Total",
+        "S9": "15 to \n24 years old",
+        "W9": "25 to \n34 years old",
+        "AA9": "35 to \n44 years old",
+        "AE9": "45 to \n54 years old",
+        "AI9": "55 to \n64 years old",
+        "AM9": "65 years old and over\n"
+      },
+      "formulas": 0
+    },
+    {
+      "name": "8",
+      "mergedRanges": [
+        "AE9:AE13",
+        "AI9:AI13",
+        "AF11:AF13",
+        "AG11:AG13",
+        "AH11:AH13",
+        "AB11:AB13",
+        "AC11:AC13",
+        "AD11:AD13",
+        "R9:R13",
+        "S9:S13",
+        "W9:W13",
+        "AA9:AA13",
+        "T11:T13",
+        "U11:U13",
+        "V11:V13",
+        "X11:X13",
+        "Y11:Y13",
+        "Z11:Z13",
+        "AJ11:AJ13",
+        "AK11:AK13",
+        "AL11:AL13",
+        "AN11:AN13",
+        "AO11:AO13",
+        "AP11:AP13",
+        "AM9:AM13"
+      ],
+      "physicalCells": 4191,
+      "headers": {
+        "H8": "July-Sept. 2026",
+        "Q8": "Both sexes",
+        "R8": "One-person household",
+        "Z8": "(Ten thousand persons)",
+        "R9": "Total",
+        "S9": "15 to \n24 years old",
+        "W9": "25 to \n34 years old",
+        "AA9": "35 to \n44 years old",
+        "AE9": "45 to \n54 years old",
+        "AI9": "55 to \n64 years old",
+        "AM9": "65 years old and over\n"
+      },
+      "formulas": 0
+    },
+    {
+      "name": "9",
+      "mergedRanges": [
+        "AE9:AE13",
+        "AI9:AI13",
+        "AF11:AF13",
+        "AG11:AG13",
+        "AH11:AH13",
+        "AB11:AB13",
+        "AC11:AC13",
+        "AD11:AD13",
+        "R9:R13",
+        "S9:S13",
+        "W9:W13",
+        "AA9:AA13",
+        "T11:T13",
+        "U11:U13",
+        "V11:V13",
+        "X11:X13",
+        "Y11:Y13",
+        "Z11:Z13",
+        "AJ11:AJ13",
+        "AK11:AK13",
+        "AL11:AL13",
+        "AN11:AN13",
+        "AO11:AO13",
+        "AP11:AP13",
+        "AM9:AM13"
+      ],
+      "physicalCells": 4191,
+      "headers": {
+        "H8": "July-Sept. 2026",
+        "Q8": "Male",
+        "R8": "Total",
+        "Z8": "(Ten thousand persons)",
+        "R9": "Total",
+        "S9": "15 to \n24 years old",
+        "W9": "25 to \n34 years old",
+        "AA9": "35 to \n44 years old",
+        "AE9": "45 to \n54 years old",
+        "AI9": "55 to \n64 years old",
+        "AM9": "65 years old and over\n"
+      },
+      "formulas": 0
+    },
+    {
+      "name": "10",
+      "mergedRanges": [
+        "AE9:AE13",
+        "AI9:AI13",
+        "AF11:AF13",
+        "AG11:AG13",
+        "AH11:AH13",
+        "AB11:AB13",
+        "AC11:AC13",
+        "AD11:AD13",
+        "R9:R13",
+        "S9:S13",
+        "W9:W13",
+        "AA9:AA13",
+        "T11:T13",
+        "U11:U13",
+        "V11:V13",
+        "X11:X13",
+        "Y11:Y13",
+        "Z11:Z13",
+        "AJ11:AJ13",
+        "AK11:AK13",
+        "AL11:AL13",
+        "AN11:AN13",
+        "AO11:AO13",
+        "AP11:AP13",
+        "AM9:AM13"
+      ],
+      "physicalCells": 4191,
+      "headers": {
+        "H8": "July-Sept. 2026",
+        "Q8": "Male",
+        "R8": "Two-or-more-person household Total",
+        "Z8": "(Ten thousand persons)",
+        "R9": "Total",
+        "S9": "15 to \n24 years old",
+        "W9": "25 to \n34 years old",
+        "AA9": "35 to \n44 years old",
+        "AE9": "45 to \n54 years old",
+        "AI9": "55 to \n64 years old",
+        "AM9": "65 years old and over\n"
+      },
+      "formulas": 0
+    },
+    {
+      "name": "11",
+      "mergedRanges": [
+        "AE9:AE13",
+        "AI9:AI13",
+        "AF11:AF13",
+        "AG11:AG13",
+        "AH11:AH13",
+        "AB11:AB13",
+        "AC11:AC13",
+        "AD11:AD13",
+        "R9:R13",
+        "S9:S13",
+        "W9:W13",
+        "AA9:AA13",
+        "T11:T13",
+        "U11:U13",
+        "V11:V13",
+        "X11:X13",
+        "Y11:Y13",
+        "Z11:Z13",
+        "AJ11:AJ13",
+        "AK11:AK13",
+        "AL11:AL13",
+        "AN11:AN13",
+        "AO11:AO13",
+        "AP11:AP13",
+        "AM9:AM13"
+      ],
+      "physicalCells": 4191,
+      "headers": {
+        "H8": "July-Sept. 2026",
+        "Q8": "Male",
+        "R8": "Two-or-more-person household of which the head of household",
+        "Z8": "(Ten thousand persons)",
+        "R9": "Total",
+        "S9": "15 to \n24 years old",
+        "W9": "25 to \n34 years old",
+        "AA9": "35 to \n44 years old",
+        "AE9": "45 to \n54 years old",
+        "AI9": "55 to \n64 years old",
+        "AM9": "65 years old and over\n"
+      },
+      "formulas": 0
+    },
+    {
+      "name": "12",
+      "mergedRanges": [
+        "AE9:AE13",
+        "AI9:AI13",
+        "AF11:AF13",
+        "AG11:AG13",
+        "AH11:AH13",
+        "AB11:AB13",
+        "AC11:AC13",
+        "AD11:AD13",
+        "R9:R13",
+        "S9:S13",
+        "W9:W13",
+        "AA9:AA13",
+        "T11:T13",
+        "U11:U13",
+        "V11:V13",
+        "X11:X13",
+        "Y11:Y13",
+        "Z11:Z13",
+        "AJ11:AJ13",
+        "AK11:AK13",
+        "AL11:AL13",
+        "AN11:AN13",
+        "AO11:AO13",
+        "AP11:AP13",
+        "AM9:AM13"
+      ],
+      "physicalCells": 4191,
+      "headers": {
+        "H8": "July-Sept. 2026",
+        "Q8": "Male",
+        "R8": "Two-or-more-person household of which spouse of the head",
+        "Z8": "(Ten thousand persons)",
+        "R9": "Total",
+        "S9": "15 to \n24 years old",
+        "W9": "25 to \n34 years old",
+        "AA9": "35 to \n44 years old",
+        "AE9": "45 to \n54 years old",
+        "AI9": "55 to \n64 years old",
+        "AM9": "65 years old and over\n"
+      },
+      "formulas": 0
+    },
+    {
+      "name": "13",
+      "mergedRanges": [
+        "AE9:AE13",
+        "AI9:AI13",
+        "AF11:AF13",
+        "AG11:AG13",
+        "AH11:AH13",
+        "AB11:AB13",
+        "AC11:AC13",
+        "AD11:AD13",
+        "R9:R13",
+        "S9:S13",
+        "W9:W13",
+        "AA9:AA13",
+        "T11:T13",
+        "U11:U13",
+        "V11:V13",
+        "X11:X13",
+        "Y11:Y13",
+        "Z11:Z13",
+        "AJ11:AJ13",
+        "AK11:AK13",
+        "AL11:AL13",
+        "AN11:AN13",
+        "AO11:AO13",
+        "AP11:AP13",
+        "AM9:AM13"
+      ],
+      "physicalCells": 4191,
+      "headers": {
+        "H8": "July-Sept. 2026",
+        "Q8": "Male",
+        "R8": "Two-or-more-person household of which other family members",
+        "Z8": "(Ten thousand persons)",
+        "R9": "Total",
+        "S9": "15 to \n24 years old",
+        "W9": "25 to \n34 years old",
+        "AA9": "35 to \n44 years old",
+        "AE9": "45 to \n54 years old",
+        "AI9": "55 to \n64 years old",
+        "AM9": "65 years old and over\n"
+      },
+      "formulas": 0
+    },
+    {
+      "name": "14",
+      "mergedRanges": [
+        "AE9:AE13",
+        "AI9:AI13",
+        "AF11:AF13",
+        "AG11:AG13",
+        "AH11:AH13",
+        "AB11:AB13",
+        "AC11:AC13",
+        "AD11:AD13",
+        "R9:R13",
+        "S9:S13",
+        "W9:W13",
+        "AA9:AA13",
+        "T11:T13",
+        "U11:U13",
+        "V11:V13",
+        "X11:X13",
+        "Y11:Y13",
+        "Z11:Z13",
+        "AJ11:AJ13",
+        "AK11:AK13",
+        "AL11:AL13",
+        "AN11:AN13",
+        "AO11:AO13",
+        "AP11:AP13",
+        "AM9:AM13"
+      ],
+      "physicalCells": 4191,
+      "headers": {
+        "H8": "July-Sept. 2026",
+        "Q8": "Male",
+        "R8": "Other family members of which child or spouse of child",
+        "Z8": "(Ten thousand persons)",
+        "R9": "Total",
+        "S9": "15 to \n24 years old",
+        "W9": "25 to \n34 years old",
+        "AA9": "35 to \n44 years old",
+        "AE9": "45 to \n54 years old",
+        "AI9": "55 to \n64 years old",
+        "AM9": "65 years old and over\n"
+      },
+      "formulas": 0
+    },
+    {
+      "name": "15",
+      "mergedRanges": [
+        "AE9:AE13",
+        "AI9:AI13",
+        "AF11:AF13",
+        "AG11:AG13",
+        "AH11:AH13",
+        "AB11:AB13",
+        "AC11:AC13",
+        "AD11:AD13",
+        "R9:R13",
+        "S9:S13",
+        "W9:W13",
+        "AA9:AA13",
+        "T11:T13",
+        "U11:U13",
+        "V11:V13",
+        "X11:X13",
+        "Y11:Y13",
+        "Z11:Z13",
+        "AJ11:AJ13",
+        "AK11:AK13",
+        "AL11:AL13",
+        "AN11:AN13",
+        "AO11:AO13",
+        "AP11:AP13",
+        "AM9:AM13"
+      ],
+      "physicalCells": 4191,
+      "headers": {
+        "H8": "July-Sept. 2026",
+        "Q8": "Male",
+        "R8": "Other family members of which other relative household",
+        "Z8": "(Ten thousand persons)",
+        "R9": "Total",
+        "S9": "15 to \n24 years old",
+        "W9": "25 to \n34 years old",
+        "AA9": "35 to \n44 years old",
+        "AE9": "45 to \n54 years old",
+        "AI9": "55 to \n64 years old",
+        "AM9": "65 years old and over\n"
+      },
+      "formulas": 0
+    },
+    {
+      "name": "16",
+      "mergedRanges": [
+        "AE9:AE13",
+        "AI9:AI13",
+        "AF11:AF13",
+        "AG11:AG13",
+        "AH11:AH13",
+        "AB11:AB13",
+        "AC11:AC13",
+        "AD11:AD13",
+        "R9:R13",
+        "S9:S13",
+        "W9:W13",
+        "AA9:AA13",
+        "T11:T13",
+        "U11:U13",
+        "V11:V13",
+        "X11:X13",
+        "Y11:Y13",
+        "Z11:Z13",
+        "AJ11:AJ13",
+        "AK11:AK13",
+        "AL11:AL13",
+        "AN11:AN13",
+        "AO11:AO13",
+        "AP11:AP13",
+        "AM9:AM13"
+      ],
+      "physicalCells": 4191,
+      "headers": {
+        "H8": "July-Sept. 2026",
+        "Q8": "Male",
+        "R8": "One-person household",
+        "Z8": "(Ten thousand persons)",
+        "R9": "Total",
+        "S9": "15 to \n24 years old",
+        "W9": "25 to \n34 years old",
+        "AA9": "35 to \n44 years old",
+        "AE9": "45 to \n54 years old",
+        "AI9": "55 to \n64 years old",
+        "AM9": "65 years old and over\n"
+      },
+      "formulas": 0
+    },
+    {
+      "name": "17",
+      "mergedRanges": [
+        "AE9:AE13",
+        "AI9:AI13",
+        "AF11:AF13",
+        "AG11:AG13",
+        "AH11:AH13",
+        "AB11:AB13",
+        "AC11:AC13",
+        "AD11:AD13",
+        "R9:R13",
+        "S9:S13",
+        "W9:W13",
+        "AA9:AA13",
+        "T11:T13",
+        "U11:U13",
+        "V11:V13",
+        "X11:X13",
+        "Y11:Y13",
+        "Z11:Z13",
+        "AJ11:AJ13",
+        "AK11:AK13",
+        "AL11:AL13",
+        "AN11:AN13",
+        "AO11:AO13",
+        "AP11:AP13",
+        "AM9:AM13"
+      ],
+      "physicalCells": 4191,
+      "headers": {
+        "H8": "July-Sept. 2026",
+        "Q8": "Female",
+        "R8": "Total",
+        "Z8": "(Ten thousand persons)",
+        "R9": "Total",
+        "S9": "15 to \n24 years old",
+        "W9": "25 to \n34 years old",
+        "AA9": "35 to \n44 years old",
+        "AE9": "45 to \n54 years old",
+        "AI9": "55 to \n64 years old",
+        "AM9": "65 years old and over\n"
+      },
+      "formulas": 0
+    },
+    {
+      "name": "18",
+      "mergedRanges": [
+        "AE9:AE13",
+        "AI9:AI13",
+        "AF11:AF13",
+        "AG11:AG13",
+        "AH11:AH13",
+        "AB11:AB13",
+        "AC11:AC13",
+        "AD11:AD13",
+        "R9:R13",
+        "S9:S13",
+        "W9:W13",
+        "AA9:AA13",
+        "T11:T13",
+        "U11:U13",
+        "V11:V13",
+        "X11:X13",
+        "Y11:Y13",
+        "Z11:Z13",
+        "AJ11:AJ13",
+        "AK11:AK13",
+        "AL11:AL13",
+        "AN11:AN13",
+        "AO11:AO13",
+        "AP11:AP13",
+        "AM9:AM13"
+      ],
+      "physicalCells": 4191,
+      "headers": {
+        "H8": "July-Sept. 2026",
+        "Q8": "Female",
+        "R8": "Two-or-more-person household Total",
+        "Z8": "(Ten thousand persons)",
+        "R9": "Total",
+        "S9": "15 to \n24 years old",
+        "W9": "25 to \n34 years old",
+        "AA9": "35 to \n44 years old",
+        "AE9": "45 to \n54 years old",
+        "AI9": "55 to \n64 years old",
+        "AM9": "65 years old and over\n"
+      },
+      "formulas": 0
+    },
+    {
+      "name": "19",
+      "mergedRanges": [
+        "AE9:AE13",
+        "AI9:AI13",
+        "AF11:AF13",
+        "AG11:AG13",
+        "AH11:AH13",
+        "AB11:AB13",
+        "AC11:AC13",
+        "AD11:AD13",
+        "R9:R13",
+        "S9:S13",
+        "W9:W13",
+        "AA9:AA13",
+        "T11:T13",
+        "U11:U13",
+        "V11:V13",
+        "X11:X13",
+        "Y11:Y13",
+        "Z11:Z13",
+        "AJ11:AJ13",
+        "AK11:AK13",
+        "AL11:AL13",
+        "AN11:AN13",
+        "AO11:AO13",
+        "AP11:AP13",
+        "AM9:AM13"
+      ],
+      "physicalCells": 4191,
+      "headers": {
+        "H8": "July-Sept. 2026",
+        "Q8": "Female",
+        "R8": "Two-or-more-person household of which the head of household",
+        "Z8": "(Ten thousand persons)",
+        "R9": "Total",
+        "S9": "15 to \n24 years old",
+        "W9": "25 to \n34 years old",
+        "AA9": "35 to \n44 years old",
+        "AE9": "45 to \n54 years old",
+        "AI9": "55 to \n64 years old",
+        "AM9": "65 years old and over\n"
+      },
+      "formulas": 0
+    },
+    {
+      "name": "20",
+      "mergedRanges": [
+        "AE9:AE13",
+        "AI9:AI13",
+        "AF11:AF13",
+        "AG11:AG13",
+        "AH11:AH13",
+        "AB11:AB13",
+        "AC11:AC13",
+        "AD11:AD13",
+        "R9:R13",
+        "S9:S13",
+        "W9:W13",
+        "AA9:AA13",
+        "T11:T13",
+        "U11:U13",
+        "V11:V13",
+        "X11:X13",
+        "Y11:Y13",
+        "Z11:Z13",
+        "AJ11:AJ13",
+        "AK11:AK13",
+        "AL11:AL13",
+        "AN11:AN13",
+        "AO11:AO13",
+        "AP11:AP13",
+        "AM9:AM13"
+      ],
+      "physicalCells": 4191,
+      "headers": {
+        "H8": "July-Sept. 2026",
+        "Q8": "Female",
+        "R8": "Two-or-more-person household of which spouse of the head",
+        "Z8": "(Ten thousand persons)",
+        "R9": "Total",
+        "S9": "15 to \n24 years old",
+        "W9": "25 to \n34 years old",
+        "AA9": "35 to \n44 years old",
+        "AE9": "45 to \n54 years old",
+        "AI9": "55 to \n64 years old",
+        "AM9": "65 years old and over\n"
+      },
+      "formulas": 0
+    },
+    {
+      "name": "21",
+      "mergedRanges": [
+        "AE9:AE13",
+        "AI9:AI13",
+        "AF11:AF13",
+        "AG11:AG13",
+        "AH11:AH13",
+        "AB11:AB13",
+        "AC11:AC13",
+        "AD11:AD13",
+        "R9:R13",
+        "S9:S13",
+        "W9:W13",
+        "AA9:AA13",
+        "T11:T13",
+        "U11:U13",
+        "V11:V13",
+        "X11:X13",
+        "Y11:Y13",
+        "Z11:Z13",
+        "AJ11:AJ13",
+        "AK11:AK13",
+        "AL11:AL13",
+        "AN11:AN13",
+        "AO11:AO13",
+        "AP11:AP13",
+        "AM9:AM13"
+      ],
+      "physicalCells": 4191,
+      "headers": {
+        "H8": "July-Sept. 2026",
+        "Q8": "Female",
+        "R8": "Two-or-more-person household of which other family members",
+        "Z8": "(Ten thousand persons)",
+        "R9": "Total",
+        "S9": "15 to \n24 years old",
+        "W9": "25 to \n34 years old",
+        "AA9": "35 to \n44 years old",
+        "AE9": "45 to \n54 years old",
+        "AI9": "55 to \n64 years old",
+        "AM9": "65 years old and over\n"
+      },
+      "formulas": 0
+    },
+    {
+      "name": "22",
+      "mergedRanges": [
+        "AE9:AE13",
+        "AI9:AI13",
+        "AF11:AF13",
+        "AG11:AG13",
+        "AH11:AH13",
+        "AB11:AB13",
+        "AC11:AC13",
+        "AD11:AD13",
+        "R9:R13",
+        "S9:S13",
+        "W9:W13",
+        "AA9:AA13",
+        "T11:T13",
+        "U11:U13",
+        "V11:V13",
+        "X11:X13",
+        "Y11:Y13",
+        "Z11:Z13",
+        "AJ11:AJ13",
+        "AK11:AK13",
+        "AL11:AL13",
+        "AN11:AN13",
+        "AO11:AO13",
+        "AP11:AP13",
+        "AM9:AM13"
+      ],
+      "physicalCells": 4191,
+      "headers": {
+        "H8": "July-Sept. 2026",
+        "Q8": "Female",
+        "R8": "Other family members of which child or spouse of child",
+        "Z8": "(Ten thousand persons)",
+        "R9": "Total",
+        "S9": "15 to \n24 years old",
+        "W9": "25 to \n34 years old",
+        "AA9": "35 to \n44 years old",
+        "AE9": "45 to \n54 years old",
+        "AI9": "55 to \n64 years old",
+        "AM9": "65 years old and over\n"
+      },
+      "formulas": 0
+    },
+    {
+      "name": "23",
+      "mergedRanges": [
+        "AE9:AE13",
+        "AI9:AI13",
+        "AF11:AF13",
+        "AG11:AG13",
+        "AH11:AH13",
+        "AB11:AB13",
+        "AC11:AC13",
+        "AD11:AD13",
+        "R9:R13",
+        "S9:S13",
+        "W9:W13",
+        "AA9:AA13",
+        "T11:T13",
+        "U11:U13",
+        "V11:V13",
+        "X11:X13",
+        "Y11:Y13",
+        "Z11:Z13",
+        "AJ11:AJ13",
+        "AK11:AK13",
+        "AL11:AL13",
+        "AN11:AN13",
+        "AO11:AO13",
+        "AP11:AP13",
+        "AM9:AM13"
+      ],
+      "physicalCells": 4191,
+      "headers": {
+        "H8": "July-Sept. 2026",
+        "Q8": "Female",
+        "R8": "Other family members of which other relative household",
+        "Z8": "(Ten thousand persons)",
+        "R9": "Total",
+        "S9": "15 to \n24 years old",
+        "W9": "25 to \n34 years old",
+        "AA9": "35 to \n44 years old",
+        "AE9": "45 to \n54 years old",
+        "AI9": "55 to \n64 years old",
+        "AM9": "65 years old and over\n"
+      },
+      "formulas": 0
+    },
+    {
+      "name": "24",
+      "mergedRanges": [
+        "AE9:AE13",
+        "AI9:AI13",
+        "AF11:AF13",
+        "AG11:AG13",
+        "AH11:AH13",
+        "AB11:AB13",
+        "AC11:AC13",
+        "AD11:AD13",
+        "R9:R13",
+        "S9:S13",
+        "W9:W13",
+        "AA9:AA13",
+        "T11:T13",
+        "U11:U13",
+        "V11:V13",
+        "X11:X13",
+        "Y11:Y13",
+        "Z11:Z13",
+        "AJ11:AJ13",
+        "AK11:AK13",
+        "AL11:AL13",
+        "AN11:AN13",
+        "AO11:AO13",
+        "AP11:AP13",
+        "AM9:AM13"
+      ],
+      "physicalCells": 4191,
+      "headers": {
+        "H8": "July-Sept. 2026",
+        "Q8": "Female",
+        "R8": "One-person household",
+        "Z8": "(Ten thousand persons)",
+        "R9": "Total",
+        "S9": "15 to \n24 years old",
+        "W9": "25 to \n34 years old",
+        "AA9": "35 to \n44 years old",
+        "AE9": "45 to \n54 years old",
+        "AI9": "55 to \n64 years old",
+        "AM9": "65 years old and over\n"
+      },
+      "formulas": 0
+    }
+  ],
+  "candidateObservations": [
+    {
+      "candidateId": "E010-L3-1-R17",
+      "lineage": {
+        "path": "runs/japan-2026-001/09-evidence-validation-i001/sources/L3.bin",
+        "sha256": "bcb3158bffffe2530a9291eb1743c56e474b9303334a6d8f9b6c843b9e815b60",
+        "pathBase": "repository_root",
+        "artifact": "L3",
+        "parent": "S17 HTML line 1191",
+        "sheet": "1",
+        "cell": "R17",
+        "label": "J17",
+        "age": "R9",
+        "period": "H8",
+        "sex": "Q8",
+        "household": "R8",
+        "unit": "Z8",
+        "population": "H15",
+        "table": "R4:S7",
+        "parser": {
+          "path": "runs/japan-2026-001/10-deterministic-document-parsing/extracted-cells.json",
+          "sha256": "52c2e362704f53e2ef0361970f26560f555cb3704ce05a66c5efd8ad3cc4cc14",
+          "pathBase": "repository_root"
+        }
+      },
+      "typedCell": {
+        "address": "R17",
+        "type": "NUMERIC",
+        "raw": 6857.0,
+        "formula": null,
+        "cached": null,
+        "formatted": "6857",
+        "formatId": 0,
+        "format": "General",
+        "comment": null
+      },
+      "original": {
+        "J17": "Employed person",
+        "R9": "Total",
+        "H8": "July-Sept. 2026",
+        "Q8": "Both sexes",
+        "R8": "Total",
+        "Z8": "(Ten thousand persons)",
+        "H15": "Population aged 15 years old and over"
+      },
+      "translationEnglish": [
+        "Employed persons",
+        "Total aged 15+",
+        "July–September 2026",
+        "Both sexes",
+        "All household types",
+        "Ten thousand persons"
+      ],
+      "classificationRecommendation": "proxy",
+      "use": "Quarterly context only. Age boundaries cross target limits. Status subsets overlap the employed total."
+    },
+    {
+      "candidateId": "E010-L3-1-S17",
+      "lineage": {
+        "path": "runs/japan-2026-001/09-evidence-validation-i001/sources/L3.bin",
+        "sha256": "bcb3158bffffe2530a9291eb1743c56e474b9303334a6d8f9b6c843b9e815b60",
+        "pathBase": "repository_root",
+        "artifact": "L3",
+        "parent": "S17 HTML line 1191",
+        "sheet": "1",
+        "cell": "S17",
+        "label": "J17",
+        "age": "S9",
+        "period": "H8",
+        "sex": "Q8",
+        "household": "R8",
+        "unit": "Z8",
+        "population": "H15",
+        "table": "R4:S7",
+        "parser": {
+          "path": "runs/japan-2026-001/10-deterministic-document-parsing/extracted-cells.json",
+          "sha256": "52c2e362704f53e2ef0361970f26560f555cb3704ce05a66c5efd8ad3cc4cc14",
+          "pathBase": "repository_root"
+        }
+      },
+      "typedCell": {
+        "address": "S17",
+        "type": "NUMERIC",
+        "raw": 581.0,
+        "formula": null,
+        "cached": null,
+        "formatted": "581",
+        "formatId": 0,
+        "format": "General",
+        "comment": null
+      },
+      "original": {
+        "J17": "Employed person",
+        "S9": "15 to \n24 years old",
+        "H8": "July-Sept. 2026",
+        "Q8": "Both sexes",
+        "R8": "Total",
+        "Z8": "(Ten thousand persons)",
+        "H15": "Population aged 15 years old and over"
+      },
+      "translationEnglish": [
+        "Employed persons",
+        "15–24",
+        "July–September 2026",
+        "Both sexes",
+        "All household types",
+        "Ten thousand persons"
+      ],
+      "classificationRecommendation": "proxy",
+      "use": "Quarterly context only. Age boundaries cross target limits. Status subsets overlap the employed total."
+    },
+    {
+      "candidateId": "E010-L3-1-W17",
+      "lineage": {
+        "path": "runs/japan-2026-001/09-evidence-validation-i001/sources/L3.bin",
+        "sha256": "bcb3158bffffe2530a9291eb1743c56e474b9303334a6d8f9b6c843b9e815b60",
+        "pathBase": "repository_root",
+        "artifact": "L3",
+        "parent": "S17 HTML line 1191",
+        "sheet": "1",
+        "cell": "W17",
+        "label": "J17",
+        "age": "W9",
+        "period": "H8",
+        "sex": "Q8",
+        "household": "R8",
+        "unit": "Z8",
+        "population": "H15",
+        "table": "R4:S7",
+        "parser": {
+          "path": "runs/japan-2026-001/10-deterministic-document-parsing/extracted-cells.json",
+          "sha256": "52c2e362704f53e2ef0361970f26560f555cb3704ce05a66c5efd8ad3cc4cc14",
+          "pathBase": "repository_root"
+        }
+      },
+      "typedCell": {
+        "address": "W17",
+        "type": "NUMERIC",
+        "raw": 1164.0,
+        "formula": null,
+        "cached": null,
+        "formatted": "1164",
+        "formatId": 0,
+        "format": "General",
+        "comment": null
+      },
+      "original": {
+        "J17": "Employed person",
+        "W9": "25 to \n34 years old",
+        "H8": "July-Sept. 2026",
+        "Q8": "Both sexes",
+        "R8": "Total",
+        "Z8": "(Ten thousand persons)",
+        "H15": "Population aged 15 years old and over"
+      },
+      "translationEnglish": [
+        "Employed persons",
+        "25–34",
+        "July–September 2026",
+        "Both sexes",
+        "All household types",
+        "Ten thousand persons"
+      ],
+      "classificationRecommendation": "proxy",
+      "use": "Quarterly context only. Age boundaries cross target limits. Status subsets overlap the employed total."
+    },
+    {
+      "candidateId": "E010-L3-1-AA17",
+      "lineage": {
+        "path": "runs/japan-2026-001/09-evidence-validation-i001/sources/L3.bin",
+        "sha256": "bcb3158bffffe2530a9291eb1743c56e474b9303334a6d8f9b6c843b9e815b60",
+        "pathBase": "repository_root",
+        "artifact": "L3",
+        "parent": "S17 HTML line 1191",
+        "sheet": "1",
+        "cell": "AA17",
+        "label": "J17",
+        "age": "AA9",
+        "period": "H8",
+        "sex": "Q8",
+        "household": "R8",
+        "unit": "Z8",
+        "population": "H15",
+        "table": "R4:S7",
+        "parser": {
+          "path": "runs/japan-2026-001/10-deterministic-document-parsing/extracted-cells.json",
+          "sha256": "52c2e362704f53e2ef0361970f26560f555cb3704ce05a66c5efd8ad3cc4cc14",
+          "pathBase": "repository_root"
+        }
+      },
+      "typedCell": {
+        "address": "AA17",
+        "type": "NUMERIC",
+        "raw": 1232.0,
+        "formula": null,
+        "cached": null,
+        "formatted": "1232",
+        "formatId": 0,
+        "format": "General",
+        "comment": null
+      },
+      "original": {
+        "J17": "Employed person",
+        "AA9": "35 to \n44 years old",
+        "H8": "July-Sept. 2026",
+        "Q8": "Both sexes",
+        "R8": "Total",
+        "Z8": "(Ten thousand persons)",
+        "H15": "Population aged 15 years old and over"
+      },
+      "translationEnglish": [
+        "Employed persons",
+        "35–44",
+        "July–September 2026",
+        "Both sexes",
+        "All household types",
+        "Ten thousand persons"
+      ],
+      "classificationRecommendation": "proxy",
+      "use": "Quarterly context only. Age boundaries cross target limits. Status subsets overlap the employed total."
+    },
+    {
+      "candidateId": "E010-L3-1-AE17",
+      "lineage": {
+        "path": "runs/japan-2026-001/09-evidence-validation-i001/sources/L3.bin",
+        "sha256": "bcb3158bffffe2530a9291eb1743c56e474b9303334a6d8f9b6c843b9e815b60",
+        "pathBase": "repository_root",
+        "artifact": "L3",
+        "parent": "S17 HTML line 1191",
+        "sheet": "1",
+        "cell": "AE17",
+        "label": "J17",
+        "age": "AE9",
+        "period": "H8",
+        "sex": "Q8",
+        "household": "R8",
+        "unit": "Z8",
+        "population": "H15",
+        "table": "R4:S7",
+        "parser": {
+          "path": "runs/japan-2026-001/10-deterministic-document-parsing/extracted-cells.json",
+          "sha256": "52c2e362704f53e2ef0361970f26560f555cb3704ce05a66c5efd8ad3cc4cc14",
+          "pathBase": "repository_root"
+        }
+      },
+      "typedCell": {
+        "address": "AE17",
+        "type": "NUMERIC",
+        "raw": 1571.0,
+        "formula": null,
+        "cached": null,
+        "formatted": "1571",
+        "formatId": 0,
+        "format": "General",
+        "comment": null
+      },
+      "original": {
+        "J17": "Employed person",
+        "AE9": "45 to \n54 years old",
+        "H8": "July-Sept. 2026",
+        "Q8": "Both sexes",
+        "R8": "Total",
+        "Z8": "(Ten thousand persons)",
+        "H15": "Population aged 15 years old and over"
+      },
+      "translationEnglish": [
+        "Employed persons",
+        "45–54",
+        "July–September 2026",
+        "Both sexes",
+        "All household types",
+        "Ten thousand persons"
+      ],
+      "classificationRecommendation": "proxy",
+      "use": "Quarterly context only. Age boundaries cross target limits. Status subsets overlap the employed total."
+    },
+    {
+      "candidateId": "E010-L3-1-AI17",
+      "lineage": {
+        "path": "runs/japan-2026-001/09-evidence-validation-i001/sources/L3.bin",
+        "sha256": "bcb3158bffffe2530a9291eb1743c56e474b9303334a6d8f9b6c843b9e815b60",
+        "pathBase": "repository_root",
+        "artifact": "L3",
+        "parent": "S17 HTML line 1191",
+        "sheet": "1",
+        "cell": "AI17",
+        "label": "J17",
+        "age": "AI9",
+        "period": "H8",
+        "sex": "Q8",
+        "household": "R8",
+        "unit": "Z8",
+        "population": "H15",
+        "table": "R4:S7",
+        "parser": {
+          "path": "runs/japan-2026-001/10-deterministic-document-parsing/extracted-cells.json",
+          "sha256": "52c2e362704f53e2ef0361970f26560f555cb3704ce05a66c5efd8ad3cc4cc14",
+          "pathBase": "repository_root"
+        }
+      },
+      "typedCell": {
+        "address": "AI17",
+        "type": "NUMERIC",
+        "raw": 1346.0,
+        "formula": null,
+        "cached": null,
+        "formatted": "1346",
+        "formatId": 0,
+        "format": "General",
+        "comment": null
+      },
+      "original": {
+        "J17": "Employed person",
+        "AI9": "55 to \n64 years old",
+        "H8": "July-Sept. 2026",
+        "Q8": "Both sexes",
+        "R8": "Total",
+        "Z8": "(Ten thousand persons)",
+        "H15": "Population aged 15 years old and over"
+      },
+      "translationEnglish": [
+        "Employed persons",
+        "55–64",
+        "July–September 2026",
+        "Both sexes",
+        "All household types",
+        "Ten thousand persons"
+      ],
+      "classificationRecommendation": "proxy",
+      "use": "Quarterly context only. Age boundaries cross target limits. Status subsets overlap the employed total."
+    },
+    {
+      "candidateId": "E010-L3-1-AM17",
+      "lineage": {
+        "path": "runs/japan-2026-001/09-evidence-validation-i001/sources/L3.bin",
+        "sha256": "bcb3158bffffe2530a9291eb1743c56e474b9303334a6d8f9b6c843b9e815b60",
+        "pathBase": "repository_root",
+        "artifact": "L3",
+        "parent": "S17 HTML line 1191",
+        "sheet": "1",
+        "cell": "AM17",
+        "label": "J17",
+        "age": "AM9",
+        "period": "H8",
+        "sex": "Q8",
+        "household": "R8",
+        "unit": "Z8",
+        "population": "H15",
+        "table": "R4:S7",
+        "parser": {
+          "path": "runs/japan-2026-001/10-deterministic-document-parsing/extracted-cells.json",
+          "sha256": "52c2e362704f53e2ef0361970f26560f555cb3704ce05a66c5efd8ad3cc4cc14",
+          "pathBase": "repository_root"
+        }
+      },
+      "typedCell": {
+        "address": "AM17",
+        "type": "NUMERIC",
+        "raw": 964.0,
+        "formula": null,
+        "cached": null,
+        "formatted": "964",
+        "formatId": 0,
+        "format": "General",
+        "comment": null
+      },
+      "original": {
+        "J17": "Employed person",
+        "AM9": "65 years old and over\n",
+        "H8": "July-Sept. 2026",
+        "Q8": "Both sexes",
+        "R8": "Total",
+        "Z8": "(Ten thousand persons)",
+        "H15": "Population aged 15 years old and over"
+      },
+      "translationEnglish": [
+        "Employed persons",
+        "65+",
+        "July–September 2026",
+        "Both sexes",
+        "All household types",
+        "Ten thousand persons"
+      ],
+      "classificationRecommendation": "proxy",
+      "use": "Quarterly context only. Age boundaries cross target limits. Status subsets overlap the employed total."
+    },
+    {
+      "candidateId": "E010-L3-1-R18",
+      "lineage": {
+        "path": "runs/japan-2026-001/09-evidence-validation-i001/sources/L3.bin",
+        "sha256": "bcb3158bffffe2530a9291eb1743c56e474b9303334a6d8f9b6c843b9e815b60",
+        "pathBase": "repository_root",
+        "artifact": "L3",
+        "parent": "S17 HTML line 1191",
+        "sheet": "1",
+        "cell": "R18",
+        "label": "L18",
+        "age": "R9",
+        "period": "H8",
+        "sex": "Q8",
+        "household": "R8",
+        "unit": "Z8",
+        "population": "H15",
+        "table": "R4:S7",
+        "parser": {
+          "path": "runs/japan-2026-001/10-deterministic-document-parsing/extracted-cells.json",
+          "sha256": "52c2e362704f53e2ef0361970f26560f555cb3704ce05a66c5efd8ad3cc4cc14",
+          "pathBase": "repository_root"
+        }
+      },
+      "typedCell": {
+        "address": "R18",
+        "type": "NUMERIC",
+        "raw": 492.0,
+        "formula": null,
+        "cached": null,
+        "formatted": "492",
+        "formatId": 0,
+        "format": "General",
+        "comment": null
+      },
+      "original": {
+        "L18": "Self-employed worker *incl. doing piecework at home",
+        "R9": "Total",
+        "H8": "July-Sept. 2026",
+        "Q8": "Both sexes",
+        "R8": "Total",
+        "Z8": "(Ten thousand persons)",
+        "H15": "Population aged 15 years old and over"
+      },
+      "translationEnglish": [
+        "Self-employed including home pieceworkers",
+        "Total aged 15+",
+        "July–September 2026",
+        "Both sexes",
+        "All household types",
+        "Ten thousand persons"
+      ],
+      "classificationRecommendation": "proxy",
+      "use": "Quarterly context only. Age boundaries cross target limits. Status subsets overlap the employed total."
+    },
+    {
+      "candidateId": "E010-L3-1-S18",
+      "lineage": {
+        "path": "runs/japan-2026-001/09-evidence-validation-i001/sources/L3.bin",
+        "sha256": "bcb3158bffffe2530a9291eb1743c56e474b9303334a6d8f9b6c843b9e815b60",
+        "pathBase": "repository_root",
+        "artifact": "L3",
+        "parent": "S17 HTML line 1191",
+        "sheet": "1",
+        "cell": "S18",
+        "label": "L18",
+        "age": "S9",
+        "period": "H8",
+        "sex": "Q8",
+        "household": "R8",
+        "unit": "Z8",
+        "population": "H15",
+        "table": "R4:S7",
+        "parser": {
+          "path": "runs/japan-2026-001/10-deterministic-document-parsing/extracted-cells.json",
+          "sha256": "52c2e362704f53e2ef0361970f26560f555cb3704ce05a66c5efd8ad3cc4cc14",
+          "pathBase": "repository_root"
+        }
+      },
+      "typedCell": {
+        "address": "S18",
+        "type": "NUMERIC",
+        "raw": 8.0,
+        "formula": null,
+        "cached": null,
+        "formatted": "8",
+        "formatId": 0,
+        "format": "General",
+        "comment": null
+      },
+      "original": {
+        "L18": "Self-employed worker *incl. doing piecework at home",
+        "S9": "15 to \n24 years old",
+        "H8": "July-Sept. 2026",
+        "Q8": "Both sexes",
+        "R8": "Total",
+        "Z8": "(Ten thousand persons)",
+        "H15": "Population aged 15 years old and over"
+      },
+      "translationEnglish": [
+        "Self-employed including home pieceworkers",
+        "15–24",
+        "July–September 2026",
+        "Both sexes",
+        "All household types",
+        "Ten thousand persons"
+      ],
+      "classificationRecommendation": "proxy",
+      "use": "Quarterly context only. Age boundaries cross target limits. Status subsets overlap the employed total."
+    },
+    {
+      "candidateId": "E010-L3-1-W18",
+      "lineage": {
+        "path": "runs/japan-2026-001/09-evidence-validation-i001/sources/L3.bin",
+        "sha256": "bcb3158bffffe2530a9291eb1743c56e474b9303334a6d8f9b6c843b9e815b60",
+        "pathBase": "repository_root",
+        "artifact": "L3",
+        "parent": "S17 HTML line 1191",
+        "sheet": "1",
+        "cell": "W18",
+        "label": "L18",
+        "age": "W9",
+        "period": "H8",
+        "sex": "Q8",
+        "household": "R8",
+        "unit": "Z8",
+        "population": "H15",
+        "table": "R4:S7",
+        "parser": {
+          "path": "runs/japan-2026-001/10-deterministic-document-parsing/extracted-cells.json",
+          "sha256": "52c2e362704f53e2ef0361970f26560f555cb3704ce05a66c5efd8ad3cc4cc14",
+          "pathBase": "repository_root"
+        }
+      },
+      "typedCell": {
+        "address": "W18",
+        "type": "NUMERIC",
+        "raw": 38.0,
+        "formula": null,
+        "cached": null,
+        "formatted": "38",
+        "formatId": 0,
+        "format": "General",
+        "comment": null
+      },
+      "original": {
+        "L18": "Self-employed worker *incl. doing piecework at home",
+        "W9": "25 to \n34 years old",
+        "H8": "July-Sept. 2026",
+        "Q8": "Both sexes",
+        "R8": "Total",
+        "Z8": "(Ten thousand persons)",
+        "H15": "Population aged 15 years old and over"
+      },
+      "translationEnglish": [
+        "Self-employed including home pieceworkers",
+        "25–34",
+        "July–September 2026",
+        "Both sexes",
+        "All household types",
+        "Ten thousand persons"
+      ],
+      "classificationRecommendation": "proxy",
+      "use": "Quarterly context only. Age boundaries cross target limits. Status subsets overlap the employed total."
+    },
+    {
+      "candidateId": "E010-L3-1-AA18",
+      "lineage": {
+        "path": "runs/japan-2026-001/09-evidence-validation-i001/sources/L3.bin",
+        "sha256": "bcb3158bffffe2530a9291eb1743c56e474b9303334a6d8f9b6c843b9e815b60",
+        "pathBase": "repository_root",
+        "artifact": "L3",
+        "parent": "S17 HTML line 1191",
+        "sheet": "1",
+        "cell": "AA18",
+        "label": "L18",
+        "age": "AA9",
+        "period": "H8",
+        "sex": "Q8",
+        "household": "R8",
+        "unit": "Z8",
+        "population": "H15",
+        "table": "R4:S7",
+        "parser": {
+          "path": "runs/japan-2026-001/10-deterministic-document-parsing/extracted-cells.json",
+          "sha256": "52c2e362704f53e2ef0361970f26560f555cb3704ce05a66c5efd8ad3cc4cc14",
+          "pathBase": "repository_root"
+        }
+      },
+      "typedCell": {
+        "address": "AA18",
+        "type": "NUMERIC",
+        "raw": 67.0,
+        "formula": null,
+        "cached": null,
+        "formatted": "67",
+        "formatId": 0,
+        "format": "General",
+        "comment": null
+      },
+      "original": {
+        "L18": "Self-employed worker *incl. doing piecework at home",
+        "AA9": "35 to \n44 years old",
+        "H8": "July-Sept. 2026",
+        "Q8": "Both sexes",
+        "R8": "Total",
+        "Z8": "(Ten thousand persons)",
+        "H15": "Population aged 15 years old and over"
+      },
+      "translationEnglish": [
+        "Self-employed including home pieceworkers",
+        "35–44",
+        "July–September 2026",
+        "Both sexes",
+        "All household types",
+        "Ten thousand persons"
+      ],
+      "classificationRecommendation": "proxy",
+      "use": "Quarterly context only. Age boundaries cross target limits. Status subsets overlap the employed total."
+    },
+    {
+      "candidateId": "E010-L3-1-AE18",
+      "lineage": {
+        "path": "runs/japan-2026-001/09-evidence-validation-i001/sources/L3.bin",
+        "sha256": "bcb3158bffffe2530a9291eb1743c56e474b9303334a6d8f9b6c843b9e815b60",
+        "pathBase": "repository_root",
+        "artifact": "L3",
+        "parent": "S17 HTML line 1191",
+        "sheet": "1",
+        "cell": "AE18",
+        "label": "L18",
+        "age": "AE9",
+        "period": "H8",
+        "sex": "Q8",
+        "household": "R8",
+        "unit": "Z8",
+        "population": "H15",
+        "table": "R4:S7",
+        "parser": {
+          "path": "runs/japan-2026-001/10-deterministic-document-parsing/extracted-cells.json",
+          "sha256": "52c2e362704f53e2ef0361970f26560f555cb3704ce05a66c5efd8ad3cc4cc14",
+          "pathBase": "repository_root"
+        }
+      },
+      "typedCell": {
+        "address": "AE18",
+        "type": "NUMERIC",
+        "raw": 92.0,
+        "formula": null,
+        "cached": null,
+        "formatted": "92",
+        "formatId": 0,
+        "format": "General",
+        "comment": null
+      },
+      "original": {
+        "L18": "Self-employed worker *incl. doing piecework at home",
+        "AE9": "45 to \n54 years old",
+        "H8": "July-Sept. 2026",
+        "Q8": "Both sexes",
+        "R8": "Total",
+        "Z8": "(Ten thousand persons)",
+        "H15": "Population aged 15 years old and over"
+      },
+      "translationEnglish": [
+        "Self-employed including home pieceworkers",
+        "45–54",
+        "July–September 2026",
+        "Both sexes",
+        "All household types",
+        "Ten thousand persons"
+      ],
+      "classificationRecommendation": "proxy",
+      "use": "Quarterly context only. Age boundaries cross target limits. Status subsets overlap the employed total."
+    },
+    {
+      "candidateId": "E010-L3-1-AI18",
+      "lineage": {
+        "path": "runs/japan-2026-001/09-evidence-validation-i001/sources/L3.bin",
+        "sha256": "bcb3158bffffe2530a9291eb1743c56e474b9303334a6d8f9b6c843b9e815b60",
+        "pathBase": "repository_root",
+        "artifact": "L3",
+        "parent": "S17 HTML line 1191",
+        "sheet": "1",
+        "cell": "AI18",
+        "label": "L18",
+        "age": "AI9",
+        "period": "H8",
+        "sex": "Q8",
+        "household": "R8",
+        "unit": "Z8",
+        "population": "H15",
+        "table": "R4:S7",
+        "parser": {
+          "path": "runs/japan-2026-001/10-deterministic-document-parsing/extracted-cells.json",
+          "sha256": "52c2e362704f53e2ef0361970f26560f555cb3704ce05a66c5efd8ad3cc4cc14",
+          "pathBase": "repository_root"
+        }
+      },
+      "typedCell": {
+        "address": "AI18",
+        "type": "NUMERIC",
+        "raw": 103.0,
+        "formula": null,
+        "cached": null,
+        "formatted": "103",
+        "formatId": 0,
+        "format": "General",
+        "comment": null
+      },
+      "original": {
+        "L18": "Self-employed worker *incl. doing piecework at home",
+        "AI9": "55 to \n64 years old",
+        "H8": "July-Sept. 2026",
+        "Q8": "Both sexes",
+        "R8": "Total",
+        "Z8": "(Ten thousand persons)",
+        "H15": "Population aged 15 years old and over"
+      },
+      "translationEnglish": [
+        "Self-employed including home pieceworkers",
+        "55–64",
+        "July–September 2026",
+        "Both sexes",
+        "All household types",
+        "Ten thousand persons"
+      ],
+      "classificationRecommendation": "proxy",
+      "use": "Quarterly context only. Age boundaries cross target limits. Status subsets overlap the employed total."
+    },
+    {
+      "candidateId": "E010-L3-1-AM18",
+      "lineage": {
+        "path": "runs/japan-2026-001/09-evidence-validation-i001/sources/L3.bin",
+        "sha256": "bcb3158bffffe2530a9291eb1743c56e474b9303334a6d8f9b6c843b9e815b60",
+        "pathBase": "repository_root",
+        "artifact": "L3",
+        "parent": "S17 HTML line 1191",
+        "sheet": "1",
+        "cell": "AM18",
+        "label": "L18",
+        "age": "AM9",
+        "period": "H8",
+        "sex": "Q8",
+        "household": "R8",
+        "unit": "Z8",
+        "population": "H15",
+        "table": "R4:S7",
+        "parser": {
+          "path": "runs/japan-2026-001/10-deterministic-document-parsing/extracted-cells.json",
+          "sha256": "52c2e362704f53e2ef0361970f26560f555cb3704ce05a66c5efd8ad3cc4cc14",
+          "pathBase": "repository_root"
+        }
+      },
+      "typedCell": {
+        "address": "AM18",
+        "type": "NUMERIC",
+        "raw": 184.0,
+        "formula": null,
+        "cached": null,
+        "formatted": "184",
+        "formatId": 0,
+        "format": "General",
+        "comment": null
+      },
+      "original": {
+        "L18": "Self-employed worker *incl. doing piecework at home",
+        "AM9": "65 years old and over\n",
+        "H8": "July-Sept. 2026",
+        "Q8": "Both sexes",
+        "R8": "Total",
+        "Z8": "(Ten thousand persons)",
+        "H15": "Population aged 15 years old and over"
+      },
+      "translationEnglish": [
+        "Self-employed including home pieceworkers",
+        "65+",
+        "July–September 2026",
+        "Both sexes",
+        "All household types",
+        "Ten thousand persons"
+      ],
+      "classificationRecommendation": "proxy",
+      "use": "Quarterly context only. Age boundaries cross target limits. Status subsets overlap the employed total."
+    },
+    {
+      "candidateId": "E010-L3-1-R22",
+      "lineage": {
+        "path": "runs/japan-2026-001/09-evidence-validation-i001/sources/L3.bin",
+        "sha256": "bcb3158bffffe2530a9291eb1743c56e474b9303334a6d8f9b6c843b9e815b60",
+        "pathBase": "repository_root",
+        "artifact": "L3",
+        "parent": "S17 HTML line 1191",
+        "sheet": "1",
+        "cell": "R22",
+        "label": "L22",
+        "age": "R9",
+        "period": "H8",
+        "sex": "Q8",
+        "household": "R8",
+        "unit": "Z8",
+        "population": "H15",
+        "table": "R4:S7",
+        "parser": {
+          "path": "runs/japan-2026-001/10-deterministic-document-parsing/extracted-cells.json",
+          "sha256": "52c2e362704f53e2ef0361970f26560f555cb3704ce05a66c5efd8ad3cc4cc14",
+          "pathBase": "repository_root"
+        }
+      },
+      "typedCell": {
+        "address": "R22",
+        "type": "NUMERIC",
+        "raw": 109.0,
+        "formula": null,
+        "cached": null,
+        "formatted": "109",
+        "formatId": 0,
+        "format": "General",
+        "comment": null
+      },
+      "original": {
+        "L22": "Family worker",
+        "R9": "Total",
+        "H8": "July-Sept. 2026",
+        "Q8": "Both sexes",
+        "R8": "Total",
+        "Z8": "(Ten thousand persons)",
+        "H15": "Population aged 15 years old and over"
+      },
+      "translationEnglish": [
+        "Family workers",
+        "Total aged 15+",
+        "July–September 2026",
+        "Both sexes",
+        "All household types",
+        "Ten thousand persons"
+      ],
+      "classificationRecommendation": "proxy",
+      "use": "Quarterly context only. Age boundaries cross target limits. Status subsets overlap the employed total."
+    },
+    {
+      "candidateId": "E010-L3-1-S22",
+      "lineage": {
+        "path": "runs/japan-2026-001/09-evidence-validation-i001/sources/L3.bin",
+        "sha256": "bcb3158bffffe2530a9291eb1743c56e474b9303334a6d8f9b6c843b9e815b60",
+        "pathBase": "repository_root",
+        "artifact": "L3",
+        "parent": "S17 HTML line 1191",
+        "sheet": "1",
+        "cell": "S22",
+        "label": "L22",
+        "age": "S9",
+        "period": "H8",
+        "sex": "Q8",
+        "household": "R8",
+        "unit": "Z8",
+        "population": "H15",
+        "table": "R4:S7",
+        "parser": {
+          "path": "runs/japan-2026-001/10-deterministic-document-parsing/extracted-cells.json",
+          "sha256": "52c2e362704f53e2ef0361970f26560f555cb3704ce05a66c5efd8ad3cc4cc14",
+          "pathBase": "repository_root"
+        }
+      },
+      "typedCell": {
+        "address": "S22",
+        "type": "NUMERIC",
+        "raw": 3.0,
+        "formula": null,
+        "cached": null,
+        "formatted": "3",
+        "formatId": 0,
+        "format": "General",
+        "comment": null
+      },
+      "original": {
+        "L22": "Family worker",
+        "S9": "15 to \n24 years old",
+        "H8": "July-Sept. 2026",
+        "Q8": "Both sexes",
+        "R8": "Total",
+        "Z8": "(Ten thousand persons)",
+        "H15": "Population aged 15 years old and over"
+      },
+      "translationEnglish": [
+        "Family workers",
+        "15–24",
+        "July–September 2026",
+        "Both sexes",
+        "All household types",
+        "Ten thousand persons"
+      ],
+      "classificationRecommendation": "proxy",
+      "use": "Quarterly context only. Age boundaries cross target limits. Status subsets overlap the employed total."
+    },
+    {
+      "candidateId": "E010-L3-1-W22",
+      "lineage": {
+        "path": "runs/japan-2026-001/09-evidence-validation-i001/sources/L3.bin",
+        "sha256": "bcb3158bffffe2530a9291eb1743c56e474b9303334a6d8f9b6c843b9e815b60",
+        "pathBase": "repository_root",
+        "artifact": "L3",
+        "parent": "S17 HTML line 1191",
+        "sheet": "1",
+        "cell": "W22",
+        "label": "L22",
+        "age": "W9",
+        "period": "H8",
+        "sex": "Q8",
+        "household": "R8",
+        "unit": "Z8",
+        "population": "H15",
+        "table": "R4:S7",
+        "parser": {
+          "path": "runs/japan-2026-001/10-deterministic-document-parsing/extracted-cells.json",
+          "sha256": "52c2e362704f53e2ef0361970f26560f555cb3704ce05a66c5efd8ad3cc4cc14",
+          "pathBase": "repository_root"
+        }
+      },
+      "typedCell": {
+        "address": "W22",
+        "type": "NUMERIC",
+        "raw": 7.0,
+        "formula": null,
+        "cached": null,
+        "formatted": "7",
+        "formatId": 0,
+        "format": "General",
+        "comment": null
+      },
+      "original": {
+        "L22": "Family worker",
+        "W9": "25 to \n34 years old",
+        "H8": "July-Sept. 2026",
+        "Q8": "Both sexes",
+        "R8": "Total",
+        "Z8": "(Ten thousand persons)",
+        "H15": "Population aged 15 years old and over"
+      },
+      "translationEnglish": [
+        "Family workers",
+        "25–34",
+        "July–September 2026",
+        "Both sexes",
+        "All household types",
+        "Ten thousand persons"
+      ],
+      "classificationRecommendation": "proxy",
+      "use": "Quarterly context only. Age boundaries cross target limits. Status subsets overlap the employed total."
+    },
+    {
+      "candidateId": "E010-L3-1-AA22",
+      "lineage": {
+        "path": "runs/japan-2026-001/09-evidence-validation-i001/sources/L3.bin",
+        "sha256": "bcb3158bffffe2530a9291eb1743c56e474b9303334a6d8f9b6c843b9e815b60",
+        "pathBase": "repository_root",
+        "artifact": "L3",
+        "parent": "S17 HTML line 1191",
+        "sheet": "1",
+        "cell": "AA22",
+        "label": "L22",
+        "age": "AA9",
+        "period": "H8",
+        "sex": "Q8",
+        "household": "R8",
+        "unit": "Z8",
+        "population": "H15",
+        "table": "R4:S7",
+        "parser": {
+          "path": "runs/japan-2026-001/10-deterministic-document-parsing/extracted-cells.json",
+          "sha256": "52c2e362704f53e2ef0361970f26560f555cb3704ce05a66c5efd8ad3cc4cc14",
+          "pathBase": "repository_root"
+        }
+      },
+      "typedCell": {
+        "address": "AA22",
+        "type": "NUMERIC",
+        "raw": 14.0,
+        "formula": null,
+        "cached": null,
+        "formatted": "14",
+        "formatId": 0,
+        "format": "General",
+        "comment": null
+      },
+      "original": {
+        "L22": "Family worker",
+        "AA9": "35 to \n44 years old",
+        "H8": "July-Sept. 2026",
+        "Q8": "Both sexes",
+        "R8": "Total",
+        "Z8": "(Ten thousand persons)",
+        "H15": "Population aged 15 years old and over"
+      },
+      "translationEnglish": [
+        "Family workers",
+        "35–44",
+        "July–September 2026",
+        "Both sexes",
+        "All household types",
+        "Ten thousand persons"
+      ],
+      "classificationRecommendation": "proxy",
+      "use": "Quarterly context only. Age boundaries cross target limits. Status subsets overlap the employed total."
+    },
+    {
+      "candidateId": "E010-L3-1-AE22",
+      "lineage": {
+        "path": "runs/japan-2026-001/09-evidence-validation-i001/sources/L3.bin",
+        "sha256": "bcb3158bffffe2530a9291eb1743c56e474b9303334a6d8f9b6c843b9e815b60",
+        "pathBase": "repository_root",
+        "artifact": "L3",
+        "parent": "S17 HTML line 1191",
+        "sheet": "1",
+        "cell": "AE22",
+        "label": "L22",
+        "age": "AE9",
+        "period": "H8",
+        "sex": "Q8",
+        "household": "R8",
+        "unit": "Z8",
+        "population": "H15",
+        "table": "R4:S7",
+        "parser": {
+          "path": "runs/japan-2026-001/10-deterministic-document-parsing/extracted-cells.json",
+          "sha256": "52c2e362704f53e2ef0361970f26560f555cb3704ce05a66c5efd8ad3cc4cc14",
+          "pathBase": "repository_root"
+        }
+      },
+      "typedCell": {
+        "address": "AE22",
+        "type": "NUMERIC",
+        "raw": 16.0,
+        "formula": null,
+        "cached": null,
+        "formatted": "16",
+        "formatId": 0,
+        "format": "General",
+        "comment": null
+      },
+      "original": {
+        "L22": "Family worker",
+        "AE9": "45 to \n54 years old",
+        "H8": "July-Sept. 2026",
+        "Q8": "Both sexes",
+        "R8": "Total",
+        "Z8": "(Ten thousand persons)",
+        "H15": "Population aged 15 years old and over"
+      },
+      "translationEnglish": [
+        "Family workers",
+        "45–54",
+        "July–September 2026",
+        "Both sexes",
+        "All household types",
+        "Ten thousand persons"
+      ],
+      "classificationRecommendation": "proxy",
+      "use": "Quarterly context only. Age boundaries cross target limits. Status subsets overlap the employed total."
+    },
+    {
+      "candidateId": "E010-L3-1-AI22",
+      "lineage": {
+        "path": "runs/japan-2026-001/09-evidence-validation-i001/sources/L3.bin",
+        "sha256": "bcb3158bffffe2530a9291eb1743c56e474b9303334a6d8f9b6c843b9e815b60",
+        "pathBase": "repository_root",
+        "artifact": "L3",
+        "parent": "S17 HTML line 1191",
+        "sheet": "1",
+        "cell": "AI22",
+        "label": "L22",
+        "age": "AI9",
+        "period": "H8",
+        "sex": "Q8",
+        "household": "R8",
+        "unit": "Z8",
+        "population": "H15",
+        "table": "R4:S7",
+        "parser": {
+          "path": "runs/japan-2026-001/10-deterministic-document-parsing/extracted-cells.json",
+          "sha256": "52c2e362704f53e2ef0361970f26560f555cb3704ce05a66c5efd8ad3cc4cc14",
+          "pathBase": "repository_root"
+        }
+      },
+      "typedCell": {
+        "address": "AI22",
+        "type": "NUMERIC",
+        "raw": 21.0,
+        "formula": null,
+        "cached": null,
+        "formatted": "21",
+        "formatId": 0,
+        "format": "General",
+        "comment": null
+      },
+      "original": {
+        "L22": "Family worker",
+        "AI9": "55 to \n64 years old",
+        "H8": "July-Sept. 2026",
+        "Q8": "Both sexes",
+        "R8": "Total",
+        "Z8": "(Ten thousand persons)",
+        "H15": "Population aged 15 years old and over"
+      },
+      "translationEnglish": [
+        "Family workers",
+        "55–64",
+        "July–September 2026",
+        "Both sexes",
+        "All household types",
+        "Ten thousand persons"
+      ],
+      "classificationRecommendation": "proxy",
+      "use": "Quarterly context only. Age boundaries cross target limits. Status subsets overlap the employed total."
+    },
+    {
+      "candidateId": "E010-L3-1-AM22",
+      "lineage": {
+        "path": "runs/japan-2026-001/09-evidence-validation-i001/sources/L3.bin",
+        "sha256": "bcb3158bffffe2530a9291eb1743c56e474b9303334a6d8f9b6c843b9e815b60",
+        "pathBase": "repository_root",
+        "artifact": "L3",
+        "parent": "S17 HTML line 1191",
+        "sheet": "1",
+        "cell": "AM22",
+        "label": "L22",
+        "age": "AM9",
+        "period": "H8",
+        "sex": "Q8",
+        "household": "R8",
+        "unit": "Z8",
+        "population": "H15",
+        "table": "R4:S7",
+        "parser": {
+          "path": "runs/japan-2026-001/10-deterministic-document-parsing/extracted-cells.json",
+          "sha256": "52c2e362704f53e2ef0361970f26560f555cb3704ce05a66c5efd8ad3cc4cc14",
+          "pathBase": "repository_root"
+        }
+      },
+      "typedCell": {
+        "address": "AM22",
+        "type": "NUMERIC",
+        "raw": 49.0,
+        "formula": null,
+        "cached": null,
+        "formatted": "49",
+        "formatId": 0,
+        "format": "General",
+        "comment": null
+      },
+      "original": {
+        "L22": "Family worker",
+        "AM9": "65 years old and over\n",
+        "H8": "July-Sept. 2026",
+        "Q8": "Both sexes",
+        "R8": "Total",
+        "Z8": "(Ten thousand persons)",
+        "H15": "Population aged 15 years old and over"
+      },
+      "translationEnglish": [
+        "Family workers",
+        "65+",
+        "July–September 2026",
+        "Both sexes",
+        "All household types",
+        "Ten thousand persons"
+      ],
+      "classificationRecommendation": "proxy",
+      "use": "Quarterly context only. Age boundaries cross target limits. Status subsets overlap the employed total."
+    },
+    {
+      "candidateId": "E010-L3-1-R23",
+      "lineage": {
+        "path": "runs/japan-2026-001/09-evidence-validation-i001/sources/L3.bin",
+        "sha256": "bcb3158bffffe2530a9291eb1743c56e474b9303334a6d8f9b6c843b9e815b60",
+        "pathBase": "repository_root",
+        "artifact": "L3",
+        "parent": "S17 HTML line 1191",
+        "sheet": "1",
+        "cell": "R23",
+        "label": "L23",
+        "age": "R9",
+        "period": "H8",
+        "sex": "Q8",
+        "household": "R8",
+        "unit": "Z8",
+        "population": "H15",
+        "table": "R4:S7",
+        "parser": {
+          "path": "runs/japan-2026-001/10-deterministic-document-parsing/extracted-cells.json",
+          "sha256": "52c2e362704f53e2ef0361970f26560f555cb3704ce05a66c5efd8ad3cc4cc14",
+          "pathBase": "repository_root"
+        }
+      },
+      "typedCell": {
+        "address": "R23",
+        "type": "NUMERIC",
+        "raw": 6229.0,
+        "formula": null,
+        "cached": null,
+        "formatted": "6229",
+        "formatId": 0,
+        "format": "General",
+        "comment": null
+      },
+      "original": {
+        "L23": "Employee",
+        "R9": "Total",
+        "H8": "July-Sept. 2026",
+        "Q8": "Both sexes",
+        "R8": "Total",
+        "Z8": "(Ten thousand persons)",
+        "H15": "Population aged 15 years old and over"
+      },
+      "translationEnglish": [
+        "Employees",
+        "Total aged 15+",
+        "July–September 2026",
+        "Both sexes",
+        "All household types",
+        "Ten thousand persons"
+      ],
+      "classificationRecommendation": "proxy",
+      "use": "Quarterly context only. Age boundaries cross target limits. Status subsets overlap the employed total."
+    },
+    {
+      "candidateId": "E010-L3-1-S23",
+      "lineage": {
+        "path": "runs/japan-2026-001/09-evidence-validation-i001/sources/L3.bin",
+        "sha256": "bcb3158bffffe2530a9291eb1743c56e474b9303334a6d8f9b6c843b9e815b60",
+        "pathBase": "repository_root",
+        "artifact": "L3",
+        "parent": "S17 HTML line 1191",
+        "sheet": "1",
+        "cell": "S23",
+        "label": "L23",
+        "age": "S9",
+        "period": "H8",
+        "sex": "Q8",
+        "household": "R8",
+        "unit": "Z8",
+        "population": "H15",
+        "table": "R4:S7",
+        "parser": {
+          "path": "runs/japan-2026-001/10-deterministic-document-parsing/extracted-cells.json",
+          "sha256": "52c2e362704f53e2ef0361970f26560f555cb3704ce05a66c5efd8ad3cc4cc14",
+          "pathBase": "repository_root"
+        }
+      },
+      "typedCell": {
+        "address": "S23",
+        "type": "NUMERIC",
+        "raw": 568.0,
+        "formula": null,
+        "cached": null,
+        "formatted": "568",
+        "formatId": 0,
+        "format": "General",
+        "comment": null
+      },
+      "original": {
+        "L23": "Employee",
+        "S9": "15 to \n24 years old",
+        "H8": "July-Sept. 2026",
+        "Q8": "Both sexes",
+        "R8": "Total",
+        "Z8": "(Ten thousand persons)",
+        "H15": "Population aged 15 years old and over"
+      },
+      "translationEnglish": [
+        "Employees",
+        "15–24",
+        "July–September 2026",
+        "Both sexes",
+        "All household types",
+        "Ten thousand persons"
+      ],
+      "classificationRecommendation": "proxy",
+      "use": "Quarterly context only. Age boundaries cross target limits. Status subsets overlap the employed total."
+    },
+    {
+      "candidateId": "E010-L3-1-W23",
+      "lineage": {
+        "path": "runs/japan-2026-001/09-evidence-validation-i001/sources/L3.bin",
+        "sha256": "bcb3158bffffe2530a9291eb1743c56e474b9303334a6d8f9b6c843b9e815b60",
+        "pathBase": "repository_root",
+        "artifact": "L3",
+        "parent": "S17 HTML line 1191",
+        "sheet": "1",
+        "cell": "W23",
+        "label": "L23",
+        "age": "W9",
+        "period": "H8",
+        "sex": "Q8",
+        "household": "R8",
+        "unit": "Z8",
+        "population": "H15",
+        "table": "R4:S7",
+        "parser": {
+          "path": "runs/japan-2026-001/10-deterministic-document-parsing/extracted-cells.json",
+          "sha256": "52c2e362704f53e2ef0361970f26560f555cb3704ce05a66c5efd8ad3cc4cc14",
+          "pathBase": "repository_root"
+        }
+      },
+      "typedCell": {
+        "address": "W23",
+        "type": "NUMERIC",
+        "raw": 1116.0,
+        "formula": null,
+        "cached": null,
+        "formatted": "1116",
+        "formatId": 0,
+        "format": "General",
+        "comment": null
+      },
+      "original": {
+        "L23": "Employee",
+        "W9": "25 to \n34 years old",
+        "H8": "July-Sept. 2026",
+        "Q8": "Both sexes",
+        "R8": "Total",
+        "Z8": "(Ten thousand persons)",
+        "H15": "Population aged 15 years old and over"
+      },
+      "translationEnglish": [
+        "Employees",
+        "25–34",
+        "July–September 2026",
+        "Both sexes",
+        "All household types",
+        "Ten thousand persons"
+      ],
+      "classificationRecommendation": "proxy",
+      "use": "Quarterly context only. Age boundaries cross target limits. Status subsets overlap the employed total."
+    },
+    {
+      "candidateId": "E010-L3-1-AA23",
+      "lineage": {
+        "path": "runs/japan-2026-001/09-evidence-validation-i001/sources/L3.bin",
+        "sha256": "bcb3158bffffe2530a9291eb1743c56e474b9303334a6d8f9b6c843b9e815b60",
+        "pathBase": "repository_root",
+        "artifact": "L3",
+        "parent": "S17 HTML line 1191",
+        "sheet": "1",
+        "cell": "AA23",
+        "label": "L23",
+        "age": "AA9",
+        "period": "H8",
+        "sex": "Q8",
+        "household": "R8",
+        "unit": "Z8",
+        "population": "H15",
+        "table": "R4:S7",
+        "parser": {
+          "path": "runs/japan-2026-001/10-deterministic-document-parsing/extracted-cells.json",
+          "sha256": "52c2e362704f53e2ef0361970f26560f555cb3704ce05a66c5efd8ad3cc4cc14",
+          "pathBase": "repository_root"
+        }
+      },
+      "typedCell": {
+        "address": "AA23",
+        "type": "NUMERIC",
+        "raw": 1147.0,
+        "formula": null,
+        "cached": null,
+        "formatted": "1147",
+        "formatId": 0,
+        "format": "General",
+        "comment": null
+      },
+      "original": {
+        "L23": "Employee",
+        "AA9": "35 to \n44 years old",
+        "H8": "July-Sept. 2026",
+        "Q8": "Both sexes",
+        "R8": "Total",
+        "Z8": "(Ten thousand persons)",
+        "H15": "Population aged 15 years old and over"
+      },
+      "translationEnglish": [
+        "Employees",
+        "35–44",
+        "July–September 2026",
+        "Both sexes",
+        "All household types",
+        "Ten thousand persons"
+      ],
+      "classificationRecommendation": "proxy",
+      "use": "Quarterly context only. Age boundaries cross target limits. Status subsets overlap the employed total."
+    },
+    {
+      "candidateId": "E010-L3-1-AE23",
+      "lineage": {
+        "path": "runs/japan-2026-001/09-evidence-validation-i001/sources/L3.bin",
+        "sha256": "bcb3158bffffe2530a9291eb1743c56e474b9303334a6d8f9b6c843b9e815b60",
+        "pathBase": "repository_root",
+        "artifact": "L3",
+        "parent": "S17 HTML line 1191",
+        "sheet": "1",
+        "cell": "AE23",
+        "label": "L23",
+        "age": "AE9",
+        "period": "H8",
+        "sex": "Q8",
+        "household": "R8",
+        "unit": "Z8",
+        "population": "H15",
+        "table": "R4:S7",
+        "parser": {
+          "path": "runs/japan-2026-001/10-deterministic-document-parsing/extracted-cells.json",
+          "sha256": "52c2e362704f53e2ef0361970f26560f555cb3704ce05a66c5efd8ad3cc4cc14",
+          "pathBase": "repository_root"
+        }
+      },
+      "typedCell": {
+        "address": "AE23",
+        "type": "NUMERIC",
+        "raw": 1458.0,
+        "formula": null,
+        "cached": null,
+        "formatted": "1458",
+        "formatId": 0,
+        "format": "General",
+        "comment": null
+      },
+      "original": {
+        "L23": "Employee",
+        "AE9": "45 to \n54 years old",
+        "H8": "July-Sept. 2026",
+        "Q8": "Both sexes",
+        "R8": "Total",
+        "Z8": "(Ten thousand persons)",
+        "H15": "Population aged 15 years old and over"
+      },
+      "translationEnglish": [
+        "Employees",
+        "45–54",
+        "July–September 2026",
+        "Both sexes",
+        "All household types",
+        "Ten thousand persons"
+      ],
+      "classificationRecommendation": "proxy",
+      "use": "Quarterly context only. Age boundaries cross target limits. Status subsets overlap the employed total."
+    },
+    {
+      "candidateId": "E010-L3-1-AI23",
+      "lineage": {
+        "path": "runs/japan-2026-001/09-evidence-validation-i001/sources/L3.bin",
+        "sha256": "bcb3158bffffe2530a9291eb1743c56e474b9303334a6d8f9b6c843b9e815b60",
+        "pathBase": "repository_root",
+        "artifact": "L3",
+        "parent": "S17 HTML line 1191",
+        "sheet": "1",
+        "cell": "AI23",
+        "label": "L23",
+        "age": "AI9",
+        "period": "H8",
+        "sex": "Q8",
+        "household": "R8",
+        "unit": "Z8",
+        "population": "H15",
+        "table": "R4:S7",
+        "parser": {
+          "path": "runs/japan-2026-001/10-deterministic-document-parsing/extracted-cells.json",
+          "sha256": "52c2e362704f53e2ef0361970f26560f555cb3704ce05a66c5efd8ad3cc4cc14",
+          "pathBase": "repository_root"
+        }
+      },
+      "typedCell": {
+        "address": "AI23",
+        "type": "NUMERIC",
+        "raw": 1218.0,
+        "formula": null,
+        "cached": null,
+        "formatted": "1218",
+        "formatId": 0,
+        "format": "General",
+        "comment": null
+      },
+      "original": {
+        "L23": "Employee",
+        "AI9": "55 to \n64 years old",
+        "H8": "July-Sept. 2026",
+        "Q8": "Both sexes",
+        "R8": "Total",
+        "Z8": "(Ten thousand persons)",
+        "H15": "Population aged 15 years old and over"
+      },
+      "translationEnglish": [
+        "Employees",
+        "55–64",
+        "July–September 2026",
+        "Both sexes",
+        "All household types",
+        "Ten thousand persons"
+      ],
+      "classificationRecommendation": "proxy",
+      "use": "Quarterly context only. Age boundaries cross target limits. Status subsets overlap the employed total."
+    },
+    {
+      "candidateId": "E010-L3-1-AM23",
+      "lineage": {
+        "path": "runs/japan-2026-001/09-evidence-validation-i001/sources/L3.bin",
+        "sha256": "bcb3158bffffe2530a9291eb1743c56e474b9303334a6d8f9b6c843b9e815b60",
+        "pathBase": "repository_root",
+        "artifact": "L3",
+        "parent": "S17 HTML line 1191",
+        "sheet": "1",
+        "cell": "AM23",
+        "label": "L23",
+        "age": "AM9",
+        "period": "H8",
+        "sex": "Q8",
+        "household": "R8",
+        "unit": "Z8",
+        "population": "H15",
+        "table": "R4:S7",
+        "parser": {
+          "path": "runs/japan-2026-001/10-deterministic-document-parsing/extracted-cells.json",
+          "sha256": "52c2e362704f53e2ef0361970f26560f555cb3704ce05a66c5efd8ad3cc4cc14",
+          "pathBase": "repository_root"
+        }
+      },
+      "typedCell": {
+        "address": "AM23",
+        "type": "NUMERIC",
+        "raw": 721.0,
+        "formula": null,
+        "cached": null,
+        "formatted": "721",
+        "formatId": 0,
+        "format": "General",
+        "comment": null
+      },
+      "original": {
+        "L23": "Employee",
+        "AM9": "65 years old and over\n",
+        "H8": "July-Sept. 2026",
+        "Q8": "Both sexes",
+        "R8": "Total",
+        "Z8": "(Ten thousand persons)",
+        "H15": "Population aged 15 years old and over"
+      },
+      "translationEnglish": [
+        "Employees",
+        "65+",
+        "July–September 2026",
+        "Both sexes",
+        "All household types",
+        "Ten thousand persons"
+      ],
+      "classificationRecommendation": "proxy",
+      "use": "Quarterly context only. Age boundaries cross target limits. Status subsets overlap the employed total."
+    }
+  ],
+  "sourceAssessments": {
+    "L3": "National detailed I-3 updated 2026-11-10. Sheet 1 covers both sexes and all households. Sheets 2–24 are overlapping breakdowns. R9:AM13 merged age anchors distinguish totals from education subsets T:V, X:Z, AB:AD, AF:AH, AJ:AL and AN:AP. H15 defines 15+. L18 explicitly includes piecework at home (N21), which cannot establish cross-border remote eligibility. M19:M20 split employers and own-account workers. L22 does not specify unpaid criteria. M24 excludes executives. No precision, revision history or separate explanatory footnote resolving eligibility identified. R10 physical BLANK, F1 absent, T18 literal dash, T22 numeric zero. No L3 formulas or cached results used. No missing value imputed.",
+    "L1": "S46 national basic Q3 updated Oct 30. O42–44 total and crossing 15–19 and 65+ cells. O42 and L3 R17 differ even at 15+. Basic and detailed coverage may differ (S50 p1). No reconciliation or independent replication assumed.",
+    "L2": "S47 national October I-2 updated Dec 1. O45 duplicates the headline O1. O46–57 employed components. O58–96 self-employed, family and employee rows support class labels only. Original 万人 means ten thousand persons. No monthly to quarterly substitution.",
+    "S49/S50": "R4 pp1–2 corrects basic sampling errors. R5 pp1–4 describes rotating stratified sampling, detailed exclusions, ratio estimation and benchmark revisions. Annual 2025 precision cannot be transferred to 2026 age cells. No fixed-total justification.",
+    "S32/S16": "Q6 asks about ever using generative AI at work and approximate frequency. About weekly and almost daily are imprecise thresholds. Never users included. Wave 5 fieldwork Aug 29–Oct 5. S32 pp19–20,48–49 show no verified target cross-tab. 2025 LFS calibration by sex, six ages and five regions does not demonstrate target age coverage. Repeat participants link waves 4 and 5.",
+    "S48/S51": "R3 Q105 refers to December 2025 work GenAI despite Jan 2026 fieldwork. p80 left includes never and several times weekly but no once-weekly option. p72 gives default percent. N=35,044 is an item base, not verified raw eligible returns. p60 wording inherited from O97. R6 pp1–3,10–11 describe internet panel, LFS quotas, differential allocation and weight-back patterns. 55,894 valid vs appendix Q1 55,912 requires base reconciliation. No proof of eligible routing or item variance.",
+    "other": "O26–32 regular-employee restrictions or earlier baseline with overlap. O33–36 historical 20–69 panels. O37–41 incompatible or missing frequency. No marginal combination."
+  },
+  "methodSources": {
+    "S32": {
+      "sourceId": "S32",
+      "decision": "restricted",
+      "reasons": [
+        "Cross Marketing online panel, 11846 returns including 7582 repeat and 4264 new. New workers 15+. Profile includes nonworkers, self-employed and family help, 15-19 and 65+ boundaries. Q6 employed base includes never users. Weighted to 2025 LFS sex, six ages and five regions. No verified Q6 age cells or fixed recall. Almost daily is distinct from daily."
+      ],
+      "surveyDesign": {
+        "publisher": "NIRA / Keio",
+        "discoveryPublicationDate": "2026-11-26",
+        "locator": "PDF pp1,19-20,48-49",
+        "archive": "sources/op32.json",
+        "retrieval": "sources/S32.bin",
+        "coverageChecks": "Japan. Full resident, remote and family-worker eligibility, response, weighting, suppression, precision and independence unverified unless specified in reasons."
+      },
+      "independenceGroup": "NIRA panel"
+    },
+    "S16": {
+      "sourceId": "S16",
+      "decision": "restricted",
+      "reasons": [
+        "Wave 4 February 8 to March 23, 8215 returning participants. Exact Q6 base and weights unresolved. Same panel as wave 5."
+      ],
+      "surveyDesign": {
+        "publisher": "NIRA / Keio",
+        "discoveryPublicationDate": "2026-05-01",
+        "locator": "L197-199 and HTML Q6 Fig 4-1",
+        "archive": "sources/op16.json",
+        "retrieval": "sources/S16.bin",
+        "coverageChecks": "Japan. Full resident, remote and family-worker eligibility, response, weighting, suppression, precision and independence unverified unless specified in reasons."
+      },
+      "independenceGroup": "NIRA panel"
+    },
+    "S15": {
+      "sourceId": "S15",
+      "decision": "restricted",
+      "reasons": [
+        "Online panel, LFS sex and decade screening quotas. October returnees and new recruits. Regular employees only for headline comparison. Four-plus days cannot identify daily. Fresh GET 404."
+      ],
+      "surveyDesign": {
+        "publisher": "PERSOL Research and Consulting",
+        "discoveryPublicationDate": "2026-07-22",
+        "locator": "L9,30-44,84-90",
+        "archive": "sources/op15.json",
+        "retrieval": "sources/S15.bin",
+        "coverageChecks": "Japan. Full resident, remote and family-worker eligibility, response, weighting, suppression, precision and independence unverified unless specified in reasons."
+      },
+      "independenceGroup": "PERSOL panel"
+    },
+    "S12": {
+      "sourceId": "S12",
+      "decision": "restricted",
+      "reasons": [
+        "MyVoice web panel aged 20-69. October 2025 screen 20000, main 5000, sex and age quotas. Work base excludes students, homemakers and unemployed or retired. Frequency conditional on users. April project listing S23, exact PDF release unknown."
+      ],
+      "surveyDesign": {
+        "publisher": "IUJ GLOCOM",
+        "discoveryPublicationDate": null,
+        "locator": "PDF pp19-21,25,32-33",
+        "archive": null,
+        "retrieval": "sources/S12.bin",
+        "coverageChecks": "Japan. Full resident, remote and family-worker eligibility, response, weighting, suppression, precision and independence unverified unless specified in reasons."
+      },
+      "independenceGroup": "Innovation Nippon 2026"
+    },
+    "S13": {
+      "sourceId": "S13",
+      "decision": "restricted",
+      "reasons": [
+        "January 2026 report. Freeasy age and sex allocation, 99421 initial, 62468 analyzed aged 20-69. Overlapping modes explicitly grouped by publisher. Weekly times by purpose among users cannot identify person recurrence."
+      ],
+      "surveyDesign": {
+        "publisher": "IUJ GLOCOM",
+        "discoveryPublicationDate": null,
+        "locator": "PDF pp1,18-22",
+        "archive": null,
+        "retrieval": "sources/S13.bin",
+        "coverageChecks": "Japan. Full resident, remote and family-worker eligibility, response, weighting, suppression, precision and independence unverified unless specified in reasons."
+      },
+      "independenceGroup": null
+    },
+    "S48": {
+      "sourceId": "S48",
+      "decision": "restricted",
+      "reasons": [
+        "Single answer. Count one sequence for a purpose as one use. GenAI only, previous December, no separate once-weekly option or age cross-tab in the marginal. Eligibility routing and item weighting not verified."
+      ],
+      "surveyDesign": {
+        "publisher": "Recruit Works Institute",
+        "artifact": {
+          "sourceId": "S48",
+          "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/sources/R3.bin",
+          "sha256": "353eb2723e36c8cddfdf9e8caf2b7371218ae0e8698b5a7b88c0b458b407efcb",
+          "url": "https://www.works-i.com/surveys/item/jpsed_tyousahyou2026.pdf#page=60",
+          "locator": "PDF pp60,72,80 (printed 501,513,521), Q105",
+          "artifactKind": "original_document"
+        },
+        "publicationOrUpdateDate": null,
+        "cutoffEligibility": "unknown, context only",
+        "referencePeriod": "2025-12",
+        "fieldworkPeriod": "2026-01-05/2026-01-30",
+        "designSourceIds": [
+          "S51"
+        ],
+        "limitations": "No verified target cell variance, effective n or complete residency and remote-work criteria. Response rates unknown unless specified."
+      },
+      "independenceGroup": "JPSED-2026"
+    },
+    "S49": {
+      "sourceId": "S49",
+      "decision": "restricted",
+      "reasons": [
+        "March 31 erratum corrects March 3 basic sampling errors. For 2025 annual employed persons 6828 万人, corrected SE 7 万人, relative SE 0.1%, matching S50 Table 3. No transfer to 2026 cells."
+      ],
+      "surveyDesign": {
+        "publisher": "Statistics Bureau of Japan",
+        "artifact": {
+          "sourceId": "S49",
+          "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/sources/R4.bin",
+          "sha256": "37d25ed95f056c525e3ee23e7c84180e1e9899e336fe623b65d8905dfef9cc81",
+          "url": "https://www.stat.go.jp/english/data/roudou/pdf/resamplerr.pdf#page=1",
+          "locator": "PDF pp1–2 Tables 1–3",
+          "artifactKind": "original_document"
+        },
+        "publicationOrUpdateDate": "2026-03-31",
+        "cutoffEligibility": "verified",
+        "referencePeriod": "2025",
+        "fieldworkPeriod": null,
+        "designSourceIds": [
+          "S49",
+          "S50"
+        ],
+        "limitations": "No verified target cell variance, effective n or complete residency and remote-work criteria. Response rates unknown unless specified."
+      },
+      "independenceGroup": "LFS-method"
+    },
+    "S50": {
+      "sourceId": "S50",
+      "decision": "restricted",
+      "reasons": [
+        "Stratified two-stage census districts and dwellings, roughly 2900 districts monthly and 40000 households, rotating sample with overlap. Ratio estimation. Detailed tabulation exclusions differ. Tables concern 2025. Exact file revision date unverified."
+      ],
+      "surveyDesign": {
+        "publisher": "Statistics Bureau of Japan",
+        "artifact": {
+          "sourceId": "S50",
+          "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/sources/R5.bin",
+          "sha256": "7b684cfa11ec2df584bdf4693d54cc40f077fbd0e11efde1ed319a856638fc12",
+          "url": "https://www.stat.go.jp/english/data/roudou/pdf/samplerr.pdf#page=4",
+          "locator": "PDF pp1–2,4 Tables 3–5",
+          "artifactKind": "original_document"
+        },
+        "publicationOrUpdateDate": null,
+        "cutoffEligibility": "unknown, context only",
+        "referencePeriod": "2025",
+        "fieldworkPeriod": null,
+        "designSourceIds": [
+          "S49",
+          "S50"
+        ],
+        "limitations": "No verified target cell variance, effective n or complete residency and remote-work criteria. Response rates unknown unless specified."
+      },
+      "independenceGroup": "LFS-method"
+    },
+    "S51": {
+      "sourceId": "S51",
+      "decision": "restricted",
+      "reasons": [
+        "Nationwide ages 15+, INTAGE internet panel. LFS-based quotas by sex, age, work, region and education with underallocation in selected groups. Continuing 41955 (78.2%), new 8954 (53.3%), returning 4985 (14.3%). 55894 valid, 18 overseas exclusions noted. Weight-back patterns vary by work status and age. Appendix Q1 N=55912 differs from valid total. Do not equate weighted bases to raw returns or assume independent waves."
+      ],
+      "surveyDesign": {
+        "publisher": "Recruit Works Institute",
+        "artifact": {
+          "sourceId": "S51",
+          "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/sources/R6.bin",
+          "sha256": "451f3fd2a49c2e47ca62d38bf1bade3e562115da47fb76fde4c4e61acb212a10",
+          "url": "https://www.works-i.com/surveys/item/jpsed_sekkei2026.pdf#page=1",
+          "locator": "PDF pp1–2,10–11",
+          "artifactKind": "original_document"
+        },
+        "publicationOrUpdateDate": null,
+        "cutoffEligibility": "unknown, context only",
+        "referencePeriod": "2025",
+        "fieldworkPeriod": "2026-01-05/2026-01-30",
+        "designSourceIds": [
+          "S51"
+        ],
+        "limitations": "No verified target cell variance, effective n or complete residency and remote-work criteria. Response rates unknown unless specified."
+      },
+      "independenceGroup": "JPSED-2026"
+    }
+  },
+  "questions": [
+    {
+      "observationId": "O21",
+      "originalQuestion": "仕事で生成 AI（例:ChatGPT、Gemini、Claude など）を利用したことがありますか。利用したことがある場合は、およその利用頻度をお答えください。（ひとつだけ）",
+      "translatedQuestion": "Have you ever used generative AI (e.g. ChatGPT, Gemini, Claude) at work? If so, indicate approximate frequency (one answer).",
+      "dimensions": {
+        "age": null,
+        "originalLabel": "ほぼ毎日利用している",
+        "translatedLabel": "Work use: Almost daily"
+      },
+      "locator": "p19 Q6, Fig 4-1 discussion, pp48-49"
+    },
+    {
+      "observationId": "O22",
+      "originalQuestion": "仕事で生成 AI（例:ChatGPT、Gemini、Claude など）を利用したことがありますか。利用したことがある場合は、およその利用頻度をお答えください。（ひとつだけ）",
+      "translatedQuestion": "Have you ever used generative AI (e.g. ChatGPT, Gemini, Claude) at work? If so, indicate approximate frequency (one answer).",
+      "dimensions": {
+        "age": null,
+        "originalLabel": "週に 1 回程度利用している",
+        "translatedLabel": "Work use: About once a week"
+      },
+      "locator": "p19 Q6, Fig 4-1 discussion, pp48-49"
+    },
+    {
+      "observationId": "O23",
+      "originalQuestion": "仕事で生成 AI（例:ChatGPT、Gemini、Claude など）を利用したことがありますか。利用したことがある場合は、およその利用頻度をお答えください。（ひとつだけ）",
+      "translatedQuestion": "Have you ever used generative AI (e.g. ChatGPT, Gemini, Claude) at work? If so, indicate approximate frequency (one answer).",
+      "dimensions": {
+        "age": null,
+        "originalLabel": "まったく利用したことがない",
+        "translatedLabel": "Work use: Never"
+      },
+      "locator": "p19 Q6, Fig 4-1 discussion, pp48-49"
+    },
+    {
+      "observationId": "O97",
+      "originalQuestion": "あなたは、昨年12月についていた仕事において、生成AIをどのくらいの頻度で利用していましたか。",
+      "translatedQuestion": "How frequently did you use generative AI in your job last December?",
+      "dimensions": {
+        "age": null,
+        "originalLabel": "１日に３回以上利用していた",
+        "translatedLabel": "At least three times daily"
+      },
+      "locator": "PDF p80 left Q105 option 1, p72 unit, p60 wording"
+    },
+    {
+      "observationId": "O98",
+      "originalQuestion": "あなたは、昨年12月についていた仕事において、生成AIをどのくらいの頻度で利用していましたか。",
+      "translatedQuestion": "How frequently did you use generative AI in your job last December?",
+      "dimensions": {
+        "age": null,
+        "originalLabel": "１日に１,２回程度利用していた",
+        "translatedLabel": "About once or twice daily"
+      },
+      "locator": "PDF p80 left Q105 option 2, p72 unit, p60 wording"
+    },
+    {
+      "observationId": "O99",
+      "originalQuestion": "あなたは、昨年12月についていた仕事において、生成AIをどのくらいの頻度で利用していましたか。",
+      "translatedQuestion": "How frequently did you use generative AI in your job last December?",
+      "dimensions": {
+        "age": null,
+        "originalLabel": "週に数回利用していた",
+        "translatedLabel": "Several times a week"
+      },
+      "locator": "PDF p80 left Q105 option 3, p72 unit, p60 wording"
+    },
+    {
+      "observationId": "O100",
+      "originalQuestion": "あなたは、昨年12月についていた仕事において、生成AIをどのくらいの頻度で利用していましたか。",
+      "translatedQuestion": "How frequently did you use generative AI in your job last December?",
+      "dimensions": {
+        "age": null,
+        "originalLabel": "月に数回利用していた",
+        "translatedLabel": "Several times a month"
+      },
+      "locator": "PDF p80 left Q105 option 4, p72 unit, p60 wording"
+    },
+    {
+      "observationId": "O101",
+      "originalQuestion": "あなたは、昨年12月についていた仕事において、生成AIをどのくらいの頻度で利用していましたか。",
+      "translatedQuestion": "How frequently did you use generative AI in your job last December?",
+      "dimensions": {
+        "age": null,
+        "originalLabel": "ほとんど利用していなかった",
+        "translatedLabel": "Hardly ever"
+      },
+      "locator": "PDF p80 left Q105 option 5, p72 unit, p60 wording"
+    },
+    {
+      "observationId": "O102",
+      "originalQuestion": "あなたは、昨年12月についていた仕事において、生成AIをどのくらいの頻度で利用していましたか。",
+      "translatedQuestion": "How frequently did you use generative AI in your job last December?",
+      "dimensions": {
+        "age": null,
+        "originalLabel": "まったく利用していなかった",
+        "translatedLabel": "Never"
+      },
+      "locator": "PDF p80 left Q105 option 6, p72 unit, p60 wording"
+    }
+  ],
+  "verification": {
+    "path": "runs/japan-2026-001/10-deterministic-document-parsing/observation-verification.json",
+    "sha256": "bb8533fa3500e0180eceef3353d3c10c7214ded6b760bce1607c56c029037a25",
+    "pathBase": "repository_root"
+  },
+  "reproducibility": {
+    "path": "runs/japan-2026-001/10-deterministic-document-parsing/reproducibility-report.json",
+    "sha256": "60f6a83c3e23fcd3c2a5466b20b7a0974cbd2fabf9676516d8c24cc73d136747",
+    "pathBase": "repository_root"
+  },
+  "parserFinding": "009 reported repeat match. No independent HSSF decoding. DPR-001 through DPR-008 remain open."
+}

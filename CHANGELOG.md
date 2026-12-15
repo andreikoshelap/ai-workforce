@@ -46,3 +46,7 @@ This changelog starts with the current update; no earlier CHANGELOG.md was avail
 ## 2026-12-14
 - Accepted ADR-022; prepared offline Experiment 009 and architecture v0.6.
 - Verified 28 Experiment 008 output hashes and three linked workbook hashes; full independent review pending.
+
+## 2026-12-14
+- Accepted joint review 008/009 with findings.
+- Updated ADR-022; added architecture v0.7 and offline experiment 010 authorization.

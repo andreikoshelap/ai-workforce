@@ -1,0 +1,1055 @@
+{
+  "pathBase": "repository_root",
+  "files": [
+    {
+      "path": "audit/reviews/experiment008-009-independent-review.md",
+      "sha256": "0b94dcc4ade4461f6e9b1d9fe7a1652c368e9945faa2b47bcb715a1efcaffc84",
+      "storageType": "reference"
+    },
+    {
+      "path": "audit/reviews/experiment010-independent-review.md",
+      "sha256": "2960d53bac4175a8b9d7594af3986a032b0483f12047aac2121c2e8bf26cedc3",
+      "storageType": "reference"
+    },
+    {
+      "path": "modules/document-parser/.gitignore",
+      "sha256": "517b2c5ebb94b4ec644cc7999710d327942ee37d73168930b0c6f5f4b44bf6ae",
+      "storageType": "reference"
+    },
+    {
+      "path": "modules/document-parser/check.py",
+      "sha256": "758356952160b57be1eea5f140554e65fc9ba5e6fce1a31250866a2427776eca",
+      "storageType": "reference"
+    },
+    {
+      "path": "modules/document-parser/pom.xml",
+      "sha256": "f7ec850d54243ba56dafceedae2f7ff1ef7c09a1464c3755326b07cf2ad041fd",
+      "storageType": "reference"
+    },
+    {
+      "path": "modules/document-parser/run.py",
+      "sha256": "17486c9e93fdea7a572151088af88a297b3405143316ee60aea12c57e57fdb0a",
+      "storageType": "reference"
+    },
+    {
+      "path": "modules/document-parser/src/main/java/Parser.java",
+      "sha256": "e490fd2abf90d0c225e939aafa7533aa66f115fc100c25a11a83add76ebd21b6",
+      "storageType": "reference"
+    },
+    {
+      "path": "modules/document-parser/src/test/java/ParserTest.java",
+      "sha256": "af644e8f919fc071f1f61f82e604af9ed88e33580905681b11cfc575b30d228a",
+      "storageType": "reference"
+    },
+    {
+      "path": "modules/document-parser/verify.py",
+      "sha256": "3bc2499daba89601edbdc3ab7b1176609a65a0d1d8cddf030c96bd0758a872ac",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/artifact-reconciliation-report.json",
+      "sha256": "b41bbd75132149fd19e9ee55a9bc39e41f2b6ea06350903c5b05dbbcbb4f32d4",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/conversation-history.md",
+      "sha256": "d27aea0a0eb39e8e09a8a745054bbd7f88f3e5d7c93dca23b5f01583ae967f5e",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/execution-log.md",
+      "sha256": "3966787acf870231ab81d673dc206985fddec7b60394fddc34ef3910231eb49b",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/execution-prompt.md",
+      "sha256": "0a1d263b622a9149a2022657a0b4a4d94a6cc7b78f0653d176c1fbca61455441",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/execution-summary.json",
+      "sha256": "f39d33cdea5d7979de7317eb62a878455bff501b60af369f44a0c11bcb1cf2fc",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/gap-progress-report.json",
+      "sha256": "39b9c7c8b56f891a18a35b3ff963e53d1c8d9ea5368ce4b7fb6e00a890b1c8c7",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/input-bindings.json",
+      "sha256": "a4db136e0a94b8feee4bac60ee45adfd1f817a218c83e73de26a09fcd95620c8",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/inputs/manifest.json",
+      "sha256": "8a9cefc03872ca2d96db8a81642a73a7206cb784f4ee7b7e651f751f0d5a0fb9",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/inputs/prompts/03-evidence-validation.md",
+      "sha256": "ca9fa561568de8d89d914e9010ec6abe341877123f920f92c347a2352c91e16f",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/inputs/prompts/05-targeted-source-discovery.md",
+      "sha256": "ab489bbe6e4573ca4c75ee089829ca565642acda2e5477aa39a3d2f8cbc826a4",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/inputs/runs/japan-2026-001/06-source-discovery/coverage-report.json",
+      "sha256": "5f24b39175622399d2dafbafa7e12a9c1e1cba3d48f5000f63a3b0725f2816aa",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/inputs/runs/japan-2026-001/06-source-discovery/discovered-sources.json",
+      "sha256": "e8f7bcdee8a118c2bb6e9096056225a535b2a70beb9a46206161bf32c77d31c0",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/inputs/runs/japan-2026-001/06-source-discovery/execution-summary.json",
+      "sha256": "d37f86c336e2ec8b210b2ff3a02afbf6c2e4798a4afb8290398e5c02d8c39ead",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/inputs/runs/japan-2026-001/06-source-discovery/inputs/approval-record.json",
+      "sha256": "27aa92a7807286115598533dfa06522f1514d446c70e7a9c1dd2f840cfd9c81b",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/inputs/runs/japan-2026-001/06-source-discovery/inputs/discovery-policy.yaml",
+      "sha256": "a87e5c213b0b35ceb56831489894110e1a502dc69f1814ff75dbce5c38625639",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/inputs/runs/japan-2026-001/06-source-discovery/inputs/human-decisions.json",
+      "sha256": "4781dfe6b8f7f17423afbe54649c4469a5f8e49a93c42d9e997a95485147a0b1",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/inputs/runs/japan-2026-001/06-source-discovery/inputs/manifest.json",
+      "sha256": "0cd93a005125d4086fded55d09b17c8dedef76faeaf230c7f62efd206b8eee37",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/inputs/runs/japan-2026-001/06-source-discovery/inputs/plan-review.json",
+      "sha256": "a93f0f14d3ded9e220f02580a1ae58aa26aec4fd19a025f56c831bfcaf1b3c79",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/inputs/runs/japan-2026-001/06-source-discovery/inputs/research-config.yaml",
+      "sha256": "4c271b9c1e38642f0bf9dadbff716c6b547e03431f153677d6a4568ee4fdbc03",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/inputs/runs/japan-2026-001/06-source-discovery/inputs/research-plan.json",
+      "sha256": "aaed370822334e9379597557e1c7b0a9b0eedad0e8623c894d4a5e993f10b3f2",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/inputs/runs/japan-2026-001/06-source-discovery/inputs/review-manifest.json",
+      "sha256": "3a6c88957c27c351f2a3fd851e8ba8d5e2e06a7ef64ff4e8daa8bcda76f28a9f",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/inputs/runs/japan-2026-001/06-source-discovery/inputs/template.md",
+      "sha256": "b1877f7524fe2536a09fdd065789c46dc815db06dd7f1c875f0d7500872f3b91",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/inputs/runs/japan-2026-001/06-source-discovery/sources/manifest.json",
+      "sha256": "8f63574abdcab67b65c94abce1ee6e228d510cc11e673c5ef934f1278552cce1",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/inputs/runs/japan-2026-001/06-source-discovery/sources/op1.json",
+      "sha256": "4b8dc3b2ca010d15a717cb0b19d5d165e4af47e2fae3e1b2123c2897e9d513aa",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/inputs/runs/japan-2026-001/06-source-discovery/sources/op10.json",
+      "sha256": "631e1d3f97b87a3da6439794a504adcf6dbc3c6de6e28df52200fb5543840f3d",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/inputs/runs/japan-2026-001/06-source-discovery/sources/op11.json",
+      "sha256": "d871c7fc218c2630de53fdbe12e7d230aea1251474e9393df5e1bfd5155bfe5f",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/inputs/runs/japan-2026-001/06-source-discovery/sources/op12.json",
+      "sha256": "b7387e1d340e352d7bf885a4d850e0d7e0d5eef47c8152a7e054b39a2018836d",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/inputs/runs/japan-2026-001/06-source-discovery/sources/op13.json",
+      "sha256": "a205656095b18d7dfd380f80f191d02922a4ad2cf694ee44c42132dadd42c1d7",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/inputs/runs/japan-2026-001/06-source-discovery/sources/op14.json",
+      "sha256": "e1402cd09fb6219e5a49122582ba87bd329df9355c285cd34cae621edff6f532",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/inputs/runs/japan-2026-001/06-source-discovery/sources/op15.json",
+      "sha256": "eeb7c586f463ce8f96c7d03f9b2b71f1e70a4694289188653f8c8db4bd7ce284",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/inputs/runs/japan-2026-001/06-source-discovery/sources/op16.json",
+      "sha256": "778106cbb258df44d442df0ffe82658f8b161ecb3e9b8581ae4c3165e87c4500",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/inputs/runs/japan-2026-001/06-source-discovery/sources/op17.json",
+      "sha256": "ebcba6c88e56e8d33812c323baef3d8699a965006e1cbd44dfe45be34ab9952e",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/inputs/runs/japan-2026-001/06-source-discovery/sources/op18.json",
+      "sha256": "e4133426e0611d5f15cdad8a477b181a28579704e3723ce60c285f194e4b6633",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/inputs/runs/japan-2026-001/06-source-discovery/sources/op19.json",
+      "sha256": "1ed9167378c791a8e6d88dc9f1a76ab3aa2752613ef5032e64b0869f98df7792",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/inputs/runs/japan-2026-001/06-source-discovery/sources/op2.json",
+      "sha256": "1fc4132cf7a2efaec6ce3ddff53328a059ed8e868d50753a629213346a76d3a0",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/inputs/runs/japan-2026-001/06-source-discovery/sources/op20.json",
+      "sha256": "8ffd889f446ae7e4009404f27119d6bf00fde1df86a6bbcffabad03eeebb2f23",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/inputs/runs/japan-2026-001/06-source-discovery/sources/op21.json",
+      "sha256": "61694955fd6e542648de1af500fd1946910ef90ffcd1d09b395e995a3eacd793",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/inputs/runs/japan-2026-001/06-source-discovery/sources/op22.json",
+      "sha256": "a0de13d3236727975c198091fb01c716af5e74289905941b2a96c5895f6028ca",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/inputs/runs/japan-2026-001/06-source-discovery/sources/op23.json",
+      "sha256": "7e286f4ef453b3811a347abd82abaf6a111e8b9dc602c9502753781a00c25592",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/inputs/runs/japan-2026-001/06-source-discovery/sources/op24.json",
+      "sha256": "aed359bb638158ed2bbb98603616bcd77a6eb6084a19d88e4702f182094a0c03",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/inputs/runs/japan-2026-001/06-source-discovery/sources/op25.json",
+      "sha256": "a6cfcb84cad6a508b94c4a134508efb51e0bf6eba8f66f796427acdee033acae",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/inputs/runs/japan-2026-001/06-source-discovery/sources/op26.json",
+      "sha256": "6f72a3e8eeb5a2d1c09453eb650e72c7b6797ea77615c1c7a99c61e64faf8e67",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/inputs/runs/japan-2026-001/06-source-discovery/sources/op27.json",
+      "sha256": "8fe83054c2c3864f9d6ecf7bcc6bd7794ee07fb132d757bbbffc996467c391cc",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/inputs/runs/japan-2026-001/06-source-discovery/sources/op28.json",
+      "sha256": "3d96e7f8c0868a1957a42987fd308b7f57210d558197ade8ec64d9c369dde5c5",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/inputs/runs/japan-2026-001/06-source-discovery/sources/op29.json",
+      "sha256": "5c3169a812a3ebaec8e4d69ca3dfe51e8e15a40cf0c4a4fd66a336cddf4b6c7c",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/inputs/runs/japan-2026-001/06-source-discovery/sources/op3.json",
+      "sha256": "3b454ad8a112f83647fbad5d828914f8c5a1b6bfe981a7852e2a8ec73fa71484",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/inputs/runs/japan-2026-001/06-source-discovery/sources/op30.json",
+      "sha256": "879e2b4d33a7c52c20958aa3fdf245f19913017c49fea8a0c03bbef01466aaca",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/inputs/runs/japan-2026-001/06-source-discovery/sources/op31.json",
+      "sha256": "172df4c2e7678eff3fc07b4f3536a80227266b254ca0459d1dc4499e57c915ee",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/inputs/runs/japan-2026-001/06-source-discovery/sources/op32.json",
+      "sha256": "856f0a8c04ccbeab5de0a42160f17156123390b6643ac896b8ad6dc6321068d5",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/inputs/runs/japan-2026-001/06-source-discovery/sources/op33.json",
+      "sha256": "8b3f1055dfd83ba1600db92d1197e974f422980677e66c4f1faa64c21064964b",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/inputs/runs/japan-2026-001/06-source-discovery/sources/op34.json",
+      "sha256": "df2c42a06428042edb222181f71bc0710f8cac834f31af309aecc0588c724808",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/inputs/runs/japan-2026-001/06-source-discovery/sources/op35.json",
+      "sha256": "c6409f447dac7cfc65385de87b01508ef3d0fba469cd0b870f7f1e856b38a5ce",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/inputs/runs/japan-2026-001/06-source-discovery/sources/op36.json",
+      "sha256": "0dd4099cf8415c7be7868788b1531861787a2a9768d351baff2ad1b8682592bd",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/inputs/runs/japan-2026-001/06-source-discovery/sources/op37.json",
+      "sha256": "9533825e3f6434f11d5a77c6bc7675316f657bd97a4754099114a1438a751603",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/inputs/runs/japan-2026-001/06-source-discovery/sources/op38.json",
+      "sha256": "40cd5e2abb8856be952ca3e40a984297d0e67476cba78109701f9d0c50092f6d",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/inputs/runs/japan-2026-001/06-source-discovery/sources/op39.json",
+      "sha256": "e6651806d5a11250e1204530de33c4e0053522716d0e53625cab7a5e5748bc8a",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/inputs/runs/japan-2026-001/06-source-discovery/sources/op4.json",
+      "sha256": "666278849322bee0ae17cef943cbcc836c6cade4c20b29013b052d1e0e9a5bb1",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/inputs/runs/japan-2026-001/06-source-discovery/sources/op40.json",
+      "sha256": "9888d46e8a02bae0fb6269e4b1c659ad00ce7c3f6368791d90cfffe912c77ae2",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/inputs/runs/japan-2026-001/06-source-discovery/sources/op41.json",
+      "sha256": "42c7159fff881bb9b047142072ed1d3253792b000be8c2e8db1b7396d9eac67f",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/inputs/runs/japan-2026-001/06-source-discovery/sources/op42.json",
+      "sha256": "2a63b8737091409493a7e08893c344dd24ca1214803ae96814b0aad0548100c9",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/inputs/runs/japan-2026-001/06-source-discovery/sources/op43.json",
+      "sha256": "f59806fb7d87e62e4e18cfbfc67dac4cad075f206b1d6912312584927405fb7d",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/inputs/runs/japan-2026-001/06-source-discovery/sources/op44.json",
+      "sha256": "c44226db4aaeba1c7573a8bf650cfd6597435aa486058f1f8f38ca98f98c2d8c",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/inputs/runs/japan-2026-001/06-source-discovery/sources/op45.json",
+      "sha256": "c5695540df09f0526d5c818fcb2bb8c8a4df969229dcc8fe6dd31d79504e9d21",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/inputs/runs/japan-2026-001/06-source-discovery/sources/op5.json",
+      "sha256": "6990e2be496da947c9829611961260399a887eb79e1a0e64dc41ddb0ac44140f",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/inputs/runs/japan-2026-001/06-source-discovery/sources/op6.json",
+      "sha256": "3c4a0242203ffb55f9084a8418d5574aa080200232c81d6752776f1785aba40a",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/inputs/runs/japan-2026-001/06-source-discovery/sources/op7.json",
+      "sha256": "7228047fb43083362158e0aa754d076651587127e006c2c7d3becd01d4fdcfd7",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/inputs/runs/japan-2026-001/06-source-discovery/sources/op8.json",
+      "sha256": "1692b1983108abece4ddb80c1ea4bc40038993c6570222fe68850a84536733dd",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/inputs/runs/japan-2026-001/06-source-discovery/sources/op9.json",
+      "sha256": "1ff7f6a2b089e59399dbb520349aea2e773edaad479bf5254fc82184a7df6fe1",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/inputs/runs/japan-2026-001/06-source-discovery/sources/requests.json",
+      "sha256": "ba5abaa895d806d3b817381393dca960cfc046e65fdbb19a7260dcc3b2222859",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/inputs/runs/japan-2026-001/06-source-discovery/tool-log.jsonl",
+      "sha256": "b25d73fc79576ef935be7e36554c97d96c64f087d7790aed477e694459106bbb",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/inputs/runs/japan-2026-001/07-evidence-validation/build-gap-report.py",
+      "sha256": "2147ce1bb11b03ae4e8ddf685ee0b82c8f944dd7d6aed696997f614ade51d3e7",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/inputs/runs/japan-2026-001/07-evidence-validation/conversation-history.md",
+      "sha256": "f5c6a755692eda0d4aa17d588ec5e5953d3896e2f82df680c4aa2f2c336e8eb0",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/inputs/runs/japan-2026-001/07-evidence-validation/coverage-report.json",
+      "sha256": "1ef959c95f663fe78fae3379fad6d1493ce14a35c74c95a9fe7d2eb74099f59a",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/inputs/runs/japan-2026-001/07-evidence-validation/evidence-gap-report.json",
+      "sha256": "b1fcac12b95c642a0d2da6dacf58d49a6aa8e5c590d2e24fb11acdc1e827166b",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/inputs/runs/japan-2026-001/07-evidence-validation/evidence-lineage.json",
+      "sha256": "21f5542faaf878ef3910465c19d96a7b5913c2b871208e562e38d9b26f0fca7c",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/inputs/runs/japan-2026-001/07-evidence-validation/execution-log.md",
+      "sha256": "f071c55c4525728f13e51fc3c2b830b093800bbc548f5410888eef9bdda9d884",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/inputs/runs/japan-2026-001/07-evidence-validation/execution-prompt.md",
+      "sha256": "63e146c243553f5b2088c40312a97d6efd7ef0365c55c5df1b27934d140cbec0",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/inputs/runs/japan-2026-001/07-evidence-validation/execution-summary.json",
+      "sha256": "e8ec2dc416a2085bfb51188b60d077519d98fdf19818f1fb2405a001388ebcda",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/inputs/runs/japan-2026-001/07-evidence-validation/gap-report-contract.md",
+      "sha256": "00624c4abdd27d17a882e3df068a2736f51c7a300721dfe8355b9646590cad4e",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/inputs/runs/japan-2026-001/07-evidence-validation/inputs/manifest.json",
+      "sha256": "ef4204bfcebe194d7bd2693d67ce8f0e4dc899966baeca1bb0a3b60f8588c2f8",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/inputs/runs/japan-2026-001/07-evidence-validation/rendered-prompt.md",
+      "sha256": "5cba94887ddb33f3c5a842e24e701cb110f52fcf85c0cf79d9d4ac066d983a59",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/inputs/runs/japan-2026-001/07-evidence-validation/retrieve.py",
+      "sha256": "2fb03dc0cf931aa6b111f6d5167c6625009e019ec26405b2e069c9a5ec9c10b4",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/inputs/runs/japan-2026-001/07-evidence-validation/sources/S11.bin",
+      "sha256": "fc07d1ae79f201809b0e125d67114d820308e4edc88b80a6b7ed1f8517cd8588",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/inputs/runs/japan-2026-001/07-evidence-validation/sources/S12.bin",
+      "sha256": "1816e9a6012e1fca5662187d7cbd9f34d67fa093f3d1721883dc4130e65de230",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/inputs/runs/japan-2026-001/07-evidence-validation/sources/S13.bin",
+      "sha256": "99517b7a0e2501436a52bed5458eca66cf78741ab5ce67cf3b7a4b838730f38f",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/inputs/runs/japan-2026-001/07-evidence-validation/sources/S15.bin",
+      "sha256": "0d8246473629ca174fc7955a67ee5494472c748811c3d60b1f8c93219afba920",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/inputs/runs/japan-2026-001/07-evidence-validation/sources/S16.bin",
+      "sha256": "c39393932dc61f8ea89db0b47fcd120d3a7c0728b980e5c56650f1a0f54c05d2",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/inputs/runs/japan-2026-001/07-evidence-validation/sources/S17.bin",
+      "sha256": "43369a49786a215eb078e79b4519fcc5a3a4af303c5fbe52c02238f8031d2e78",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/inputs/runs/japan-2026-001/07-evidence-validation/sources/S2.bin",
+      "sha256": "606194abc6d7f345aa5f657e2a1eb2c53341263428d098fb4a5866839ea79d1c",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/inputs/runs/japan-2026-001/07-evidence-validation/sources/S24.bin",
+      "sha256": "c6b46b4c141772aa515d34bce9b25dafa0fc8d89ed134d73e8feb56e515ad7d6",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/inputs/runs/japan-2026-001/07-evidence-validation/sources/S32.bin",
+      "sha256": "044657eaa16c6e27d4963bab28ac1651e832564e33e43fbbf30b1d01f744c6e4",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/inputs/runs/japan-2026-001/07-evidence-validation/sources/S39.bin",
+      "sha256": "138b9fa29adb319598d1e54fb3b6e9af11c858ecf6c914996eb8b495b04b9d84",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/inputs/runs/japan-2026-001/07-evidence-validation/sources/manifest.json",
+      "sha256": "377703a13185001522689ebd06b1661305ab8ed74c6ee0659f1dbe08e8485ec3",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/inputs/runs/japan-2026-001/07-evidence-validation/tool-log.jsonl",
+      "sha256": "f96cb6b18d3674c906c2bbac1b7430798379c7c6ebb10cf6eb613b7872e4382f",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/inputs/runs/japan-2026-001/07-evidence-validation/validated-evidence.json",
+      "sha256": "afbccdc1869eb3aaf5454d338c4382662313cd74393608ec1bab49ba658d9255",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/inputs/runs/japan-2026-001/07-evidence-validation/validation-results.json",
+      "sha256": "19adf06757333ea707b6a7e68eb11b7b920db41e9757f5903b6c5809ef1e4001",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/inputs/runs/japan-2026-001/08-targeted-discovery-i001-a002/artifact-reconciliation-report.json",
+      "sha256": "b41bbd75132149fd19e9ee55a9bc39e41f2b6ea06350903c5b05dbbcbb4f32d4",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/inputs/runs/japan-2026-001/08-targeted-discovery-i001-a002/execution-prompt.md",
+      "sha256": "0a1d263b622a9149a2022657a0b4a4d94a6cc7b78f0653d176c1fbca61455441",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/inputs/runs/japan-2026-001/08-targeted-discovery-i001-a002/input-bindings.json",
+      "sha256": "a4db136e0a94b8feee4bac60ee45adfd1f817a218c83e73de26a09fcd95620c8",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/inputs/runs/japan-2026-001/08-targeted-discovery-i001-a002/path-reconciliation.json",
+      "sha256": "2cb83e06d3cc16a56abd1f8e6284e048dbf2bfa0c30e80c3eb7a9cb60052b69c",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/inputs/runs/japan-2026-001/08-targeted-discovery-i001-a002/prior-approval.json",
+      "sha256": "508f5b76db76a4cb8c159540d4a9de346a58e68c53070e57663ed3212ac68078",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/inputs/runs/japan-2026-001/08-targeted-discovery-i001-a002/prior-preflight-blocked.json",
+      "sha256": "5ca5015171fea5d94806e6dfaed8d83f64d8d271d4c1b99b36a9909db61baade",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/inputs/runs/japan-2026-001/08-targeted-discovery-i001-a002/targeted-discovery-approval.json",
+      "sha256": "944551ec1bdb998cd53d308feb461e0d14fe2ddc9c44e609aa8b1c5cfcdb7f61",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/inputs/runs/japan-2026-001/08-targeted-discovery-i001/execution-prompt.md",
+      "sha256": "26dd0fc0a669f5a1cad3eb23cdf1149e0f56914d19edb143a27089021854dc3a",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/inputs/runs/japan-2026-001/08-targeted-discovery-i001/input-bindings.json",
+      "sha256": "a05c1e1dd4324e2e4aa6a22fe165b9bf2431dd3041001c6ff024ec7f62243ede",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/inputs/runs/japan-2026-001/targeted-discovery-approval.json",
+      "sha256": "508f5b76db76a4cb8c159540d4a9de346a58e68c53070e57663ed3212ac68078",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/inputs/runs/japan-2026-001/targeted-discovery-policy.yaml",
+      "sha256": "05e6cd01a656314f53dfeccc708336951aa6ec45b964cc9ab7b08848a1c0b7fc",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/inputs/runs/japan-2026-001/validation-approval.json",
+      "sha256": "c78214f08455040646134c4a547beffbb6382b47cb06632fc835da92550a1379",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/inputs/runs/japan-2026-001/validation-policy.yaml",
+      "sha256": "94e0cdaf896b225ad40ecfb2dd3b422cde9c25a21aedd452a1b976e3daec6318",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/output-manifest.json",
+      "sha256": "1f338848ecb99ab69446bb2949d6e8363d08d557020c6e835f21a46a68e504b6",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/path-reconciliation.json",
+      "sha256": "2cb83e06d3cc16a56abd1f8e6284e048dbf2bfa0c30e80c3eb7a9cb60052b69c",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/prior-approval.json",
+      "sha256": "508f5b76db76a4cb8c159540d4a9de346a58e68c53070e57663ed3212ac68078",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/prior-preflight-blocked.json",
+      "sha256": "5ca5015171fea5d94806e6dfaed8d83f64d8d271d4c1b99b36a9909db61baade",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/rendered-prompt.md",
+      "sha256": "bf4c10825c7cf81acabc20851eb845220164812cc813abea21ab9eaacc33b5f1",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/sources/Q1.json",
+      "sha256": "fa6eb55dc64e8835f43c427ea633e9e2a9c7665a7ec28b06066a570a47f6a6be",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/sources/Q2.json",
+      "sha256": "c282b399c3170e3e1cce439b1fac71fb2e413b7b4766f49b9dcda7fe21b15f24",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/sources/Q3.json",
+      "sha256": "fe905d6764aee91687bf6a85d57f12865cbabaa00656f32219b07d87b7e912ae",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/sources/Q4.json",
+      "sha256": "d9eb07fcc09b07d43fbd6d0629470c5279c4cb1083fe01526a4a94f867599583",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/sources/Q5.json",
+      "sha256": "0cf0aeedce25dfba48a0d63c72409a5f740778ec2891e8181fc6f10c08f9a81d",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/sources/Q6.json",
+      "sha256": "0e361bdf9f41152372e9f87c69ac865061c722878b91201483265104a24939f0",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/sources/Q7.json",
+      "sha256": "0a83b7d5deee34877406cad5d768175ab5bb4fd9d386afe66db50f0612c49289",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/sources/Q8.json",
+      "sha256": "54d1b1f7bba3aecb6736bba74f32e636aaa63ec9efb30e2c86f158666f85a31a",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/sources/Q9.json",
+      "sha256": "93c280c0543d74d93ed989ad4ae9297eb1b04dda2d75bd63a63c996b9a215063",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/sources/R1.bin",
+      "sha256": "1d4f5feb7302619168762235e926fbcfbe38bf886be4ae0ca73bc9042e793504",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/sources/R1.json",
+      "sha256": "d77a553a075faaa7118a6b3f3acbb3bef2b47f7392e3c6a8716ca54132e6ee85",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/sources/R2.bin",
+      "sha256": "b1bd7feba939a5a89e948e90a5ecef8c1fc3d418355e139ef5c273c0936190e2",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/sources/R2.json",
+      "sha256": "e75a3fc0e7e065f1613bea83fe64920f0eb67abb72c4b541eb0d7aef78e22001",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/sources/R3.bin",
+      "sha256": "353eb2723e36c8cddfdf9e8caf2b7371218ae0e8698b5a7b88c0b458b407efcb",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/sources/R3.json",
+      "sha256": "68b507f14bc4885019d2b192100e67846afbf8d2ca1b6bb9edcfbb89b9c64c50",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/sources/R4.bin",
+      "sha256": "37d25ed95f056c525e3ee23e7c84180e1e9899e336fe623b65d8905dfef9cc81",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/sources/R4.json",
+      "sha256": "688c28bd1ea441bdc99bb5cc82c1c3c7378e7aade54fbe471f6cb22dc42889af",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/sources/R5.bin",
+      "sha256": "7b684cfa11ec2df584bdf4693d54cc40f077fbd0e11efde1ed319a856638fc12",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/sources/R5.json",
+      "sha256": "d599a31cc8fc1b969eb0da58fa88fb8cdd338c1585d3a70d8b69ed6ec0b00601",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/sources/R6.bin",
+      "sha256": "451f3fd2a49c2e47ca62d38bf1bade3e562115da47fb76fde4c4e61acb212a10",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/sources/R6.json",
+      "sha256": "09e8db962e5159a2531cd4e24983ade904bf7269e9675bb92c6543c7d21a0af4",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/sources/manifest.json",
+      "sha256": "e25540bfa2ec582839fb52fae1de2e55d874abe027de09c295408754cdb5e4e0",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/targeted-discovered-sources.json",
+      "sha256": "4c6c1689c2ed741659d33f244cbb827c5325ca185bfe2eee9e7f6888a2a05eb5",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/targeted-discovery-approval.json",
+      "sha256": "944551ec1bdb998cd53d308feb461e0d14fe2ddc9c44e609aa8b1c5cfcdb7f61",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/tool-log.jsonl",
+      "sha256": "fb96dc889c7191be6d3b1fe52d3d74d421128e733e6fa334c5e15b48d176e64c",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/08-targeted-discovery-i001-a002/validation-results.json",
+      "sha256": "86c95006d2b30e3425db48a9a9b66ca12ff570bb94bd25d6cbdda5ac680cae31",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/09-evidence-validation-i001/approval.json",
+      "sha256": "78ed815fb15a06f0848a3f7f4a87474e33ed65d98afc2b35cd36f9cfb7f00eb8",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/09-evidence-validation-i001/build-evidence.py",
+      "sha256": "4f7893b909ccb6470732ba16358da76ecd3ea911481a21036b58cc80ec07b16c",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/09-evidence-validation-i001/conversation-history.md",
+      "sha256": "8acdbf737379a200ee45e7364591bb944d952d4a8ea457bdfb3e8d854ab32643",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/09-evidence-validation-i001/coverage-report.json",
+      "sha256": "bfc597be4d31ee0237d4490f7773c4a3c6b1111620516151456cb46f3d83b395",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/09-evidence-validation-i001/evidence-gap-report.json",
+      "sha256": "01b8945d539fb1aa24ff364d33e30f305182c81068d95fa71d635d3a089f6e1e",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/09-evidence-validation-i001/evidence-lineage.json",
+      "sha256": "206c0cf760ca79a12329b2ae073d43a50c4a11aabe118bf341d84de84c6874a1",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/09-evidence-validation-i001/execution-log.md",
+      "sha256": "f76cfd2587de8ba064d6087f3d19754d9caef9a3b34cb8d28e69df711b6b99be",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/09-evidence-validation-i001/execution-prompt.md",
+      "sha256": "5ff2079f05cb7fd57b8563ecddd6a90148d66d5713a8b59f35b7caeca7f9452c",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/09-evidence-validation-i001/execution-summary.json",
+      "sha256": "2aa24f06f4f0e41363e5c32b2296f696b4ea907489853f4153e5b8f37a30bf0c",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/09-evidence-validation-i001/gap-transition-report.json",
+      "sha256": "a28ccf5956f8b8ccb6c838a12b582c207eda6f4d2c94180eb34400513a7673a4",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/09-evidence-validation-i001/input-bindings.json",
+      "sha256": "cd6b35a17b8a4d9e0d65e8dcb87cbe70424f0ec7d9baa38465a87fe7fe85644f",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/09-evidence-validation-i001/inputs/manifest.json",
+      "sha256": "04c1d6e24944bbdfb9f244394efcedd2c63a6f647718bdc7fd21daa6d063a9bb",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/09-evidence-validation-i001/iterative-gap-contract.md",
+      "sha256": "be4d7229f3a861f65994e6be277545cdab1358c1e6c63562111d96a872e6b407",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/09-evidence-validation-i001/linked-artifact-ledger.json",
+      "sha256": "66dc46cfc71f8742270d538c420ea89543c0a02c350994591182520562bc6f53",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/09-evidence-validation-i001/merged-candidate-register.json",
+      "sha256": "1a88500132bf42ae84a9d86d8162e6b13a43c7bc0ffc8d5ef792bdfdee8bb21e",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/09-evidence-validation-i001/output-manifest.json",
+      "sha256": "e22e5836b91786cc7139cd5f1c817fef15522ea04f46938d3cdb634b47f7e544",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/09-evidence-validation-i001/preflight-and-render.py",
+      "sha256": "64ebbc721f9bd06812073d6fa301c5f8007482e89d1db3b253ace36b7335936c",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/09-evidence-validation-i001/preflight.json",
+      "sha256": "c27852b6b2e17e808e216e19e7316649ae1c08ee225c2cd525483d904c5bf14d",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/09-evidence-validation-i001/render-pages.ps1",
+      "sha256": "5654340ad27a70e238ea161344e78e5afac8d424fb2dc8ea05819a4fed768cb3",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/09-evidence-validation-i001/rendered-prompt.md",
+      "sha256": "faccd533498551e80811c430edf5b66b1eab2ef8d4fce36a209f104b4ab42e68",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/09-evidence-validation-i001/retrieve-links.py",
+      "sha256": "059e1429a5ef60a51d26f6eceea534f7162d094033eb8183d7c1435fd5eee54c",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/09-evidence-validation-i001/sources/L1.bin",
+      "sha256": "e467e205b6c84f8e303a845b4e8fa6c8db154eb3d40fc57820b8102e288d4a70",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/09-evidence-validation-i001/sources/L2.bin",
+      "sha256": "88ec5dc83616e101a6b3f4b202d7f6b9890ea766d0137881c6cf9082085a076b",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/09-evidence-validation-i001/sources/L3.bin",
+      "sha256": "bcb3158bffffe2530a9291eb1743c56e474b9303334a6d8f9b6c843b9e815b60",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/09-evidence-validation-i001/sources/manifest.json",
+      "sha256": "b80d5da17cdf938387f1116e92ebc0b063f2027198d7ea7c87412ff7af9aec47",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/09-evidence-validation-i001/tool-log.jsonl",
+      "sha256": "f6a9b6e0837ae60c2a02cee043279c217bef3c05ff0d00f1fb1a6757e4797b0d",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/09-evidence-validation-i001/validated-evidence.json",
+      "sha256": "aa8e097c0de615b54bc748bc36862f00431773e3dab7f47b7aa3fb649b551bef",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/09-evidence-validation-i001/validation-policy.yaml",
+      "sha256": "16c4abe8286016ae037ec4c2a70480ccf3c27835b2834bc0541aab93ce71a845",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/09-evidence-validation-i001/validation-results.json",
+      "sha256": "b14074e499ce5139cd57ff4ffbe876492f86cb96c1f54a8977babba582ebb2a9",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/10-deterministic-document-parsing/approval.json",
+      "sha256": "372abf0af3c3e51268488109ec04174c705291b7c09952c2d9e1e041e2e94f67",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/10-deterministic-document-parsing/conversation-history.md",
+      "sha256": "d585abd447a5ca92e591d4e73005223538687dbc8dea6365ce2ae1bfff939428",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/10-deterministic-document-parsing/discrepancy-report.json",
+      "sha256": "f028fc4cca5553b943abc490ef635e2ded86362c881f137bbfd65e14b0dfebae",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/10-deterministic-document-parsing/execution-log.md",
+      "sha256": "c41b01e20ab2d63683f34b87ec9dc40c94eb239dd11a4f94174f6e9321270119",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/10-deterministic-document-parsing/execution-prompt.md",
+      "sha256": "2b70619f78bd3efe623e6785dcf3df7ee89c228901b375f95621e69e440bb2fd",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/10-deterministic-document-parsing/execution-summary.json",
+      "sha256": "9ed304223cdb40ba7d1084bcc7ec9fd1f624abc5fc9247d9fbf8688b5580cb16",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/10-deterministic-document-parsing/extracted-cells.json",
+      "sha256": "52c2e362704f53e2ef0361970f26560f555cb3704ce05a66c5efd8ad3cc4cc14",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/10-deterministic-document-parsing/input-bindings.json",
+      "sha256": "69d58321a5f6c6b43c6ab1472de7c62dbad8aad9dfe7ecbe26c8b3accfd4a788",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/10-deterministic-document-parsing/observation-verification.json",
+      "sha256": "bb8533fa3500e0180eceef3353d3c10c7214ded6b760bce1607c56c029037a25",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/10-deterministic-document-parsing/output-manifest.json",
+      "sha256": "c31f51e185586f35c043b39b063490a8ba333ccd868e2f47e96fde32eeecf1c3",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/10-deterministic-document-parsing/parsed-documents.json",
+      "sha256": "1c3997832c6892d40fa2e53911aa885196314f359615999ba379e225188f184d",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/10-deterministic-document-parsing/parsing-policy.yaml",
+      "sha256": "72ca77e5a4a1fb8bb21c6410d506df63a5ebdc07ddd19977dc20a656e44fa5ca",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/10-deterministic-document-parsing/preflight.json",
+      "sha256": "b4ed1b2a953b0b3d1c1e31b5c2563169ca7d049a3b228a1bdb8c2a7f099f2985",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/10-deterministic-document-parsing/reproducibility-report.json",
+      "sha256": "60f6a83c3e23fcd3c2a5466b20b7a0974cbd2fabf9676516d8c24cc73d136747",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/10-deterministic-document-parsing/test-results.json",
+      "sha256": "0462516ada3e0842b02e95b5927042ed592527a2799c417a0951369f078ad62f",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/11-local-evidence-revalidation/approval.json",
+      "sha256": "6958adb345a275e21c9d29837974634d4515eb85234abe41b312c101731c017f",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/11-local-evidence-revalidation/conversation-history.md",
+      "sha256": "ad2bd3bdcf7c1fbf522aa9daeacc1565f03fb2ca1101cb0602653d47b89afb00",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/11-local-evidence-revalidation/coverage-report.json",
+      "sha256": "13e5ceb315ac1db695d6041d9deee01683d7a0c5793ab5f490b9e02a2be1dd36",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/11-local-evidence-revalidation/evidence-lineage.json",
+      "sha256": "10f146527d7bc1298d9ccff6bc48d8a1fc07e3c01ebafb24ce18a2685bbe8147",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/11-local-evidence-revalidation/execution-log.md",
+      "sha256": "abe8d4a1b23f1451862aa249caec4375665d2d5110e0eb429c2573e8725dd62e",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/11-local-evidence-revalidation/execution-prompt.md",
+      "sha256": "56597dc0755cc66f4cb8042904fdae4fb0f6f5b7b9ff0597d9b75461e657691c",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/11-local-evidence-revalidation/execution-summary.json",
+      "sha256": "6928a95b0c19ce4d4437eb96794661de076edd6bf20ace3f3ae05a3a65bad89a",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/11-local-evidence-revalidation/gap-assessment.json",
+      "sha256": "d25e877cec046304cbd433f7c6d1f3ee28d9d91b507509f92a22ff0ae68603c2",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/11-local-evidence-revalidation/input-bindings.json",
+      "sha256": "5553c7af19ffade1d2beda35ba14299bc8bf77eb3932346a41e9c2693a07888c",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/11-local-evidence-revalidation/inputs/manifest.json",
+      "sha256": "7a8f7c0a3cd389361882c07035c224a866366a6ee2a588e5f191cd4b517ff0ed",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/11-local-evidence-revalidation/local-evidence-assessment.json",
+      "sha256": "d11a25214f5f034ffbb643956a12e5a66ddbca40063f878eb5b504adc4b144ab",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/11-local-evidence-revalidation/observation-review.json",
+      "sha256": "094881ace07a124e55655fed8250abd0fa790074fa511252bdf8d3b3141c36ed",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/11-local-evidence-revalidation/output-manifest.json",
+      "sha256": "73944b6d2a99cee4ddb2f40bebb135d00b93d69172b912c01d66a74252c5a329",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/11-local-evidence-revalidation/preflight.json",
+      "sha256": "970cb963534dc9f1762f542b7373222b7d5b2402a3fccc954c50f99b64af629c",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/11-local-evidence-revalidation/revalidation-policy.yaml",
+      "sha256": "aed375cb3043e4e19507abacfb7fe6213a42ab29a85bf1173673bfdf676d39b3",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/11-local-evidence-revalidation/tool-log.jsonl",
+      "sha256": "66745522a823549dcd09f97ba2b7c7f789c5e49957c7858705094dd9c463cee3",
+      "storageType": "reference"
+    },
+    {
+      "path": "runs/japan-2026-001/11-local-evidence-revalidation/validation-results.json",
+      "sha256": "f1211231d2e3c753de11cf876030dbc080e0965d1e359c78b93cef53e534584b",
+      "storageType": "reference"
+    }
+  ]
+}

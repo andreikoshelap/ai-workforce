@@ -1,0 +1,69 @@
+{
+  "pathBase": "runs/japan-2026-001/11-local-evidence-revalidation",
+  "files": [
+    {
+      "path": "approval.json",
+      "sha256": "6958adb345a275e21c9d29837974634d4515eb85234abe41b312c101731c017f"
+    },
+    {
+      "path": "conversation-history.md",
+      "sha256": "ad2bd3bdcf7c1fbf522aa9daeacc1565f03fb2ca1101cb0602653d47b89afb00"
+    },
+    {
+      "path": "coverage-report.json",
+      "sha256": "13e5ceb315ac1db695d6041d9deee01683d7a0c5793ab5f490b9e02a2be1dd36"
+    },
+    {
+      "path": "evidence-lineage.json",
+      "sha256": "10f146527d7bc1298d9ccff6bc48d8a1fc07e3c01ebafb24ce18a2685bbe8147"
+    },
+    {
+      "path": "execution-log.md",
+      "sha256": "abe8d4a1b23f1451862aa249caec4375665d2d5110e0eb429c2573e8725dd62e"
+    },
+    {
+      "path": "execution-prompt.md",
+      "sha256": "56597dc0755cc66f4cb8042904fdae4fb0f6f5b7b9ff0597d9b75461e657691c"
+    },
+    {
+      "path": "execution-summary.json",
+      "sha256": "6928a95b0c19ce4d4437eb96794661de076edd6bf20ace3f3ae05a3a65bad89a"
+    },
+    {
+      "path": "gap-assessment.json",
+      "sha256": "d25e877cec046304cbd433f7c6d1f3ee28d9d91b507509f92a22ff0ae68603c2"
+    },
+    {
+      "path": "input-bindings.json",
+      "sha256": "5553c7af19ffade1d2beda35ba14299bc8bf77eb3932346a41e9c2693a07888c"
+    },
+    {
+      "path": "inputs/manifest.json",
+      "sha256": "7a8f7c0a3cd389361882c07035c224a866366a6ee2a588e5f191cd4b517ff0ed"
+    },
+    {
+      "path": "local-evidence-assessment.json",
+      "sha256": "d11a25214f5f034ffbb643956a12e5a66ddbca40063f878eb5b504adc4b144ab"
+    },
+    {
+      "path": "observation-review.json",
+      "sha256": "094881ace07a124e55655fed8250abd0fa790074fa511252bdf8d3b3141c36ed"
+    },
+    {
+      "path": "preflight.json",
+      "sha256": "970cb963534dc9f1762f542b7373222b7d5b2402a3fccc954c50f99b64af629c"
+    },
+    {
+      "path": "revalidation-policy.yaml",
+      "sha256": "aed375cb3043e4e19507abacfb7fe6213a42ab29a85bf1173673bfdf676d39b3"
+    },
+    {
+      "path": "tool-log.jsonl",
+      "sha256": "66745522a823549dcd09f97ba2b7c7f789c5e49957c7858705094dd9c463cee3"
+    },
+    {
+      "path": "validation-results.json",
+      "sha256": "f1211231d2e3c753de11cf876030dbc080e0965d1e359c78b93cef53e534584b"
+    }
+  ]
+}

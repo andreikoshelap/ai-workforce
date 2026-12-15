@@ -1,0 +1,25 @@
+{
+  "version": "v0.7",
+  "provenance": "reconstructed design snapshot",
+  "adr": [
+    "ADR-018",
+    "ADR-020",
+    "ADR-021",
+    "ADR-022"
+  ],
+  "experiments": [
+    "008",
+    "009",
+    "010"
+  ],
+  "files": [
+    {
+      "path": "audit/diagrams/v0.7/architecture.dot",
+      "sha256": "4f9005a3464aaa7eada4d57412e8bc7f627cd7dba8dc8d550441f81e345da2b6"
+    },
+    {
+      "path": "audit/diagrams/v0.7/architecture.svg",
+      "sha256": "6332e8be49392a416becb6a0ae8decc19e900e0238c3649ece0646aab63314d2"
+    }
+  ]
+}

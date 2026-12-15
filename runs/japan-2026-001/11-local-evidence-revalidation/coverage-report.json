@@ -1,0 +1,288 @@
+{
+  "cells": [
+    {
+      "datasetId": "D1",
+      "ageGroup": "18-29",
+      "required": true,
+      "status": "restricted",
+      "observationIds": [
+        "O46",
+        "O47",
+        "O48"
+      ],
+      "reason": "October I-2 supplies separate 18–19 and 70+ and intervening components. No aggregation authorized. Resident and remote scope, qualifying family definition, revision status and 2026 cell precision remain unverified.",
+      "ageEvidence": [
+        "18・19歳",
+        "20～24歳",
+        "25～29歳"
+      ],
+      "ageFit": "disjoint components only",
+      "classReferences": [
+        "O59",
+        "O72",
+        "O85",
+        "O60",
+        "O73",
+        "O86",
+        "O61",
+        "O74",
+        "O87"
+      ],
+      "quarterlyConflicts": "S/W on L3 sheet 1 row 17 cross boundaries",
+      "recommendation": "restricted"
+    },
+    {
+      "datasetId": "D1",
+      "ageGroup": "30-39",
+      "required": true,
+      "status": "restricted",
+      "observationIds": [
+        "O49",
+        "O50"
+      ],
+      "reason": "October I-2 supplies separate 18–19 and 70+ and intervening components. No aggregation authorized. Resident and remote scope, qualifying family definition, revision status and 2026 cell precision remain unverified.",
+      "ageEvidence": [
+        "30～34歳",
+        "35～39歳"
+      ],
+      "ageFit": "disjoint components only",
+      "classReferences": [
+        "O62",
+        "O75",
+        "O88",
+        "O63",
+        "O76",
+        "O89"
+      ],
+      "quarterlyConflicts": "W/AA on L3 sheet 1 row 17 cross boundaries",
+      "recommendation": "restricted"
+    },
+    {
+      "datasetId": "D1",
+      "ageGroup": "40-49",
+      "required": true,
+      "status": "restricted",
+      "observationIds": [
+        "O51",
+        "O52"
+      ],
+      "reason": "October I-2 supplies separate 18–19 and 70+ and intervening components. No aggregation authorized. Resident and remote scope, qualifying family definition, revision status and 2026 cell precision remain unverified.",
+      "ageEvidence": [
+        "40～44歳",
+        "45～49歳"
+      ],
+      "ageFit": "disjoint components only",
+      "classReferences": [
+        "O64",
+        "O77",
+        "O90",
+        "O65",
+        "O78",
+        "O91"
+      ],
+      "quarterlyConflicts": "AA/AE on L3 sheet 1 row 17 cross boundaries",
+      "recommendation": "restricted"
+    },
+    {
+      "datasetId": "D1",
+      "ageGroup": "50-59",
+      "required": true,
+      "status": "restricted",
+      "observationIds": [
+        "O53",
+        "O54"
+      ],
+      "reason": "October I-2 supplies separate 18–19 and 70+ and intervening components. No aggregation authorized. Resident and remote scope, qualifying family definition, revision status and 2026 cell precision remain unverified.",
+      "ageEvidence": [
+        "50～54歳",
+        "55～59歳"
+      ],
+      "ageFit": "disjoint components only",
+      "classReferences": [
+        "O66",
+        "O79",
+        "O92",
+        "O67",
+        "O80",
+        "O93"
+      ],
+      "quarterlyConflicts": "AE/AI on L3 sheet 1 row 17 cross boundaries",
+      "recommendation": "restricted"
+    },
+    {
+      "datasetId": "D1",
+      "ageGroup": "60-69",
+      "required": true,
+      "status": "restricted",
+      "observationIds": [
+        "O55",
+        "O56"
+      ],
+      "reason": "October I-2 supplies separate 18–19 and 70+ and intervening components. No aggregation authorized. Resident and remote scope, qualifying family definition, revision status and 2026 cell precision remain unverified.",
+      "ageEvidence": [
+        "60～64歳",
+        "65～69歳"
+      ],
+      "ageFit": "disjoint components only",
+      "classReferences": [
+        "O68",
+        "O81",
+        "O94",
+        "O69",
+        "O82",
+        "O95"
+      ],
+      "quarterlyConflicts": "AI/AM on L3 sheet 1 row 17 cross boundaries",
+      "recommendation": "restricted"
+    },
+    {
+      "datasetId": "D1",
+      "ageGroup": "70+",
+      "required": true,
+      "status": "restricted",
+      "observationIds": [
+        "O57"
+      ],
+      "reason": "October I-2 supplies separate 18–19 and 70+ and intervening components. No aggregation authorized. Resident and remote scope, qualifying family definition, revision status and 2026 cell precision remain unverified.",
+      "ageEvidence": [
+        "70歳以上"
+      ],
+      "ageFit": "exact",
+      "classReferences": [
+        "O70",
+        "O83",
+        "O96"
+      ],
+      "quarterlyConflicts": "AM on L3 sheet 1 row 17 cross boundaries",
+      "recommendation": "restricted"
+    },
+    {
+      "datasetId": "D2",
+      "ageGroup": "18-29",
+      "required": true,
+      "status": "unresolved",
+      "observationIds": [],
+      "reason": "No joint 2026 any-model recurring work item, eligible age base and survey precision. O21–25 and O97–102 are GenAI marginals only.",
+      "recommendation": "unresolved"
+    },
+    {
+      "datasetId": "D2",
+      "ageGroup": "30-39",
+      "required": true,
+      "status": "unresolved",
+      "observationIds": [],
+      "reason": "No joint 2026 any-model recurring work item, eligible age base and survey precision. O21–25 and O97–102 are GenAI marginals only.",
+      "recommendation": "unresolved"
+    },
+    {
+      "datasetId": "D2",
+      "ageGroup": "40-49",
+      "required": true,
+      "status": "unresolved",
+      "observationIds": [],
+      "reason": "No joint 2026 any-model recurring work item, eligible age base and survey precision. O21–25 and O97–102 are GenAI marginals only.",
+      "recommendation": "unresolved"
+    },
+    {
+      "datasetId": "D2",
+      "ageGroup": "50-59",
+      "required": true,
+      "status": "unresolved",
+      "observationIds": [],
+      "reason": "No joint 2026 any-model recurring work item, eligible age base and survey precision. O21–25 and O97–102 are GenAI marginals only.",
+      "recommendation": "unresolved"
+    },
+    {
+      "datasetId": "D2",
+      "ageGroup": "60-69",
+      "required": true,
+      "status": "unresolved",
+      "observationIds": [],
+      "reason": "No joint 2026 any-model recurring work item, eligible age base and survey precision. O21–25 and O97–102 are GenAI marginals only.",
+      "recommendation": "unresolved"
+    },
+    {
+      "datasetId": "D2",
+      "ageGroup": "70+",
+      "required": true,
+      "status": "unresolved",
+      "observationIds": [],
+      "reason": "No joint 2026 any-model recurring work item, eligible age base and survey precision. O21–25 and O97–102 are GenAI marginals only.",
+      "recommendation": "unresolved"
+    },
+    {
+      "datasetId": "D3",
+      "ageGroup": "18-29",
+      "required": false,
+      "status": "restricted",
+      "observationIds": [
+        "O3",
+        "O4",
+        "O5"
+      ],
+      "reason": "November five-year strata only. Ages 15-19 cross the adult boundary. No aggregation performed."
+    },
+    {
+      "datasetId": "D3",
+      "ageGroup": "30-39",
+      "required": false,
+      "status": "restricted",
+      "observationIds": [
+        "O6",
+        "O7"
+      ],
+      "reason": "November five-year strata only. Ages 15-19 cross the adult boundary. No aggregation performed."
+    },
+    {
+      "datasetId": "D3",
+      "ageGroup": "40-49",
+      "required": false,
+      "status": "restricted",
+      "observationIds": [
+        "O8",
+        "O9"
+      ],
+      "reason": "November five-year strata only. Ages 15-19 cross the adult boundary. No aggregation performed."
+    },
+    {
+      "datasetId": "D3",
+      "ageGroup": "50-59",
+      "required": false,
+      "status": "restricted",
+      "observationIds": [
+        "O10",
+        "O11"
+      ],
+      "reason": "November five-year strata only. Ages 15-19 cross the adult boundary. No aggregation performed."
+    },
+    {
+      "datasetId": "D3",
+      "ageGroup": "60-69",
+      "required": false,
+      "status": "restricted",
+      "observationIds": [
+        "O12",
+        "O13"
+      ],
+      "reason": "November five-year strata only. Ages 15-19 cross the adult boundary. No aggregation performed."
+    },
+    {
+      "datasetId": "D3",
+      "ageGroup": "70+",
+      "required": false,
+      "status": "restricted",
+      "observationIds": [
+        "O14",
+        "O15",
+        "O16",
+        "O17",
+        "O18",
+        "O19",
+        "O20"
+      ],
+      "reason": "November five-year strata only. Ages 15-19 cross the adult boundary. No aggregation performed."
+    }
+  ],
+  "D3": "deferred, historical rows carried unchanged",
+  "humanApprovalRequired": true
+}

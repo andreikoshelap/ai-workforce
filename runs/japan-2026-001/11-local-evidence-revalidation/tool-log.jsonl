@@ -1,0 +1,8 @@
+{"tool": "PowerShell / git status", "summary": "Read stage controls and decision log. Existing tracked and untracked work left intact."}
+{"tool": "Python 3.9.13 stdlib", "summary": "Raw SHA-256, lstat and canonical paths. 1290 records including approval fingerprint. See preflight.json."}
+{"tool": "Python json", "summary": "Read physical snapshots, 008 reports and 009 cells, sheet metadata, reproducibility and verification. No Java or historical scripts executed."}
+{"tool": "PowerShell Get-ChildItem", "summary": "Local tool lookup returned Git pdftotext despite search exit 1."}
+{"tool": "Git mingw64 pdftotext -layout -enc UTF-8", "summary": "Pipe input failed exit 99. Used bound filenames R3 pp60–80, R6 pp1–11, R4 pp1–2, R5 pp1–4, S32 pp1–49. Strict UTF8 failed on R5. Replacement decoding for inspection only. No formula interpretation."}
+{"tool": "Python json", "summary": "Wrote assessment and lineage. Checked L3 anchors and 55 observations against cells. No field differences."}
+{"tool": "pdftotext / Python", "summary": "Six R3 p80 options matched. Checked R5 pp1,4. Produced review, coverage, gap assessment and summary."}
+{"tool": "Python pathlib/json/hashlib", "summary": "Stage integrity and output inventory. See validation-results.json and output-manifest.json."}
